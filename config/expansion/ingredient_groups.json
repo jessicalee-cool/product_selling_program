@@ -1,0 +1,178 @@
+{
+  "version": "2025.08.05",
+  "last_updated": "2025-08-05",
+  "description": "건강기능식품 성분 그룹 정의 및 메타데이터",
+  "total_groups": 40,
+  "groups": {
+    "건강기능식품성분_그룹1": {
+      "id": "건강기능식품성분_그룹1",
+      "name": "비타민A~B5군",
+      "category": "수용성비타민",
+      "ingredients": [
+        {"name": "비타민A", "type": "지용성비타민", "daily_value": "700㎍ RAE", "function": "시각기능, 면역력"},
+        {"name": "비타민B1", "type": "수용성비타민", "daily_value": "1.2mg", "function": "에너지대사"},
+        {"name": "비타민B2", "type": "수용성비타민", "daily_value": "1.4mg", "function": "에너지대사"},
+        {"name": "비타민B3", "type": "수용성비타민", "daily_value": "15mg NE", "function": "에너지대사"},
+        {"name": "비타민B5", "type": "수용성비타민", "daily_value": "5mg", "function": "에너지대사"}
+      ],
+      "market_info": {
+        "estimated_share": 0.08,
+        "growth_trend": "stable",
+        "main_consumers": ["전연령"],
+        "average_price_range": "10000-20000"
+      },
+      "purpose": "기초 비타민 보충",
+      "related_health_concerns": ["피로", "면역력저하", "에너지부족"]
+    },
+    "건강기능식품성분_그룹2": {
+      "id": "건강기능식품성분_그룹2",
+      "name": "비타민B6~C군",
+      "category": "수용성비타민",
+      "ingredients": [
+        {"name": "비타민B6", "type": "수용성비타민", "daily_value": "1.4mg", "function": "단백질대사"},
+        {"name": "비타민B7", "type": "수용성비타민", "daily_value": "30㎍", "function": "지방대사"},
+        {"name": "비타민B9", "type": "수용성비타민", "daily_value": "400㎍", "function": "세포분열"},
+        {"name": "비타민B12", "type": "수용성비타민", "daily_value": "2.4㎍", "function": "혈액생성"},
+        {"name": "비타민C", "type": "수용성비타민", "daily_value": "100mg", "function": "항산화, 면역"}
+      ],
+      "market_info": {
+        "estimated_share": 0.15,
+        "growth_trend": "growing",
+        "main_consumers": ["20-40대", "직장인"],
+        "average_price_range": "15000-30000"
+      },
+      "purpose": "면역력 강화 및 항산화",
+      "related_health_concerns": ["면역력", "피로회복", "스트레스"]
+    },
+    "건강기능식품성분_그룹3": {
+      "id": "건강기능식품성분_그룹3",
+      "name": "비타민D~K군",
+      "category": "지용성비타민",
+      "ingredients": [
+        {"name": "비타민D", "type": "지용성비타민", "daily_value": "10㎍", "function": "칼슘흡수, 뼈건강"},
+        {"name": "비타민E", "type": "지용성비타민", "daily_value": "12mg α-TE", "function": "항산화"},
+        {"name": "비타민K", "type": "지용성비타민", "daily_value": "70㎍", "function": "혈액응고"},
+        {"name": "비타민K2", "type": "지용성비타민", "daily_value": "45㎍", "function": "뼈건강"},
+        {"name": "콜린", "type": "비타민유사물질", "daily_value": "425mg", "function": "신경전달"}
+      ],
+      "market_info": {
+        "estimated_share": 0.10,
+        "growth_trend": "rapidly_growing",
+        "main_consumers": ["40대이상", "갱년기여성"],
+        "average_price_range": "20000-40000"
+      },
+      "purpose": "뼈건강 및 항산화",
+      "related_health_concerns": ["골다공증", "뼈건강", "항산화"]
+    },
+    "건강기능식품성분_그룹4": {
+      "id": "건강기능식품성분_그룹4",
+      "name": "비타민유사물질군",
+      "category": "비타민유사물질",
+      "ingredients": [
+        {"name": "이노시톨", "type": "비타민유사물질", "daily_value": "1000mg", "function": "세포막구성"},
+        {"name": "파라아미노벤조산", "type": "비타민유사물질", "daily_value": "50mg", "function": "엽산합성"},
+        {"name": "비타민P", "type": "플라보노이드", "daily_value": "50mg", "function": "모세혈관강화"},
+        {"name": "비타민U", "type": "비타민유사물질", "daily_value": "50mg", "function": "위점막보호"},
+        {"name": "카르니틴", "type": "아미노산유도체", "daily_value": "300mg", "function": "지방대사"}
+      ],
+      "market_info": {
+        "estimated_share": 0.03,
+        "growth_trend": "stable",
+        "main_consumers": ["건강관심층"],
+        "average_price_range": "30000-50000"
+      },
+      "purpose": "특수 기능 보충",
+      "related_health_concerns": ["대사기능", "위건강", "지방대사"]
+    },
+    "건강기능식품성분_그룹5": {
+      "id": "건강기능식품성분_그룹5",
+      "name": "필수미네랄1군",
+      "category": "다량미네랄",
+      "ingredients": [
+        {"name": "칼슘", "type": "다량미네랄", "daily_value": "700mg", "function": "뼈건강, 근육기능"},
+        {"name": "마그네슘", "type": "다량미네랄", "daily_value": "280mg", "function": "에너지대사, 근육"},
+        {"name": "철분원소", "type": "미량미네랄", "daily_value": "12mg", "function": "혈액생성"},
+        {"name": "아연", "type": "미량미네랄", "daily_value": "8.5mg", "function": "면역, 성장"},
+        {"name": "셀레늄", "type": "미량미네랄", "daily_value": "55㎍", "function": "항산화"}
+      ],
+      "market_info": {
+        "estimated_share": 0.12,
+        "growth_trend": "growing",
+        "main_consumers": ["여성", "성장기청소년"],
+        "average_price_range": "15000-25000"
+      },
+      "purpose": "필수 미네랄 보충",
+      "related_health_concerns": ["빈혈", "골다공증", "면역력"]
+    },
+    "건강기능식품성분_그룹6": {
+      "id": "건강기능식품성분_그룹6",
+      "name": "미량미네랄군",
+      "category": "미량미네랄",
+      "ingredients": [
+        {"name": "구리원소", "type": "미량미네랄", "daily_value": "0.8mg", "function": "철분대사"},
+        {"name": "망간", "type": "미량미네랄", "daily_value": "3mg", "function": "뼈형성"},
+        {"name": "크롬", "type": "미량미네랄", "daily_value": "30㎍", "function": "당대사"},
+        {"name": "몰리브덴", "type": "미량미네랄", "daily_value": "25㎍", "function": "효소기능"},
+        {"name": "요오드", "type": "미량미네랄", "daily_value": "150㎍", "function": "갑상선기능"}
+      ],
+      "market_info": {
+        "estimated_share": 0.02,
+        "growth_trend": "stable",
+        "main_consumers": ["종합비타민구매자"],
+        "average_price_range": "20000-30000"
+      },
+      "purpose": "미량원소 보충",
+      "related_health_concerns": ["대사기능", "갑상선", "효소활성"]
+    },
+    "건강기능식품성분_그룹9": {
+      "id": "건강기능식품성분_그룹9",
+      "name": "오메가지방산군",
+      "category": "필수지방산",
+      "ingredients": [
+        {"name": "에이코사펜타엔산", "type": "오메가3", "daily_value": "300mg", "function": "혈중중성지방개선"},
+        {"name": "도코사헥사엔산", "type": "오메가3", "daily_value": "300mg", "function": "뇌기능, 눈건강"},
+        {"name": "알파리놀렌산", "type": "오메가3", "daily_value": "1600mg", "function": "혈행개선"},
+        {"name": "감마리놀렌산", "type": "오메가6", "daily_value": "240mg", "function": "혈행개선"},
+        {"name": "공액리놀레산", "type": "특수지방산", "daily_value": "3000mg", "function": "체지방감소"}
+      ],
+      "market_info": {
+        "estimated_share": 0.15,
+        "growth_trend": "rapidly_growing",
+        "main_consumers": ["30-50대", "건강관심층"],
+        "average_price_range": "30000-60000"
+      },
+      "purpose": "혈관건강 및 뇌기능",
+      "related_health_concerns": ["혈관건강", "중성지방", "뇌건강", "치매예방"]
+    },
+    "건강기능식품성분_그룹11": {
+      "id": "건강기능식품성분_그룹11",
+      "name": "프로바이오틱스군",
+      "category": "유산균",
+      "ingredients": [
+        {"name": "락토바실러스", "type": "유산균", "daily_value": "1-100억CFU", "function": "장건강"},
+        {"name": "비피더스균", "type": "유산균", "daily_value": "1-100억CFU", "function": "장건강"},
+        {"name": "엔테로코커스", "type": "유산균", "daily_value": "1-100억CFU", "function": "장건강"},
+        {"name": "스트렙토코커스", "type": "유산균", "daily_value": "1-100억CFU", "function": "장건강"},
+        {"name": "락토코커스", "type": "유산균", "daily_value": "1-100억CFU", "function": "장건강"}
+      ],
+      "market_info": {
+        "estimated_share": 0.20,
+        "growth_trend": "rapidly_growing",
+        "main_consumers": ["전연령", "장건강관심층"],
+        "average_price_range": "20000-50000"
+      },
+      "purpose": "장건강 및 면역력",
+      "related_health_concerns": ["장건강", "면역력", "알레르기", "아토피"]
+    }
+  },
+  "grouping_method": {
+    "primary": "성분의 화학적 특성 및 기능",
+    "secondary": "시장 수요 및 소비자 인식",
+    "source": "식품의약품안전처 건강기능식품 기준"
+  },
+  "notes": {
+    "disclaimer": "시장점유율은 추정치이며 실제와 다를 수 있습니다",
+    "update_frequency": "분기별 업데이트 권장",
+    "data_sources": ["식약처", "건강기능식품협회", "시장조사자료"]
+  }
+}

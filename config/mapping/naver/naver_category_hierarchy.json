@@ -1,0 +1,783 @@
+{
+  "version": "1.0.0",
+  "timestamp": "2025-05-06T16:45:23.783798",
+  "platform": "naver",
+  "description": "네이버 쇼핑 카테고리 계층 구조 - 플랫폼별 분리 마스터 플랜 적용",
+  "categories": {
+    "50000000": {
+      "name": "패션의류",
+      "id": "50000000",
+      "level": 1,
+      "display_order": 0,
+      "subcategories": {
+        "50000000_women_clothing": {
+          "name": "여성의류",
+          "id": "50000000_women_clothing",
+          "level": 2,
+          "display_order": 1,
+          "parent_id": "50000000",
+          "subcategories": {
+            "50000000_women_clothing_blouse": {
+              "name": "블라우스",
+              "id": "50000000_women_clothing_blouse",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000000_women_clothing"
+            },
+            "50000000_women_clothing_dress": {
+              "name": "원피스",
+              "id": "50000000_women_clothing_dress",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000000_women_clothing"
+            },
+            "50000000_women_clothing_pants": {
+              "name": "바지/스커트",
+              "id": "50000000_women_clothing_pants",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000000_women_clothing"
+            }
+          }
+        },
+        "50000000_men_clothing": {
+          "name": "남성의류",
+          "id": "50000000_men_clothing",
+          "level": 2,
+          "display_order": 2,
+          "parent_id": "50000000",
+          "subcategories": {
+            "50000000_men_clothing_shirt": {
+              "name": "셔츠",
+              "id": "50000000_men_clothing_shirt",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000000_men_clothing"
+            },
+            "50000000_men_clothing_suit": {
+              "name": "정장",
+              "id": "50000000_men_clothing_suit",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000000_men_clothing"
+            },
+            "50000000_men_clothing_pants": {
+              "name": "바지",
+              "id": "50000000_men_clothing_pants",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000000_men_clothing"
+            }
+          }
+        },
+        "50000000_outerwear": {
+          "name": "아우터",
+          "id": "50000000_outerwear",
+          "level": 2,
+          "display_order": 3,
+          "parent_id": "50000000",
+          "subcategories": {
+            "50000000_outerwear_padding": {
+              "name": "패딩/다운",
+              "id": "50000000_outerwear_padding",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000000_outerwear"
+            },
+            "50000000_outerwear_coat": {
+              "name": "코트",
+              "id": "50000000_outerwear_coat",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000000_outerwear"
+            },
+            "50000000_outerwear_jacket": {
+              "name": "자켓",
+              "id": "50000000_outerwear_jacket",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000000_outerwear"
+            }
+          }
+        },
+        "50000000_tops": {
+          "name": "상의",
+          "id": "50000000_tops",
+          "level": 2,
+          "display_order": 4,
+          "parent_id": "50000000",
+          "subcategories": {
+            "50000000_tops_tshirt": {
+              "name": "티셔츠",
+              "id": "50000000_tops_tshirt",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000000_tops"
+            },
+            "50000000_tops_blouse": {
+              "name": "블라우스/셔츠",
+              "id": "50000000_tops_blouse",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000000_tops"
+            },
+            "50000000_tops_knit": {
+              "name": "니트/스웨터",
+              "id": "50000000_tops_knit",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000000_tops"
+            }
+          }
+        },
+        "50000000_bottoms": {
+          "name": "하의",
+          "id": "50000000_bottoms",
+          "level": 2,
+          "display_order": 5,
+          "parent_id": "50000000",
+          "subcategories": {
+            "50000000_bottoms_pants": {
+              "name": "바지",
+              "id": "50000000_bottoms_pants",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000000_bottoms"
+            },
+            "50000000_bottoms_jeans": {
+              "name": "청바지",
+              "id": "50000000_bottoms_jeans",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000000_bottoms"
+            },
+            "50000000_bottoms_skirt": {
+              "name": "스커트",
+              "id": "50000000_bottoms_skirt",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000000_bottoms"
+            }
+          }
+        }
+      }
+    },
+    "50000001": {
+      "name": "패션잡화",
+      "id": "50000001",
+      "level": 1,
+      "display_order": 1,
+      "subcategories": {
+        "50000001_bags": {
+          "name": "가방",
+          "id": "50000001_bags",
+          "level": 2,
+          "display_order": 1,
+          "parent_id": "50000001",
+          "subcategories": {
+            "50000001_bags_backpack": {
+              "name": "백팩",
+              "id": "50000001_bags_backpack",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000001_bags"
+            },
+            "50000001_bags_cross": {
+              "name": "크로스백/숨더백",
+              "id": "50000001_bags_cross",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000001_bags"
+            },
+            "50000001_bags_clutch": {
+              "name": "클러치/토트백",
+              "id": "50000001_bags_clutch",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000001_bags"
+            }
+          }
+        },
+        "50000001_shoes": {
+          "name": "신발",
+          "id": "50000001_shoes",
+          "level": 2,
+          "display_order": 2,
+          "parent_id": "50000001",
+          "subcategories": {
+            "50000001_shoes_sneakers": {
+              "name": "운동화/스니커즈",
+              "id": "50000001_shoes_sneakers",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000001_shoes"
+            },
+            "50000001_shoes_dress": {
+              "name": "구두/힐",
+              "id": "50000001_shoes_dress",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000001_shoes"
+            },
+            "50000001_shoes_boots": {
+              "name": "부츠/샌들",
+              "id": "50000001_shoes_boots",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000001_shoes"
+            }
+          }
+        }
+      }
+    },
+    "50000002": {
+      "name": "뷰티",
+      "id": "50000002",
+      "level": 1,
+      "display_order": 2,
+      "subcategories": {
+        "50000002_skincare": {
+          "name": "스킨케어",
+          "id": "50000002_skincare",
+          "level": 2,
+          "display_order": 1,
+          "parent_id": "50000002",
+          "subcategories": {
+            "50000002_skincare_essence": {
+              "name": "세럼/에센스",
+              "id": "50000002_skincare_essence",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000002_skincare"
+            },
+            "50000002_skincare_cream": {
+              "name": "크림/로션",
+              "id": "50000002_skincare_cream",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000002_skincare"
+            },
+            "50000002_skincare_mask": {
+              "name": "패팩/마스크",
+              "id": "50000002_skincare_mask",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000002_skincare"
+            }
+          }
+        },
+        "50000002_makeup": {
+          "name": "메이크업",
+          "id": "50000002_makeup",
+          "level": 2,
+          "display_order": 2,
+          "parent_id": "50000002",
+          "subcategories": {
+            "50000002_makeup_foundation": {
+              "name": "파운데이션/컨실러",
+              "id": "50000002_makeup_foundation",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000002_makeup"
+            },
+            "50000002_makeup_lip": {
+              "name": "립스틱/립틴트",
+              "id": "50000002_makeup_lip",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000002_makeup"
+            },
+            "50000002_makeup_eye": {
+              "name": "아이샤도우/마스카라",
+              "id": "50000002_makeup_eye",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000002_makeup"
+            }
+          }
+        }
+      }
+    },
+    "50000003": {
+      "name": "디지털",
+      "id": "50000003",
+      "level": 1,
+      "display_order": 3,
+      "subcategories": {
+        "50000003_smartphones": {
+          "name": "스마트폰",
+          "id": "50000003_smartphones",
+          "level": 2,
+          "display_order": 1,
+          "parent_id": "50000003",
+          "subcategories": {
+            "50000003_smartphones_apple": {
+              "name": "애플",
+              "id": "50000003_smartphones_apple",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000003_smartphones"
+            },
+            "50000003_smartphones_samsung": {
+              "name": "삼성",
+              "id": "50000003_smartphones_samsung",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000003_smartphones"
+            },
+            "50000003_smartphones_other": {
+              "name": "기타 제조사",
+              "id": "50000003_smartphones_other",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000003_smartphones"
+            }
+          }
+        },
+        "50000003_tablets": {
+          "name": "태블릿",
+          "id": "50000003_tablets",
+          "level": 2,
+          "display_order": 2,
+          "parent_id": "50000003",
+          "subcategories": {
+            "50000003_tablets_ipad": {
+              "name": "아이패드",
+              "id": "50000003_tablets_ipad",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000003_tablets"
+            },
+            "50000003_tablets_galaxy": {
+              "name": "갤럭시탭",
+              "id": "50000003_tablets_galaxy",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000003_tablets"
+            },
+            "50000003_tablets_other": {
+              "name": "기타 태블릿",
+              "id": "50000003_tablets_other",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000003_tablets"
+            }
+          }
+        }
+      }
+    },
+    "50000004": {
+      "name": "가구/인테리어",
+      "id": "50000004",
+      "level": 1,
+      "display_order": 4,
+      "subcategories": {
+        "50000004_sofas": {
+          "name": "소파",
+          "id": "50000004_sofas",
+          "level": 2,
+          "display_order": 1,
+          "parent_id": "50000004",
+          "subcategories": {
+            "50000004_sofas_1seater": {
+              "name": "1인용",
+              "id": "50000004_sofas_1seater",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000004_sofas"
+            },
+            "50000004_sofas_2seater": {
+              "name": "2인용",
+              "id": "50000004_sofas_2seater",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000004_sofas"
+            },
+            "50000004_sofas_3seater": {
+              "name": "3인용 이상",
+              "id": "50000004_sofas_3seater",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000004_sofas"
+            }
+          }
+        },
+        "50000004_beds": {
+          "name": "침대",
+          "id": "50000004_beds",
+          "level": 2,
+          "display_order": 2,
+          "parent_id": "50000004",
+          "subcategories": {
+            "50000004_beds_single": {
+              "name": "싱글",
+              "id": "50000004_beds_single",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000004_beds"
+            },
+            "50000004_beds_double": {
+              "name": "더블",
+              "id": "50000004_beds_double",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000004_beds"
+            },
+            "50000004_beds_queen": {
+              "name": "퀸/킹",
+              "id": "50000004_beds_queen",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000004_beds"
+            }
+          }
+        }
+      }
+    },
+    "50000005": {
+      "name": "공구",
+      "id": "50000005",
+      "level": 1,
+      "display_order": 5,
+      "subcategories": {
+        "50000005_power_tools": {
+          "name": "전동공구",
+          "id": "50000005_power_tools",
+          "level": 2,
+          "display_order": 1,
+          "parent_id": "50000005",
+          "subcategories": {
+            "50000005_power_tools_drill": {
+              "name": "전동드릴",
+              "id": "50000005_power_tools_drill",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000005_power_tools"
+            },
+            "50000005_power_tools_driver": {
+              "name": "임팩트드라이버",
+              "id": "50000005_power_tools_driver",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000005_power_tools"
+            },
+            "50000005_power_tools_saw": {
+              "name": "전기톱",
+              "id": "50000005_power_tools_saw",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000005_power_tools"
+            }
+          }
+        },
+        "50000005_hand_tools": {
+          "name": "수공구",
+          "id": "50000005_hand_tools",
+          "level": 2,
+          "display_order": 2,
+          "parent_id": "50000005",
+          "subcategories": {
+            "50000005_hand_tools_hammer": {
+              "name": "망치",
+              "id": "50000005_hand_tools_hammer",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000005_hand_tools"
+            },
+            "50000005_hand_tools_screwdriver": {
+              "name": "드라이버",
+              "id": "50000005_hand_tools_screwdriver",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000005_hand_tools"
+            },
+            "50000005_hand_tools_wrench": {
+              "name": "렌치/스패너",
+              "id": "50000005_hand_tools_wrench",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000005_hand_tools"
+            }
+          }
+        }
+      }
+    },
+    "50000006": {
+      "name": "농기계",
+      "id": "50000006",
+      "level": 1,
+      "display_order": 6,
+      "subcategories": {
+        "50000006_cultivation_machinery": {
+          "name": "경작기계",
+          "id": "50000006_cultivation_machinery",
+          "level": 2,
+          "display_order": 1,
+          "parent_id": "50000006",
+          "subcategories": {
+            "50000006_cultivation_machinery_tiller": {
+              "name": "경운기",
+              "id": "50000006_cultivation_machinery_tiller",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000006_cultivation_machinery"
+            },
+            "50000006_cultivation_machinery_cultivator": {
+              "name": "관리기",
+              "id": "50000006_cultivation_machinery_cultivator",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000006_cultivation_machinery"
+            },
+            "50000006_cultivation_machinery_tractor": {
+              "name": "트랙터",
+              "id": "50000006_cultivation_machinery_tractor",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000006_cultivation_machinery"
+            }
+          }
+        },
+        "50000006_harvesting_machinery": {
+          "name": "수확기계",
+          "id": "50000006_harvesting_machinery",
+          "level": 2,
+          "display_order": 2,
+          "parent_id": "50000006",
+          "subcategories": {
+            "50000006_harvesting_machinery_combine": {
+              "name": "콤바인",
+              "id": "50000006_harvesting_machinery_combine",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000006_harvesting_machinery"
+            },
+            "50000006_harvesting_machinery_reaper": {
+              "name": "예취기",
+              "id": "50000006_harvesting_machinery_reaper",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000006_harvesting_machinery"
+            },
+            "50000006_harvesting_machinery_thresher": {
+              "name": "탈곡기",
+              "id": "50000006_harvesting_machinery_thresher",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000006_harvesting_machinery"
+            }
+          }
+        }
+      }
+    },
+    "50000007": {
+      "name": "생활용품",
+      "id": "50000007",
+      "level": 1,
+      "display_order": 7,
+      "subcategories": {
+        "50000007_bathroom_supplies": {
+          "name": "욕실용품",
+          "id": "50000007_bathroom_supplies",
+          "level": 2,
+          "display_order": 1,
+          "parent_id": "50000007",
+          "subcategories": {
+            "50000007_bathroom_supplies_shampoo": {
+              "name": "샴푸/컨디셔너",
+              "id": "50000007_bathroom_supplies_shampoo",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000007_bathroom_supplies"
+            },
+            "50000007_bathroom_supplies_soap": {
+              "name": "비누/바디워시",
+              "id": "50000007_bathroom_supplies_soap",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000007_bathroom_supplies"
+            },
+            "50000007_bathroom_supplies_towel": {
+              "name": "수건/타월",
+              "id": "50000007_bathroom_supplies_towel",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000007_bathroom_supplies"
+            }
+          }
+        },
+        "50000007_kitchen_supplies": {
+          "name": "주방용품",
+          "id": "50000007_kitchen_supplies",
+          "level": 2,
+          "display_order": 2,
+          "parent_id": "50000007",
+          "subcategories": {
+            "50000007_kitchen_supplies_cookware": {
+              "name": "조리도구",
+              "id": "50000007_kitchen_supplies_cookware",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000007_kitchen_supplies"
+            },
+            "50000007_kitchen_supplies_tableware": {
+              "name": "식기/그릇",
+              "id": "50000007_kitchen_supplies_tableware",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000007_kitchen_supplies"
+            },
+            "50000007_kitchen_supplies_utensil": {
+              "name": "주방소품",
+              "id": "50000007_kitchen_supplies_utensil",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000007_kitchen_supplies"
+            }
+          }
+        }
+      }
+    },
+    "50000008": {
+      "name": "시즌상품",
+      "id": "50000008",
+      "level": 1,
+      "display_order": 8,
+      "subcategories": {
+        "50000008_summer": {
+          "name": "여름",
+          "id": "50000008_summer",
+          "level": 2,
+          "display_order": 1,
+          "parent_id": "50000008",
+          "subcategories": {
+            "50000008_summer_swimwear": {
+              "name": "수영복",
+              "id": "50000008_summer_swimwear",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000008_summer"
+            },
+            "50000008_summer_airconditioner": {
+              "name": "에어컨",
+              "id": "50000008_summer_airconditioner",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000008_summer"
+            },
+            "50000008_summer_fan": {
+              "name": "선풍기",
+              "id": "50000008_summer_fan",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000008_summer"
+            }
+          }
+        },
+        "50000008_winter": {
+          "name": "겨울",
+          "id": "50000008_winter",
+          "level": 2,
+          "display_order": 2,
+          "parent_id": "50000008",
+          "subcategories": {
+            "50000008_winter_heater": {
+              "name": "전기히터",
+              "id": "50000008_winter_heater",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000008_winter"
+            },
+            "50000008_winter_heatmat": {
+              "name": "온열매트",
+              "id": "50000008_winter_heatmat",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000008_winter"
+            },
+            "50000008_winter_scarf": {
+              "name": "목도리/장갑",
+              "id": "50000008_winter_scarf",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000008_winter"
+            }
+          }
+        }
+      }
+    },
+    "50000009": {
+      "name": "연령층상품",
+      "id": "50000009",
+      "level": 1,
+      "display_order": 9,
+      "subcategories": {
+        "50000009_teens": {
+          "name": "10대",
+          "id": "50000009_teens",
+          "level": 2,
+          "display_order": 1,
+          "parent_id": "50000009",
+          "subcategories": {
+            "50000009_teens_school": {
+              "name": "학용품",
+              "id": "50000009_teens_school",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000009_teens"
+            },
+            "50000009_teens_cosmetics": {
+              "name": "틴트/화장품",
+              "id": "50000009_teens_cosmetics",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000009_teens"
+            },
+            "50000009_teens_bag": {
+              "name": "학생가방",
+              "id": "50000009_teens_bag",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000009_teens"
+            }
+          }
+        },
+        "50000009_seniors": {
+          "name": "60대이상",
+          "id": "50000009_seniors",
+          "level": 2,
+          "display_order": 2,
+          "parent_id": "50000009",
+          "subcategories": {
+            "50000009_seniors_health": {
+              "name": "건강보조식품",
+              "id": "50000009_seniors_health",
+              "level": 3,
+              "display_order": 1,
+              "parent_id": "50000009_seniors"
+            },
+            "50000009_seniors_convenience": {
+              "name": "편의용품",
+              "id": "50000009_seniors_convenience",
+              "level": 3,
+              "display_order": 2,
+              "parent_id": "50000009_seniors"
+            },
+            "50000009_seniors_gift": {
+              "name": "효도선물",
+              "id": "50000009_seniors_gift",
+              "level": 3,
+              "display_order": 3,
+              "parent_id": "50000009_seniors"
+            }
+          }
+        }
+      }
+    }
+  },
+  "metadata": {
+    "total_top_categories": 10,
+    "total_subcategories": 22,
+    "total_items": 78
+  }
+}

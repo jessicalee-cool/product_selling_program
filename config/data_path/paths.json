@@ -1,0 +1,86 @@
+{
+  "_comment": "중요: 모든 플랫폼(카카오, 구글)과 수집기 유형(기본, 확장)의 경로 구조가 실제 API 모듈 구조와 일치해야 합니다. 네이버 기본 수집기 구조는 2025년 5월 21일에 업데이트되었으며, 카카오/구글 수집기도 각각의 API 모듈과 일치하도록 추후 업데이트 필요합니다.",
+  
+  "base_paths": {
+    "raw_data": "D:\\구매대행분석\\data\\raw"
+  },
+  "processed_paths": {
+    "keywords": "D:\\구매대행분석\\data\\processed\\keywords",
+    "trends": "D:\\구매대행분석\\data\\processed\\trends",
+    "analysis": "D:\\구매대행분석\\data\\processed\\analysis"
+  },
+  "source_paths": {
+    "naver": "D:\\구매대행분석\\data\\raw\\naver",
+    "kakao": "D:\\구매대행분석\\data\\raw\\kakao"
+    // "google": "D:\\구매대행분석\\data\\raw\\google"  // 주석처리: 특별한 경우가 아닌 이상 사용하지 않음
+  },
+  "naming_patterns": {
+    "raw_data": "{YYYYmmdd}_{HHMMSS}_{source}_{type}_{keyword}.json"
+  },
+  "directory_structure": {
+    "use_date_folders": true,
+    "date_folder_format": "YYYY-MM-DD",
+    "structure_pattern": "{platform}\\{collector_type}\\{api_module}\\{date_folder}\\{filename}",
+    "description": "파일과 폴더 모두에 날짜 정보 유지 - 통합/분석/추출 최적화"
+  },
+  "collector_types": {
+    "naver": {
+      "basic": {
+        "paths": ["shopping", "blog", "news", "trend", "shopping_insight", "category", "web", "datalab", "integrated"],
+        "collector_id": "naver_basic_collector",
+        "collector_version": "1.0.0"
+      },
+      "extended": {
+        "paths": ["blog", "cafe", "news", "web", "shopping", "trends", "trend_analysis", "shopping_insight", "integrated_insights"],
+        "collector_id": "naver_extended_collector",
+        "collector_version": "1.2.1",
+        "_update_note": "2025-06-02: enhanced → extended로 변경, 실제 확장 수집기가 사용하는 경로로 업데이트됨"
+      }
+    },
+    "kakao": {
+      "basic": {
+        "paths": ["blog", "cafearticle", "integrated"],
+        "collector_id": "kakao_basic_collector",
+        "collector_version": "1.0.0",
+        "_updated": "2025-05-27: 카카오 기본 수집기 실제 사용 3개 모듈로 수정됨"
+      },
+      "extended": {
+        "paths": ["trend", "vision"],
+        "_todo": "카카오 확장 API 모듈 구조와 일치하도록 경로 업데이트 필요"
+      }
+    }
+    // "google": {
+    //   "basic": {
+    //     "paths": ["web", "news", "shopping", "images"],
+    //     "_todo": "구글 API 모듈 구조와 일치하도록 경로 업데이트 필요"
+    //   },
+    //   "enhanced": {
+    //     "paths": ["trends", "suggest", "analytics"],
+    //     "_todo": "구글 확장 API 모듈 구조와 일치하도록 경로 업데이트 필요"
+    //   }
+    // }  // 주석처리: 특별한 경우가 아닌 이상 사용하지 않음
+  },
+  "metadata_structure": {
+    "naver": {
+      "basic": {
+        "meta": {
+          "source_type": "api"
+        }
+      },
+      "extended": {
+        "meta": {
+          "source_type": "extended_api",
+          "features": ["shopping_insight", "trend_analysis", "integrated_insights"],
+          "api_types": ["search_api", "datalab_api", "shopping_insight_api"]
+        }
+      }
+    },
+    "kakao": {
+      "basic": {
+        "meta": {
+          "source_type": "api"
+        }
+      }
+    }
+  }
+}

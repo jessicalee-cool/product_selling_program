@@ -1,0 +1,2413 @@
+{
+  "success": true,
+  "results": [
+    {
+      "avg_score": 80.4,
+      "min_value": 52.77777,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        52.77777,
+        81.94444,
+        100,
+        91.66666,
+        91.66666,
+        55.55555,
+        88.88888
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 52.77777,
+        "max_value": 100,
+        "avg_value": 80.4,
+        "std_dev": 18.68,
+        "volatility": 0.232,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 4.7,
+        "trend_strength": "약함",
+        "trend_slope": 1.687,
+        "recent_trend": {
+          "growth": 60.0,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 74,
+      "rank": 1,
+      "title": "고용지원",
+      "keyword": "고용지원",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹1",
+      "source_keyword": "고용지원",
+      "group_keywords": [
+        "고용지원",
+        "공공지원",
+        "교육지원",
+        "농업지원금",
+        "보조금"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 63.6,
+      "min_value": 45.45454,
+      "max_value": 100,
+      "data_points": 3,
+      "values": [
+        100,
+        45.45454,
+        45.45454
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14"
+      ],
+      "basic_stats": {
+        "min_value": 45.45454,
+        "max_value": 100,
+        "avg_value": 63.6,
+        "std_dev": 31.49,
+        "volatility": 0.495,
+        "data_points": 3,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -54.5,
+        "trend_strength": "강함",
+        "trend_slope": -27.273
+      },
+      "priority_score": 47,
+      "rank": 1,
+      "title": "공공지원",
+      "keyword": "공공지원",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹1",
+      "source_keyword": "공공지원",
+      "group_keywords": [
+        "고용지원",
+        "공공지원",
+        "교육지원",
+        "농업지원금",
+        "보조금"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 58.6,
+      "min_value": 35.80246,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        37.03703,
+        35.80246,
+        60.49382,
+        100,
+        45.67901,
+        65.43209,
+        65.43209
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 35.80246,
+        "max_value": 100,
+        "avg_value": 58.6,
+        "std_dev": 22.22,
+        "volatility": 0.379,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 55.6,
+        "trend_strength": "강함",
+        "trend_slope": 4.63,
+        "recent_trend": {
+          "growth": 0.0,
+          "direction": "보합"
+        }
+      },
+      "priority_score": 68,
+      "rank": 1,
+      "title": "교육지원",
+      "keyword": "교육지원",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹1",
+      "source_keyword": "교육지원",
+      "group_keywords": [
+        "고용지원",
+        "공공지원",
+        "교육지원",
+        "농업지원금",
+        "보조금"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 76.9,
+      "min_value": 46.66666,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        63.33333,
+        100,
+        95,
+        81.66666,
+        76.66666,
+        46.66666,
+        75
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 46.66666,
+        "max_value": 100,
+        "avg_value": 76.9,
+        "std_dev": 18.19,
+        "volatility": 0.237,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -18.7,
+        "trend_strength": "강함",
+        "trend_slope": -3.214,
+        "recent_trend": {
+          "growth": 60.7,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 68,
+      "rank": 1,
+      "title": "농업지원금",
+      "keyword": "농업지원금",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹1",
+      "source_keyword": "농업지원금",
+      "group_keywords": [
+        "고용지원",
+        "공공지원",
+        "교육지원",
+        "농업지원금",
+        "보조금"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 76.1,
+      "min_value": 28.71107,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        70.60101,
+        75.95944,
+        79.39898,
+        100,
+        83.3816,
+        94.895,
+        28.71107
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 28.71107,
+        "max_value": 100,
+        "avg_value": 76.1,
+        "std_dev": 23.32,
+        "volatility": 0.306,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 1.9,
+        "trend_strength": "약함",
+        "trend_slope": -2.993,
+        "recent_trend": {
+          "growth": -69.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 69,
+      "rank": 1,
+      "title": "보조금",
+      "keyword": "보조금",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹1",
+      "source_keyword": "보조금",
+      "group_keywords": [
+        "고용지원",
+        "공공지원",
+        "교육지원",
+        "농업지원금",
+        "보조금"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 57.9,
+      "min_value": 31.57894,
+      "max_value": 100,
+      "data_points": 6,
+      "values": [
+        63.15789,
+        31.57894,
+        100,
+        36.8421,
+        36.8421,
+        78.94736
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 31.57894,
+        "max_value": 100,
+        "avg_value": 57.9,
+        "std_dev": 27.65,
+        "volatility": 0.478,
+        "data_points": 6,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -21.6,
+        "trend_strength": "강함",
+        "trend_slope": 0.902,
+        "recent_trend": {
+          "growth": 114.3,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 50,
+      "rank": 1,
+      "title": "복지지원",
+      "keyword": "복지지원",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹2",
+      "source_keyword": "복지지원",
+      "group_keywords": [
+        "복지지원",
+        "소상공인지원",
+        "재정지원",
+        "정부지원금",
+        "정부혜택"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 62.4,
+      "min_value": 46.67162,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        57.38435,
+        51.17344,
+        51.01863,
+        54.07145,
+        100,
+        76.50628,
+        46.67162
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 46.67162,
+        "max_value": 100,
+        "avg_value": 62.4,
+        "std_dev": 19.19,
+        "volatility": 0.308,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 30.3,
+        "trend_strength": "강함",
+        "trend_slope": 2.411,
+        "recent_trend": {
+          "growth": -39.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 68,
+      "rank": 1,
+      "title": "소상공인지원",
+      "keyword": "소상공인지원",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹2",
+      "source_keyword": "소상공인지원",
+      "group_keywords": [
+        "복지지원",
+        "소상공인지원",
+        "재정지원",
+        "정부지원금",
+        "정부혜택"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 36.9,
+      "min_value": 10.63829,
+      "max_value": 100,
+      "data_points": 6,
+      "values": [
+        100,
+        12.76595,
+        48.93617,
+        27.65957,
+        10.63829,
+        21.27659
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21"
+      ],
+      "basic_stats": {
+        "min_value": 10.63829,
+        "max_value": 100,
+        "avg_value": 36.9,
+        "std_dev": 33.85,
+        "volatility": 0.918,
+        "data_points": 6,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -63.2,
+        "trend_strength": "강함",
+        "trend_slope": -12.036,
+        "recent_trend": {
+          "growth": 100.0,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 21,
+      "rank": 1,
+      "title": "재정지원",
+      "keyword": "재정지원",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹2",
+      "source_keyword": "재정지원",
+      "group_keywords": [
+        "복지지원",
+        "소상공인지원",
+        "재정지원",
+        "정부지원금",
+        "정부혜택"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 72.0,
+      "min_value": 12.43466,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        85.15263,
+        71.96877,
+        91.67974,
+        100,
+        75.20162,
+        67.48591,
+        12.43466
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 12.43466,
+        "max_value": 100,
+        "avg_value": 72.0,
+        "std_dev": 28.64,
+        "volatility": 0.398,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -23.1,
+        "trend_strength": "강함",
+        "trend_slope": -8.7,
+        "recent_trend": {
+          "growth": -81.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 59,
+      "rank": 1,
+      "title": "정부지원금",
+      "keyword": "정부지원금",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹2",
+      "source_keyword": "정부지원금",
+      "group_keywords": [
+        "복지지원",
+        "소상공인지원",
+        "재정지원",
+        "정부지원금",
+        "정부혜택"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 52.2,
+      "min_value": 17.51152,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        61.75115,
+        52.99539,
+        57.14285,
+        33.17972,
+        42.85714,
+        17.51152
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 17.51152,
+        "max_value": 100,
+        "avg_value": 52.2,
+        "std_dev": 25.99,
+        "volatility": 0.498,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -47.4,
+        "trend_strength": "강함",
+        "trend_slope": -10.895,
+        "recent_trend": {
+          "growth": -59.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 42,
+      "rank": 1,
+      "title": "정부혜택",
+      "keyword": "정부혜택",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹2",
+      "source_keyword": "정부혜택",
+      "group_keywords": [
+        "복지지원",
+        "소상공인지원",
+        "재정지원",
+        "정부지원금",
+        "정부혜택"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 85.3,
+      "min_value": 75.06426,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        80.46272,
+        82.77634,
+        75.06426,
+        83.03341,
+        98.20051,
+        100,
+        77.63496
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 75.06426,
+        "max_value": 100,
+        "avg_value": 85.3,
+        "std_dev": 9.84,
+        "volatility": 0.115,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 12.9,
+        "trend_strength": "보통",
+        "trend_slope": 1.754,
+        "recent_trend": {
+          "growth": -22.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 82,
+      "rank": 1,
+      "title": "중소기업지원",
+      "keyword": "중소기업지원",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹3",
+      "source_keyword": "중소기업지원",
+      "group_keywords": [
+        "중소기업지원",
+        "지원금",
+        "지원금금액",
+        "지원금신청",
+        "지원금자격"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 67.3,
+      "min_value": 13.03695,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        53.18889,
+        64.61733,
+        75.96417,
+        69.13806,
+        95.01031,
+        13.03695
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 13.03695,
+        "max_value": 100,
+        "avg_value": 67.3,
+        "std_dev": 29.06,
+        "volatility": 0.432,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -12.8,
+        "trend_strength": "보통",
+        "trend_slope": -6.169,
+        "recent_trend": {
+          "growth": -86.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 58,
+      "rank": 1,
+      "title": "지원금",
+      "keyword": "지원금",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹3",
+      "source_keyword": "지원금",
+      "group_keywords": [
+        "중소기업지원",
+        "지원금",
+        "지원금금액",
+        "지원금신청",
+        "지원금자격"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 25.4,
+      "min_value": 3.63636,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        4.80519,
+        3.63636,
+        3.76623,
+        12.85714,
+        42.46753,
+        100,
+        10
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 3.63636,
+        "max_value": 100,
+        "avg_value": 25.4,
+        "std_dev": 35.63,
+        "volatility": 1.405,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 915.7,
+        "trend_strength": "강함",
+        "trend_slope": 8.822,
+        "recent_trend": {
+          "growth": -90.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 33,
+      "rank": 1,
+      "title": "지원금금액",
+      "keyword": "지원금금액",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹3",
+      "source_keyword": "지원금금액",
+      "group_keywords": [
+        "중소기업지원",
+        "지원금",
+        "지원금금액",
+        "지원금신청",
+        "지원금자격"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 28.7,
+      "min_value": 1.29747,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        1.29747,
+        4.25072,
+        9.60475,
+        29.87765,
+        46.24539,
+        100,
+        9.29416
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 1.29747,
+        "max_value": 100,
+        "avg_value": 28.7,
+        "std_dev": 35.31,
+        "volatility": 1.233,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 817.7,
+        "trend_strength": "강함",
+        "trend_slope": 9.005,
+        "recent_trend": {
+          "growth": -90.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 34,
+      "rank": 1,
+      "title": "지원금신청",
+      "keyword": "지원금신청",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹3",
+      "source_keyword": "지원금신청",
+      "group_keywords": [
+        "중소기업지원",
+        "지원금",
+        "지원금금액",
+        "지원금신청",
+        "지원금자격"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 56.7,
+      "min_value": 28.88888,
+      "max_value": 100,
+      "data_points": 4,
+      "values": [
+        44.44444,
+        28.88888,
+        53.33333,
+        100
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21"
+      ],
+      "basic_stats": {
+        "min_value": 28.88888,
+        "max_value": 100,
+        "avg_value": 56.7,
+        "std_dev": 30.6,
+        "volatility": 0.54,
+        "data_points": 4,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 109.1,
+        "trend_strength": "강함",
+        "trend_slope": 19.111
+      },
+      "priority_score": 62,
+      "rank": 1,
+      "title": "지원금자격",
+      "keyword": "지원금자격",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹3",
+      "source_keyword": "지원금자격",
+      "group_keywords": [
+        "중소기업지원",
+        "지원금",
+        "지원금금액",
+        "지원금신청",
+        "지원금자격"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 59.8,
+      "min_value": 15.71428,
+      "max_value": 100,
+      "data_points": 6,
+      "values": [
+        100,
+        25.71428,
+        15.71428,
+        78.57142,
+        58.57142,
+        80
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21"
+      ],
+      "basic_stats": {
+        "min_value": 15.71428,
+        "max_value": 100,
+        "avg_value": 59.8,
+        "std_dev": 33.12,
+        "volatility": 0.554,
+        "data_points": 6,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 53.5,
+        "trend_strength": "강함",
+        "trend_slope": 1.755,
+        "recent_trend": {
+          "growth": 36.6,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 63,
+      "rank": 1,
+      "title": "지원금조건",
+      "keyword": "지원금조건",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹4",
+      "source_keyword": "지원금조건",
+      "group_keywords": [
+        "지원금조건",
+        "지원사업",
+        "창업지원금",
+        "청년지원금",
+        "혜택"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 88.3,
+      "min_value": 66.39676,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        94.12955,
+        83.80566,
+        89.47368,
+        96.76113,
+        100,
+        87.85425,
+        66.39676
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 66.39676,
+        "max_value": 100,
+        "avg_value": 88.3,
+        "std_dev": 11.14,
+        "volatility": 0.126,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -1.6,
+        "trend_strength": "약함",
+        "trend_slope": -2.306,
+        "recent_trend": {
+          "growth": -24.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 80,
+      "rank": 1,
+      "title": "지원사업",
+      "keyword": "지원사업",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹4",
+      "source_keyword": "지원사업",
+      "group_keywords": [
+        "지원금조건",
+        "지원사업",
+        "창업지원금",
+        "청년지원금",
+        "혜택"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 88.6,
+      "min_value": 81.58047,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        82.16153,
+        87.62347,
+        84.95061,
+        92.27193,
+        100,
+        91.34224,
+        81.58047
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 81.58047,
+        "max_value": 100,
+        "avg_value": 88.6,
+        "std_dev": 6.53,
+        "volatility": 0.074,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 7.5,
+        "trend_strength": "보통",
+        "trend_slope": 0.741,
+        "recent_trend": {
+          "growth": -10.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 84,
+      "rank": 1,
+      "title": "창업지원금",
+      "keyword": "창업지원금",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹4",
+      "source_keyword": "창업지원금",
+      "group_keywords": [
+        "지원금조건",
+        "지원사업",
+        "창업지원금",
+        "청년지원금",
+        "혜택"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 63.7,
+      "min_value": 47.1218,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        47.1218,
+        47.21604,
+        61.30357,
+        70.8561,
+        58.48757,
+        60.58732,
+        100
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 47.1218,
+        "max_value": 100,
+        "avg_value": 63.7,
+        "std_dev": 18.06,
+        "volatility": 0.284,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 39.7,
+        "trend_strength": "강함",
+        "trend_slope": 6.52,
+        "recent_trend": {
+          "growth": 65.1,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 71,
+      "rank": 1,
+      "title": "청년지원금",
+      "keyword": "청년지원금",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹4",
+      "source_keyword": "청년지원금",
+      "group_keywords": [
+        "지원금조건",
+        "지원사업",
+        "창업지원금",
+        "청년지원금",
+        "혜택"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 83.3,
+      "min_value": 68.34328,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        80.06916,
+        81.7353,
+        100,
+        81.70386,
+        85.16189,
+        86.35649,
+        68.34328
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 68.34328,
+        "max_value": 100,
+        "avg_value": 83.3,
+        "std_dev": 9.41,
+        "volatility": 0.113,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -7.9,
+        "trend_strength": "보통",
+        "trend_slope": -1.456,
+        "recent_trend": {
+          "growth": -20.9,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 77,
+      "rank": 1,
+      "title": "혜택",
+      "keyword": "혜택",
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "group_name": "지원금_그룹4",
+      "source_keyword": "혜택",
+      "group_keywords": [
+        "지원금조건",
+        "지원사업",
+        "창업지원금",
+        "청년지원금",
+        "혜택"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    }
+  ],
+  "startDate": null,
+  "endDate": null,
+  "expansion_type": "keyword_expansion",
+  "expansion_summary": {
+    "total_groups": 4,
+    "expansion_type": "keyword_expansion",
+    "has_data_field": true,
+    "group_distribution": "structured"
+  },
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "지원금",
+    "expanded_count": 20,
+    "group_count": 4,
+    "group_size": 5,
+    "expansion_method": "config.paths.current_affairs_loader",
+    "structure_unified": "ingredient_compatible"
+  },
+  "group_results": {
+    "지원금_그룹1": {
+      "keywords": [
+        "고용지원",
+        "공공지원",
+        "교육지원",
+        "농업지원금",
+        "보조금"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 80.4,
+          "min_value": 52.77777,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            52.77777,
+            81.94444,
+            100,
+            91.66666,
+            91.66666,
+            55.55555,
+            88.88888
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 52.77777,
+            "max_value": 100,
+            "avg_value": 80.4,
+            "std_dev": 18.68,
+            "volatility": 0.232,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "보합",
+            "growth_rate": 4.7,
+            "trend_strength": "약함",
+            "trend_slope": 1.687,
+            "recent_trend": {
+              "growth": 60.0,
+              "direction": "상승"
+            }
+          },
+          "priority_score": 74,
+          "rank": 1,
+          "title": "고용지원",
+          "keyword": "고용지원",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹1",
+          "source_keyword": "고용지원",
+          "group_keywords": [
+            "고용지원",
+            "공공지원",
+            "교육지원",
+            "농업지원금",
+            "보조금"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 63.6,
+          "min_value": 45.45454,
+          "max_value": 100,
+          "data_points": 3,
+          "values": [
+            100,
+            45.45454,
+            45.45454
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14"
+          ],
+          "basic_stats": {
+            "min_value": 45.45454,
+            "max_value": 100,
+            "avg_value": 63.6,
+            "std_dev": 31.49,
+            "volatility": 0.495,
+            "data_points": 3,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -54.5,
+            "trend_strength": "강함",
+            "trend_slope": -27.273
+          },
+          "priority_score": 47,
+          "rank": 1,
+          "title": "공공지원",
+          "keyword": "공공지원",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹1",
+          "source_keyword": "공공지원",
+          "group_keywords": [
+            "고용지원",
+            "공공지원",
+            "교육지원",
+            "농업지원금",
+            "보조금"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 58.6,
+          "min_value": 35.80246,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            37.03703,
+            35.80246,
+            60.49382,
+            100,
+            45.67901,
+            65.43209,
+            65.43209
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 35.80246,
+            "max_value": 100,
+            "avg_value": 58.6,
+            "std_dev": 22.22,
+            "volatility": 0.379,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "상승",
+            "growth_rate": 55.6,
+            "trend_strength": "강함",
+            "trend_slope": 4.63,
+            "recent_trend": {
+              "growth": 0.0,
+              "direction": "보합"
+            }
+          },
+          "priority_score": 68,
+          "rank": 1,
+          "title": "교육지원",
+          "keyword": "교육지원",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹1",
+          "source_keyword": "교육지원",
+          "group_keywords": [
+            "고용지원",
+            "공공지원",
+            "교육지원",
+            "농업지원금",
+            "보조금"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 76.9,
+          "min_value": 46.66666,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            63.33333,
+            100,
+            95,
+            81.66666,
+            76.66666,
+            46.66666,
+            75
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 46.66666,
+            "max_value": 100,
+            "avg_value": 76.9,
+            "std_dev": 18.19,
+            "volatility": 0.237,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -18.7,
+            "trend_strength": "강함",
+            "trend_slope": -3.214,
+            "recent_trend": {
+              "growth": 60.7,
+              "direction": "상승"
+            }
+          },
+          "priority_score": 68,
+          "rank": 1,
+          "title": "농업지원금",
+          "keyword": "농업지원금",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹1",
+          "source_keyword": "농업지원금",
+          "group_keywords": [
+            "고용지원",
+            "공공지원",
+            "교육지원",
+            "농업지원금",
+            "보조금"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 76.1,
+          "min_value": 28.71107,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            70.60101,
+            75.95944,
+            79.39898,
+            100,
+            83.3816,
+            94.895,
+            28.71107
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 28.71107,
+            "max_value": 100,
+            "avg_value": 76.1,
+            "std_dev": 23.32,
+            "volatility": 0.306,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "보합",
+            "growth_rate": 1.9,
+            "trend_strength": "약함",
+            "trend_slope": -2.993,
+            "recent_trend": {
+              "growth": -69.7,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 69,
+          "rank": 1,
+          "title": "보조금",
+          "keyword": "보조금",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹1",
+          "source_keyword": "보조금",
+          "group_keywords": [
+            "고용지원",
+            "공공지원",
+            "교육지원",
+            "농업지원금",
+            "보조금"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    },
+    "지원금_그룹2": {
+      "keywords": [
+        "복지지원",
+        "소상공인지원",
+        "재정지원",
+        "정부지원금",
+        "정부혜택"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 57.9,
+          "min_value": 31.57894,
+          "max_value": 100,
+          "data_points": 6,
+          "values": [
+            63.15789,
+            31.57894,
+            100,
+            36.8421,
+            36.8421,
+            78.94736
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 31.57894,
+            "max_value": 100,
+            "avg_value": 57.9,
+            "std_dev": 27.65,
+            "volatility": 0.478,
+            "data_points": 6,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -21.6,
+            "trend_strength": "강함",
+            "trend_slope": 0.902,
+            "recent_trend": {
+              "growth": 114.3,
+              "direction": "상승"
+            }
+          },
+          "priority_score": 50,
+          "rank": 1,
+          "title": "복지지원",
+          "keyword": "복지지원",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹2",
+          "source_keyword": "복지지원",
+          "group_keywords": [
+            "복지지원",
+            "소상공인지원",
+            "재정지원",
+            "정부지원금",
+            "정부혜택"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 62.4,
+          "min_value": 46.67162,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            57.38435,
+            51.17344,
+            51.01863,
+            54.07145,
+            100,
+            76.50628,
+            46.67162
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 46.67162,
+            "max_value": 100,
+            "avg_value": 62.4,
+            "std_dev": 19.19,
+            "volatility": 0.308,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "상승",
+            "growth_rate": 30.3,
+            "trend_strength": "강함",
+            "trend_slope": 2.411,
+            "recent_trend": {
+              "growth": -39.0,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 68,
+          "rank": 1,
+          "title": "소상공인지원",
+          "keyword": "소상공인지원",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹2",
+          "source_keyword": "소상공인지원",
+          "group_keywords": [
+            "복지지원",
+            "소상공인지원",
+            "재정지원",
+            "정부지원금",
+            "정부혜택"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 36.9,
+          "min_value": 10.63829,
+          "max_value": 100,
+          "data_points": 6,
+          "values": [
+            100,
+            12.76595,
+            48.93617,
+            27.65957,
+            10.63829,
+            21.27659
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21"
+          ],
+          "basic_stats": {
+            "min_value": 10.63829,
+            "max_value": 100,
+            "avg_value": 36.9,
+            "std_dev": 33.85,
+            "volatility": 0.918,
+            "data_points": 6,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -63.2,
+            "trend_strength": "강함",
+            "trend_slope": -12.036,
+            "recent_trend": {
+              "growth": 100.0,
+              "direction": "상승"
+            }
+          },
+          "priority_score": 21,
+          "rank": 1,
+          "title": "재정지원",
+          "keyword": "재정지원",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹2",
+          "source_keyword": "재정지원",
+          "group_keywords": [
+            "복지지원",
+            "소상공인지원",
+            "재정지원",
+            "정부지원금",
+            "정부혜택"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 72.0,
+          "min_value": 12.43466,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            85.15263,
+            71.96877,
+            91.67974,
+            100,
+            75.20162,
+            67.48591,
+            12.43466
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 12.43466,
+            "max_value": 100,
+            "avg_value": 72.0,
+            "std_dev": 28.64,
+            "volatility": 0.398,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -23.1,
+            "trend_strength": "강함",
+            "trend_slope": -8.7,
+            "recent_trend": {
+              "growth": -81.6,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 59,
+          "rank": 1,
+          "title": "정부지원금",
+          "keyword": "정부지원금",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹2",
+          "source_keyword": "정부지원금",
+          "group_keywords": [
+            "복지지원",
+            "소상공인지원",
+            "재정지원",
+            "정부지원금",
+            "정부혜택"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 52.2,
+          "min_value": 17.51152,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            61.75115,
+            52.99539,
+            57.14285,
+            33.17972,
+            42.85714,
+            17.51152
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 17.51152,
+            "max_value": 100,
+            "avg_value": 52.2,
+            "std_dev": 25.99,
+            "volatility": 0.498,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -47.4,
+            "trend_strength": "강함",
+            "trend_slope": -10.895,
+            "recent_trend": {
+              "growth": -59.1,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 42,
+          "rank": 1,
+          "title": "정부혜택",
+          "keyword": "정부혜택",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹2",
+          "source_keyword": "정부혜택",
+          "group_keywords": [
+            "복지지원",
+            "소상공인지원",
+            "재정지원",
+            "정부지원금",
+            "정부혜택"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    },
+    "지원금_그룹3": {
+      "keywords": [
+        "중소기업지원",
+        "지원금",
+        "지원금금액",
+        "지원금신청",
+        "지원금자격"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 85.3,
+          "min_value": 75.06426,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            80.46272,
+            82.77634,
+            75.06426,
+            83.03341,
+            98.20051,
+            100,
+            77.63496
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 75.06426,
+            "max_value": 100,
+            "avg_value": 85.3,
+            "std_dev": 9.84,
+            "volatility": 0.115,
+            "data_points": 7,
+            "stability": "보통"
+          },
+          "trend_analysis": {
+            "direction": "상승",
+            "growth_rate": 12.9,
+            "trend_strength": "보통",
+            "trend_slope": 1.754,
+            "recent_trend": {
+              "growth": -22.4,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 82,
+          "rank": 1,
+          "title": "중소기업지원",
+          "keyword": "중소기업지원",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹3",
+          "source_keyword": "중소기업지원",
+          "group_keywords": [
+            "중소기업지원",
+            "지원금",
+            "지원금금액",
+            "지원금신청",
+            "지원금자격"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 67.3,
+          "min_value": 13.03695,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            53.18889,
+            64.61733,
+            75.96417,
+            69.13806,
+            95.01031,
+            13.03695
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 13.03695,
+            "max_value": 100,
+            "avg_value": 67.3,
+            "std_dev": 29.06,
+            "volatility": 0.432,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -12.8,
+            "trend_strength": "보통",
+            "trend_slope": -6.169,
+            "recent_trend": {
+              "growth": -86.3,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 58,
+          "rank": 1,
+          "title": "지원금",
+          "keyword": "지원금",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹3",
+          "source_keyword": "지원금",
+          "group_keywords": [
+            "중소기업지원",
+            "지원금",
+            "지원금금액",
+            "지원금신청",
+            "지원금자격"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 25.4,
+          "min_value": 3.63636,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            4.80519,
+            3.63636,
+            3.76623,
+            12.85714,
+            42.46753,
+            100,
+            10
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 3.63636,
+            "max_value": 100,
+            "avg_value": 25.4,
+            "std_dev": 35.63,
+            "volatility": 1.405,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "상승",
+            "growth_rate": 915.7,
+            "trend_strength": "강함",
+            "trend_slope": 8.822,
+            "recent_trend": {
+              "growth": -90.0,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 33,
+          "rank": 1,
+          "title": "지원금금액",
+          "keyword": "지원금금액",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹3",
+          "source_keyword": "지원금금액",
+          "group_keywords": [
+            "중소기업지원",
+            "지원금",
+            "지원금금액",
+            "지원금신청",
+            "지원금자격"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 28.7,
+          "min_value": 1.29747,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            1.29747,
+            4.25072,
+            9.60475,
+            29.87765,
+            46.24539,
+            100,
+            9.29416
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 1.29747,
+            "max_value": 100,
+            "avg_value": 28.7,
+            "std_dev": 35.31,
+            "volatility": 1.233,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "상승",
+            "growth_rate": 817.7,
+            "trend_strength": "강함",
+            "trend_slope": 9.005,
+            "recent_trend": {
+              "growth": -90.7,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 34,
+          "rank": 1,
+          "title": "지원금신청",
+          "keyword": "지원금신청",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹3",
+          "source_keyword": "지원금신청",
+          "group_keywords": [
+            "중소기업지원",
+            "지원금",
+            "지원금금액",
+            "지원금신청",
+            "지원금자격"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 56.7,
+          "min_value": 28.88888,
+          "max_value": 100,
+          "data_points": 4,
+          "values": [
+            44.44444,
+            28.88888,
+            53.33333,
+            100
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21"
+          ],
+          "basic_stats": {
+            "min_value": 28.88888,
+            "max_value": 100,
+            "avg_value": 56.7,
+            "std_dev": 30.6,
+            "volatility": 0.54,
+            "data_points": 4,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "상승",
+            "growth_rate": 109.1,
+            "trend_strength": "강함",
+            "trend_slope": 19.111
+          },
+          "priority_score": 62,
+          "rank": 1,
+          "title": "지원금자격",
+          "keyword": "지원금자격",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹3",
+          "source_keyword": "지원금자격",
+          "group_keywords": [
+            "중소기업지원",
+            "지원금",
+            "지원금금액",
+            "지원금신청",
+            "지원금자격"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    },
+    "지원금_그룹4": {
+      "keywords": [
+        "지원금조건",
+        "지원사업",
+        "창업지원금",
+        "청년지원금",
+        "혜택"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 59.8,
+          "min_value": 15.71428,
+          "max_value": 100,
+          "data_points": 6,
+          "values": [
+            100,
+            25.71428,
+            15.71428,
+            78.57142,
+            58.57142,
+            80
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21"
+          ],
+          "basic_stats": {
+            "min_value": 15.71428,
+            "max_value": 100,
+            "avg_value": 59.8,
+            "std_dev": 33.12,
+            "volatility": 0.554,
+            "data_points": 6,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "상승",
+            "growth_rate": 53.5,
+            "trend_strength": "강함",
+            "trend_slope": 1.755,
+            "recent_trend": {
+              "growth": 36.6,
+              "direction": "상승"
+            }
+          },
+          "priority_score": 63,
+          "rank": 1,
+          "title": "지원금조건",
+          "keyword": "지원금조건",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹4",
+          "source_keyword": "지원금조건",
+          "group_keywords": [
+            "지원금조건",
+            "지원사업",
+            "창업지원금",
+            "청년지원금",
+            "혜택"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 88.3,
+          "min_value": 66.39676,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            94.12955,
+            83.80566,
+            89.47368,
+            96.76113,
+            100,
+            87.85425,
+            66.39676
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 66.39676,
+            "max_value": 100,
+            "avg_value": 88.3,
+            "std_dev": 11.14,
+            "volatility": 0.126,
+            "data_points": 7,
+            "stability": "보통"
+          },
+          "trend_analysis": {
+            "direction": "보합",
+            "growth_rate": -1.6,
+            "trend_strength": "약함",
+            "trend_slope": -2.306,
+            "recent_trend": {
+              "growth": -24.4,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 80,
+          "rank": 1,
+          "title": "지원사업",
+          "keyword": "지원사업",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹4",
+          "source_keyword": "지원사업",
+          "group_keywords": [
+            "지원금조건",
+            "지원사업",
+            "창업지원금",
+            "청년지원금",
+            "혜택"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 88.6,
+          "min_value": 81.58047,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            82.16153,
+            87.62347,
+            84.95061,
+            92.27193,
+            100,
+            91.34224,
+            81.58047
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 81.58047,
+            "max_value": 100,
+            "avg_value": 88.6,
+            "std_dev": 6.53,
+            "volatility": 0.074,
+            "data_points": 7,
+            "stability": "높음"
+          },
+          "trend_analysis": {
+            "direction": "상승",
+            "growth_rate": 7.5,
+            "trend_strength": "보통",
+            "trend_slope": 0.741,
+            "recent_trend": {
+              "growth": -10.7,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 84,
+          "rank": 1,
+          "title": "창업지원금",
+          "keyword": "창업지원금",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹4",
+          "source_keyword": "창업지원금",
+          "group_keywords": [
+            "지원금조건",
+            "지원사업",
+            "창업지원금",
+            "청년지원금",
+            "혜택"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 63.7,
+          "min_value": 47.1218,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            47.1218,
+            47.21604,
+            61.30357,
+            70.8561,
+            58.48757,
+            60.58732,
+            100
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 47.1218,
+            "max_value": 100,
+            "avg_value": 63.7,
+            "std_dev": 18.06,
+            "volatility": 0.284,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "상승",
+            "growth_rate": 39.7,
+            "trend_strength": "강함",
+            "trend_slope": 6.52,
+            "recent_trend": {
+              "growth": 65.1,
+              "direction": "상승"
+            }
+          },
+          "priority_score": 71,
+          "rank": 1,
+          "title": "청년지원금",
+          "keyword": "청년지원금",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹4",
+          "source_keyword": "청년지원금",
+          "group_keywords": [
+            "지원금조건",
+            "지원사업",
+            "창업지원금",
+            "청년지원금",
+            "혜택"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 83.3,
+          "min_value": 68.34328,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            80.06916,
+            81.7353,
+            100,
+            81.70386,
+            85.16189,
+            86.35649,
+            68.34328
+          ],
+          "dates": [
+            "2025-06-16",
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 68.34328,
+            "max_value": 100,
+            "avg_value": 83.3,
+            "std_dev": 9.41,
+            "volatility": 0.113,
+            "data_points": 7,
+            "stability": "보통"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -7.9,
+            "trend_strength": "보통",
+            "trend_slope": -1.456,
+            "recent_trend": {
+              "growth": -20.9,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 77,
+          "rank": 1,
+          "title": "혜택",
+          "keyword": "혜택",
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "group_name": "지원금_그룹4",
+          "source_keyword": "혜택",
+          "group_keywords": [
+            "지원금조건",
+            "지원사업",
+            "창업지원금",
+            "청년지원금",
+            "혜택"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "source": "naver",
+    "type": "datalab_search",
+    "timestamp": 1754201894.4175534,
+    "successful_groups": 4,
+    "structure": "ingredient_unified",
+    "compatibility": "100%",
+    "search_time": "2025-08-03T15:18:14.417574",
+    "query_type": "keyword",
+    "keyword": "지원금",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-03\\20250803_151814_naver_datalab_지원금.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

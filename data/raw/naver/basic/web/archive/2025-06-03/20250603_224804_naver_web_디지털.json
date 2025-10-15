@@ -1,0 +1,60 @@
+{
+  "keyword": "디지털",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "lastBuildDate": "Tue, 03 Jun 2025 22:48:04 +0900",
+      "total": 245443987,
+      "start": 1,
+      "display": 5,
+      "items": [
+        {
+          "title": "<b>디지털</b> - 위키백과 한국어",
+          "link": "https://ko.wikipedia.org/wiki/%EB%94%94%EC%A7%80%ED%84%B8",
+          "description": "<b>디지털</b> ( digital , 문화어: 수자형, 수자식)은 아날로그를 연속적 실수가 아닌, 특정한 최소 단위를 갖는 이산적(離散的)인 수치를 이용하여 처리하는 방법을 말한다. 이 용어는 손가락을 뜻하는 라틴어 낱말 digit에서 나온 것으로, 숫자를 세는 데 쓰인다. <b>디지털</b> 컴퓨터, 노트북에서는 모든 자료를 <b>디지털</b> 방..."
+        },
+        {
+          "title": "<b>디지털</b> - 나무위키",
+          "link": "https://namu.wiki/w/%EB%94%94%EC%A7%80%ED%84%B8",
+          "description": "Digital 아날로그와 <b>디지털</b> 방식의 차이를 나타낸 다이어그램이다."
+        },
+        {
+          "title": "<b>디지털</b> - 천재학습백과 초등 소프트웨어 용어사전",
+          "link": "https://terms.naver.com/entry.naver?docId=3597379&cid=58598&categoryId=59316",
+          "description": "정보를 숫자로 변환하여 데이터를 한 자리씩 끊어서 다루는 방식. 디지트(digit)는 사람의 손가락, 동물의 발가락이라는 의미에서 유래된 말입니다. 손가락으로 숫자를 셀 때, 하나하나를 딱 떨어지게 셀 수 있습니다...."
+        },
+        {
+          "title": "<b>디지털</b> 텔레비전 - 위키백과 한국어",
+          "link": "https://ko.wikipedia.org/wiki/%EB%94%94%EC%A7%80%ED%84%B8_%ED%85%94%EB%A0%88%EB%B9%84%EC%A0%84",
+          "description": "<b>디지털</b> 텔레비전 (digital television, DTV )은 기존의 텔레비전에서 아날로그 신호를 사용했던 것에 반해, <b>디지털</b> 신호를 이용하여 동영상과 소리를 송신 및 수신할 수 있는 방송 시스템을 말한다. <b>디지털</b> 텔레비전은 <b>디지털</b> 방식으로 압축되고 변조된 데이터를 이용하므로, <b>디지털</b> 텔레비전용으로 설계된 텔레비..."
+        },
+        {
+          "title": "<b>디지털</b> 신호 - 위키백과 한국어",
+          "link": "https://ko.wikipedia.org/wiki/%EB%94%94%EC%A7%80%ED%84%B8_%EC%8B%A0%ED%98%B8",
+          "description": "<b>디지털</b> 신호 ( 영어: digital signal , 문화어: 수자신호)는 데이터를 일련의 이산 값들로 표현하기 위해 사용되는 신호로서, 무한한 단계들의 비연속적인 파형으로 정의할 수 있다. 이산 시간 신호 <b>디지털</b> 신호 는 이산 시간 신호를 <b>디지털</b>로 표현한 것이며, 아날로그 신호로부터 나온 것이 많다. 아날로그 신호..."
+        }
+      ]
+    }
+  },
+  "timestamp": "2025-06-03T22:48:04.144727",
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.7,
+  "metadata": {
+    "search_time": "2025-06-03T22:48:04.144741",
+    "query_type": "keyword",
+    "keyword": "디지털",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-06-03\\20250603_224804_naver_web_디지털.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

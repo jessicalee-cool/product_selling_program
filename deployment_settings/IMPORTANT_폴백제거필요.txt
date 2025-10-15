@@ -1,0 +1,17 @@
+"""
+진정한 PC 이동성을 위한 수정안
+- 폴백 메커니즘 제거
+- deployment_settings 필수 요구
+"""
+
+# 수정 전 (폴백 있음 - 문제!)
+try:
+    from deployment_settings.settings import INSTALL_DIR
+    self.project_root = str(INSTALL_DIR)
+except ImportError:
+    self.project_root = "D:\\구매대행분석"  # 이게 문제!
+
+# 수정 후 (폴백 없음 - 올바름!)
+from deployment_settings.settings import INSTALL_DIR
+self.project_root = str(INSTALL_DIR)
+# deployment_settings가 없으면 에러 발생 - 이게 맞음!

@@ -1,0 +1,71 @@
+{
+  "profiles": {
+    "simple": {
+      "description": "간단한 작업용",
+      "useSequential": false,
+      "useMemory": false,
+      "autoCheckpoint": false
+    },
+    "standard": {
+      "description": "일반 개발 작업",
+      "useSequential": true,
+      "useMemory": true,
+      "autoCheckpoint": true,
+      "checkpointThreshold": 0.7
+    },
+    "complex": {
+      "description": "복잡한 아키텍처 작업",
+      "useSequential": true,
+      "useMemory": true,
+      "autoCheckpoint": true,
+      "checkpointThreshold": 0.5,
+      "multipleCheckpoints": true
+    },
+    "research": {
+      "description": "연구 및 분석 작업",
+      "useSequential": true,
+      "useMemory": true,
+      "autoCheckpoint": true,
+      "useWebSearch": true,
+      "deepAnalysis": true
+    }
+  },
+  "workflows": {
+    "코드리뷰": {
+      "profile": "standard",
+      "tools": ["zen:codereview"],
+      "autoFiles": true
+    },
+    "디버깅": {
+      "profile": "complex",
+      "tools": ["sequential-thinking", "zen:debug", "memory"],
+      "requiresContext": true
+    },
+    "설계": {
+      "profile": "complex",
+      "tools": ["sequential-thinking", "zen:thinkdeep", "zen:planner"],
+      "saveToMemory": true
+    }
+  },
+  "rules": {
+    "tokenLimits": {
+      "claude": 150000,
+      "switchThreshold": 0.8,
+      "checkpointThreshold": 0.7
+    },
+    "autoSwitching": {
+      "enabled": true,
+      "claudeToGemini": 150000,
+      "geminiToClaude": "never"
+    },
+    "memoryRules": {
+      "saveImportantOnly": true,
+      "importanceThreshold": 0.7
+    }
+  },
+  "fallback": {
+    "enabled": true,
+    "maxRetries": 3,
+    "retryDelay": 1000
+  }
+}

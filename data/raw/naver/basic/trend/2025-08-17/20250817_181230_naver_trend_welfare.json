@@ -1,0 +1,57 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "original_keyword": "welfare",
+    "group_count": 1,
+    "expanded_count": 1,
+    "group_size": 1,
+    "expansion_method": "no_expansion",
+    "source": "recovery_from_save",
+    "data_type": "trend"
+  },
+  "startDate": "2025-07-14",
+  "endDate": "2025-08-17",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "welfare",
+      "keywords": [
+        "welfare"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 88.42911
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 93.33333
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 82.29885
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 78.16091
+        }
+      ]
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-08-17T18:12:30.890340",
+    "query_type": "keyword",
+    "keyword": "welfare",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-17\\20250817_181230_naver_trend_welfare.json",
+    "data_type": "trend"
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

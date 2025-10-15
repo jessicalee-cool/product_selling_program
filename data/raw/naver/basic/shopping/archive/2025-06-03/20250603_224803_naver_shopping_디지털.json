@@ -1,0 +1,106 @@
+{
+  "lastBuildDate": "Tue, 03 Jun 2025 22:48:03 +0900",
+  "total": 121043650,
+  "start": 1,
+  "display": 5,
+  "items": [
+    {
+      "title": "힙 가죽 지갑 다이어리 카드 수납 케이스 카키, 갤럭시S10 5G",
+      "link": "https://smartstore.naver.com/main/products/11845360229",
+      "image": "https://shopping-phinf.pstatic.net/main_8938987/89389870823.jpg",
+      "lprice": "20900",
+      "hprice": "",
+      "mallName": "당가스토어 3 4 6 7",
+      "productId": "89389870823",
+      "productType": "2",
+      "brand": "",
+      "maker": "",
+      "category1": "디지털/가전",
+      "category2": "휴대폰액세서리",
+      "category3": "휴대폰케이스",
+      "category4": "갤럭시 케이스"
+    },
+    {
+      "title": "삼성전자 갤럭시 S25 5G 256GB [자급제]",
+      "link": "https://search.shopping.naver.com/catalog/52628743820",
+      "image": "https://shopping-phinf.pstatic.net/main_5262874/52628743820.20250131111008.jpg",
+      "lprice": "1002480",
+      "hprice": "",
+      "mallName": "네이버",
+      "productId": "52628743820",
+      "productType": "1",
+      "brand": "갤럭시",
+      "maker": "삼성전자",
+      "category1": "디지털/가전",
+      "category2": "휴대폰",
+      "category3": "자급제폰",
+      "category4": ""
+    },
+    {
+      "title": "삼성전자 갤럭시 버즈3 프로 SM-R630N",
+      "link": "https://search.shopping.naver.com/catalog/53508451505",
+      "image": "https://shopping-phinf.pstatic.net/main_5350845/53508451505.20250512182009.jpg",
+      "lprice": "201470",
+      "hprice": "",
+      "mallName": "네이버",
+      "productId": "53508451505",
+      "productType": "1",
+      "brand": "갤럭시",
+      "maker": "삼성전자",
+      "category1": "디지털/가전",
+      "category2": "음향가전",
+      "category3": "블루투스셋",
+      "category4": "블루투스이어폰/이어셋"
+    },
+    {
+      "title": "삼성전자 갤럭시탭 S10 FE WiFi전용, 128GB, 그레이",
+      "link": "https://search.shopping.naver.com/catalog/53920107147",
+      "image": "https://shopping-phinf.pstatic.net/main_5392010/53920107147.20250407160502.jpg",
+      "lprice": "550000",
+      "hprice": "",
+      "mallName": "네이버",
+      "productId": "53920107147",
+      "productType": "1",
+      "brand": "갤럭시탭",
+      "maker": "삼성전자",
+      "category1": "디지털/가전",
+      "category2": "태블릿PC",
+      "category3": "",
+      "category4": ""
+    },
+    {
+      "title": "LG전자 2025 LED QHD 스탠바이미 2 68cm(27인치) (27LX6TPGA), 이동식 스탠드",
+      "link": "https://search.shopping.naver.com/catalog/53627742147",
+      "image": "https://shopping-phinf.pstatic.net/main_5362774/53627742147.20250318162206.jpg",
+      "lprice": "1130520",
+      "hprice": "",
+      "mallName": "네이버",
+      "productId": "53627742147",
+      "productType": "1",
+      "brand": "LG전자",
+      "maker": "LG전자",
+      "category1": "디지털/가전",
+      "category2": "영상가전",
+      "category3": "TV",
+      "category4": "LEDTV"
+    }
+  ],
+  "metadata": {
+    "search_time": "2025-06-03T22:48:03.233656",
+    "query_type": "keyword",
+    "keyword": "디지털",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping\\2025-06-03\\20250603_224803_naver_shopping_디지털.json",
+    "data_type": "shopping"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.7,
+  "api_module": "shopping",
+  "service_type": "shop"
+}

@@ -1,0 +1,211 @@
+{
+  "keyword": "디지털",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "lastBuildDate": "Sun, 03 Aug 2025 13:07:37 +0900",
+      "total": 260733151,
+      "start": 1,
+      "display": 5,
+      "items": [
+        {
+          "title": "<b>디지털</b> - 나무위키",
+          "link": "https://namu.wiki/w/%EB%94%94%EC%A7%80%ED%84%B8",
+          "description": "Digital 아날로그와 <b>디지털</b> 방식의 차이를 나타낸 다이어그램이다."
+        },
+        {
+          "title": "<b>디지털</b> - 위키백과 한국어",
+          "link": "https://ko.wikipedia.org/wiki/%EB%94%94%EC%A7%80%ED%84%B8",
+          "description": "<b>디지털</b> (digital)은 다음을 가리키는 말이다. <b>디지털</b> 데이터(digital data)는 유한한 수의 값만 가질 수 있는 이산 기호 문자열로 표현되는 정보이다. <b>디지털</b> 회로: 전자 회로의 일종 <b>디지털</b> 이큅먼트 코퍼레이션은 상표명 &quot;<b>디지털</b>&quot;(DIGITAL)로 잘 알려져 있는 회사이다. <b>디지털</b> 리서치 <b>디지털</b> 제어 <b>디지털</b> 신호 ..."
+        },
+        {
+          "title": "<b>디지털</b> 신호 - 위키백과 한국어",
+          "link": "https://ko.wikipedia.org/wiki/%EB%94%94%EC%A7%80%ED%84%B8_%EC%8B%A0%ED%98%B8",
+          "description": "<b>디지털</b> 신호 ( 영어: digital signal , 문화어: 수자신호)는 데이터를 일련의 이산 값들로 표현하기 위해 사용되는 신호로서, 무한한 단계들의 비연속적인 파형으로 정의할 수 있다. 이산 시간 신호 <b>디지털</b> 신호 는 이산 시간 신호를 <b>디지털</b>로 표현한 것이며, 아날로그 신호로부터 나온 것이 많다. 아날로그 신호..."
+        },
+        {
+          "title": "<b>디지털</b> 텔레비전 - 위키백과 한국어",
+          "link": "https://ko.wikipedia.org/wiki/%EB%94%94%EC%A7%80%ED%84%B8_%ED%85%94%EB%A0%88%EB%B9%84%EC%A0%84",
+          "description": "<b>디지털</b> 텔레비전 (digital television, DTV )은 기존의 텔레비전에서 아날로그 신호를 사용했던 것에 반해, <b>디지털</b> 신호를 이용하여 동영상과 소리를 송신 및 수신할 수 있는 방송 시스템을 말한다. <b>디지털</b> 텔레비전은 <b>디지털</b> 방식으로 압축되고 변조된 데이터를 이용하므로, <b>디지털</b> 텔레비전용으로 설계된 텔레비..."
+        },
+        {
+          "title": "<b>디지털</b> - 천재학습백과 초등 소프트웨어 용어사전",
+          "link": "https://terms.naver.com/entry.naver?docId=3597379&cid=58598&categoryId=59316",
+          "description": "정보를 숫자로 변환하여 데이터를 한 자리씩 끊어서 다루는 방식. 디지트(digit)는 사람의 손가락, 동물의 발가락이라는 의미에서 유래된 말입니다. 손가락으로 숫자를 셀 때, 하나하나를 딱 떨어지게 셀 수 있습니다...."
+        }
+      ],
+      "metadata": {
+        "source": "naver",
+        "type": "web_search",
+        "timestamp": "2025-08-03T13:07:35.877544",
+        "request_params": {
+          "keyword": "디지털",
+          "sources": [
+            "blog",
+            "shopping"
+          ],
+          "categories": [
+            {
+              "category": "디지털",
+              "relevance": 1.0,
+              "keywords": []
+            }
+          ],
+          "mappings": {
+            "category_id": "50000003",
+            "confidence": 0.7,
+            "demographics": {
+              "주요연령대": [
+                "20대",
+                "30대",
+                "40대"
+              ],
+              "주요성별": "m",
+              "보조연령대": [
+                "20대",
+                "30대"
+              ],
+              "보조성별": "f",
+              "age_codes": {
+                "20대": [
+                  "3",
+                  "4"
+                ],
+                "30대": [
+                  "5",
+                  "6"
+                ],
+                "40대": [
+                  "7",
+                  "8"
+                ]
+              },
+              "advanced_metrics": {
+                "소득수준": "중상",
+                "교육수준": "대졸이상",
+                "관심사": [
+                  "IT",
+                  "가전",
+                  "게임"
+                ],
+                "구매빈도": "분기당 1회",
+                "평균지출": 500000
+              },
+              "category_id": "50000003"
+            },
+            "price_range": {
+              "price_category": "중가",
+              "price_category_info": {
+                "range": "₩50,001~₩200,000",
+                "min": 50001,
+                "max": 200000,
+                "display_name": "5만원~20만원",
+                "api_parameter": "50001:200000"
+              },
+              "typical_range": {
+                "min": 50001,
+                "max": 200000,
+                "median": 100000
+              },
+              "sub_ranges": {
+                "보급형": {
+                  "range": "₩50,001~₩80,000",
+                  "min": 50001,
+                  "max": 80000
+                },
+                "중급형": {
+                  "range": "₩80,001~₩150,000",
+                  "min": 80001,
+                  "max": 150000
+                },
+                "프리미엄": {
+                  "range": "₩150,001~₩200,000",
+                  "min": 150001,
+                  "max": 200000
+                }
+              },
+              "trending": "안정",
+              "category_id": "50000003",
+              "api_parameter": "50001:200000"
+            },
+            "search_config": {
+              "category_id": "50000003",
+              "search_type": "디지털"
+            }
+          },
+          "display": 5,
+          "category_id": null,
+          "category_name": null,
+          "category_confidence": 0.0,
+          "start": 1,
+          "sort": "sim"
+        }
+      },
+      "expansion_type": "none",
+      "expansion_info": {
+        "type": "none",
+        "original_keyword": "디지털",
+        "expanded_count": 0,
+        "group_count": 1,
+        "group_size": 0,
+        "expansion_method": "no_expansion"
+      },
+      "group_results": {
+        "디지털_원본": {
+          "keywords": [
+            "디지털"
+          ],
+          "data": [
+            {
+              "title": "<b>디지털</b> - 나무위키",
+              "link": "https://namu.wiki/w/%EB%94%94%EC%A7%80%ED%84%B8",
+              "description": "Digital 아날로그와 <b>디지털</b> 방식의 차이를 나타낸 다이어그램이다."
+            },
+            {
+              "title": "<b>디지털</b> - 위키백과 한국어",
+              "link": "https://ko.wikipedia.org/wiki/%EB%94%94%EC%A7%80%ED%84%B8",
+              "description": "<b>디지털</b> (digital)은 다음을 가리키는 말이다. <b>디지털</b> 데이터(digital data)는 유한한 수의 값만 가질 수 있는 이산 기호 문자열로 표현되는 정보이다. <b>디지털</b> 회로: 전자 회로의 일종 <b>디지털</b> 이큅먼트 코퍼레이션은 상표명 &quot;<b>디지털</b>&quot;(DIGITAL)로 잘 알려져 있는 회사이다. <b>디지털</b> 리서치 <b>디지털</b> 제어 <b>디지털</b> 신호 ..."
+            },
+            {
+              "title": "<b>디지털</b> 신호 - 위키백과 한국어",
+              "link": "https://ko.wikipedia.org/wiki/%EB%94%94%EC%A7%80%ED%84%B8_%EC%8B%A0%ED%98%B8",
+              "description": "<b>디지털</b> 신호 ( 영어: digital signal , 문화어: 수자신호)는 데이터를 일련의 이산 값들로 표현하기 위해 사용되는 신호로서, 무한한 단계들의 비연속적인 파형으로 정의할 수 있다. 이산 시간 신호 <b>디지털</b> 신호 는 이산 시간 신호를 <b>디지털</b>로 표현한 것이며, 아날로그 신호로부터 나온 것이 많다. 아날로그 신호..."
+            },
+            {
+              "title": "<b>디지털</b> 텔레비전 - 위키백과 한국어",
+              "link": "https://ko.wikipedia.org/wiki/%EB%94%94%EC%A7%80%ED%84%B8_%ED%85%94%EB%A0%88%EB%B9%84%EC%A0%84",
+              "description": "<b>디지털</b> 텔레비전 (digital television, DTV )은 기존의 텔레비전에서 아날로그 신호를 사용했던 것에 반해, <b>디지털</b> 신호를 이용하여 동영상과 소리를 송신 및 수신할 수 있는 방송 시스템을 말한다. <b>디지털</b> 텔레비전은 <b>디지털</b> 방식으로 압축되고 변조된 데이터를 이용하므로, <b>디지털</b> 텔레비전용으로 설계된 텔레비..."
+            },
+            {
+              "title": "<b>디지털</b> - 천재학습백과 초등 소프트웨어 용어사전",
+              "link": "https://terms.naver.com/entry.naver?docId=3597379&cid=58598&categoryId=59316",
+              "description": "정보를 숫자로 변환하여 데이터를 한 자리씩 끊어서 다루는 방식. 디지트(digit)는 사람의 손가락, 동물의 발가락이라는 의미에서 유래된 말입니다. 손가락으로 숫자를 셀 때, 하나하나를 딱 떨어지게 셀 수 있습니다...."
+            }
+          ]
+        }
+      },
+      "group_count": 1
+    }
+  },
+  "timestamp": "2025-08-03T13:07:35.877728",
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.7,
+  "metadata": {
+    "search_time": "2025-08-03T13:07:35.877739",
+    "query_type": "keyword",
+    "keyword": "디지털",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-08-03\\20250803_130735_naver_web_디지털.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

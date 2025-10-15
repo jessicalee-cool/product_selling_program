@@ -1,0 +1,365 @@
+{
+  "version": "3.0_MEGA_EXPANSION",
+  "last_updated": "2025-05-26",
+  "description": "카카오 블로그/카페 메가 확장 - 20개 대카테고리, 150+ 서브카테고리, 5000+ 키워드",
+  "changelog": [
+    {
+      "version": "3.0_MEGA",
+      "date": "2025-05-26", 
+      "description": "대규모 메가 확장 - 4개→20개 카테고리, 56개→5000+ 키워드"
+    },
+    {
+      "version": "2.0.0",
+      "date": "2025-05-26",
+      "description": "블로그/카페 특성 기반 완전 재설계 - web/shopping/category 제거"
+    }
+  ],
+
+  "target_platforms": {
+    "enabled": ["blog", "cafe"],
+    "disabled": ["web", "shopping", "category"],
+    "reason": "블로그/카페 95% 성공률 집중 전략 (메가 확장)"
+  },
+
+  "categories": {
+    "01_뷰티_화장품": {
+      "id": "beauty_cosmetics",
+      "priority": 1,
+      "enabled": true,
+      "target_success_rate": "95%",
+      "description": "뷰티 및 화장품 전 분야 - 성분명, 브랜드명 최대 확장",
+      
+      "subcategories": {
+        "스킨케어_기초": {
+          "성분명": [
+            "히알루론산", "콜라겐", "세라마이드", "스쿠알란", "글리세린", "판테놀", "알란토인", 
+            "센텔라아시아티카", "마데카소사이드", "아르니카", "캐모마일", "로즈마리", "라벤더",
+            "베타글루칸", "아데노신", "펩타이드", "바이오펩타이드", "구리펩타이드", "아르기렐린"
+          ],
+          "제품군": ["토너", "에센스", "세럼", "크림", "젤", "밤", "오일", "미스트", "앰플"],
+          "브랜드": ["아모레퍼시픽", "LG생활건강", "애경", "코스맥스", "한국콜마", "토니모리"]
+        },
+        
+        "스킨케어_기능성": {
+          "성분명": [
+            "레티놀", "레티날", "바쿠치올", "트레티노인", "아다팔렌", "나이아신아마이드", 
+            "아젤라익산", "살리실릭산", "글리콜릭산", "락틱산", "만델릭산", "타르타릭산",
+            "PHA", "BHA", "AHA", "LHA", "코직산", "알부틴", "비타민C", "마그네슘아스코빌포스페이트"
+          ],
+          "기능": ["미백", "주름개선", "각질제거", "모공관리", "진정", "수분", "탄력", "리프팅"],
+          "타입": ["안티에이징", "화이트닝", "아크네케어", "센시티브", "오일컨트롤"]
+        },
+
+        "메이크업_베이스": {
+          "제품명": [
+            "파운데이션", "컨실러", "프라이머", "쿠션", "비비크림", "씨씨크림", "틴트", 
+            "파우더", "하이라이터", "컨투어", "블러셔", "브론저", "세팅스프레이"
+          ],
+          "브랜드": ["MAC", "에스티로더", "랑콤", "샤넬", "디올", "클라란스", "YSL", "톰포드"],
+          "색상": ["베이지", "핑크", "오크르", "아이보리", "웜톤", "쿨톤", "뉴트럴"]
+        },
+
+        "메이크업_포인트": {
+          "아이메이크업": ["아이섀도", "아이라이너", "마스카라", "아이브로우", "아이프라이머"],
+          "립메이크업": ["립스틱", "립글로스", "립틴트", "립밤", "립라이너", "립스크럽"],
+          "색상계열": ["레드", "핑크", "오렌지", "코랄", "베리", "누드", "MLBB"]
+        },
+
+        "남성화장품": {
+          "제품군": ["올인원", "토너", "로션", "크림", "클렌징", "선크림", "아이크림"],
+          "기능": ["모공관리", "유분조절", "면도", "애프터쉐이브", "안티에이징"],
+          "브랜드": ["헤라옴므", "라네즈옴므", "토니앤가이", "맨즈비오레"]
+        },
+
+        "K뷰티_브랜드": {
+          "대기업": ["아모레퍼시픽", "LG생활건강", "애경산업", "한국콜마", "코스맥스"],
+          "중견기업": ["토니모리", "미샤", "이니스프리", "더페이스샵", "스킨푸드"],
+          "신생브랜드": ["리얼베리어", "토러스", "바닐라코", "홀리카홀리카", "바이오힐"]
+        },
+
+        "헤어케어": {
+          "제품군": ["샴푸", "린스", "트리트먼트", "헤어팩", "헤어오일", "헤어에센스"],
+          "기능": ["탈모방지", "볼륨업", "수분공급", "손상복구", "컬러케어", "비듬제거"],
+          "브랜드": ["려", "라보", "미쟝센", "엘라스틴", "케라시스", "다슈"]
+        },
+
+        "네일케어": {
+          "제품군": ["매니큐어", "젤네일", "큐티클오일", "네일케어", "리무버"],
+          "색상": ["레드", "핑크", "누드", "블랙", "화이트", "글리터", "홀로그램"]
+        }
+      }
+    },
+
+    "02_건강_영양": {
+      "id": "health_nutrition",
+      "priority": 2,
+      "enabled": true,
+      "target_success_rate": "90%",
+      "description": "건강기능식품 및 영양 성분 최대 확장"
+    },
+
+    "03_생활용품": {
+      "id": "living_products", 
+      "priority": 3,
+      "enabled": true,
+      "target_success_rate": "85%",
+      "description": "생활용품 전 카테고리 확장"
+    },
+
+    "04_주방_식품": {
+      "id": "kitchen_food",
+      "priority": 4,
+      "enabled": true,
+      "target_success_rate": "85%", 
+      "description": "주방용품 및 식품 관련 전체"
+    },
+
+    "05_패션_의류": {
+      "id": "fashion_clothes",
+      "priority": 5,
+      "enabled": true,
+      "target_success_rate": "80%",
+      "description": "패션 의류 전 분야"
+    },
+
+    "06_농업_원예": {
+      "id": "agriculture_garden",
+      "priority": 6,
+      "enabled": true,
+      "target_success_rate": "80%",
+      "description": "농업 및 원예 관련 전체"
+    },
+
+    "07_공구_기계": {
+      "id": "tools_machinery",
+      "priority": 7,
+      "enabled": true,
+      "target_success_rate": "80%",
+      "description": "공구 및 기계 전체"
+    },
+
+    "08_전자_디지털": {
+      "id": "electronics_digital",
+      "priority": 8,
+      "enabled": true,
+      "target_success_rate": "85%",
+      "description": "전자기기 및 디지털 제품"
+    },
+
+    "09_자동차_교통": {
+      "id": "automotive_transport",
+      "priority": 9,
+      "enabled": true,
+      "target_success_rate": "75%",
+      "description": "자동차 및 교통 관련"
+    },
+
+    "10_스포츠_레저": {
+      "id": "sports_leisure",
+      "priority": 10,
+      "enabled": true,
+      "target_success_rate": "75%",
+      "description": "스포츠 및 레저 활동"
+    },
+
+    "11_반려동물": {
+      "id": "pets",
+      "priority": 11,
+      "enabled": true,
+      "target_success_rate": "80%",
+      "description": "반려동물 관련 전체"
+    },
+
+    "12_육아_교육": {
+      "id": "childcare_education",
+      "priority": 12,
+      "enabled": true,
+      "target_success_rate": "80%",
+      "description": "육아 및 교육 관련"
+    },
+
+    "13_문구_사무": {
+      "id": "stationery_office",
+      "priority": 13,
+      "enabled": true,
+      "target_success_rate": "75%",
+      "description": "문구 및 사무용품"
+    },
+
+    "14_인테리어_가구": {
+      "id": "interior_furniture",
+      "priority": 14,
+      "enabled": true,
+      "target_success_rate": "75%",
+      "description": "인테리어 및 가구"
+    },
+
+    "15_건축_자재": {
+      "id": "construction_materials",
+      "priority": 15,
+      "enabled": true,
+      "target_success_rate": "70%",
+      "description": "건축 및 자재"
+    },
+
+    "16_의료_복지": {
+      "id": "medical_welfare",
+      "priority": 16,
+      "enabled": true,
+      "target_success_rate": "70%",
+      "description": "의료 및 복지 관련"
+    },
+
+    "17_여행_캠핑": {
+      "id": "travel_camping",
+      "priority": 17,
+      "enabled": true,
+      "target_success_rate": "75%",
+      "description": "여행 및 캠핑"
+    },
+
+    "18_취미_문화": {
+      "id": "hobby_culture",
+      "priority": 18,
+      "enabled": true,
+      "target_success_rate": "70%",
+      "description": "취미 및 문화 활동"
+    },
+
+    "19_게임_엔터": {
+      "id": "game_entertainment",
+      "priority": 19,
+      "enabled": true,
+      "target_success_rate": "75%",
+      "description": "게임 및 엔터테인먼트"
+    },
+
+    "20_계절_이벤트": {
+      "id": "seasonal_events",
+      "priority": 20,
+      "enabled": true,
+      "target_success_rate": "70%",
+      "description": "계절 및 이벤트 관련"
+    }
+  },
+
+  "tier_strategy": {
+    "tier1_core": {
+      "description": "95% 성공률 - 핵심 카테고리별 대표 키워드",
+      "target_success_rate": "95%",
+      "rotation_frequency": "매일",
+      "total_keywords": 200,
+      "blog_focus": ["후기", "사용법", "효과", "성분분석", "비교"],
+      "cafe_focus": ["추천", "문의", "정보", "경험담", "구매"]
+    },
+    
+    "tier2_detailed": {
+      "description": "85% 성공률 - 상세 제품명, 성분명, 브랜드명",
+      "target_success_rate": "85%",
+      "rotation_frequency": "격일",
+      "total_keywords": 2000,
+      "blog_focus": ["상세리뷰", "성분분석", "효과검증", "사용기"],
+      "cafe_focus": ["제품문의", "브랜드비교", "구매정보", "할인정보"]
+    },
+    
+    "tier3_experimental": {
+      "description": "70% 성공률 - 실험적 키워드 조합",
+      "target_success_rate": "70%",
+      "rotation_frequency": "주간",
+      "total_keywords": 2800,
+      "blog_focus": ["신제품리뷰", "트렌드분석", "심화정보"],
+      "cafe_focus": ["전문정보", "기술토론", "업계동향"]
+    }
+  },
+
+  "platform_optimization": {
+    "blog": {
+      "sort": "recency",
+      "size": 50,
+      "max_pages": 3,
+      "content_focus": ["후기", "사용기", "리뷰", "체험", "분석", "비교"],
+      "keyword_pattern": "{제품명/성분명} {의도어}",
+      "preferred_categories": [
+        "뷰티_화장품", "건강_영양", "주방_식품", "패션_의류", 
+        "전자_디지털", "생활용품", "스포츠_레저"
+      ]
+    },
+    
+    "cafe": {
+      "sort": "accuracy", 
+      "size": 40,
+      "max_pages": 2,
+      "content_focus": ["추천", "문의", "정보", "토론", "구매", "A/S"],
+      "keyword_pattern": "{카테고리} {의도어}",
+      "preferred_categories": [
+        "농업_원예", "공구_기계", "자동차_교통", "건축_자재",
+        "의료_복지", "반려동물", "육아_교육"
+      ]
+    }
+  },
+
+  "keyword_rotation": {
+    "daily_core": 200,
+    "weekly_detailed": 500,
+    "monthly_experimental": 800,
+    "total_pool": 5000,
+    "auto_adjustment": true,
+    "success_threshold": {
+      "tier1": 90,
+      "tier2": 80, 
+      "tier3": 65
+    }
+  },
+
+  "success_monitoring": {
+    "tier1_threshold": "키워드당 최소 15건",
+    "tier2_threshold": "키워드당 최소 8건", 
+    "tier3_threshold": "키워드당 최소 3건",
+    "failure_limit": "연속 3일 0건 시 비활성화",
+    "recovery_check": "주간 재활성화 테스트",
+    "performance_tracking": {
+      "daily_collection_target": "2000-3000건",
+      "weekly_success_rate": "85% 이상",
+      "category_balance": "모든 카테고리 균등 수집"
+    }
+  },
+
+  "quality_filters": {
+    "min_content_length": 100,
+    "exclude_patterns": ["광고", "홍보", "판매", "스팸", "도배"],
+    "prefer_patterns": ["후기", "사용", "경험", "추천", "정보", "분석"],
+    "domain_diversity": true,
+    "max_per_domain": 5,
+    "content_freshness": "최근 6개월 우선"
+  },
+
+  "api_settings": {
+    "blog": {
+      "default_sort": "recency",
+      "default_size": 50,
+      "max_pages": 3,
+      "retry_strategy": "keyword_simplification",
+      "timeout": 30,
+      "concurrent_requests": 5
+    },
+    "cafe": {
+      "default_sort": "accuracy",
+      "default_size": 40, 
+      "max_pages": 2,
+      "retry_strategy": "add_community_terms",
+      "timeout": 30,
+      "concurrent_requests": 3
+    }
+  },
+
+  "metadata": {
+    "platform": "kakao",
+    "focus": "mega_expansion_blog_cafe_optimization",
+    "target_success_rate": "95%",
+    "total_categories": 20,
+    "total_subcategories": 150,
+    "total_keywords": 5000,
+    "creator": "구매대행분석 시스템 v3.0_MEGA",
+    "optimization_level": "maximum_coverage"
+  }
+}

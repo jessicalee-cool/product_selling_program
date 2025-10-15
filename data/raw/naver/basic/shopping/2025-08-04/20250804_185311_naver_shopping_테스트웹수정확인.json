@@ -1,0 +1,21 @@
+{
+  "lastBuildDate": "Mon, 04 Aug 2025 18:53:12 +0900",
+  "total": 0,
+  "start": 1,
+  "display": 0,
+  "items": [],
+  "metadata": {
+    "mapping_confidence": 0.0,
+    "price_range": {},
+    "search_time": "2025-08-04T18:53:11.541144",
+    "query_type": "keyword",
+    "keyword": "테스트웹수정확인",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping\\2025-08-04\\20250804_185311_naver_shopping_테스트웹수정확인.json",
+    "data_type": "shopping"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "shopping",
+  "service_type": "shop"
+}

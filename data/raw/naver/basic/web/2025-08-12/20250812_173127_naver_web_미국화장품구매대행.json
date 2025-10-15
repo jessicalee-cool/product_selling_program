@@ -1,0 +1,154 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "original_keyword": "미국화장품구매대행",
+    "expanded_count": 0,
+    "group_count": 1,
+    "group_size": 0,
+    "expansion_method": "no_expansion"
+  },
+  "keyword": "미국화장품구매대행",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "items": [],
+      "total": 0,
+      "keyword": "미국화장품구매대행",
+      "error": "HTTP 500: {\n\t\"errorMessage\":\"System error (시스템 에러)\",\n\t\"errorCode\":\"SE99\"\n}",
+      "metadata": {
+        "source": "naver",
+        "type": "web_search",
+        "timestamp": "2025-08-12T17:31:27.160878",
+        "request_params": {
+          "keyword": "미국화장품구매대행",
+          "sources": [
+            "blog",
+            "shopping"
+          ],
+          "categories": [
+            {
+              "category": "미국화장품구매대행",
+              "relevance": 1.0,
+              "keywords": []
+            }
+          ],
+          "mappings": {
+            "category_id": "50000002_skincare",
+            "confidence": 0.8,
+            "demographics": {
+              "주요연령대": [
+                "20대",
+                "30대",
+                "40대"
+              ],
+              "주요성별": "공통",
+              "보조연령대": [],
+              "보조성별": "",
+              "age_codes": {
+                "20대": [
+                  "3",
+                  "4"
+                ],
+                "30대": [
+                  "5",
+                  "6"
+                ],
+                "40대": [
+                  "7",
+                  "8"
+                ]
+              },
+              "advanced_metrics": {
+                "소득수준": "중",
+                "교육수준": "대졸이상",
+                "관심사": [
+                  "일반"
+                ],
+                "구매빈도": "분기당 1회",
+                "평균지출": 100000
+              },
+              "category_id": "50000002_skincare"
+            },
+            "price_range": {
+              "price_category": "중가",
+              "typical_range": {
+                "min": 10000,
+                "max": 100000,
+                "median": 40000
+              },
+              "sub_ranges": {
+                "보급형": {
+                  "range": "₩10,000~₩30,000",
+                  "min": 10000,
+                  "max": 30000
+                },
+                "중급형": {
+                  "range": "₩30,001~₩70,000",
+                  "min": 30001,
+                  "max": 70000
+                },
+                "프리미엄": {
+                  "range": "₩70,001~",
+                  "min": 70001,
+                  "max": null
+                }
+              },
+              "trending": "상승",
+              "price_category_info": {
+                "range": "₩50,001~₩200,000",
+                "min": 50001,
+                "max": 200000,
+                "display_name": "5만원~20만원",
+                "api_parameter": "50001:200000"
+              },
+              "category_id": "50000002_skincare",
+              "api_parameter": "50001:200000"
+            },
+            "search_config": {
+              "category_id": "50000002_skincare",
+              "search_type": "화장품(여성용)"
+            }
+          },
+          "category_id": null,
+          "category_name": null,
+          "category_confidence": 0.0,
+          "display": 100,
+          "start": 1,
+          "sort": "sim"
+        }
+      },
+      "expansion_type": "none",
+      "group_results": {
+        "미국화장품구매대행_원본": {
+          "keywords": [
+            "미국화장품구매대행"
+          ],
+          "data": []
+        }
+      },
+      "group_count": 1
+    }
+  },
+  "items": [],
+  "timestamp": "2025-08-12T17:31:27.161102",
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.8,
+  "metadata": {
+    "search_time": "2025-08-12T17:31:27.161114",
+    "query_type": "keyword",
+    "keyword": "미국화장품구매대행",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-08-12\\20250812_173127_naver_web_미국화장품구매대행.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

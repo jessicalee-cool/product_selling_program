@@ -1,0 +1,40 @@
+{
+  "daily_limits": {
+    "search": {
+      "web": 30000,
+      "blog": 30000,
+      "cafe": 30000,
+      "image": 30000,
+      "vclip": 30000,
+      "doc": 30000
+    },
+    "local": {
+      "address": 30000,
+      "keyword": 30000,
+      "category": 30000
+    }
+  },
+  "per_second_limits": {
+    "search": {
+      "web": 3,
+      "blog": 3,
+      "cafe": 3,
+      "image": 3,
+      "vclip": 3,
+      "doc": 3
+    },
+    "local": {
+      "address": 10,
+      "keyword": 10,
+      "category": 10
+    }
+  },
+  "warning_thresholds": {
+    "daily": 0.8,
+    "per_second": 0.9
+  },
+  "usage_tracking": {
+    "enabled": true,
+    "reset_time": "00:00:00"
+  }
+}

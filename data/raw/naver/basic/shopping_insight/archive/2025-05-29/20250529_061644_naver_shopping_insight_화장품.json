@@ -1,0 +1,141 @@
+{
+  "success": true,
+  "data": [
+    {
+      "title": "화장품",
+      "category": [
+        "50000002"
+      ],
+      "data": [
+        {
+          "period": "2025-04-29",
+          "ratio": 88.42233
+        },
+        {
+          "period": "2025-04-30",
+          "ratio": 84.21431
+        },
+        {
+          "period": "2025-05-01",
+          "ratio": 90.75305
+        },
+        {
+          "period": "2025-05-02",
+          "ratio": 81.87463
+        },
+        {
+          "period": "2025-05-03",
+          "ratio": 80.80876
+        },
+        {
+          "period": "2025-05-04",
+          "ratio": 79.63406
+        },
+        {
+          "period": "2025-05-05",
+          "ratio": 85.15635
+        },
+        {
+          "period": "2025-05-06",
+          "ratio": 96.99034
+        },
+        {
+          "period": "2025-05-07",
+          "ratio": 97.26203
+        },
+        {
+          "period": "2025-05-08",
+          "ratio": 96.00423
+        },
+        {
+          "period": "2025-05-09",
+          "ratio": 91.83055
+        },
+        {
+          "period": "2025-05-10",
+          "ratio": 88.47022
+        },
+        {
+          "period": "2025-05-11",
+          "ratio": 97.77612
+        },
+        {
+          "period": "2025-05-12",
+          "ratio": 100
+        },
+        {
+          "period": "2025-05-13",
+          "ratio": 95.66252
+        },
+        {
+          "period": "2025-05-14",
+          "ratio": 91.43122
+        },
+        {
+          "period": "2025-05-15",
+          "ratio": 85.50292
+        },
+        {
+          "period": "2025-05-16",
+          "ratio": 75.52038
+        },
+        {
+          "period": "2025-05-17",
+          "ratio": 69.92282
+        },
+        {
+          "period": "2025-05-18",
+          "ratio": 80.63114
+        },
+        {
+          "period": "2025-05-19",
+          "ratio": 85.27598
+        },
+        {
+          "period": "2025-05-20",
+          "ratio": 82.4927
+        },
+        {
+          "period": "2025-05-21",
+          "ratio": 79.89544
+        },
+        {
+          "period": "2025-05-22",
+          "ratio": 78.51019
+        },
+        {
+          "period": "2025-05-23",
+          "ratio": 70.71518
+        },
+        {
+          "period": "2025-05-24",
+          "ratio": 66.14895
+        },
+        {
+          "period": "2025-05-25",
+          "ratio": 73.80916
+        },
+        {
+          "period": "2025-05-26",
+          "ratio": 78.81765
+        },
+        {
+          "period": "2025-05-27",
+          "ratio": 76.60303
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "search_time": "2025-05-29T06:16:44.066860",
+    "query_type": "keyword",
+    "keyword": "화장품",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-05-29\\20250529_061644_naver_shopping_insight_화장품.json",
+    "data_type": "shopping_insight"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

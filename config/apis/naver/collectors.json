@@ -1,0 +1,29 @@
+{
+  "default_collector": {
+    "max_results": 100,
+    "search_types": ["web", "blog", "news", "shop"],
+    "sort": "sim",
+    "display_count": 100,
+    "cache_ttl_hours": 24
+  },
+  "enhanced_collector": {
+    "max_results": 500,
+    "search_types": ["web", "blog", "news", "shop"],
+    "sort": "date",
+    "display_count": 100,
+    "cache_ttl_hours": 24,
+    "content_extraction": {
+      "enabled": true,
+      "max_depth": 2,
+      "exclude_domains": ["example.com"]
+    },
+    "keyword_analysis": {
+      "enabled": true,
+      "min_frequency": 3,
+      "max_keywords": 50
+    },
+    "metadata_extraction": {
+      "enabled": true
+    }
+  }
+}

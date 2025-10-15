@@ -1,0 +1,183 @@
+{
+  "success": true,
+  "results": {
+    "해외결제": {
+      "avg_score": 86.3,
+      "min_value": 76.40186,
+      "max_value": 100,
+      "data_points": 13,
+      "values": [
+        79.90654,
+        83.17757,
+        76.40186,
+        78.03738,
+        84.34579,
+        87.14953,
+        79.67289,
+        87.85046,
+        100,
+        97.66355,
+        93.45794,
+        86.44859,
+        87.61682
+      ],
+      "dates": [
+        "2023-10-02",
+        "2023-10-09",
+        "2023-10-16",
+        "2023-10-23",
+        "2023-10-30",
+        "2023-11-06",
+        "2023-11-13",
+        "2023-11-20",
+        "2023-11-27",
+        "2023-12-04",
+        "2023-12-11",
+        "2023-12-18",
+        "2023-12-25"
+      ],
+      "basic_stats": {
+        "min_value": 76.40186,
+        "max_value": 100,
+        "avg_value": 86.3,
+        "std_dev": 7.29,
+        "volatility": 0.084,
+        "data_points": 13,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 10.9,
+        "trend_strength": "보통",
+        "trend_slope": 1.218,
+        "recent_trend": {
+          "growth": -10.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 83,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "해외결제": {
+      "avg_score": 86.3,
+      "min_value": 76.40186,
+      "max_value": 100,
+      "data_points": 13,
+      "values": [
+        79.90654,
+        83.17757,
+        76.40186,
+        78.03738,
+        84.34579,
+        87.14953,
+        79.67289,
+        87.85046,
+        100,
+        97.66355,
+        93.45794,
+        86.44859,
+        87.61682
+      ],
+      "dates": [
+        "2023-10-02",
+        "2023-10-09",
+        "2023-10-16",
+        "2023-10-23",
+        "2023-10-30",
+        "2023-11-06",
+        "2023-11-13",
+        "2023-11-20",
+        "2023-11-27",
+        "2023-12-04",
+        "2023-12-11",
+        "2023-12-18",
+        "2023-12-25"
+      ],
+      "basic_stats": {
+        "min_value": 76.40186,
+        "max_value": 100,
+        "avg_value": 86.3,
+        "std_dev": 7.29,
+        "volatility": 0.084,
+        "data_points": 13,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 10.9,
+        "trend_strength": "보통",
+        "trend_slope": 1.218,
+        "recent_trend": {
+          "growth": -10.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 83,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "해외결제",
+      "avg_score": 86.3,
+      "priority_score": 83,
+      "trend_direction": "상승",
+      "stability": "높음"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "해외결제"
+    ],
+    "period": "2023-10-02 ~ 2023-12-31",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-07-29T22:13:43.332653",
+    "search_time": "2025-07-29T22:13:43.332686",
+    "query_type": "keyword",
+    "keyword": "해외결제",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\datalab\\2023\\20230101_20231231_naver_datalab_해외결제.json",
+    "api_module": "datalab",
+    "safe_keyword": "해외결제",
+    "collected_at": "2025-07-29T22:13:43.333175",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

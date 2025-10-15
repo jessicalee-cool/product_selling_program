@@ -1,0 +1,66 @@
+{
+  "items": [],
+  "total": 0,
+  "expansion_type": "keyword_expansion",
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "산업",
+    "expanded_count": 20,
+    "group_count": 4,
+    "group_size": 5,
+    "expansion_method": "config.paths.current_affairs_loader",
+    "structure_unified": "ingredient_compatible"
+  },
+  "group_results": {},
+  "metadata": {
+    "source": "naver",
+    "type": "shopping_insight_search",
+    "timestamp": 1753800440.1806223,
+    "successful_groups": 0,
+    "structure": "ingredient_unified",
+    "compatibility": "100%",
+    "search_time": "2025-07-29T23:47:20.180631",
+    "query_type": "keyword",
+    "keyword": "산업",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\shopping_insight\\2023\\20230101_20231231_naver_shopping_insight_산업.json",
+    "api_module": "shopping_insight",
+    "safe_keyword": "산업",
+    "collected_at": "2025-07-29T23:47:20.180977",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

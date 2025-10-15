@@ -1,0 +1,142 @@
+{
+  "success": true,
+  "results": [
+    "GDP",
+    "경제",
+    "경제성장",
+    "경제전망",
+    "경제정책",
+    "금리",
+    "금융",
+    "금융뉴스",
+    "금융앱",
+    "기준금리",
+    "나스닥",
+    "달러",
+    "대출",
+    "모바일뱅킹",
+    "물가",
+    "보험",
+    "부동산",
+    "부동산투자",
+    "수익률",
+    "수출"
+  ],
+  "startDate": "2023-01-01",
+  "endDate": "2023-12-31",
+  "expansion_type": "keyword_expansion",
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "금융",
+    "expanded_count": 20,
+    "group_count": 4,
+    "group_size": 5,
+    "expansion_method": "config.paths.current_affairs_loader",
+    "structure_unified": "ingredient_compatible"
+  },
+  "group_results": {
+    "금융_그룹1": {
+      "keywords": [
+        "GDP",
+        "경제",
+        "경제성장",
+        "경제전망",
+        "경제정책"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": []
+    },
+    "금융_그룹2": {
+      "keywords": [
+        "금리",
+        "금융",
+        "금융뉴스",
+        "금융앱",
+        "기준금리"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": []
+    },
+    "금융_그룹3": {
+      "keywords": [
+        "나스닥",
+        "달러",
+        "대출",
+        "모바일뱅킹",
+        "물가"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": []
+    },
+    "금융_그룹4": {
+      "keywords": [
+        "보험",
+        "부동산",
+        "부동산투자",
+        "수익률",
+        "수출"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": []
+    }
+  },
+  "metadata": {
+    "source": "naver",
+    "type": "datalab_search",
+    "timestamp": 1753800459.3404074,
+    "successful_groups": 4,
+    "structure": "ingredient_unified",
+    "compatibility": "100%",
+    "search_time": "2025-07-29T23:47:39.340434",
+    "query_type": "keyword",
+    "keyword": "금융",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\datalab\\2023\\20230101_20231231_naver_datalab_금융.json",
+    "api_module": "datalab",
+    "safe_keyword": "금융",
+    "collected_at": "2025-07-29T23:47:39.340903",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

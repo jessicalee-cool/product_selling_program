@@ -1,0 +1,104 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "신학기용품",
+      "keywords": [
+        "신학기용품"
+      ],
+      "data": [
+        {
+          "period": "2023-01-02",
+          "ratio": 66.66666
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 15.38461
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 46.15384
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 15.38461
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 43.58974
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 30.76923
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 53.84615
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 100
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 56.41025
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 12.82051
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 12.82051
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:14:35.259854",
+    "query_type": "keyword",
+    "keyword": "신학기용품",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_신학기용품.json",
+    "api_module": "trend",
+    "safe_keyword": "신학기용품",
+    "collected_at": "2025-07-29T22:14:35.260239",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

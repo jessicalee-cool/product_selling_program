@@ -1,0 +1,49 @@
+{
+  "success": false,
+  "error": "매개변수 검증 실패",
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:14:50.085848",
+    "query_type": "keyword",
+    "keyword": "수입금지품목",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\shopping_insight\\2023\\20230101_20231231_naver_shopping_insight_수입금지품목.json",
+    "api_module": "shopping_insight",
+    "safe_keyword": "수입금지품목",
+    "collected_at": "2025-07-29T22:14:50.086166",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

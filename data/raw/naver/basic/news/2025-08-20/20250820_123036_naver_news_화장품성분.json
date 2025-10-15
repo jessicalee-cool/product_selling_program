@@ -1,0 +1,124 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "original_keyword": "화장품성분",
+    "expanded_count": 0,
+    "group_count": 1,
+    "group_size": 0,
+    "expansion_method": "no_expansion"
+  },
+  "lastBuildDate": "Wed, 20 Aug 2025 12:30:38 +0900",
+  "total": 240533,
+  "start": 1,
+  "display": 5,
+  "items": [
+    {
+      "title": "'별꽃' 추출물서 피부개선 효과 확인…<b>화장품</b> 상용화 추진",
+      "originallink": "https://www.newsis.com/view/NISX20250820_0003296286",
+      "link": "https://n.news.naver.com/mnews/article/003/0013431729?sid=102",
+      "description": "환경부 산하 국립호남권생물자원관은 20일 <b>화장품</b> 전문기업인 코스메카코리아와 기술이전 계약을 맺고, 별꽃 추출물을 유효 <b>성분</b>으로 하는 <b>화장품</b> 상용화를 추진한다고 밝혔다. 석죽과에 속하는 별꽃은 전국에 분포하는... ",
+      "pubDate": "Wed, 20 Aug 2025 12:00:00 +0900"
+    },
+    {
+      "title": "트럼프, 철강·알루미늄 50% 관세 확대…<b>화장품</b>·전기차 부품도 포함(종...",
+      "originallink": "http://www.edaily.co.kr/news/newspath.asp?newsid=02974966642269288",
+      "link": "https://n.news.naver.com/mnews/article/018/0006094148?sid=101",
+      "description": "이를테면 <b>화장품</b> 수출시 용기에 포함된 금속 <b>성분</b>에는 50%, 그외엔 국가별 관세(한국 15%)가 적용된다. 이번 조치는 무역확장법 232조에 근거한 것이다. 이 조항은 특정 품목의 수입이 국가안보를 위협한다고 판단될 경우... ",
+      "pubDate": "Wed, 20 Aug 2025 10:09:00 +0900"
+    },
+    {
+      "title": "목포 자생 별꽃, <b>화장품</b> 원료로…보습·항염·피부탄력 개선 효과",
+      "originallink": "https://www.news1.kr/society/environment/5884781",
+      "link": "https://n.news.naver.com/mnews/article/421/0008437552?sid=101",
+      "description": "황덕현 기후환경전문기자 = 별꽃에서 뽑아낸 <b>성분</b>이 <b>화장품</b> 원료로 쓰인다. 환경부 산하 국립호남권생물자원관은 20일 코스메카코리아와 기술이전 계약을 맺고, 별꽃 추출물을 활용한 피부 개선 <b>화장품</b> 상용화를... ",
+      "pubDate": "Wed, 20 Aug 2025 12:00:00 +0900"
+    },
+    {
+      "title": "'별꽃 추출물' <b>화장품</b> 원료 특허",
+      "originallink": "http://www.bosa.co.kr/news/articleView.html?idxno=2255727",
+      "link": "http://www.bosa.co.kr/news/articleView.html?idxno=2255727",
+      "description": "환경부 산하 국립호남권생물자원관(관장 박진영)은 <b>화장품</b> 전문기업인 코스메카코리아(대표이사 조임래, 박은희)와 '별꽃 추출물'을 유효<b>성분</b>으로 하는 피부 상태 개선용 화장료 조성물에 대한 기술이전 계약을 8월 20일... ",
+      "pubDate": "Wed, 20 Aug 2025 12:00:00 +0900"
+    },
+    {
+      "title": "국립호남권생물자원관·코스메카, 별꽃 추출물 <b>화장품</b> 기술이전",
+      "originallink": "https://www.dailian.co.kr/news/view/1537918/?sc=Naver",
+      "link": "https://n.news.naver.com/mnews/article/119/0002992939?sid=102",
+      "description": "환경부 산하 국립호남권생물자원관은 <b>화장품</b> 전문기업 코스메카코리아와 ‘별꽃 추출물’을 유효<b>성분</b>으로 하는 피부 상태 개선용 화장료 조성물에 대한 기술이전 계약을 8월 20일 서면으로 체결한다고 밝혔다. 이번... ",
+      "pubDate": "Wed, 20 Aug 2025 12:01:00 +0900"
+    }
+  ],
+  "metadata": {
+    "source": "naver",
+    "type": "news",
+    "timestamp": "2025-08-20T12:30:36.146500",
+    "request_params": {
+      "keyword": "화장품성분",
+      "display": 5,
+      "start": 1,
+      "sort": "sim"
+    },
+    "search_time": "2025-08-20T12:30:36.146727",
+    "query_type": "keyword",
+    "keyword": "화장품성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\news\\2025-08-20\\20250820_123036_naver_news_화장품성분.json",
+    "data_type": "news"
+  },
+  "expansion_type": "none",
+  "group_results": {
+    "화장품성분_원본": {
+      "keywords": [
+        "화장품성분"
+      ],
+      "data": [
+        {
+          "title": "'별꽃' 추출물서 피부개선 효과 확인…<b>화장품</b> 상용화 추진",
+          "originallink": "https://www.newsis.com/view/NISX20250820_0003296286",
+          "link": "https://n.news.naver.com/mnews/article/003/0013431729?sid=102",
+          "description": "환경부 산하 국립호남권생물자원관은 20일 <b>화장품</b> 전문기업인 코스메카코리아와 기술이전 계약을 맺고, 별꽃 추출물을 유효 <b>성분</b>으로 하는 <b>화장품</b> 상용화를 추진한다고 밝혔다. 석죽과에 속하는 별꽃은 전국에 분포하는... ",
+          "pubDate": "Wed, 20 Aug 2025 12:00:00 +0900"
+        },
+        {
+          "title": "트럼프, 철강·알루미늄 50% 관세 확대…<b>화장품</b>·전기차 부품도 포함(종...",
+          "originallink": "http://www.edaily.co.kr/news/newspath.asp?newsid=02974966642269288",
+          "link": "https://n.news.naver.com/mnews/article/018/0006094148?sid=101",
+          "description": "이를테면 <b>화장품</b> 수출시 용기에 포함된 금속 <b>성분</b>에는 50%, 그외엔 국가별 관세(한국 15%)가 적용된다. 이번 조치는 무역확장법 232조에 근거한 것이다. 이 조항은 특정 품목의 수입이 국가안보를 위협한다고 판단될 경우... ",
+          "pubDate": "Wed, 20 Aug 2025 10:09:00 +0900"
+        },
+        {
+          "title": "목포 자생 별꽃, <b>화장품</b> 원료로…보습·항염·피부탄력 개선 효과",
+          "originallink": "https://www.news1.kr/society/environment/5884781",
+          "link": "https://n.news.naver.com/mnews/article/421/0008437552?sid=101",
+          "description": "황덕현 기후환경전문기자 = 별꽃에서 뽑아낸 <b>성분</b>이 <b>화장품</b> 원료로 쓰인다. 환경부 산하 국립호남권생물자원관은 20일 코스메카코리아와 기술이전 계약을 맺고, 별꽃 추출물을 활용한 피부 개선 <b>화장품</b> 상용화를... ",
+          "pubDate": "Wed, 20 Aug 2025 12:00:00 +0900"
+        },
+        {
+          "title": "'별꽃 추출물' <b>화장품</b> 원료 특허",
+          "originallink": "http://www.bosa.co.kr/news/articleView.html?idxno=2255727",
+          "link": "http://www.bosa.co.kr/news/articleView.html?idxno=2255727",
+          "description": "환경부 산하 국립호남권생물자원관(관장 박진영)은 <b>화장품</b> 전문기업인 코스메카코리아(대표이사 조임래, 박은희)와 '별꽃 추출물'을 유효<b>성분</b>으로 하는 피부 상태 개선용 화장료 조성물에 대한 기술이전 계약을 8월 20일... ",
+          "pubDate": "Wed, 20 Aug 2025 12:00:00 +0900"
+        },
+        {
+          "title": "국립호남권생물자원관·코스메카, 별꽃 추출물 <b>화장품</b> 기술이전",
+          "originallink": "https://www.dailian.co.kr/news/view/1537918/?sc=Naver",
+          "link": "https://n.news.naver.com/mnews/article/119/0002992939?sid=102",
+          "description": "환경부 산하 국립호남권생물자원관은 <b>화장품</b> 전문기업 코스메카코리아와 ‘별꽃 추출물’을 유효<b>성분</b>으로 하는 피부 상태 개선용 화장료 조성물에 대한 기술이전 계약을 8월 20일 서면으로 체결한다고 밝혔다. 이번... ",
+          "pubDate": "Wed, 20 Aug 2025 12:01:00 +0900"
+        }
+      ]
+    }
+  },
+  "group_count": 1,
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.8,
+  "api_module": "news",
+  "service_type": "news"
+}

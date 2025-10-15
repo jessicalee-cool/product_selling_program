@@ -1,0 +1,128 @@
+{
+  "success": true,
+  "results": {
+    "취미": {
+      "avg_score": 97.5,
+      "min_value": 95.41704,
+      "max_value": 100,
+      "data_points": 6,
+      "values": [
+        95.81423,
+        98.07516,
+        100,
+        98.99175,
+        96.4864,
+        95.41704
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 95.41704,
+        "max_value": 100,
+        "avg_value": 97.5,
+        "std_dev": 1.84,
+        "volatility": 0.019,
+        "data_points": 6,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -1.0,
+        "trend_strength": "약함",
+        "trend_slope": -0.222,
+        "recent_trend": {
+          "growth": -1.1,
+          "direction": "보합"
+        }
+      },
+      "priority_score": 88,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "취미": {
+      "avg_score": 97.5,
+      "min_value": 95.41704,
+      "max_value": 100,
+      "data_points": 6,
+      "values": [
+        95.81423,
+        98.07516,
+        100,
+        98.99175,
+        96.4864,
+        95.41704
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 95.41704,
+        "max_value": 100,
+        "avg_value": 97.5,
+        "std_dev": 1.84,
+        "volatility": 0.019,
+        "data_points": 6,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -1.0,
+        "trend_strength": "약함",
+        "trend_slope": -0.222,
+        "recent_trend": {
+          "growth": -1.1,
+          "direction": "보합"
+        }
+      },
+      "priority_score": 88,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "취미",
+      "avg_score": 97.5,
+      "priority_score": 88,
+      "trend_direction": "보합",
+      "stability": "높음"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "취미"
+    ],
+    "period": "2025-06-23 ~ 2025-08-04",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-04T13:20:21.588486",
+    "search_time": "2025-08-04T13:20:21.588506",
+    "query_type": "keyword",
+    "keyword": "취미",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-04\\20250804_132021_naver_datalab_취미.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

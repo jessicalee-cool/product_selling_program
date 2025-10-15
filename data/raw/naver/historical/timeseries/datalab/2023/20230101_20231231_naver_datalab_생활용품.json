@@ -1,0 +1,183 @@
+{
+  "success": true,
+  "results": {
+    "생활용품": {
+      "avg_score": 89.8,
+      "min_value": 72.38903,
+      "max_value": 100,
+      "data_points": 13,
+      "values": [
+        87.72845,
+        93.86422,
+        100,
+        96.21409,
+        95.36553,
+        94.45169,
+        89.09921,
+        90.40469,
+        83.94255,
+        88.18537,
+        91.25326,
+        84.3342,
+        72.38903
+      ],
+      "dates": [
+        "2023-10-02",
+        "2023-10-09",
+        "2023-10-16",
+        "2023-10-23",
+        "2023-10-30",
+        "2023-11-06",
+        "2023-11-13",
+        "2023-11-20",
+        "2023-11-27",
+        "2023-12-04",
+        "2023-12-11",
+        "2023-12-18",
+        "2023-12-25"
+      ],
+      "basic_stats": {
+        "min_value": 72.38903,
+        "max_value": 100,
+        "avg_value": 89.8,
+        "std_dev": 7.02,
+        "volatility": 0.078,
+        "data_points": 13,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -9.5,
+        "trend_strength": "보통",
+        "trend_slope": -1.24,
+        "recent_trend": {
+          "growth": -17.9,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 81,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "생활용품": {
+      "avg_score": 89.8,
+      "min_value": 72.38903,
+      "max_value": 100,
+      "data_points": 13,
+      "values": [
+        87.72845,
+        93.86422,
+        100,
+        96.21409,
+        95.36553,
+        94.45169,
+        89.09921,
+        90.40469,
+        83.94255,
+        88.18537,
+        91.25326,
+        84.3342,
+        72.38903
+      ],
+      "dates": [
+        "2023-10-02",
+        "2023-10-09",
+        "2023-10-16",
+        "2023-10-23",
+        "2023-10-30",
+        "2023-11-06",
+        "2023-11-13",
+        "2023-11-20",
+        "2023-11-27",
+        "2023-12-04",
+        "2023-12-11",
+        "2023-12-18",
+        "2023-12-25"
+      ],
+      "basic_stats": {
+        "min_value": 72.38903,
+        "max_value": 100,
+        "avg_value": 89.8,
+        "std_dev": 7.02,
+        "volatility": 0.078,
+        "data_points": 13,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -9.5,
+        "trend_strength": "보통",
+        "trend_slope": -1.24,
+        "recent_trend": {
+          "growth": -17.9,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 81,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "생활용품",
+      "avg_score": 89.8,
+      "priority_score": 81,
+      "trend_direction": "하락",
+      "stability": "높음"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "생활용품"
+    ],
+    "period": "2023-10-02 ~ 2023-12-31",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-07-29T22:11:57.959385",
+    "search_time": "2025-07-29T22:11:57.959408",
+    "query_type": "keyword",
+    "keyword": "생활용품",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\datalab\\2023\\20230101_20231231_naver_datalab_생활용품.json",
+    "api_module": "datalab",
+    "safe_keyword": "생활용품",
+    "collected_at": "2025-07-29T22:11:57.959867",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.7,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

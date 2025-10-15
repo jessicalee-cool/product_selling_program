@@ -1,0 +1,46 @@
+# 환경 설정 파일
+.env
+.env.local
+.env.production
+.env.*
+
+# 백업 파일
+*.backup
+*.bak
+backups/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# 로그
+logs/
+*.log
+
+# 캐시
+cache/
+.cache/
+
+# 테스트
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 데이터 (필요시 주석 해제)
+# data/

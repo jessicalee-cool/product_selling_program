@@ -1,0 +1,218 @@
+{
+  "version": "3.0",
+  "description": "External API configuration for Level 4 data enrichment",
+  "created_date": "2025-08-15",
+  
+  "api_sources": {
+    "google_trends": {
+      "enabled": false,
+      "description": "Google Trends data for keyword popularity",
+      "endpoint": "https://trends.google.com/trends/api",
+      "auth_type": "none",
+      "rate_limit": {
+        "requests_per_minute": 10,
+        "requests_per_day": 1000
+      },
+      "data_types": ["search_volume", "regional_interest", "related_queries"],
+      "priority": 2
+    },
+    
+    "naver_datalab": {
+      "enabled": true,
+      "description": "Naver DataLab for search trends",
+      "endpoint": "https://openapi.naver.com/v1/datalab/search",
+      "auth_type": "api_key",
+      "credentials": {
+        "client_id": "CONFIG_FROM_ENV",
+        "client_secret": "CONFIG_FROM_ENV"
+      },
+      "rate_limit": {
+        "requests_per_second": 10,
+        "requests_per_day": 25000
+      },
+      "data_types": ["search_trend", "age_group", "gender", "device"],
+      "priority": 1
+    },
+    
+    "kakao_trends": {
+      "enabled": false,
+      "description": "Kakao trend analysis",
+      "endpoint": "https://developers.kakao.com/",
+      "auth_type": "oauth2",
+      "rate_limit": {
+        "requests_per_minute": 30,
+        "requests_per_day": 10000
+      },
+      "data_types": ["social_mentions", "share_count"],
+      "priority": 3
+    },
+    
+    "social_media": {
+      "instagram": {
+        "enabled": false,
+        "description": "Instagram hashtag analysis",
+        "endpoint": "https://graph.instagram.com/",
+        "auth_type": "oauth2",
+        "data_types": ["hashtag_count", "engagement_rate"],
+        "priority": 4
+      },
+      "youtube": {
+        "enabled": false,
+        "description": "YouTube video analysis",
+        "endpoint": "https://www.googleapis.com/youtube/v3/",
+        "auth_type": "api_key",
+        "data_types": ["video_count", "view_count", "comment_sentiment"],
+        "priority": 5
+      }
+    },
+    
+    "ecommerce": {
+      "coupang": {
+        "enabled": false,
+        "description": "Coupang product data",
+        "endpoint": "internal_scraper",
+        "auth_type": "none",
+        "data_types": ["price_range", "review_count", "rating"],
+        "priority": 6
+      },
+      "gmarket": {
+        "enabled": false,
+        "description": "Gmarket product data",
+        "endpoint": "internal_scraper",
+        "auth_type": "none",
+        "data_types": ["price_range", "seller_count"],
+        "priority": 7
+      }
+    }
+  },
+  
+  "enrichment_rules": {
+    "data_matching": {
+      "keyword_similarity_threshold": 0.8,
+      "time_window_days": 7,
+      "fuzzy_matching": true
+    },
+    
+    "data_priority": {
+      "description": "Priority order for conflicting data",
+      "order": [
+        "naver_datalab",
+        "google_trends",
+        "kakao_trends",
+        "social_media",
+        "ecommerce"
+      ]
+    },
+    
+    "missing_data_handling": {
+      "strategy": "skip_or_estimate",
+      "estimation_method": "linear_interpolation",
+      "min_data_coverage": 0.6
+    }
+  },
+  
+  "data_enrichment_types": {
+    "search_trends": {
+      "sources": ["naver_datalab", "google_trends"],
+      "metrics": ["volume", "growth_rate", "seasonality"],
+      "update_frequency": "daily"
+    },
+    
+    "demographic_insights": {
+      "sources": ["naver_datalab"],
+      "metrics": ["age_distribution", "gender_ratio", "device_usage"],
+      "update_frequency": "weekly"
+    },
+    
+    "social_signals": {
+      "sources": ["kakao_trends", "instagram", "youtube"],
+      "metrics": ["mention_count", "engagement_rate", "sentiment"],
+      "update_frequency": "daily"
+    },
+    
+    "market_intelligence": {
+      "sources": ["coupang", "gmarket"],
+      "metrics": ["price_trends", "competition_level", "market_size"],
+      "update_frequency": "weekly"
+    }
+  },
+  
+  "api_fallback_strategy": {
+    "primary_failure": {
+      "action": "use_secondary",
+      "log_level": "WARNING",
+      "retry_after_minutes": 30
+    },
+    
+    "all_apis_failure": {
+      "action": "use_cached_data",
+      "max_cache_age_days": 7,
+      "log_level": "ERROR"
+    },
+    
+    "rate_limit_exceeded": {
+      "action": "queue_and_retry",
+      "backoff_multiplier": 2,
+      "max_retries": 3
+    }
+  },
+  
+  "data_validation": {
+    "schema_validation": true,
+    "outlier_detection": {
+      "method": "iqr",
+      "threshold": 1.5
+    },
+    "consistency_checks": [
+      {
+        "check": "temporal_consistency",
+        "description": "Data should be within expected time range"
+      },
+      {
+        "check": "value_range",
+        "description": "Values should be within realistic bounds"
+      },
+      {
+        "check": "completeness",
+        "description": "Required fields must be present"
+      }
+    ]
+  },
+  
+  "caching_strategy": {
+    "enabled": true,
+    "cache_duration": {
+      "search_trends": 86400,
+      "demographic_insights": 604800,
+      "social_signals": 43200,
+      "market_intelligence": 259200
+    },
+    "cache_location": "data/cache/external_api/",
+    "max_cache_size_mb": 500
+  },
+  
+  "output_format": {
+    "enriched_data": {
+      "original_data": "object",
+      "external_data": {
+        "source": "string",
+        "timestamp": "datetime",
+        "metrics": "object",
+        "confidence": "float"
+      },
+      "combined_insights": {
+        "trend_alignment": "float",
+        "market_position": "string",
+        "growth_potential": "float",
+        "risk_factors": "array"
+      }
+    }
+  },
+  
+  "processing_rules": {
+    "parallel_requests": false,
+    "timeout_seconds": 30,
+    "save_raw_response": true,
+    "save_enrichment_report": true
+  }
+}

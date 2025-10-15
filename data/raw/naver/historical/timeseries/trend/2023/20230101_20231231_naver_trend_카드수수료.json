@@ -1,0 +1,272 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "카드수수료",
+      "keywords": [
+        "카드수수료"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 79.5184
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 88.31995
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 83.69775
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 72.68198
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 65.40271
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 100
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 83.58704
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 77.41489
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 76.03099
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 81.31746
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 81.87102
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 82.56296
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 78.82646
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 84.6388
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 78.66039
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 72.59894
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 75.33905
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 76.69526
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 83.55936
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 90.78328
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 83.69775
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 82.00941
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 86.85303
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 73.34624
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 80.07196
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 70.19097
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 81.15139
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 75.08995
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 69.66509
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 68.66869
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 73.6507
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 77.16579
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 71.38112
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 60.30999
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 69.5267
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 83.3933
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 79.71215
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 74.56407
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 75.20066
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 55.96457
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 68.47495
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 68.17049
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 69.7758
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 75.80957
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 78.63271
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 70.99363
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 67.39551
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 70.44007
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 74.70246
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 70.49543
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 69.85884
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 63.57597
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 64.43398
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:13:46.914528",
+    "query_type": "keyword",
+    "keyword": "카드수수료",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_카드수수료.json",
+    "api_module": "trend",
+    "safe_keyword": "카드수수료",
+    "collected_at": "2025-07-29T22:13:46.914860",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

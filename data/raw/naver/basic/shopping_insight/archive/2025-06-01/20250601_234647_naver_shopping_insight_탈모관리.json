@@ -1,0 +1,241 @@
+{
+  "success": true,
+  "data": [
+    {
+      "title": "탈모관리",
+      "category": [
+        "50000000"
+      ],
+      "data": [
+        {
+          "period": "2025-05-02",
+          "ratio": 73.96932
+        },
+        {
+          "period": "2025-05-03",
+          "ratio": 83.38394
+        },
+        {
+          "period": "2025-05-04",
+          "ratio": 83.45176
+        },
+        {
+          "period": "2025-05-05",
+          "ratio": 89.58233
+        },
+        {
+          "period": "2025-05-06",
+          "ratio": 98.98011
+        },
+        {
+          "period": "2025-05-07",
+          "ratio": 82.59668
+        },
+        {
+          "period": "2025-05-08",
+          "ratio": 81.31613
+        },
+        {
+          "period": "2025-05-09",
+          "ratio": 79.99647
+        },
+        {
+          "period": "2025-05-10",
+          "ratio": 90.44509
+        },
+        {
+          "period": "2025-05-11",
+          "ratio": 100
+        },
+        {
+          "period": "2025-05-12",
+          "ratio": 88.93937
+        },
+        {
+          "period": "2025-05-13",
+          "ratio": 91.1595
+        },
+        {
+          "period": "2025-05-14",
+          "ratio": 90.99536
+        },
+        {
+          "period": "2025-05-15",
+          "ratio": 81.9942
+        },
+        {
+          "period": "2025-05-16",
+          "ratio": 78.07709
+        },
+        {
+          "period": "2025-05-17",
+          "ratio": 85.16987
+        },
+        {
+          "period": "2025-05-18",
+          "ratio": 96.40727
+        },
+        {
+          "period": "2025-05-19",
+          "ratio": 84.20727
+        },
+        {
+          "period": "2025-05-20",
+          "ratio": 88.47857
+        },
+        {
+          "period": "2025-05-21",
+          "ratio": 94.55887
+        },
+        {
+          "period": "2025-05-22",
+          "ratio": 87.65625
+        },
+        {
+          "period": "2025-05-23",
+          "ratio": 78.27621
+        },
+        {
+          "period": "2025-05-24",
+          "ratio": 84.8658
+        },
+        {
+          "period": "2025-05-25",
+          "ratio": 95.17489
+        },
+        {
+          "period": "2025-05-26",
+          "ratio": 85.18882
+        },
+        {
+          "period": "2025-05-27",
+          "ratio": 85.70181
+        },
+        {
+          "period": "2025-05-28",
+          "ratio": 83.30263
+        },
+        {
+          "period": "2025-05-29",
+          "ratio": 79.0547
+        },
+        {
+          "period": "2025-05-30",
+          "ratio": 73.23155
+        },
+        {
+          "period": "2025-05-31",
+          "ratio": 82.41827
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "search_time": "2025-06-01T23:46:47.956941",
+    "query_type": "keyword",
+    "keyword": "탈모관리",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-06-01\\20250601_234647_naver_shopping_insight_탈모관리.json",
+    "data_type": "shopping_insight"
+  },
+  "trend_analysis": {
+    "data_points": 30,
+    "start_date": "2025-05-02",
+    "end_date": "2025-05-31",
+    "min_value": 73.23155,
+    "max_value": 100.0,
+    "avg_value": 85.952671,
+    "std_dev": 6.785577995466637,
+    "volatility": 0.07894551636989428,
+    "trend_direction": "보합",
+    "growth_rate": -1.55,
+    "trend_slope": -0.100152505005561,
+    "trend_strength": "약함",
+    "recent_trend": {
+      "avg": 83.43895285714285,
+      "growth": -13.403346197720845,
+      "volatility": 0.08045428089437989
+    }
+  },
+  "pattern_analysis": {
+    "weekly_pattern": {
+      "월": {
+        "avg": 86.98,
+        "count": 4
+      },
+      "화": {
+        "avg": 91.08,
+        "count": 4
+      },
+      "수": {
+        "avg": 87.86,
+        "count": 4
+      },
+      "목": {
+        "avg": 82.51,
+        "count": 4
+      },
+      "금": {
+        "avg": 76.71,
+        "count": 5
+      },
+      "토": {
+        "avg": 85.26,
+        "count": 5
+      },
+      "일": {
+        "avg": 93.76,
+        "count": 4
+      }
+    },
+    "peak_days": [
+      "일"
+    ],
+    "low_days": [
+      "금"
+    ],
+    "cyclical_pattern": "안정적"
+  },
+  "predictions": {
+    "next_day": 83.34,
+    "next_week": 82.74,
+    "confidence": "높음",
+    "method": "단순이동평균",
+    "next_day_range": {
+      "min": 76.55,
+      "max": 90.13
+    },
+    "next_week_range": {
+      "min": 72.56,
+      "max": 92.92
+    }
+  },
+  "composite_metrics": {
+    "trend_score": 40,
+    "stability_score": 90,
+    "momentum_score": 30,
+    "overall_score": 52,
+    "market_phase": "조정기"
+  },
+  "trend_summary": {
+    "main_trend": "보합세 유지",
+    "key_insights": [
+      "매우 안정적인 검색량",
+      "주요 검색일: 일"
+    ],
+    "recommendations": [
+      "단기적으로 주의 필요"
+    ],
+    "risk_level": "중간"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

@@ -1,0 +1,414 @@
+{
+  "startDate": "2025-04-28",
+  "endDate": "2025-05-28",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "AI",
+      "keywords": [
+        "AI"
+      ],
+      "data": [
+        {
+          "period": "2025-07-21",
+          "ratio": 73.9477
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 74.61734
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 82.14285
+        },
+        {
+          "period": "2025-08-18",
+          "ratio": 93.65433
+        }
+      ]
+    }
+  ],
+  "expansion_type": "ingredient",
+  "group_results": {
+    "건강기능식품성분_원본": {
+      "title": "AI",
+      "keywords": [
+        "AI"
+      ],
+      "data": [
+        {
+          "period": "2025-07-21",
+          "ratio": 73.9477
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 74.61734
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 82.14285
+        },
+        {
+          "period": "2025-08-18",
+          "ratio": 93.65433
+        }
+      ]
+    }
+  },
+  "group_count": 1,
+  "multi_call_info": {
+    "strategy": "multi_call_integration",
+    "total_calls": 1,
+    "total_groups": 1,
+    "groups_per_call": 5,
+    "successful_results": 1,
+    "call_success_rate": "1/1",
+    "integration_timestamp": "2025-08-24T17:38:32.822375",
+    "call_details": "38개 그룹을 1번 호출로 분할하여 1개 결과 통합"
+  },
+  "expansion_info": {
+    "type": "ingredient",
+    "original_keyword": "AI",
+    "expanded_count": 5,
+    "group_count": 1,
+    "group_size": 5,
+    "expansion_method": "config.paths.ingredient_loader",
+    "multi_call_strategy": true,
+    "integration_method": "unified_file_storage"
+  },
+  "success": true,
+  "collection_method": "multi_call",
+  "trend_analysis": {
+    "data_points": 30,
+    "start_date": "2025-07-25",
+    "end_date": "2025-08-23",
+    "min_value": 64.41404,
+    "max_value": 100.0,
+    "avg_value": 79.61260233333333,
+    "std_dev": 7.763083055631016,
+    "volatility": 0.09751073106651431,
+    "trend_direction": "하락",
+    "growth_rate": -14.29,
+    "trend_slope": -0.6177235305895439,
+    "trend_strength": "보통",
+    "recent_trend": {
+      "avg": 73.66834142857142,
+      "growth": -10.581302229254678,
+      "volatility": 0.06115124995489574
+    }
+  },
+  "pattern_analysis": {
+    "weekly_pattern": {
+      "월": {
+        "avg": 79.91,
+        "count": 4
+      },
+      "화": {
+        "avg": 80.03,
+        "count": 4
+      },
+      "수": {
+        "avg": 77.97,
+        "count": 4
+      },
+      "목": {
+        "avg": 73.96,
+        "count": 4
+      },
+      "금": {
+        "avg": 74.41,
+        "count": 5
+      },
+      "토": {
+        "avg": 80.91,
+        "count": 5
+      },
+      "일": {
+        "avg": 91.07,
+        "count": 4
+      }
+    },
+    "peak_days": [
+      "일"
+    ],
+    "low_days": [
+      "목"
+    ],
+    "cyclical_pattern": "안정적"
+  },
+  "predictions": {
+    "next_day": 73.05,
+    "next_week": 69.34,
+    "confidence": "높음",
+    "method": "단순이동평균",
+    "next_day_range": {
+      "min": 65.29,
+      "max": 80.81
+    },
+    "next_week_range": {
+      "min": 57.7,
+      "max": 80.98
+    }
+  },
+  "composite_metrics": {
+    "trend_score": 20,
+    "stability_score": 90,
+    "momentum_score": 30,
+    "overall_score": 44,
+    "market_phase": "조정기"
+  },
+  "trend_summary": {
+    "main_trend": "하락 트렌드 (-14.3% 감소)",
+    "key_insights": [
+      "매우 안정적인 검색량",
+      "주요 검색일: 일"
+    ],
+    "recommendations": [
+      "단기적으로 주의 필요"
+    ],
+    "risk_level": "높음"
+  },
+  "metadata": {
+    "enhanced_with_shopping_insight": true,
+    "merge_strategy": "complement",
+    "enhancement_time": "2025-08-24T17:38:32.907196",
+    "shopping_insight_metadata": {
+      "source": "naver",
+      "type": "shopping_insight",
+      "category_id": "50000000",
+      "keyword": "AI",
+      "start_date": "2025-07-25",
+      "end_date": "2025-08-24",
+      "gender": "",
+      "ages": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60"
+      ],
+      "device": "",
+      "collected_at": "2025-08-24T17:38:32.901084",
+      "data_points": 30,
+      "category_info": {
+        "id": "50000000",
+        "name": "패션의류",
+        "type": "main",
+        "data": {
+          "id": "fashion_clothing",
+          "naver_id": "50000000",
+          "description": "의류 및 패션 아이템",
+          "enabled": true,
+          "priority": 1,
+          "subcategories": {
+            "여성의류": {
+              "id": "women_clothing",
+              "naver_id": "50000000_women_clothing",
+              "keywords": [
+                "여성",
+                "여성복",
+                "여성의류"
+              ],
+              "enabled": true
+            },
+            "남성의류": {
+              "id": "men_clothing",
+              "naver_id": "50000000_men_clothing",
+              "keywords": [
+                "남성",
+                "남성복",
+                "남성의류"
+              ],
+              "enabled": true
+            },
+            "아우터": {
+              "id": "outerwear",
+              "naver_id": "50000000_outerwear",
+              "keywords": [
+                "자켓",
+                "코트",
+                "패딩",
+                "점퍼"
+              ],
+              "enabled": true
+            },
+            "상의": {
+              "id": "tops",
+              "naver_id": "50000000_tops",
+              "keywords": [
+                "티셔츠",
+                "블라우스",
+                "셔츠",
+                "니트",
+                "맨투맨"
+              ],
+              "enabled": true
+            },
+            "하의": {
+              "id": "bottoms",
+              "naver_id": "50000000_bottoms",
+              "keywords": [
+                "바지",
+                "청바지",
+                "스커트",
+                "레깅스"
+              ],
+              "enabled": true
+            },
+            "원피스": {
+              "id": "dresses",
+              "naver_id": "50000000_dresses",
+              "keywords": [
+                "드레스",
+                "원피스"
+              ],
+              "enabled": true
+            },
+            "언더웨어": {
+              "id": "underwear",
+              "naver_id": "50000000_underwear",
+              "keywords": [
+                "속옷",
+                "브라",
+                "팬티",
+                "란제리"
+              ],
+              "enabled": true
+            }
+          }
+        },
+        "platform_mappings": {
+          "kakao": null
+        },
+        "search_config": {
+          "category_id": "50000000",
+          "search_type": "패션"
+        },
+        "demographics": {
+          "주요연령대": [
+            "10대",
+            "20대",
+            "30대",
+            "40대"
+          ],
+          "주요성별": "공통",
+          "보조연령대": [],
+          "보조성별": "",
+          "age_codes": {
+            "10대": [
+              "1",
+              "2"
+            ],
+            "20대": [
+              "3",
+              "4"
+            ],
+            "30대": [
+              "5",
+              "6"
+            ],
+            "40대": [
+              "7",
+              "8"
+            ]
+          },
+          "advanced_metrics": {
+            "소득수준": "중상",
+            "교육수준": "고졸이상",
+            "관심사": [
+              "패션",
+              "트렌드",
+              "뷰티"
+            ],
+            "구매빈도": "월 2회",
+            "평균지출": 180000
+          },
+          "category_id": "50000000"
+        },
+        "price_ranges": {
+          "price_category": "중가",
+          "price_category_info": {
+            "range": "₩50,001~₩200,000",
+            "min": 50001,
+            "max": 200000,
+            "display_name": "5만원~20만원",
+            "api_parameter": "50001:200000"
+          },
+          "typical_range": {
+            "min": 50001,
+            "max": 200000,
+            "median": 100000
+          },
+          "sub_ranges": {
+            "보급형": {
+              "range": "₩50,001~₩80,000",
+              "min": 50001,
+              "max": 80000
+            },
+            "중급형": {
+              "range": "₩80,001~₩150,000",
+              "min": 80001,
+              "max": 150000
+            },
+            "프리미엄": {
+              "range": "₩150,001~₩200,000",
+              "min": 150001,
+              "max": 200000
+            }
+          },
+          "trending": "안정",
+          "category_id": "50000000",
+          "api_parameter": "50001:200000"
+        },
+        "hierarchy": {
+          "parent_id": null,
+          "children": [
+            "50000000_women_clothing",
+            "50000000_men_clothing",
+            "50000000_outerwear",
+            "50000000_tops",
+            "50000000_bottoms"
+          ],
+          "siblings": [],
+          "level": 0,
+          "path": [
+            "50000000"
+          ],
+          "is_root": true,
+          "is_leaf": false
+        },
+        "enhanced": {
+          "search_settings": {},
+          "attributes": {},
+          "collection_interval": {},
+          "keywords": []
+        }
+      }
+    },
+    "search_time": "2025-08-24T17:38:32.907226",
+    "query_type": "keyword",
+    "keyword": "AI",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-24\\20250824_173832_naver_trend_AI.json",
+    "data_type": "trend"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "trend",
+  "service_type": "trend"
+}

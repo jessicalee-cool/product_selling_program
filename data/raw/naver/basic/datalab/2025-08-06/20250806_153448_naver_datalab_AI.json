@@ -1,0 +1,2453 @@
+{
+  "success": true,
+  "results": [
+    {
+      "avg_score": 89.3,
+      "min_value": 56.76842,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        89.43562,
+        95.74881,
+        99.44768,
+        90.03146,
+        93.87427,
+        56.76842
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 56.76842,
+        "max_value": 100,
+        "avg_value": 89.3,
+        "std_dev": 14.94,
+        "volatility": 0.167,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -10.6,
+        "trend_strength": "보통",
+        "trend_slope": -4.519,
+        "recent_trend": {
+          "growth": -39.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 78,
+      "rank": 1,
+      "title": "AI",
+      "keyword": "AI",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 71.1,
+      "min_value": 44,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        64.66666,
+        76.66666,
+        63.33333,
+        84,
+        65.33333,
+        44
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 44,
+        "max_value": 100,
+        "avg_value": 71.1,
+        "std_dev": 17.8,
+        "volatility": 0.25,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -20.2,
+        "trend_strength": "강함",
+        "trend_slope": -5.69,
+        "recent_trend": {
+          "growth": -32.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 64,
+      "rank": 1,
+      "title": "AI개발",
+      "keyword": "AI개발",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI개발",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 82.3,
+      "min_value": 29.20517,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        80.03696,
+        85.02772,
+        94.08502,
+        98.33641,
+        89.27911,
+        100,
+        29.20517
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 29.20517,
+        "max_value": 100,
+        "avg_value": 82.3,
+        "std_dev": 24.46,
+        "volatility": 0.297,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -8.3,
+        "trend_strength": "보통",
+        "trend_slope": -4.548,
+        "recent_trend": {
+          "growth": -70.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 71,
+      "rank": 1,
+      "title": "AI검색",
+      "keyword": "AI검색",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI검색",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 75.3,
+      "min_value": 27.54491,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        85.80838,
+        85.98802,
+        85.62874,
+        74.49101,
+        67.54491,
+        27.54491
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 27.54491,
+        "max_value": 100,
+        "avg_value": 75.3,
+        "std_dev": 23.39,
+        "volatility": 0.311,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -29.6,
+        "trend_strength": "강함",
+        "trend_slope": -9.478,
+        "recent_trend": {
+          "growth": -59.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 62,
+      "rank": 1,
+      "title": "AI교육",
+      "keyword": "AI교육",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI교육",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 49.2,
+      "min_value": 4.80769,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        25,
+        100,
+        56.73076,
+        94.23076,
+        50,
+        13.46153,
+        4.80769
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 4.80769,
+        "max_value": 100,
+        "avg_value": 49.2,
+        "std_dev": 37.64,
+        "volatility": 0.765,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -32.9,
+        "trend_strength": "강함",
+        "trend_slope": -8.585,
+        "recent_trend": {
+          "growth": -64.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 35,
+      "rank": 1,
+      "title": "AI규제",
+      "keyword": "AI규제",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI규제",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 79.3,
+      "min_value": 62.96296,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        70.37037,
+        62.96296,
+        100,
+        100,
+        62.96296
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 62.96296,
+        "max_value": 100,
+        "avg_value": 79.3,
+        "std_dev": 19.17,
+        "volatility": 0.242,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 31.5,
+        "trend_strength": "강함",
+        "trend_slope": 2.222
+      },
+      "priority_score": 79,
+      "rank": 1,
+      "title": "AI금융",
+      "keyword": "AI금융",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹2",
+      "source_keyword": "AI금융",
+      "group_keywords": [
+        "AI금융",
+        "AI뉴스",
+        "AI번역",
+        "AI음성",
+        "AI의료"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 71.1,
+      "min_value": 34.68013,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        69.02356,
+        64.98316,
+        100,
+        79.12457,
+        65.31986,
+        84.84848,
+        34.68013
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 34.68013,
+        "max_value": 100,
+        "avg_value": 71.1,
+        "std_dev": 20.37,
+        "volatility": 0.286,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -15.4,
+        "trend_strength": "강함",
+        "trend_slope": -3.499,
+        "recent_trend": {
+          "growth": -59.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 64,
+      "rank": 1,
+      "title": "AI뉴스",
+      "keyword": "AI뉴스",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹2",
+      "source_keyword": "AI뉴스",
+      "group_keywords": [
+        "AI금융",
+        "AI뉴스",
+        "AI번역",
+        "AI음성",
+        "AI의료"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 75.0,
+      "min_value": 40.05847,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        80.99415,
+        65.78947,
+        76.60818,
+        100,
+        81.28654,
+        80.40935,
+        40.05847
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 40.05847,
+        "max_value": 100,
+        "avg_value": 75.0,
+        "std_dev": 18.43,
+        "volatility": 0.246,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 1.3,
+        "trend_strength": "약함",
+        "trend_slope": -3.175,
+        "recent_trend": {
+          "growth": -50.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 70,
+      "rank": 1,
+      "title": "AI번역",
+      "keyword": "AI번역",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹2",
+      "source_keyword": "AI번역",
+      "group_keywords": [
+        "AI금융",
+        "AI뉴스",
+        "AI번역",
+        "AI음성",
+        "AI의료"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 78.2,
+      "min_value": 20.25117,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        85.71428,
+        93.87755,
+        89.01098,
+        77.86499,
+        80.84772,
+        20.25117
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 20.25117,
+        "max_value": 100,
+        "avg_value": 78.2,
+        "std_dev": 26.64,
+        "volatility": 0.341,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -28.1,
+        "trend_strength": "강함",
+        "trend_slope": -9.464,
+        "recent_trend": {
+          "growth": -75.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 63,
+      "rank": 1,
+      "title": "AI음성",
+      "keyword": "AI음성",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹2",
+      "source_keyword": "AI음성",
+      "group_keywords": [
+        "AI금융",
+        "AI뉴스",
+        "AI번역",
+        "AI음성",
+        "AI의료"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 76.9,
+      "min_value": 22.2826,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        92.3913,
+        94.56521,
+        100,
+        86.41304,
+        82.06521,
+        60.32608,
+        22.2826
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 22.2826,
+        "max_value": 100,
+        "avg_value": 76.9,
+        "std_dev": 27.27,
+        "volatility": 0.355,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -34.4,
+        "trend_strength": "강함",
+        "trend_slope": -10.598,
+        "recent_trend": {
+          "growth": -63.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 61,
+      "rank": 1,
+      "title": "AI의료",
+      "keyword": "AI의료",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹2",
+      "source_keyword": "AI의료",
+      "group_keywords": [
+        "AI금융",
+        "AI뉴스",
+        "AI번역",
+        "AI음성",
+        "AI의료"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 65.9,
+      "min_value": 21.69811,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        67.92452,
+        100,
+        85.84905,
+        89.62264,
+        73.5849,
+        22.6415,
+        21.69811
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 21.69811,
+        "max_value": 100,
+        "avg_value": 65.9,
+        "std_dev": 31.65,
+        "volatility": 0.48,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -38.7,
+        "trend_strength": "강함",
+        "trend_slope": -10.916,
+        "recent_trend": {
+          "growth": -4.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 51,
+      "rank": 1,
+      "title": "AI일자리",
+      "keyword": "AI일자리",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹3",
+      "source_keyword": "AI일자리",
+      "group_keywords": [
+        "AI일자리",
+        "AI활용",
+        "ChatGPT",
+        "딥러닝",
+        "로봇"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 78.4,
+      "min_value": 22.9927,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        90.51094,
+        94.16058,
+        100,
+        92.33576,
+        76.27737,
+        72.62773,
+        22.9927
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 22.9927,
+        "max_value": 100,
+        "avg_value": 78.4,
+        "std_dev": 26.34,
+        "volatility": 0.336,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -30.4,
+        "trend_strength": "강함",
+        "trend_slope": -9.619,
+        "recent_trend": {
+          "growth": -68.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 63,
+      "rank": 1,
+      "title": "AI활용",
+      "keyword": "AI활용",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹3",
+      "source_keyword": "AI활용",
+      "group_keywords": [
+        "AI일자리",
+        "AI활용",
+        "ChatGPT",
+        "딥러닝",
+        "로봇"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 85.7,
+      "min_value": 29.70726,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        93.88568,
+        90.98344,
+        97.92287,
+        100,
+        92.64514,
+        94.94562,
+        29.70726
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 29.70726,
+        "max_value": 100,
+        "avg_value": 85.7,
+        "std_dev": 24.89,
+        "volatility": 0.29,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -15.8,
+        "trend_strength": "강함",
+        "trend_slope": -6.782,
+        "recent_trend": {
+          "growth": -68.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 71,
+      "rank": 1,
+      "title": "ChatGPT",
+      "keyword": "ChatGPT",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹3",
+      "source_keyword": "ChatGPT",
+      "group_keywords": [
+        "AI일자리",
+        "AI활용",
+        "ChatGPT",
+        "딥러닝",
+        "로봇"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 66.8,
+      "min_value": 19.77818,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        66.66666,
+        70.85643,
+        100,
+        95.62538,
+        62.29205,
+        52.1873,
+        19.77818
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 19.77818,
+        "max_value": 100,
+        "avg_value": 66.8,
+        "std_dev": 27.06,
+        "volatility": 0.405,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -27.4,
+        "trend_strength": "강함",
+        "trend_slope": -7.704,
+        "recent_trend": {
+          "growth": -62.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 56,
+      "rank": 1,
+      "title": "딥러닝",
+      "keyword": "딥러닝",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹3",
+      "source_keyword": "딥러닝",
+      "group_keywords": [
+        "AI일자리",
+        "AI활용",
+        "ChatGPT",
+        "딥러닝",
+        "로봇"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 55.4,
+      "min_value": 14.73959,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        55.04134,
+        54.30146,
+        69.46177,
+        48.51298,
+        45.46641,
+        14.73959
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 14.73959,
+        "max_value": 100,
+        "avg_value": 55.4,
+        "std_dev": 25.78,
+        "volatility": 0.466,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -36.2,
+        "trend_strength": "강함",
+        "trend_slope": -10.026,
+        "recent_trend": {
+          "growth": -67.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 46,
+      "rank": 1,
+      "title": "로봇",
+      "keyword": "로봇",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹3",
+      "source_keyword": "로봇",
+      "group_keywords": [
+        "AI일자리",
+        "AI활용",
+        "ChatGPT",
+        "딥러닝",
+        "로봇"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 68.8,
+      "min_value": 21.75572,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        72.1374,
+        72.58269,
+        98.28244,
+        100,
+        60.30534,
+        56.2977,
+        21.75572
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 21.75572,
+        "max_value": 100,
+        "avg_value": 68.8,
+        "std_dev": 26.8,
+        "volatility": 0.39,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -26.4,
+        "trend_strength": "강함",
+        "trend_slope": -7.918,
+        "recent_trend": {
+          "growth": -61.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 57,
+      "rank": 1,
+      "title": "머신러닝",
+      "keyword": "머신러닝",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹4",
+      "source_keyword": "머신러닝",
+      "group_keywords": [
+        "머신러닝",
+        "생성AI",
+        "인공지능",
+        "자동화",
+        "챗봇"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 64.0,
+      "min_value": 20.68965,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        89.65517,
+        100,
+        41.37931,
+        89.65517,
+        74.13793,
+        32.75862,
+        20.68965
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 20.68965,
+        "max_value": 100,
+        "avg_value": 64.0,
+        "std_dev": 31.83,
+        "volatility": 0.497,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -29.5,
+        "trend_strength": "강함",
+        "trend_slope": -11.022,
+        "recent_trend": {
+          "growth": -36.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 51,
+      "rank": 1,
+      "title": "생성AI",
+      "keyword": "생성AI",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹4",
+      "source_keyword": "생성AI",
+      "group_keywords": [
+        "머신러닝",
+        "생성AI",
+        "인공지능",
+        "자동화",
+        "챗봇"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 71.7,
+      "min_value": 20.91596,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        82.94827,
+        77.71416,
+        100,
+        93.23246,
+        65.85565,
+        61.39848,
+        20.91596
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 20.91596,
+        "max_value": 100,
+        "avg_value": 71.7,
+        "std_dev": 26.29,
+        "volatility": 0.367,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -30.5,
+        "trend_strength": "강함",
+        "trend_slope": -9.031,
+        "recent_trend": {
+          "growth": -65.9,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 59,
+      "rank": 1,
+      "title": "인공지능",
+      "keyword": "인공지능",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹4",
+      "source_keyword": "인공지능",
+      "group_keywords": [
+        "머신러닝",
+        "생성AI",
+        "인공지능",
+        "자동화",
+        "챗봇"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 75.4,
+      "min_value": 24.40944,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        86.61417,
+        87.00787,
+        81.10236,
+        82.28346,
+        66.53543,
+        24.40944
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 24.40944,
+        "max_value": 100,
+        "avg_value": 75.4,
+        "std_dev": 24.58,
+        "volatility": 0.326,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -30.3,
+        "trend_strength": "강함",
+        "trend_slope": -9.702,
+        "recent_trend": {
+          "growth": -63.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 62,
+      "rank": 1,
+      "title": "자동화",
+      "keyword": "자동화",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹4",
+      "source_keyword": "자동화",
+      "group_keywords": [
+        "머신러닝",
+        "생성AI",
+        "인공지능",
+        "자동화",
+        "챗봇"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 83.9,
+      "min_value": 32.5467,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        87.26647,
+        89.52802,
+        100,
+        97.88593,
+        88.10226,
+        92.03539,
+        32.5467
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 32.5467,
+        "max_value": 100,
+        "avg_value": 83.9,
+        "std_dev": 23.16,
+        "volatility": 0.276,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -15.8,
+        "trend_strength": "강함",
+        "trend_slope": -6.109,
+        "recent_trend": {
+          "growth": -64.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 71,
+      "rank": 1,
+      "title": "챗봇",
+      "keyword": "챗봇",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹4",
+      "source_keyword": "챗봇",
+      "group_keywords": [
+        "머신러닝",
+        "생성AI",
+        "인공지능",
+        "자동화",
+        "챗봇"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    }
+  ],
+  "startDate": null,
+  "endDate": null,
+  "expansion_type": "keyword_expansion",
+  "expansion_summary": {
+    "total_groups": 4,
+    "expansion_type": "keyword_expansion",
+    "has_data_field": true,
+    "group_distribution": "structured"
+  },
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "AI",
+    "expanded_count": 20,
+    "group_count": 4,
+    "group_size": 5,
+    "expansion_method": "config.paths.current_affairs_loader",
+    "structure_unified": "ingredient_compatible"
+  },
+  "group_results": {
+    "AI_그룹1": {
+      "keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 89.3,
+          "min_value": 56.76842,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            89.43562,
+            95.74881,
+            99.44768,
+            90.03146,
+            93.87427,
+            56.76842
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 56.76842,
+            "max_value": 100,
+            "avg_value": 89.3,
+            "std_dev": 14.94,
+            "volatility": 0.167,
+            "data_points": 7,
+            "stability": "보통"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -10.6,
+            "trend_strength": "보통",
+            "trend_slope": -4.519,
+            "recent_trend": {
+              "growth": -39.5,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 78,
+          "rank": 1,
+          "title": "AI",
+          "keyword": "AI",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹1",
+          "source_keyword": "AI",
+          "group_keywords": [
+            "AI",
+            "AI개발",
+            "AI검색",
+            "AI교육",
+            "AI규제"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 71.1,
+          "min_value": 44,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            64.66666,
+            76.66666,
+            63.33333,
+            84,
+            65.33333,
+            44
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 44,
+            "max_value": 100,
+            "avg_value": 71.1,
+            "std_dev": 17.8,
+            "volatility": 0.25,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -20.2,
+            "trend_strength": "강함",
+            "trend_slope": -5.69,
+            "recent_trend": {
+              "growth": -32.7,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 64,
+          "rank": 1,
+          "title": "AI개발",
+          "keyword": "AI개발",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹1",
+          "source_keyword": "AI개발",
+          "group_keywords": [
+            "AI",
+            "AI개발",
+            "AI검색",
+            "AI교육",
+            "AI규제"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 82.3,
+          "min_value": 29.20517,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            80.03696,
+            85.02772,
+            94.08502,
+            98.33641,
+            89.27911,
+            100,
+            29.20517
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 29.20517,
+            "max_value": 100,
+            "avg_value": 82.3,
+            "std_dev": 24.46,
+            "volatility": 0.297,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -8.3,
+            "trend_strength": "보통",
+            "trend_slope": -4.548,
+            "recent_trend": {
+              "growth": -70.8,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 71,
+          "rank": 1,
+          "title": "AI검색",
+          "keyword": "AI검색",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹1",
+          "source_keyword": "AI검색",
+          "group_keywords": [
+            "AI",
+            "AI개발",
+            "AI검색",
+            "AI교육",
+            "AI규제"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 75.3,
+          "min_value": 27.54491,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            85.80838,
+            85.98802,
+            85.62874,
+            74.49101,
+            67.54491,
+            27.54491
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 27.54491,
+            "max_value": 100,
+            "avg_value": 75.3,
+            "std_dev": 23.39,
+            "volatility": 0.311,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -29.6,
+            "trend_strength": "강함",
+            "trend_slope": -9.478,
+            "recent_trend": {
+              "growth": -59.2,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 62,
+          "rank": 1,
+          "title": "AI교육",
+          "keyword": "AI교육",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹1",
+          "source_keyword": "AI교육",
+          "group_keywords": [
+            "AI",
+            "AI개발",
+            "AI검색",
+            "AI교육",
+            "AI규제"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 49.2,
+          "min_value": 4.80769,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            25,
+            100,
+            56.73076,
+            94.23076,
+            50,
+            13.46153,
+            4.80769
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 4.80769,
+            "max_value": 100,
+            "avg_value": 49.2,
+            "std_dev": 37.64,
+            "volatility": 0.765,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -32.9,
+            "trend_strength": "강함",
+            "trend_slope": -8.585,
+            "recent_trend": {
+              "growth": -64.3,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 35,
+          "rank": 1,
+          "title": "AI규제",
+          "keyword": "AI규제",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹1",
+          "source_keyword": "AI규제",
+          "group_keywords": [
+            "AI",
+            "AI개발",
+            "AI검색",
+            "AI교육",
+            "AI규제"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    },
+    "AI_그룹2": {
+      "keywords": [
+        "AI금융",
+        "AI뉴스",
+        "AI번역",
+        "AI음성",
+        "AI의료"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 79.3,
+          "min_value": 62.96296,
+          "max_value": 100,
+          "data_points": 5,
+          "values": [
+            70.37037,
+            62.96296,
+            100,
+            100,
+            62.96296
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 62.96296,
+            "max_value": 100,
+            "avg_value": 79.3,
+            "std_dev": 19.17,
+            "volatility": 0.242,
+            "data_points": 5,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "상승",
+            "growth_rate": 31.5,
+            "trend_strength": "강함",
+            "trend_slope": 2.222
+          },
+          "priority_score": 79,
+          "rank": 1,
+          "title": "AI금융",
+          "keyword": "AI금융",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹2",
+          "source_keyword": "AI금융",
+          "group_keywords": [
+            "AI금융",
+            "AI뉴스",
+            "AI번역",
+            "AI음성",
+            "AI의료"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 71.1,
+          "min_value": 34.68013,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            69.02356,
+            64.98316,
+            100,
+            79.12457,
+            65.31986,
+            84.84848,
+            34.68013
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 34.68013,
+            "max_value": 100,
+            "avg_value": 71.1,
+            "std_dev": 20.37,
+            "volatility": 0.286,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -15.4,
+            "trend_strength": "강함",
+            "trend_slope": -3.499,
+            "recent_trend": {
+              "growth": -59.1,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 64,
+          "rank": 1,
+          "title": "AI뉴스",
+          "keyword": "AI뉴스",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹2",
+          "source_keyword": "AI뉴스",
+          "group_keywords": [
+            "AI금융",
+            "AI뉴스",
+            "AI번역",
+            "AI음성",
+            "AI의료"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 75.0,
+          "min_value": 40.05847,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            80.99415,
+            65.78947,
+            76.60818,
+            100,
+            81.28654,
+            80.40935,
+            40.05847
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 40.05847,
+            "max_value": 100,
+            "avg_value": 75.0,
+            "std_dev": 18.43,
+            "volatility": 0.246,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "보합",
+            "growth_rate": 1.3,
+            "trend_strength": "약함",
+            "trend_slope": -3.175,
+            "recent_trend": {
+              "growth": -50.2,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 70,
+          "rank": 1,
+          "title": "AI번역",
+          "keyword": "AI번역",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹2",
+          "source_keyword": "AI번역",
+          "group_keywords": [
+            "AI금융",
+            "AI뉴스",
+            "AI번역",
+            "AI음성",
+            "AI의료"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 78.2,
+          "min_value": 20.25117,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            85.71428,
+            93.87755,
+            89.01098,
+            77.86499,
+            80.84772,
+            20.25117
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 20.25117,
+            "max_value": 100,
+            "avg_value": 78.2,
+            "std_dev": 26.64,
+            "volatility": 0.341,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -28.1,
+            "trend_strength": "강함",
+            "trend_slope": -9.464,
+            "recent_trend": {
+              "growth": -75.0,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 63,
+          "rank": 1,
+          "title": "AI음성",
+          "keyword": "AI음성",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹2",
+          "source_keyword": "AI음성",
+          "group_keywords": [
+            "AI금융",
+            "AI뉴스",
+            "AI번역",
+            "AI음성",
+            "AI의료"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 76.9,
+          "min_value": 22.2826,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            92.3913,
+            94.56521,
+            100,
+            86.41304,
+            82.06521,
+            60.32608,
+            22.2826
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 22.2826,
+            "max_value": 100,
+            "avg_value": 76.9,
+            "std_dev": 27.27,
+            "volatility": 0.355,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -34.4,
+            "trend_strength": "강함",
+            "trend_slope": -10.598,
+            "recent_trend": {
+              "growth": -63.1,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 61,
+          "rank": 1,
+          "title": "AI의료",
+          "keyword": "AI의료",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹2",
+          "source_keyword": "AI의료",
+          "group_keywords": [
+            "AI금융",
+            "AI뉴스",
+            "AI번역",
+            "AI음성",
+            "AI의료"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    },
+    "AI_그룹3": {
+      "keywords": [
+        "AI일자리",
+        "AI활용",
+        "ChatGPT",
+        "딥러닝",
+        "로봇"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 65.9,
+          "min_value": 21.69811,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            67.92452,
+            100,
+            85.84905,
+            89.62264,
+            73.5849,
+            22.6415,
+            21.69811
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 21.69811,
+            "max_value": 100,
+            "avg_value": 65.9,
+            "std_dev": 31.65,
+            "volatility": 0.48,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -38.7,
+            "trend_strength": "강함",
+            "trend_slope": -10.916,
+            "recent_trend": {
+              "growth": -4.2,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 51,
+          "rank": 1,
+          "title": "AI일자리",
+          "keyword": "AI일자리",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹3",
+          "source_keyword": "AI일자리",
+          "group_keywords": [
+            "AI일자리",
+            "AI활용",
+            "ChatGPT",
+            "딥러닝",
+            "로봇"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 78.4,
+          "min_value": 22.9927,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            90.51094,
+            94.16058,
+            100,
+            92.33576,
+            76.27737,
+            72.62773,
+            22.9927
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 22.9927,
+            "max_value": 100,
+            "avg_value": 78.4,
+            "std_dev": 26.34,
+            "volatility": 0.336,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -30.4,
+            "trend_strength": "강함",
+            "trend_slope": -9.619,
+            "recent_trend": {
+              "growth": -68.3,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 63,
+          "rank": 1,
+          "title": "AI활용",
+          "keyword": "AI활용",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹3",
+          "source_keyword": "AI활용",
+          "group_keywords": [
+            "AI일자리",
+            "AI활용",
+            "ChatGPT",
+            "딥러닝",
+            "로봇"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 85.7,
+          "min_value": 29.70726,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            93.88568,
+            90.98344,
+            97.92287,
+            100,
+            92.64514,
+            94.94562,
+            29.70726
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 29.70726,
+            "max_value": 100,
+            "avg_value": 85.7,
+            "std_dev": 24.89,
+            "volatility": 0.29,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -15.8,
+            "trend_strength": "강함",
+            "trend_slope": -6.782,
+            "recent_trend": {
+              "growth": -68.7,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 71,
+          "rank": 1,
+          "title": "ChatGPT",
+          "keyword": "ChatGPT",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹3",
+          "source_keyword": "ChatGPT",
+          "group_keywords": [
+            "AI일자리",
+            "AI활용",
+            "ChatGPT",
+            "딥러닝",
+            "로봇"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 66.8,
+          "min_value": 19.77818,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            66.66666,
+            70.85643,
+            100,
+            95.62538,
+            62.29205,
+            52.1873,
+            19.77818
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 19.77818,
+            "max_value": 100,
+            "avg_value": 66.8,
+            "std_dev": 27.06,
+            "volatility": 0.405,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -27.4,
+            "trend_strength": "강함",
+            "trend_slope": -7.704,
+            "recent_trend": {
+              "growth": -62.1,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 56,
+          "rank": 1,
+          "title": "딥러닝",
+          "keyword": "딥러닝",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹3",
+          "source_keyword": "딥러닝",
+          "group_keywords": [
+            "AI일자리",
+            "AI활용",
+            "ChatGPT",
+            "딥러닝",
+            "로봇"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 55.4,
+          "min_value": 14.73959,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            55.04134,
+            54.30146,
+            69.46177,
+            48.51298,
+            45.46641,
+            14.73959
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 14.73959,
+            "max_value": 100,
+            "avg_value": 55.4,
+            "std_dev": 25.78,
+            "volatility": 0.466,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -36.2,
+            "trend_strength": "강함",
+            "trend_slope": -10.026,
+            "recent_trend": {
+              "growth": -67.6,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 46,
+          "rank": 1,
+          "title": "로봇",
+          "keyword": "로봇",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹3",
+          "source_keyword": "로봇",
+          "group_keywords": [
+            "AI일자리",
+            "AI활용",
+            "ChatGPT",
+            "딥러닝",
+            "로봇"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    },
+    "AI_그룹4": {
+      "keywords": [
+        "머신러닝",
+        "생성AI",
+        "인공지능",
+        "자동화",
+        "챗봇"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 68.8,
+          "min_value": 21.75572,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            72.1374,
+            72.58269,
+            98.28244,
+            100,
+            60.30534,
+            56.2977,
+            21.75572
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 21.75572,
+            "max_value": 100,
+            "avg_value": 68.8,
+            "std_dev": 26.8,
+            "volatility": 0.39,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -26.4,
+            "trend_strength": "강함",
+            "trend_slope": -7.918,
+            "recent_trend": {
+              "growth": -61.4,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 57,
+          "rank": 1,
+          "title": "머신러닝",
+          "keyword": "머신러닝",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹4",
+          "source_keyword": "머신러닝",
+          "group_keywords": [
+            "머신러닝",
+            "생성AI",
+            "인공지능",
+            "자동화",
+            "챗봇"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 64.0,
+          "min_value": 20.68965,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            89.65517,
+            100,
+            41.37931,
+            89.65517,
+            74.13793,
+            32.75862,
+            20.68965
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 20.68965,
+            "max_value": 100,
+            "avg_value": 64.0,
+            "std_dev": 31.83,
+            "volatility": 0.497,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -29.5,
+            "trend_strength": "강함",
+            "trend_slope": -11.022,
+            "recent_trend": {
+              "growth": -36.8,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 51,
+          "rank": 1,
+          "title": "생성AI",
+          "keyword": "생성AI",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹4",
+          "source_keyword": "생성AI",
+          "group_keywords": [
+            "머신러닝",
+            "생성AI",
+            "인공지능",
+            "자동화",
+            "챗봇"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 71.7,
+          "min_value": 20.91596,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            82.94827,
+            77.71416,
+            100,
+            93.23246,
+            65.85565,
+            61.39848,
+            20.91596
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 20.91596,
+            "max_value": 100,
+            "avg_value": 71.7,
+            "std_dev": 26.29,
+            "volatility": 0.367,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -30.5,
+            "trend_strength": "강함",
+            "trend_slope": -9.031,
+            "recent_trend": {
+              "growth": -65.9,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 59,
+          "rank": 1,
+          "title": "인공지능",
+          "keyword": "인공지능",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹4",
+          "source_keyword": "인공지능",
+          "group_keywords": [
+            "머신러닝",
+            "생성AI",
+            "인공지능",
+            "자동화",
+            "챗봇"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 75.4,
+          "min_value": 24.40944,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            86.61417,
+            87.00787,
+            81.10236,
+            82.28346,
+            66.53543,
+            24.40944
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 24.40944,
+            "max_value": 100,
+            "avg_value": 75.4,
+            "std_dev": 24.58,
+            "volatility": 0.326,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -30.3,
+            "trend_strength": "강함",
+            "trend_slope": -9.702,
+            "recent_trend": {
+              "growth": -63.3,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 62,
+          "rank": 1,
+          "title": "자동화",
+          "keyword": "자동화",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹4",
+          "source_keyword": "자동화",
+          "group_keywords": [
+            "머신러닝",
+            "생성AI",
+            "인공지능",
+            "자동화",
+            "챗봇"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 83.9,
+          "min_value": 32.5467,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            87.26647,
+            89.52802,
+            100,
+            97.88593,
+            88.10226,
+            92.03539,
+            32.5467
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 32.5467,
+            "max_value": 100,
+            "avg_value": 83.9,
+            "std_dev": 23.16,
+            "volatility": 0.276,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -15.8,
+            "trend_strength": "강함",
+            "trend_slope": -6.109,
+            "recent_trend": {
+              "growth": -64.6,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 71,
+          "rank": 1,
+          "title": "챗봇",
+          "keyword": "챗봇",
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "group_name": "AI_그룹4",
+          "source_keyword": "챗봇",
+          "group_keywords": [
+            "머신러닝",
+            "생성AI",
+            "인공지능",
+            "자동화",
+            "챗봇"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "source": "naver",
+    "type": "datalab_search",
+    "timestamp": 1754462088.5502684,
+    "successful_groups": 4,
+    "structure": "ingredient_unified",
+    "compatibility": "100%",
+    "search_time": "2025-08-06T15:34:48.550282",
+    "query_type": "keyword",
+    "keyword": "AI",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-06\\20250806_153448_naver_datalab_AI.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

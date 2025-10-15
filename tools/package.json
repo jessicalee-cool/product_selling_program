@@ -1,0 +1,13 @@
+{
+  "name": "chatgpt-mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ChatGPT MCP Server with Base64 support",
+  "main": "chatgpt-mcp-server.js",
+  "scripts": {
+    "start": "node chatgpt-mcp-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.8.3"
+  }
+}

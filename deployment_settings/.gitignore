@@ -1,0 +1,25 @@
+# deployment_settings 폴더 보안 설정
+# 이 폴더의 파일들은 Git에 업로드되지 않습니다
+
+# 환경 변수 파일 (절대 공개 금지!)
+.env
+.env.local
+.env.*.local
+
+# API 키 파일
+*_api_keys.json
+*_credentials.json
+
+# 개인 설정
+personal_settings.py
+local_settings.py
+
+# 임시 파일
+*.tmp
+*.bak
+*.backup
+
+# 템플릿은 제외 (공유 가능)
+!.env.example
+!settings_template.py
+!README.md

@@ -1,0 +1,1409 @@
+{
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "창업",
+    "expanded_count": 20,
+    "total_keywords": 20,
+    "successful_keywords": 20,
+    "expansion_method": "config.paths.current_affairs_loader"
+  },
+  "success": true,
+  "results": [
+    {
+      "title": "가맹점",
+      "keywords": [
+        "가맹점"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 43.42629
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 35.85657
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 23.90438
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 17.52988
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "가맹점",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "사업",
+      "keywords": [
+        "사업"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 95.23809
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 87.30158
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 93.65079
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 66.66666
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "사업",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "사업아이템",
+      "keywords": [
+        "사업아이템"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 84.61538
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 84.61538
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 61.53846
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 43.58974
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "사업아이템",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "사업자금",
+      "keywords": [
+        "사업자금"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 16.66666
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 66.66666
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 16.66666
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "사업자금",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "소상공인",
+      "keywords": [
+        "소상공인"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 68.09499
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 45.74083
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 44.21786
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 24.85802
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "소상공인",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "스타트업",
+      "keywords": [
+        "스타트업"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 99.5098
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 85.78431
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 90.19607
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 52.45098
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "스타트업",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "액셀러레이터",
+      "keywords": [
+        "액셀러레이터"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 73.33333
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 66.66666
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 96.66666
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 23.33333
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "액셀러레이터",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "온라인사업",
+      "keywords": [
+        "온라인사업"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 68.42105
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 42.10526
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 73.68421
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 36.8421
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "온라인사업",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "인큐베이터",
+      "keywords": [
+        "인큐베이터"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 87.93103
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 86.20689
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 93.10344
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 60.34482
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "인큐베이터",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "자영업",
+      "keywords": [
+        "자영업"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 69.51219
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 58.53658
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 73.17073
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 53.65853
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "자영업",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "창업",
+      "keywords": [
+        "창업"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 85.71428
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 65.07936
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 93.12169
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 46.03174
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "창업",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "창업교육",
+      "keywords": [
+        "창업교육"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 77.77777
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 59.25925
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 74.07407
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 70.37037
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "창업교육",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "창업대출",
+      "keywords": [
+        "창업대출"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 97.18309
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 78.87323
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 95.77464
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 57.74647
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "창업대출",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "창업방법",
+      "keywords": [
+        "창업방법"
+      ],
+      "data": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "창업방법",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "창업아이템",
+      "keywords": [
+        "창업아이템"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 73.17073
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 63.41463
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 41.46341
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "창업아이템",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "창업자금",
+      "keywords": [
+        "창업자금"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 56.25
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 25
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 68.75
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 18.75
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "창업자금",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "창업정보",
+      "keywords": [
+        "창업정보"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 44.44444
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 33.33333
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 55.55555
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 33.33333
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "창업정보",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "창업지원",
+      "keywords": [
+        "창업지원"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 89.65517
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 70.11494
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 90.80459
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 35.63218
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "창업지원",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "투자유치",
+      "keywords": [
+        "투자유치"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 90.47619
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 95.23809
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 95.23809
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 90.47619
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "투자유치",
+      "original_keyword": "창업"
+    },
+    {
+      "title": "프랜차이즈",
+      "keywords": [
+        "프랜차이즈"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 93.15789
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 92.63157
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 93.15789
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 50
+        }
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "프랜차이즈",
+      "original_keyword": "창업"
+    }
+  ],
+  "total": 20,
+  "keyword_results": {
+    "가맹점": {
+      "results": [
+        {
+          "title": "가맹점",
+          "keywords": [
+            "가맹점"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 43.42629
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 35.85657
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 23.90438
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 17.52988
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "가맹점",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "가맹점",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "사업": {
+      "results": [
+        {
+          "title": "사업",
+          "keywords": [
+            "사업"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 95.23809
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 87.30158
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 93.65079
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 66.66666
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "사업",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "사업",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "사업아이템": {
+      "results": [
+        {
+          "title": "사업아이템",
+          "keywords": [
+            "사업아이템"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 84.61538
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 84.61538
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 61.53846
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 43.58974
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "사업아이템",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "사업아이템",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "사업자금": {
+      "results": [
+        {
+          "title": "사업자금",
+          "keywords": [
+            "사업자금"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 16.66666
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 66.66666
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 16.66666
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "사업자금",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "사업자금",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "소상공인": {
+      "results": [
+        {
+          "title": "소상공인",
+          "keywords": [
+            "소상공인"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 68.09499
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 45.74083
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 44.21786
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 24.85802
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "소상공인",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "소상공인",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "스타트업": {
+      "results": [
+        {
+          "title": "스타트업",
+          "keywords": [
+            "스타트업"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 99.5098
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 85.78431
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 90.19607
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 52.45098
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "스타트업",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "스타트업",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "액셀러레이터": {
+      "results": [
+        {
+          "title": "액셀러레이터",
+          "keywords": [
+            "액셀러레이터"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 73.33333
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 66.66666
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 96.66666
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 23.33333
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "액셀러레이터",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "액셀러레이터",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "온라인사업": {
+      "results": [
+        {
+          "title": "온라인사업",
+          "keywords": [
+            "온라인사업"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 68.42105
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 42.10526
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 73.68421
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 36.8421
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "온라인사업",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "온라인사업",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "인큐베이터": {
+      "results": [
+        {
+          "title": "인큐베이터",
+          "keywords": [
+            "인큐베이터"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 87.93103
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 86.20689
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 93.10344
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 60.34482
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "인큐베이터",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "인큐베이터",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "자영업": {
+      "results": [
+        {
+          "title": "자영업",
+          "keywords": [
+            "자영업"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 69.51219
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 58.53658
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 73.17073
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 53.65853
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "자영업",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "자영업",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "창업": {
+      "results": [
+        {
+          "title": "창업",
+          "keywords": [
+            "창업"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 85.71428
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 65.07936
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 93.12169
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 46.03174
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "창업",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "창업",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "창업교육": {
+      "results": [
+        {
+          "title": "창업교육",
+          "keywords": [
+            "창업교육"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 77.77777
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 59.25925
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 74.07407
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 70.37037
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "창업교육",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "창업교육",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "창업대출": {
+      "results": [
+        {
+          "title": "창업대출",
+          "keywords": [
+            "창업대출"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 97.18309
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 78.87323
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 95.77464
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 57.74647
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "창업대출",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "창업대출",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "창업방법": {
+      "results": [
+        {
+          "title": "창업방법",
+          "keywords": [
+            "창업방법"
+          ],
+          "data": [],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "창업방법",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "창업방법",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "창업아이템": {
+      "results": [
+        {
+          "title": "창업아이템",
+          "keywords": [
+            "창업아이템"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 73.17073
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 63.41463
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 41.46341
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "창업아이템",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "창업아이템",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "창업자금": {
+      "results": [
+        {
+          "title": "창업자금",
+          "keywords": [
+            "창업자금"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 56.25
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 25
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 68.75
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 18.75
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "창업자금",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "창업자금",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "창업정보": {
+      "results": [
+        {
+          "title": "창업정보",
+          "keywords": [
+            "창업정보"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 44.44444
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 33.33333
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 55.55555
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 33.33333
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "창업정보",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "창업정보",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "창업지원": {
+      "results": [
+        {
+          "title": "창업지원",
+          "keywords": [
+            "창업지원"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 89.65517
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 70.11494
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 100
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 90.80459
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 35.63218
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "창업지원",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "창업지원",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "투자유치": {
+      "results": [
+        {
+          "title": "투자유치",
+          "keywords": [
+            "투자유치"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 90.47619
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 95.23809
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 95.23809
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 90.47619
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "투자유치",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "투자유치",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    },
+    "프랜차이즈": {
+      "results": [
+        {
+          "title": "프랜차이즈",
+          "keywords": [
+            "프랜차이즈"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 93.15789
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 92.63157
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 93.15789
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 100
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 50
+            }
+          ],
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "프랜차이즈",
+          "original_keyword": "창업"
+        }
+      ],
+      "keyword": "프랜차이즈",
+      "collected_count": 1,
+      "original_keyword": "창업"
+    }
+  },
+  "expansion_type": "keyword_expansion",
+  "metadata": {
+    "source": "naver",
+    "type": "trend_search",
+    "timestamp": 1755136037.6805875,
+    "api_calls_made": 20,
+    "search_time": "2025-08-14T10:47:17.680603",
+    "query_type": "keyword",
+    "keyword": "창업",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-14\\20250814_104717_naver_trend_창업.json",
+    "data_type": "trend"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "trend",
+  "service_type": "trend"
+}

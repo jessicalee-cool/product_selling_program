@@ -1,0 +1,142 @@
+{
+  "success": true,
+  "results": [
+    "국민연금",
+    "급여",
+    "기초연금",
+    "노인복지",
+    "복지",
+    "복지신청",
+    "복지안내",
+    "복지자격",
+    "복지정책",
+    "복지제도",
+    "복지조건",
+    "복지지원",
+    "복지혜택",
+    "사회보장",
+    "생계급여",
+    "수당",
+    "아동복지",
+    "의료급여",
+    "장애인복지",
+    "청년복지"
+  ],
+  "startDate": "2023-01-01",
+  "endDate": "2023-12-31",
+  "expansion_type": "keyword_expansion",
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "복지",
+    "expanded_count": 20,
+    "group_count": 4,
+    "group_size": 5,
+    "expansion_method": "config.paths.current_affairs_loader",
+    "structure_unified": "ingredient_compatible"
+  },
+  "group_results": {
+    "복지_그룹1": {
+      "keywords": [
+        "국민연금",
+        "급여",
+        "기초연금",
+        "노인복지",
+        "복지"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": []
+    },
+    "복지_그룹2": {
+      "keywords": [
+        "복지신청",
+        "복지안내",
+        "복지자격",
+        "복지정책",
+        "복지제도"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": []
+    },
+    "복지_그룹3": {
+      "keywords": [
+        "복지조건",
+        "복지지원",
+        "복지혜택",
+        "사회보장",
+        "생계급여"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": []
+    },
+    "복지_그룹4": {
+      "keywords": [
+        "수당",
+        "아동복지",
+        "의료급여",
+        "장애인복지",
+        "청년복지"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": []
+    }
+  },
+  "metadata": {
+    "source": "naver",
+    "type": "datalab_search",
+    "timestamp": 1753801198.438805,
+    "successful_groups": 4,
+    "structure": "ingredient_unified",
+    "compatibility": "100%",
+    "search_time": "2025-07-29T23:59:58.438816",
+    "query_type": "keyword",
+    "keyword": "복지",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\datalab\\2023\\20230101_20231231_naver_datalab_복지.json",
+    "api_module": "datalab",
+    "safe_keyword": "복지",
+    "collected_at": "2025-07-29T23:59:58.439141",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

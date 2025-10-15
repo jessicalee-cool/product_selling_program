@@ -1,0 +1,85 @@
+{
+  "description": "통합 로깅 설정 - logging_utils.py와 unified_logger.py 모두 사용",
+  "global": {
+    "version": 1,
+    "disable_existing_loggers": false,
+    "log_directory": "D:\\구매대행분석\\logs",
+    "log_format": "%(asctime)s | %(name)s | %(levelname)-8s | %(message)s",
+    "date_format": "%Y-%m-%d %H:%M:%S"
+  },
+  "categories": {
+    "api": {
+      "level": "DEBUG",
+      "format": "json",
+      "directory": "api",
+      "description": "API 호출 관련 로그"
+    },
+    "collectors": {
+      "level": "INFO",
+      "format": "json",
+      "directory": "collectors",
+      "description": "데이터 수집기 로그"
+    },
+    "utils": {
+      "level": "WARNING",
+      "format": "standard",
+      "directory": "utils",
+      "description": "유틸리티 기능 로그"
+    },
+    "errors": {
+      "level": "ERROR",
+      "format": "detailed",
+      "directory": "errors",
+      "description": "에러 전용 로그"
+    },
+    "performance": {
+      "level": "INFO",
+      "format": "json",
+      "directory": "performance",
+      "description": "성능 측정 로그"
+    }
+  },
+  "overflow_prevention": {
+    "enabled": true,
+    "message_max_length": 1000,
+    "duplicate_interval_seconds": 30,
+    "rate_limit": {
+      "enabled": true,
+      "max_per_second": 10,
+      "burst_size": 20
+    }
+  },
+  "storage": {
+    "rotation": {
+      "max_size_mb": 10,
+      "backup_count": 5
+    },
+    "cleanup": {
+      "enabled": true,
+      "older_than_days": 30
+    },
+    "compression": {
+      "enabled": true,
+      "older_than_days": 7
+    }
+  },
+  "environments": {
+    "development": {
+      "root_level": "DEBUG",
+      "console_level": "INFO"
+    },
+    "testing": {
+      "root_level": "INFO",
+      "console_level": "WARNING"
+    },
+    "production": {
+      "root_level": "WARNING",
+      "console_level": "ERROR"
+    }
+  },
+  "integration": {
+    "use_unified_logger": true,
+    "fallback_to_logging_utils": true,
+    "json_logging_enabled": true
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "original_keyword": "검버섯관리성분",
+    "group_count": 1,
+    "expanded_count": 1,
+    "group_size": 1,
+    "expansion_method": "no_expansion",
+    "source": "recovery_from_save",
+    "data_type": "trend"
+  },
+  "_TREND_VERIFICATION_GUIDE": {
+    "WARNING": "⚠️ TREND 모듈 데이터 검증 시 주의사항",
+    "CRITICAL_NOTICE": "🔥 results 필드는 빈 배열이지만 실제 데이터는 keywordGroups에 있음!",
+    "VERIFICATION_STEPS": [
+      "1. results 필드 확인 (보통 빈 배열 [])",
+      "2. ⭐ keywordGroups 필드 반드시 확인 (실제 데이터 위치)",
+      "3. keywordGroups 길이로 실제 데이터 개수 판단",
+      "4. 각 그룹의 keywords와 data 필드 확인"
+    ],
+    "CORRECT_LOGIC": {
+      "WRONG": "len(data.get('results', [])) # 항상 0",
+      "CORRECT": "len(data.get('keywordGroups', [])) # 실제 데이터 개수"
+    },
+    "CURRENT_DATA_INFO": {
+      "results_count": 0,
+      "keywordGroups_count": 0,
+      "total_keywords": 0,
+      "total_trend_points": 0,
+      "data_status": "NO_DATA"
+    },
+    "SAMPLE_GROUP_INFO": [
+      {
+        "description": "그룹1: 비타민A, 비타민B1, 비타민B2 (5개 키워드, 5개 트렌드 포인트)",
+        "example": "trend_data['keywordGroups'][0]['keywords'] # 키워드 목록"
+      },
+      {
+        "description": "그룹2: 비타민B6, 비타민B7, 비타민B9 (5개 키워드, 5개 트렌드 포인트)",
+        "example": "trend_data['keywordGroups'][1]['data'] # 트렌드 데이터"
+      }
+    ]
+  },
+  "success": true,
+  "keywordGroups": [],
+  "total_groups": 5,
+  "successful_groups": 5,
+  "expansion_type": "ingredient",
+  "expansion_summary": {
+    "total_groups": 5,
+    "successful_groups": 5,
+    "expansion_type": "ingredient",
+    "group_distribution": "batch_processed",
+    "items_per_group": 0.0
+  },
+  "original_keyword": "검버섯관리성분",
+  "metadata": {
+    "api_module": "naver_trend",
+    "service_type": "trend",
+    "collection_method": "ingredient_expansion",
+    "timestamp": 1755615448.2574933,
+    "group_count": 5,
+    "search_time": "2025-08-19T23:57:28.257540",
+    "query_type": "keyword",
+    "keyword": "검버섯관리성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-19\\20250819_235728_naver_trend_검버섯관리성분.json",
+    "data_type": "trend"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "trend",
+  "service_type": "trend"
+}

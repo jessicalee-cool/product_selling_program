@@ -1,0 +1,40 @@
+{
+    "version": "1.0",
+    "last_updated": "2025-06-20",
+    "description": "지원금 관련 시사 키워드 모음 - 정부지원금(42.7점) 성공 사례 기반 최적화",
+    
+    "지원금핵심": [
+        {"keyword": "지원금", "priority": 9.5, "search_volume": "매우높음", "note": "핵심 키워드"},
+        {"keyword": "정부지원금", "priority": 9.0, "search_volume": "높음", "note": "기존 성공 키워드"},
+        {"keyword": "보조금", "priority": 8.5, "search_volume": "높음", "note": "일반적 표현"},
+        {"keyword": "지원사업", "priority": 8.0, "search_volume": "높음", "note": "사업 관련"}
+    ],
+    
+    "지원대상": [
+        {"keyword": "청년지원금", "priority": 8.5, "search_volume": "높음", "note": "청년층 관심"},
+        {"keyword": "소상공인지원", "priority": 8.0, "search_volume": "높음", "note": "소상공인 대상"},
+        {"keyword": "농업지원금", "priority": 7.0, "search_volume": "중간", "note": "농업 분야"},
+        {"keyword": "중소기업지원", "priority": 7.5, "search_volume": "중간", "note": "중소기업 대상"}
+    ],
+    
+    "지원분야": [
+        {"keyword": "창업지원금", "priority": 8.0, "search_volume": "높음", "note": "창업 관련"},
+        {"keyword": "고용지원", "priority": 7.5, "search_volume": "중간", "note": "일자리 관련"},
+        {"keyword": "복지지원", "priority": 7.5, "search_volume": "중간", "note": "복지 연계"},
+        {"keyword": "교육지원", "priority": 7.0, "search_volume": "중간", "note": "교육 관련"}
+    ],
+    
+    "지원실용": [
+        {"keyword": "지원금신청", "priority": 8.5, "search_volume": "높음", "note": "실용적 검색"},
+        {"keyword": "지원금조건", "priority": 8.0, "search_volume": "높음", "note": "조건 확인"},
+        {"keyword": "지원금자격", "priority": 7.5, "search_volume": "중간", "note": "자격 확인"},
+        {"keyword": "지원금금액", "priority": 7.0, "search_volume": "중간", "note": "금액 정보"}
+    ],
+    
+    "지원관련": [
+        {"keyword": "혜택", "priority": 8.0, "search_volume": "높음", "note": "일반적 용어"},
+        {"keyword": "재정지원", "priority": 7.0, "search_volume": "중간", "note": "재정 관련"},
+        {"keyword": "정부혜택", "priority": 7.5, "search_volume": "중간", "note": "정부 관련"},
+        {"keyword": "공공지원", "priority": 6.5, "search_volume": "중간", "note": "공공 부문"}
+    ]
+}

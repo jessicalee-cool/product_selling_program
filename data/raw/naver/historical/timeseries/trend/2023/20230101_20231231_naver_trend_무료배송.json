@@ -1,0 +1,272 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "무료배송",
+      "keywords": [
+        "무료배송"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 97.70491
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 78.36065
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 81.31147
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 80.32786
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 66.2295
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 81.31147
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 81.96721
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 86.2295
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 100
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 90.16393
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 80.32786
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 78.36065
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 79.34426
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 68.52459
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 76.72131
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 67.21311
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 67.54098
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 78.36065
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 67.86885
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 81.31147
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 71.4754
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 80
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 82.95081
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 65.90163
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 79.67213
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 74.75409
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 80.9836
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 61.63934
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 67.54098
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 74.42622
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 64.59016
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 57.04918
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 81.96721
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 51.4754
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 62.95081
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 77.70491
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 61.63934
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 68.19672
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 71.4754
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 69.18032
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 58.03278
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 59.01639
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 62.95081
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 80
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 74.09836
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 64.91803
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 61.96721
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 54.42622
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 63.27868
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 77.04918
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 66.55737
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 54.42622
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 54.42622
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:15:27.281475",
+    "query_type": "keyword",
+    "keyword": "무료배송",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_무료배송.json",
+    "api_module": "trend",
+    "safe_keyword": "무료배송",
+    "collected_at": "2025-07-29T22:15:27.281911",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

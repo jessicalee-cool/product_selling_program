@@ -1,0 +1,39 @@
+{
+  "items": [],
+  "total": 0,
+  "expansion_type": "keyword_expansion",
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "지원금",
+    "expanded_count": 20,
+    "group_count": 4,
+    "group_size": 5,
+    "expansion_method": "config.paths.current_affairs_loader",
+    "structure_unified": "ingredient_compatible"
+  },
+  "group_results": {},
+  "metadata": {
+    "source": "naver",
+    "type": "shopping_insight_search",
+    "timestamp": 1754046540.82505,
+    "successful_groups": 0,
+    "structure": "ingredient_unified",
+    "compatibility": "100%",
+    "search_time": "2025-08-01T20:09:00.825061",
+    "query_type": "keyword",
+    "keyword": "지원금",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-08-01\\20250801_200900_naver_shopping_insight_지원금.json",
+    "data_type": "shopping_insight"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

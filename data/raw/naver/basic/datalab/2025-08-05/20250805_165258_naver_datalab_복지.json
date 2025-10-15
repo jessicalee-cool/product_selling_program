@@ -1,0 +1,2205 @@
+{
+  "success": true,
+  "results": [
+    {
+      "avg_score": 72.2,
+      "min_value": 13.37232,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        70.71787,
+        100,
+        74.27093,
+        70.64722,
+        95.13403,
+        80.92373,
+        13.37232
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 13.37232,
+        "max_value": 100,
+        "avg_value": 72.2,
+        "std_dev": 28.42,
+        "volatility": 0.394,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -20.4,
+        "trend_strength": "강함",
+        "trend_slope": -6.762,
+        "recent_trend": {
+          "growth": -83.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 60,
+      "rank": 1,
+      "title": "국민연금",
+      "keyword": "국민연금",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹1",
+      "source_keyword": "국민연금",
+      "group_keywords": [
+        "국민연금",
+        "급여",
+        "기초연금",
+        "노인복지",
+        "복지"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 79.9,
+      "min_value": 14.70306,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        89.12835,
+        96.98275,
+        100,
+        84.96168,
+        84.96168,
+        88.88888,
+        14.70306
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 14.70306,
+        "max_value": 100,
+        "avg_value": 79.9,
+        "std_dev": 29.34,
+        "volatility": 0.367,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -28.3,
+        "trend_strength": "강함",
+        "trend_slope": -9.089,
+        "recent_trend": {
+          "growth": -83.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 63,
+      "rank": 1,
+      "title": "급여",
+      "keyword": "급여",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹1",
+      "source_keyword": "급여",
+      "group_keywords": [
+        "국민연금",
+        "급여",
+        "기초연금",
+        "노인복지",
+        "복지"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 76.7,
+      "min_value": 24.58566,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        99.15345,
+        77.38762,
+        66.88327,
+        90.52104,
+        78.69917,
+        24.58566
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 24.58566,
+        "max_value": 100,
+        "avg_value": 76.7,
+        "std_dev": 26.0,
+        "volatility": 0.339,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -29.3,
+        "trend_strength": "강함",
+        "trend_slope": -9.072,
+        "recent_trend": {
+          "growth": -68.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 62,
+      "rank": 1,
+      "title": "기초연금",
+      "keyword": "기초연금",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹1",
+      "source_keyword": "기초연금",
+      "group_keywords": [
+        "국민연금",
+        "급여",
+        "기초연금",
+        "노인복지",
+        "복지"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 63.2,
+      "min_value": 10.66098,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        77.29211,
+        100,
+        71.00213,
+        61.08742,
+        63.21961,
+        58.7953,
+        10.66098
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 10.66098,
+        "max_value": 100,
+        "avg_value": 63.2,
+        "std_dev": 27.07,
+        "volatility": 0.429,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -41.5,
+        "trend_strength": "강함",
+        "trend_slope": -10.36,
+        "recent_trend": {
+          "growth": -81.9,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 50,
+      "rank": 1,
+      "title": "노인복지",
+      "keyword": "노인복지",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹1",
+      "source_keyword": "노인복지",
+      "group_keywords": [
+        "국민연금",
+        "급여",
+        "기초연금",
+        "노인복지",
+        "복지"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 80.4,
+      "min_value": 12.21073,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        96.01181,
+        95.56868,
+        96.7996,
+        100,
+        87.14918,
+        75.03692,
+        12.21073
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 12.21073,
+        "max_value": 100,
+        "avg_value": 80.4,
+        "std_dev": 31.23,
+        "volatility": 0.388,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -28.6,
+        "trend_strength": "강함",
+        "trend_slope": -10.79,
+        "recent_trend": {
+          "growth": -83.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 63,
+      "rank": 1,
+      "title": "복지",
+      "keyword": "복지",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹1",
+      "source_keyword": "복지",
+      "group_keywords": [
+        "국민연금",
+        "급여",
+        "기초연금",
+        "노인복지",
+        "복지"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 42.4,
+      "min_value": 11.6279,
+      "max_value": 100,
+      "data_points": 4,
+      "values": [
+        11.6279,
+        30.23255,
+        100,
+        27.90697
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 11.6279,
+        "max_value": 100,
+        "avg_value": 42.4,
+        "std_dev": 39.25,
+        "volatility": 0.925,
+        "data_points": 4,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 205.6,
+        "trend_strength": "강함",
+        "trend_slope": 11.86
+      },
+      "priority_score": 43,
+      "rank": 1,
+      "title": "복지신청",
+      "keyword": "복지신청",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹2",
+      "source_keyword": "복지신청",
+      "group_keywords": [
+        "복지신청",
+        "복지안내",
+        "복지자격",
+        "복지정책",
+        "복지제도"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 0,
+      "rank": 1,
+      "error": "데이터 없음",
+      "title": "복지안내",
+      "keyword": "복지안내",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹2",
+      "source_keyword": "복지안내",
+      "group_keywords": [
+        "복지신청",
+        "복지안내",
+        "복지자격",
+        "복지정책",
+        "복지제도"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 0,
+      "rank": 1,
+      "error": "데이터 없음",
+      "title": "복지자격",
+      "keyword": "복지자격",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹2",
+      "source_keyword": "복지자격",
+      "group_keywords": [
+        "복지신청",
+        "복지안내",
+        "복지자격",
+        "복지정책",
+        "복지제도"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 63.9,
+      "min_value": 9.81308,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        83.17757,
+        100,
+        85.04672,
+        68.69158,
+        43.45794,
+        57.00934,
+        9.81308
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 9.81308,
+        "max_value": 100,
+        "avg_value": 63.9,
+        "std_dev": 30.37,
+        "volatility": 0.475,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -50.0,
+        "trend_strength": "강함",
+        "trend_slope": -12.417,
+        "recent_trend": {
+          "growth": -82.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 48,
+      "rank": 1,
+      "title": "복지정책",
+      "keyword": "복지정책",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹2",
+      "source_keyword": "복지정책",
+      "group_keywords": [
+        "복지신청",
+        "복지안내",
+        "복지자격",
+        "복지정책",
+        "복지제도"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 61.7,
+      "min_value": 5.6,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        88,
+        100,
+        55.2,
+        76,
+        52,
+        55.2,
+        5.6
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 5.6,
+        "max_value": 100,
+        "avg_value": 61.7,
+        "std_dev": 30.79,
+        "volatility": 0.499,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -41.8,
+        "trend_strength": "강함",
+        "trend_slope": -12.143,
+        "recent_trend": {
+          "growth": -89.9,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 48,
+      "rank": 1,
+      "title": "복지제도",
+      "keyword": "복지제도",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹2",
+      "source_keyword": "복지제도",
+      "group_keywords": [
+        "복지신청",
+        "복지안내",
+        "복지자격",
+        "복지정책",
+        "복지제도"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 0,
+      "rank": 1,
+      "error": "데이터 없음",
+      "title": "복지조건",
+      "keyword": "복지조건",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹3",
+      "source_keyword": "복지조건",
+      "group_keywords": [
+        "복지조건",
+        "복지지원",
+        "복지혜택",
+        "사회보장",
+        "생계급여"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 52.6,
+      "min_value": 31.57894,
+      "max_value": 100,
+      "data_points": 6,
+      "values": [
+        31.57894,
+        100,
+        36.8421,
+        36.8421,
+        78.94736,
+        31.57894
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 31.57894,
+        "max_value": 100,
+        "avg_value": 52.6,
+        "std_dev": 29.4,
+        "volatility": 0.559,
+        "data_points": 6,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -12.5,
+        "trend_strength": "보통",
+        "trend_slope": -1.805,
+        "recent_trend": {
+          "growth": -60.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 47,
+      "rank": 1,
+      "title": "복지지원",
+      "keyword": "복지지원",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹3",
+      "source_keyword": "복지지원",
+      "group_keywords": [
+        "복지조건",
+        "복지지원",
+        "복지혜택",
+        "사회보장",
+        "생계급여"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 67.4,
+      "min_value": 10.89743,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        91.02564,
+        100,
+        73.71794,
+        72.43589,
+        56.41025,
+        67.30769,
+        10.89743
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 10.89743,
+        "max_value": 100,
+        "avg_value": 67.4,
+        "std_dev": 28.87,
+        "volatility": 0.428,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -41.3,
+        "trend_strength": "강함",
+        "trend_slope": -11.538,
+        "recent_trend": {
+          "growth": -83.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 53,
+      "rank": 1,
+      "title": "복지혜택",
+      "keyword": "복지혜택",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹3",
+      "source_keyword": "복지혜택",
+      "group_keywords": [
+        "복지조건",
+        "복지지원",
+        "복지혜택",
+        "사회보장",
+        "생계급여"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 69.1,
+      "min_value": 8.40336,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        86.55462,
+        82.35294,
+        100,
+        59.66386,
+        68.90756,
+        78.15126,
+        8.40336
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 8.40336,
+        "max_value": 100,
+        "avg_value": 69.1,
+        "std_dev": 29.69,
+        "volatility": 0.429,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -40.0,
+        "trend_strength": "강함",
+        "trend_slope": -9.784,
+        "recent_trend": {
+          "growth": -89.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 54,
+      "rank": 1,
+      "title": "사회보장",
+      "keyword": "사회보장",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹3",
+      "source_keyword": "사회보장",
+      "group_keywords": [
+        "복지조건",
+        "복지지원",
+        "복지혜택",
+        "사회보장",
+        "생계급여"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 69.4,
+      "min_value": 12.79807,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        75.03828,
+        78.93239,
+        70.66287,
+        77.70728,
+        70.61912,
+        100,
+        12.79807
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 12.79807,
+        "max_value": 100,
+        "avg_value": 69.4,
+        "std_dev": 26.88,
+        "volatility": 0.387,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -12.8,
+        "trend_strength": "보통",
+        "trend_slope": -5.165,
+        "recent_trend": {
+          "growth": -87.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 61,
+      "rank": 1,
+      "title": "생계급여",
+      "keyword": "생계급여",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹3",
+      "source_keyword": "생계급여",
+      "group_keywords": [
+        "복지조건",
+        "복지지원",
+        "복지혜택",
+        "사회보장",
+        "생계급여"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 76.4,
+      "min_value": 10.89211,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        95.53941,
+        90.45643,
+        83.09128,
+        87.86307,
+        67.01244,
+        10.89211
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 10.89211,
+        "max_value": 100,
+        "avg_value": 76.4,
+        "std_dev": 30.76,
+        "volatility": 0.403,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -34.7,
+        "trend_strength": "강함",
+        "trend_slope": -11.678,
+        "recent_trend": {
+          "growth": -83.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 59,
+      "rank": 1,
+      "title": "수당",
+      "keyword": "수당",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹4",
+      "source_keyword": "수당",
+      "group_keywords": [
+        "수당",
+        "아동복지",
+        "의료급여",
+        "장애인복지",
+        "청년복지"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 75.0,
+      "min_value": 12.90322,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        89.78494,
+        91.39784,
+        94.62365,
+        100,
+        66.66666,
+        69.35483,
+        12.90322
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 12.90322,
+        "max_value": 100,
+        "avg_value": 75.0,
+        "std_dev": 30.15,
+        "volatility": 0.402,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -32.3,
+        "trend_strength": "강함",
+        "trend_slope": -10.81,
+        "recent_trend": {
+          "growth": -81.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 59,
+      "rank": 1,
+      "title": "아동복지",
+      "keyword": "아동복지",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹4",
+      "source_keyword": "아동복지",
+      "group_keywords": [
+        "수당",
+        "아동복지",
+        "의료급여",
+        "장애인복지",
+        "청년복지"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 78.2,
+      "min_value": 12.85963,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        89.93025,
+        86.09415,
+        100,
+        90.80209,
+        86.57367,
+        81.25544,
+        12.85963
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 12.85963,
+        "max_value": 100,
+        "avg_value": 78.2,
+        "std_dev": 29.39,
+        "volatility": 0.376,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -26.2,
+        "trend_strength": "강함",
+        "trend_slope": -9.083,
+        "recent_trend": {
+          "growth": -84.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 63,
+      "rank": 1,
+      "title": "의료급여",
+      "keyword": "의료급여",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹4",
+      "source_keyword": "의료급여",
+      "group_keywords": [
+        "수당",
+        "아동복지",
+        "의료급여",
+        "장애인복지",
+        "청년복지"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 77.0,
+      "min_value": 8.59375,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        87.76041,
+        97.91666,
+        100,
+        87.5,
+        85.15625,
+        72.39583,
+        8.59375
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 8.59375,
+        "max_value": 100,
+        "avg_value": 77.0,
+        "std_dev": 31.52,
+        "volatility": 0.409,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -33.4,
+        "trend_strength": "강함",
+        "trend_slope": -10.835,
+        "recent_trend": {
+          "growth": -88.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 60,
+      "rank": 1,
+      "title": "장애인복지",
+      "keyword": "장애인복지",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹4",
+      "source_keyword": "장애인복지",
+      "group_keywords": [
+        "수당",
+        "아동복지",
+        "의료급여",
+        "장애인복지",
+        "청년복지"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 73.2,
+      "min_value": 20.25931,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        82.00972,
+        86.54781,
+        100,
+        71.15072,
+        58.83306,
+        93.35494,
+        20.25931
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 20.25931,
+        "max_value": 100,
+        "avg_value": 73.2,
+        "std_dev": 27.06,
+        "volatility": 0.37,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -32.0,
+        "trend_strength": "강함",
+        "trend_slope": -7.6,
+        "recent_trend": {
+          "growth": -78.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 59,
+      "rank": 1,
+      "title": "청년복지",
+      "keyword": "청년복지",
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "group_name": "복지_그룹4",
+      "source_keyword": "청년복지",
+      "group_keywords": [
+        "수당",
+        "아동복지",
+        "의료급여",
+        "장애인복지",
+        "청년복지"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    }
+  ],
+  "startDate": null,
+  "endDate": null,
+  "expansion_type": "keyword_expansion",
+  "expansion_summary": {
+    "total_groups": 4,
+    "expansion_type": "keyword_expansion",
+    "has_data_field": true,
+    "group_distribution": "structured"
+  },
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "복지",
+    "expanded_count": 20,
+    "group_count": 4,
+    "group_size": 5,
+    "expansion_method": "config.paths.current_affairs_loader",
+    "structure_unified": "ingredient_compatible"
+  },
+  "group_results": {
+    "복지_그룹1": {
+      "keywords": [
+        "국민연금",
+        "급여",
+        "기초연금",
+        "노인복지",
+        "복지"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 72.2,
+          "min_value": 13.37232,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            70.71787,
+            100,
+            74.27093,
+            70.64722,
+            95.13403,
+            80.92373,
+            13.37232
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 13.37232,
+            "max_value": 100,
+            "avg_value": 72.2,
+            "std_dev": 28.42,
+            "volatility": 0.394,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -20.4,
+            "trend_strength": "강함",
+            "trend_slope": -6.762,
+            "recent_trend": {
+              "growth": -83.5,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 60,
+          "rank": 1,
+          "title": "국민연금",
+          "keyword": "국민연금",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹1",
+          "source_keyword": "국민연금",
+          "group_keywords": [
+            "국민연금",
+            "급여",
+            "기초연금",
+            "노인복지",
+            "복지"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 79.9,
+          "min_value": 14.70306,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            89.12835,
+            96.98275,
+            100,
+            84.96168,
+            84.96168,
+            88.88888,
+            14.70306
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 14.70306,
+            "max_value": 100,
+            "avg_value": 79.9,
+            "std_dev": 29.34,
+            "volatility": 0.367,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -28.3,
+            "trend_strength": "강함",
+            "trend_slope": -9.089,
+            "recent_trend": {
+              "growth": -83.5,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 63,
+          "rank": 1,
+          "title": "급여",
+          "keyword": "급여",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹1",
+          "source_keyword": "급여",
+          "group_keywords": [
+            "국민연금",
+            "급여",
+            "기초연금",
+            "노인복지",
+            "복지"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 76.7,
+          "min_value": 24.58566,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            99.15345,
+            77.38762,
+            66.88327,
+            90.52104,
+            78.69917,
+            24.58566
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 24.58566,
+            "max_value": 100,
+            "avg_value": 76.7,
+            "std_dev": 26.0,
+            "volatility": 0.339,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -29.3,
+            "trend_strength": "강함",
+            "trend_slope": -9.072,
+            "recent_trend": {
+              "growth": -68.8,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 62,
+          "rank": 1,
+          "title": "기초연금",
+          "keyword": "기초연금",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹1",
+          "source_keyword": "기초연금",
+          "group_keywords": [
+            "국민연금",
+            "급여",
+            "기초연금",
+            "노인복지",
+            "복지"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 63.2,
+          "min_value": 10.66098,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            77.29211,
+            100,
+            71.00213,
+            61.08742,
+            63.21961,
+            58.7953,
+            10.66098
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 10.66098,
+            "max_value": 100,
+            "avg_value": 63.2,
+            "std_dev": 27.07,
+            "volatility": 0.429,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -41.5,
+            "trend_strength": "강함",
+            "trend_slope": -10.36,
+            "recent_trend": {
+              "growth": -81.9,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 50,
+          "rank": 1,
+          "title": "노인복지",
+          "keyword": "노인복지",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹1",
+          "source_keyword": "노인복지",
+          "group_keywords": [
+            "국민연금",
+            "급여",
+            "기초연금",
+            "노인복지",
+            "복지"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 80.4,
+          "min_value": 12.21073,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            96.01181,
+            95.56868,
+            96.7996,
+            100,
+            87.14918,
+            75.03692,
+            12.21073
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 12.21073,
+            "max_value": 100,
+            "avg_value": 80.4,
+            "std_dev": 31.23,
+            "volatility": 0.388,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -28.6,
+            "trend_strength": "강함",
+            "trend_slope": -10.79,
+            "recent_trend": {
+              "growth": -83.7,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 63,
+          "rank": 1,
+          "title": "복지",
+          "keyword": "복지",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹1",
+          "source_keyword": "복지",
+          "group_keywords": [
+            "국민연금",
+            "급여",
+            "기초연금",
+            "노인복지",
+            "복지"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    },
+    "복지_그룹2": {
+      "keywords": [
+        "복지신청",
+        "복지안내",
+        "복지자격",
+        "복지정책",
+        "복지제도"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 42.4,
+          "min_value": 11.6279,
+          "max_value": 100,
+          "data_points": 4,
+          "values": [
+            11.6279,
+            30.23255,
+            100,
+            27.90697
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-21",
+            "2025-07-28"
+          ],
+          "basic_stats": {
+            "min_value": 11.6279,
+            "max_value": 100,
+            "avg_value": 42.4,
+            "std_dev": 39.25,
+            "volatility": 0.925,
+            "data_points": 4,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "상승",
+            "growth_rate": 205.6,
+            "trend_strength": "강함",
+            "trend_slope": 11.86
+          },
+          "priority_score": 43,
+          "rank": 1,
+          "title": "복지신청",
+          "keyword": "복지신청",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹2",
+          "source_keyword": "복지신청",
+          "group_keywords": [
+            "복지신청",
+            "복지안내",
+            "복지자격",
+            "복지정책",
+            "복지제도"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 0,
+          "rank": 1,
+          "error": "데이터 없음",
+          "title": "복지안내",
+          "keyword": "복지안내",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹2",
+          "source_keyword": "복지안내",
+          "group_keywords": [
+            "복지신청",
+            "복지안내",
+            "복지자격",
+            "복지정책",
+            "복지제도"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 0,
+          "rank": 1,
+          "error": "데이터 없음",
+          "title": "복지자격",
+          "keyword": "복지자격",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹2",
+          "source_keyword": "복지자격",
+          "group_keywords": [
+            "복지신청",
+            "복지안내",
+            "복지자격",
+            "복지정책",
+            "복지제도"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 63.9,
+          "min_value": 9.81308,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            83.17757,
+            100,
+            85.04672,
+            68.69158,
+            43.45794,
+            57.00934,
+            9.81308
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 9.81308,
+            "max_value": 100,
+            "avg_value": 63.9,
+            "std_dev": 30.37,
+            "volatility": 0.475,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -50.0,
+            "trend_strength": "강함",
+            "trend_slope": -12.417,
+            "recent_trend": {
+              "growth": -82.8,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 48,
+          "rank": 1,
+          "title": "복지정책",
+          "keyword": "복지정책",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹2",
+          "source_keyword": "복지정책",
+          "group_keywords": [
+            "복지신청",
+            "복지안내",
+            "복지자격",
+            "복지정책",
+            "복지제도"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 61.7,
+          "min_value": 5.6,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            88,
+            100,
+            55.2,
+            76,
+            52,
+            55.2,
+            5.6
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 5.6,
+            "max_value": 100,
+            "avg_value": 61.7,
+            "std_dev": 30.79,
+            "volatility": 0.499,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -41.8,
+            "trend_strength": "강함",
+            "trend_slope": -12.143,
+            "recent_trend": {
+              "growth": -89.9,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 48,
+          "rank": 1,
+          "title": "복지제도",
+          "keyword": "복지제도",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹2",
+          "source_keyword": "복지제도",
+          "group_keywords": [
+            "복지신청",
+            "복지안내",
+            "복지자격",
+            "복지정책",
+            "복지제도"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    },
+    "복지_그룹3": {
+      "keywords": [
+        "복지조건",
+        "복지지원",
+        "복지혜택",
+        "사회보장",
+        "생계급여"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 0,
+          "rank": 1,
+          "error": "데이터 없음",
+          "title": "복지조건",
+          "keyword": "복지조건",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹3",
+          "source_keyword": "복지조건",
+          "group_keywords": [
+            "복지조건",
+            "복지지원",
+            "복지혜택",
+            "사회보장",
+            "생계급여"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 52.6,
+          "min_value": 31.57894,
+          "max_value": 100,
+          "data_points": 6,
+          "values": [
+            31.57894,
+            100,
+            36.8421,
+            36.8421,
+            78.94736,
+            31.57894
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 31.57894,
+            "max_value": 100,
+            "avg_value": 52.6,
+            "std_dev": 29.4,
+            "volatility": 0.559,
+            "data_points": 6,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -12.5,
+            "trend_strength": "보통",
+            "trend_slope": -1.805,
+            "recent_trend": {
+              "growth": -60.0,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 47,
+          "rank": 1,
+          "title": "복지지원",
+          "keyword": "복지지원",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹3",
+          "source_keyword": "복지지원",
+          "group_keywords": [
+            "복지조건",
+            "복지지원",
+            "복지혜택",
+            "사회보장",
+            "생계급여"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 67.4,
+          "min_value": 10.89743,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            91.02564,
+            100,
+            73.71794,
+            72.43589,
+            56.41025,
+            67.30769,
+            10.89743
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 10.89743,
+            "max_value": 100,
+            "avg_value": 67.4,
+            "std_dev": 28.87,
+            "volatility": 0.428,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -41.3,
+            "trend_strength": "강함",
+            "trend_slope": -11.538,
+            "recent_trend": {
+              "growth": -83.8,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 53,
+          "rank": 1,
+          "title": "복지혜택",
+          "keyword": "복지혜택",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹3",
+          "source_keyword": "복지혜택",
+          "group_keywords": [
+            "복지조건",
+            "복지지원",
+            "복지혜택",
+            "사회보장",
+            "생계급여"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 69.1,
+          "min_value": 8.40336,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            86.55462,
+            82.35294,
+            100,
+            59.66386,
+            68.90756,
+            78.15126,
+            8.40336
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 8.40336,
+            "max_value": 100,
+            "avg_value": 69.1,
+            "std_dev": 29.69,
+            "volatility": 0.429,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -40.0,
+            "trend_strength": "강함",
+            "trend_slope": -9.784,
+            "recent_trend": {
+              "growth": -89.2,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 54,
+          "rank": 1,
+          "title": "사회보장",
+          "keyword": "사회보장",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹3",
+          "source_keyword": "사회보장",
+          "group_keywords": [
+            "복지조건",
+            "복지지원",
+            "복지혜택",
+            "사회보장",
+            "생계급여"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 69.4,
+          "min_value": 12.79807,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            75.03828,
+            78.93239,
+            70.66287,
+            77.70728,
+            70.61912,
+            100,
+            12.79807
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 12.79807,
+            "max_value": 100,
+            "avg_value": 69.4,
+            "std_dev": 26.88,
+            "volatility": 0.387,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -12.8,
+            "trend_strength": "보통",
+            "trend_slope": -5.165,
+            "recent_trend": {
+              "growth": -87.2,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 61,
+          "rank": 1,
+          "title": "생계급여",
+          "keyword": "생계급여",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹3",
+          "source_keyword": "생계급여",
+          "group_keywords": [
+            "복지조건",
+            "복지지원",
+            "복지혜택",
+            "사회보장",
+            "생계급여"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    },
+    "복지_그룹4": {
+      "keywords": [
+        "수당",
+        "아동복지",
+        "의료급여",
+        "장애인복지",
+        "청년복지"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 76.4,
+          "min_value": 10.89211,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            95.53941,
+            90.45643,
+            83.09128,
+            87.86307,
+            67.01244,
+            10.89211
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 10.89211,
+            "max_value": 100,
+            "avg_value": 76.4,
+            "std_dev": 30.76,
+            "volatility": 0.403,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -34.7,
+            "trend_strength": "강함",
+            "trend_slope": -11.678,
+            "recent_trend": {
+              "growth": -83.7,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 59,
+          "rank": 1,
+          "title": "수당",
+          "keyword": "수당",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹4",
+          "source_keyword": "수당",
+          "group_keywords": [
+            "수당",
+            "아동복지",
+            "의료급여",
+            "장애인복지",
+            "청년복지"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 75.0,
+          "min_value": 12.90322,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            89.78494,
+            91.39784,
+            94.62365,
+            100,
+            66.66666,
+            69.35483,
+            12.90322
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 12.90322,
+            "max_value": 100,
+            "avg_value": 75.0,
+            "std_dev": 30.15,
+            "volatility": 0.402,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -32.3,
+            "trend_strength": "강함",
+            "trend_slope": -10.81,
+            "recent_trend": {
+              "growth": -81.4,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 59,
+          "rank": 1,
+          "title": "아동복지",
+          "keyword": "아동복지",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹4",
+          "source_keyword": "아동복지",
+          "group_keywords": [
+            "수당",
+            "아동복지",
+            "의료급여",
+            "장애인복지",
+            "청년복지"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 78.2,
+          "min_value": 12.85963,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            89.93025,
+            86.09415,
+            100,
+            90.80209,
+            86.57367,
+            81.25544,
+            12.85963
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 12.85963,
+            "max_value": 100,
+            "avg_value": 78.2,
+            "std_dev": 29.39,
+            "volatility": 0.376,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -26.2,
+            "trend_strength": "강함",
+            "trend_slope": -9.083,
+            "recent_trend": {
+              "growth": -84.2,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 63,
+          "rank": 1,
+          "title": "의료급여",
+          "keyword": "의료급여",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹4",
+          "source_keyword": "의료급여",
+          "group_keywords": [
+            "수당",
+            "아동복지",
+            "의료급여",
+            "장애인복지",
+            "청년복지"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 77.0,
+          "min_value": 8.59375,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            87.76041,
+            97.91666,
+            100,
+            87.5,
+            85.15625,
+            72.39583,
+            8.59375
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 8.59375,
+            "max_value": 100,
+            "avg_value": 77.0,
+            "std_dev": 31.52,
+            "volatility": 0.409,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -33.4,
+            "trend_strength": "강함",
+            "trend_slope": -10.835,
+            "recent_trend": {
+              "growth": -88.1,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 60,
+          "rank": 1,
+          "title": "장애인복지",
+          "keyword": "장애인복지",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹4",
+          "source_keyword": "장애인복지",
+          "group_keywords": [
+            "수당",
+            "아동복지",
+            "의료급여",
+            "장애인복지",
+            "청년복지"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 73.2,
+          "min_value": 20.25931,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            82.00972,
+            86.54781,
+            100,
+            71.15072,
+            58.83306,
+            93.35494,
+            20.25931
+          ],
+          "dates": [
+            "2025-06-23",
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04"
+          ],
+          "basic_stats": {
+            "min_value": 20.25931,
+            "max_value": 100,
+            "avg_value": 73.2,
+            "std_dev": 27.06,
+            "volatility": 0.37,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -32.0,
+            "trend_strength": "강함",
+            "trend_slope": -7.6,
+            "recent_trend": {
+              "growth": -78.3,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 59,
+          "rank": 1,
+          "title": "청년복지",
+          "keyword": "청년복지",
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "group_name": "복지_그룹4",
+          "source_keyword": "청년복지",
+          "group_keywords": [
+            "수당",
+            "아동복지",
+            "의료급여",
+            "장애인복지",
+            "청년복지"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "source": "naver",
+    "type": "datalab_search",
+    "timestamp": 1754380378.1736395,
+    "successful_groups": 4,
+    "structure": "ingredient_unified",
+    "compatibility": "100%",
+    "search_time": "2025-08-05T16:52:58.173661",
+    "query_type": "keyword",
+    "keyword": "복지",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-05\\20250805_165258_naver_datalab_복지.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

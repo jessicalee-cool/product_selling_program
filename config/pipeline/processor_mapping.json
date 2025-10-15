@@ -1,0 +1,249 @@
+{
+  "version": "3.0",
+  "description": "Processor mapping configuration for pipeline levels",
+  "created_date": "2025-08-15",
+  
+  "processor_registry": {
+    "level0": {
+      "processor_class": "Level0RawProcessor",
+      "module_path": "src.processors.level0_raw_processor",
+      "description": "RAW data integration and standardization",
+      "input_type": "raw_data",
+      "output_type": "integrated_data",
+      "dependencies": [],
+      "required_configs": ["pipeline_config.json"]
+    },
+    
+    "level1": {
+      "processor_class": "Level1QualityProcessor",
+      "module_path": "src.processors.level1_quality_processor",
+      "description": "Quality assessment and scoring",
+      "input_type": "integrated_data",
+      "output_type": "quality_enhanced_data",
+      "dependencies": ["level0"],
+      "required_configs": ["pipeline_config.json", "quality_rules.json"]
+    },
+    
+    "level2": {
+      "processor_class": "Level2EmotionProcessor",
+      "module_path": "src.processors.level2_emotion_processor",
+      "description": "Emotion and sentiment analysis",
+      "input_type": "quality_enhanced_data",
+      "output_type": "emotion_analyzed_data",
+      "dependencies": ["level1"],
+      "required_configs": ["pipeline_config.json", "emotion_rules.json"],
+      "min_quality_requirement": "C"
+    },
+    
+    "level3": {
+      "processor_class": "Level3PatternProcessor",
+      "module_path": "src.processors.level3_pattern_processor",
+      "description": "Pattern extraction and trend analysis",
+      "input_type": "emotion_analyzed_data",
+      "output_type": "pattern_extracted_data",
+      "dependencies": ["level2"],
+      "required_configs": ["pipeline_config.json", "pattern_rules.json"],
+      "min_quality_requirement": "B"
+    },
+    
+    "level4": {
+      "processor_class": "Level4ExternalProcessor",
+      "module_path": "src.processors.level4_external_processor",
+      "description": "External data enrichment",
+      "input_type": "pattern_extracted_data",
+      "output_type": "external_enriched_data",
+      "dependencies": ["level3"],
+      "required_configs": ["pipeline_config.json", "external_apis.json"],
+      "min_quality_requirement": "A"
+    },
+    
+    "historical": {
+      "processor_class": "HistoricalProcessor",
+      "module_path": "src.processors.historical_processor",
+      "description": "Historical data processing",
+      "input_type": "historical_raw_data",
+      "output_type": "historical_processed_data",
+      "dependencies": [],
+      "required_configs": ["pipeline_config.json", "historical_config.json"]
+    },
+    
+    "timeline": {
+      "processor_class": "TimelineAnalyzer",
+      "module_path": "src.processors.timeline_analyzer",
+      "description": "Time series analysis",
+      "input_type": "historical_processed_data",
+      "output_type": "timeline_analysis",
+      "dependencies": ["historical"],
+      "required_configs": ["pipeline_config.json", "historical_config.json"]
+    },
+    
+    "integrated": {
+      "processor_class": "IntegratedAnalyzer",
+      "module_path": "src.processors.integrated_analyzer",
+      "description": "Integrated analysis combining all data",
+      "input_type": "multi_source_data",
+      "output_type": "integrated_insights",
+      "dependencies": ["level0", "level1", "level2", "level3", "historical", "timeline"],
+      "required_configs": ["pipeline_config.json", "historical_config.json"]
+    }
+  },
+  
+  "execution_flow": {
+    "standard_pipeline": {
+      "description": "Standard processing flow for current data",
+      "sequence": ["level0", "level1", "level2", "level3", "level4"],
+      "conditional_execution": {
+        "level2": "quality >= C",
+        "level3": "quality >= B",
+        "level4": "quality >= A"
+      }
+    },
+    
+    "historical_pipeline": {
+      "description": "Processing flow for historical data",
+      "sequence": ["historical", "timeline"],
+      "parallel_allowed": false
+    },
+    
+    "full_analysis_pipeline": {
+      "description": "Complete analysis including historical and current",
+      "sequence": [
+        {
+          "parallel": ["standard_pipeline", "historical_pipeline"]
+        },
+        "integrated"
+      ]
+    }
+  },
+  
+  "data_flow_mapping": {
+    "level0_to_level1": {
+      "source_fields": ["raw_data", "metadata"],
+      "target_fields": ["data", "metadata", "processing_hints"],
+      "transformation": "standardize_and_validate"
+    },
+    
+    "level1_to_level2": {
+      "source_fields": ["data", "quality_score", "quality_grade"],
+      "target_fields": ["data", "quality_info", "eligible_for_emotion"],
+      "transformation": "filter_by_quality"
+    },
+    
+    "level2_to_level3": {
+      "source_fields": ["data", "emotion_scores", "sentiment"],
+      "target_fields": ["data", "emotion_context", "eligible_for_pattern"],
+      "transformation": "add_emotion_context"
+    },
+    
+    "level3_to_level4": {
+      "source_fields": ["data", "patterns", "trends"],
+      "target_fields": ["data", "pattern_insights", "eligible_for_external"],
+      "transformation": "add_pattern_context"
+    },
+    
+    "historical_to_timeline": {
+      "source_fields": ["historical_data", "date_range"],
+      "target_fields": ["time_series_data", "temporal_metadata"],
+      "transformation": "create_time_series"
+    }
+  },
+  
+  "error_handling": {
+    "processor_failure": {
+      "retry_count": 3,
+      "retry_delay_seconds": 5,
+      "fallback_action": "skip_level",
+      "log_level": "ERROR"
+    },
+    
+    "dependency_failure": {
+      "action": "abort_pipeline",
+      "log_level": "CRITICAL"
+    },
+    
+    "data_validation_failure": {
+      "action": "mark_as_invalid",
+      "continue_processing": true,
+      "log_level": "WARNING"
+    }
+  },
+  
+  "performance_settings": {
+    "processor_timeout": {
+      "level0": 60,
+      "level1": 30,
+      "level2": 45,
+      "level3": 60,
+      "level4": 90,
+      "historical": 300,
+      "timeline": 120,
+      "integrated": 180
+    },
+    
+    "memory_limits": {
+      "level0": 512,
+      "level1": 256,
+      "level2": 512,
+      "level3": 512,
+      "level4": 1024,
+      "historical": 2048,
+      "timeline": 1024,
+      "integrated": 2048
+    },
+    
+    "batch_sizes": {
+      "level0": 1000,
+      "level1": 500,
+      "level2": 200,
+      "level3": 100,
+      "level4": 50,
+      "historical": 100,
+      "timeline": 500,
+      "integrated": 100
+    }
+  },
+  
+  "monitoring": {
+    "metrics_to_track": [
+      "processing_time",
+      "memory_usage",
+      "error_rate",
+      "data_quality_distribution",
+      "pipeline_completion_rate"
+    ],
+    
+    "alerting": {
+      "enabled": true,
+      "alert_conditions": {
+        "error_rate_threshold": 0.1,
+        "processing_time_threshold": 300,
+        "memory_usage_threshold": 0.9
+      }
+    },
+    
+    "logging": {
+      "log_processor_start": true,
+      "log_processor_end": true,
+      "log_data_statistics": true,
+      "log_quality_distribution": true
+    }
+  },
+  
+  "versioning": {
+    "processor_versions": {
+      "Level0RawProcessor": "1.0.0",
+      "Level1QualityProcessor": "1.0.0",
+      "Level2EmotionProcessor": "1.0.0",
+      "Level3PatternProcessor": "1.0.0",
+      "Level4ExternalProcessor": "1.0.0",
+      "HistoricalProcessor": "1.0.0",
+      "TimelineAnalyzer": "1.0.0",
+      "IntegratedAnalyzer": "1.0.0"
+    },
+    
+    "compatibility_matrix": {
+      "min_compatible_version": "3.0.0",
+      "max_compatible_version": "3.9.9"
+    }
+  }
+}

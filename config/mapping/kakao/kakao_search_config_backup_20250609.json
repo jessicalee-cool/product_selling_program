@@ -1,0 +1,672 @@
+{
+  "version": "3.0_MEGA_EXPANSION",
+  "last_updated": "2025-05-26",
+  "description": "메가 확장 블로그/카페 검색 설정 - 20개 카테고리, 5000+ 키워드 대응",
+  "changelog": [
+    {
+      "version": "3.0_MEGA",
+      "date": "2025-05-26",
+      "description": "메가 확장 - 4개→20개 카테고리, 키워드 전략 대폭 강화"
+    },
+    {
+      "version": "2.0.0",
+      "date": "2025-05-26",
+      "description": "web/shopping/category 제거, 블로그/카페 성공률 극대화"
+    }
+  ],
+
+  "enabled_services": ["blog", "cafe"],
+  "disabled_services": {
+    "web": "0% 성공률로 인한 비활성화",
+    "shopping": "API 엔드포인트 없음",
+    "category": "API 엔드포인트 없음"
+  },
+
+  "service_settings": {
+    "blog": {
+      "default_sort": "recency",
+      "default_size": 50,
+      "max_size": 50,
+      "api_parameters": {
+        "query": "",
+        "sort": "recency",
+        "page": 1,
+        "size": 50
+      },
+      "optimization": {
+        "keyword_enhancement": true,
+        "spacing_optimization": true,
+        "content_quality_filter": true,
+        "recency_boost": 0.3,
+        "tier_rotation": true
+      },
+      "target_content": {
+        "reviews": 1.0,
+        "usage_guides": 0.9,
+        "comparisons": 0.8,
+        "experiences": 0.7,
+        "ingredient_analysis": 0.9,
+        "brand_reviews": 0.8
+      },
+      "exclude_patterns": ["광고", "홍보", "판매", "스팸", "도배"],
+      "success_target": "95%"
+    },
+    
+    "cafe": {
+      "default_sort": "accuracy",
+      "default_size": 40,
+      "max_size": 40,
+      "api_parameters": {
+        "query": "",
+        "sort": "accuracy", 
+        "page": 1,
+        "size": 40
+      },
+      "optimization": {
+        "community_enhancement": true,
+        "intent_detection": true,
+        "relevance_boost": 0.4,
+        "engagement_preference": true,
+        "tier_rotation": true
+      },
+      "target_content": {
+        "recommendations": 1.0,
+        "questions": 0.9,
+        "discussions": 0.8,
+        "information": 0.7,
+        "purchase_advice": 0.9,
+        "professional_advice": 0.8
+      },
+      "community_signals": {
+        "comments": 0.3,
+        "engagement": 0.2,
+        "expert_responses": 0.4,
+        "qa_quality": 0.3
+      },
+      "success_target": "90%"
+    }
+  },
+
+  "mega_keyword_strategies": {
+    "01_뷰티_화장품": {
+      "blog": {
+        "tier1": ["화장품", "스킨케어", "크림", "에센스", "세럼", "메이크업"],
+        "tier2": ["히알루론산", "콜라겐", "레티놀", "나이아신아마이드", "비타민C", "세라마이드"],
+        "tier3": ["화장품 후기", "스킨케어 루틴", "성분 분석", "브랜드 비교"],
+        "sort": "recency",
+        "size": 50,
+        "focus": ["성분리뷰", "사용법", "효과분석", "브랜드비교"]
+      },
+      "cafe": {
+        "tier1": ["화장품", "스킨케어", "메이크업", "기초화장"],
+        "tier2": ["아모레퍼시픽", "LG생활건강", "올리브영", "코스맥스"],
+        "tier3": ["화장품 추천", "스킨케어 문의", "메이크업 팁", "제품 후기"],
+        "sort": "accuracy",
+        "size": 40,
+        "focus": ["제품추천", "구매문의", "사용법문의", "부작용상담"]
+      }
+    },
+
+    "02_건강_영양": {
+      "blog": {
+        "tier1": ["영양제", "비타민", "건강기능식품", "오메가3", "프로바이오틱스"],
+        "tier2": ["비타민D", "마그네슘", "아연", "코엔자임Q10", "밀크씨슬", "루테인"],
+        "tier3": ["영양제 후기", "성분 효과", "건기식 분석", "복용법"],
+        "sort": "recency", 
+        "size": 50,
+        "focus": ["성분효과", "복용후기", "부작용", "효능분석"]
+      },
+      "cafe": {
+        "tier1": ["영양제", "비타민", "건기식", "보충제", "건강식품"],
+        "tier2": ["종근당", "나우푸드", "아이허브", "코스트코영양제"],
+        "tier3": ["영양제 추천", "비타민 문의", "건기식 정보", "복용 상담"],
+        "sort": "accuracy",
+        "size": 40,
+        "focus": ["제품추천", "복용상담", "부작용문의", "효능정보"]
+      }
+    },
+
+    "03_생활용품": {
+      "blog": {
+        "tier1": ["세탁세제", "청소용품", "수납용품", "생활용품"],
+        "tier2": ["섬유유연제", "다목적세제", "정리함", "수납박스", "방향제"],
+        "tier3": ["세제 후기", "청소 팁", "수납 정리법", "생활 꿀팁"],
+        "sort": "recency",
+        "size": 45,
+        "focus": ["사용후기", "효과비교", "활용팁", "구매가이드"]
+      },
+      "cafe": {
+        "tier1": ["청소", "세탁", "수납", "정리"],
+        "tier2": ["락스", "베이킹소다", "이케아", "다이소"],
+        "tier3": ["청소 방법", "세탁 팁", "수납 아이디어", "정리 노하우"],
+        "sort": "accuracy",
+        "size": 35,
+        "focus": ["방법문의", "팁공유", "제품추천", "노하우"]
+      }
+    },
+
+    "04_주방_식품": {
+      "blog": {
+        "tier1": ["주방용품", "조리도구", "에어프라이어", "믹서기"],
+        "tier2": ["후라이팬", "냄비", "압력솥", "식기세척기", "정수기"],
+        "tier3": ["주방용품 후기", "조리법", "레시피", "사용법"],
+        "sort": "recency",
+        "size": 45,
+        "focus": ["제품리뷰", "조리법", "사용팁", "레시피"]
+      },
+      "cafe": {
+        "tier1": ["요리", "레시피", "주방", "조리"],
+        "tier2": ["쿠쿠", "쿠첸", "SK매직", "코웨이"],
+        "tier3": ["요리 팁", "레시피 공유", "주방용품 추천"],
+        "sort": "accuracy",
+        "size": 35,
+        "focus": ["레시피공유", "요리팁", "제품문의", "구매상담"]
+      }
+    },
+
+    "05_패션_의류": {
+      "blog": {
+        "tier1": ["패션", "의류", "옷", "스타일링"],
+        "tier2": ["원피스", "자켓", "청바지", "코트", "니트"],
+        "tier3": ["패션 후기", "스타일링 팁", "코디 추천"],
+        "sort": "recency",
+        "size": 40,
+        "focus": ["코디후기", "스타일링", "브랜드리뷰", "사이즈정보"]
+      },
+      "cafe": {
+        "tier1": ["패션", "옷", "코디", "스타일"],
+        "tier2": ["유니클로", "자라", "무신사", "브랜디"],
+        "tier3": ["코디 추천", "옷 문의", "사이즈 질문"],
+        "sort": "accuracy",
+        "size": 35,
+        "focus": ["코디추천", "사이즈문의", "브랜드정보", "구매상담"]
+      }
+    },
+
+    "06_농업_원예": {
+      "blog": {
+        "tier1": ["농기계", "원예", "농업", "정원"],
+        "tier2": ["예초기", "관리기", "분무기", "화분", "식물"],
+        "tier3": ["농기계 후기", "원예 팁", "식물 키우기"],
+        "sort": "recency",
+        "size": 35,
+        "focus": ["제품리뷰", "사용법", "재배팁", "관리법"]
+      },
+      "cafe": {
+        "tier1": ["농업", "원예", "농사", "재배"],
+        "tier2": ["벼농사", "채소", "과수", "화훼"],
+        "tier3": ["농업 정보", "재배 상담", "농기계 문의"],
+        "sort": "accuracy",
+        "size": 30,
+        "focus": ["기술상담", "재배정보", "장비문의", "경험공유"]
+      }
+    },
+
+    "07_공구_기계": {
+      "blog": {
+        "tier1": ["공구", "드릴", "전동공구", "기계"],
+        "tier2": ["그라인더", "샌더", "컷쏘", "렌치", "해머"],
+        "tier3": ["공구 후기", "사용법", "DIY 프로젝트"],
+        "sort": "recency",
+        "size": 35,
+        "focus": ["제품리뷰", "사용법", "DIY팁", "성능비교"]
+      },
+      "cafe": {
+        "tier1": ["공구", "기계", "수리", "작업"],
+        "tier2": ["보쉬", "마끼다", "디월트", "밀워키"],
+        "tier3": ["공구 추천", "수리 방법", "작업 팁"],
+        "sort": "accuracy",
+        "size": 30,
+        "focus": ["제품추천", "수리상담", "기술정보", "구매가이드"]
+      }
+    },
+
+    "08_전자_디지털": {
+      "blog": {
+        "tier1": ["스마트폰", "노트북", "컴퓨터", "가전"],
+        "tier2": ["아이폰", "갤럭시", "맥북", "에어팟", "iPad"],
+        "tier3": ["제품 리뷰", "성능 테스트", "사용 후기"],
+        "sort": "recency",
+        "size": 45,
+        "focus": ["성능리뷰", "사용후기", "비교테스트", "구매가이드"]
+      },
+      "cafe": {
+        "tier1": ["스마트폰", "컴퓨터", "가전", "디지털"],
+        "tier2": ["삼성", "애플", "LG", "소니"],
+        "tier3": ["제품 추천", "기술 문의", "구매 상담"],
+        "sort": "accuracy",
+        "size": 35,
+        "focus": ["제품추천", "기술상담", "구매문의", "비교정보"]
+      }
+    },
+
+    "09_자동차_교통": {
+      "blog": {
+        "tier1": ["자동차", "차량용품", "타이어", "오일"],
+        "tier2": ["블랙박스", "네비게이션", "카시트", "썬팅"],
+        "tier3": ["자동차 용품 후기", "정비 팁", "드라이빙 팁"],
+        "sort": "recency",
+        "size": 35,
+        "focus": ["제품리뷰", "정비팁", "사용후기", "성능테스트"]
+      },
+      "cafe": {
+        "tier1": ["자동차", "정비", "차량", "드라이빙"],
+        "tier2": ["현대", "기아", "벤츠", "BMW"],
+        "tier3": ["차량 문의", "정비 상담", "용품 추천"],
+        "sort": "accuracy",
+        "size": 30,
+        "focus": ["정비상담", "차량문의", "용품추천", "기술정보"]
+      }
+    },
+
+    "10_스포츠_레저": {
+      "blog": {
+        "tier1": ["운동", "헬스", "피트니스", "스포츠"],
+        "tier2": ["홈트레이닝", "등산", "캠핑", "골프", "수영"],
+        "tier3": ["운동 후기", "장비 리뷰", "운동법"],
+        "sort": "recency",
+        "size": 40,
+        "focus": ["장비리뷰", "운동후기", "훈련법", "경험담"]
+      },
+      "cafe": {
+        "tier1": ["운동", "스포츠", "헬스", "레저"],
+        "tier2": ["헬스장", "등산", "낚시", "골프"],
+        "tier3": ["운동 팁", "장비 추천", "동호회"],
+        "sort": "accuracy",
+        "size": 35,
+        "focus": ["운동팁", "장비추천", "동호회정보", "경험공유"]
+      }
+    },
+
+    "11_반려동물": {
+      "blog": {
+        "tier1": ["반려동물", "강아지", "고양이", "펫"],
+        "tier2": ["사료", "간식", "용품", "건강", "훈련"],
+        "tier3": ["반려동물 후기", "사료 리뷰", "훈련법"],
+        "sort": "recency",
+        "size": 40,
+        "focus": ["제품리뷰", "사육팁", "건강정보", "행동분석"]
+      },
+      "cafe": {
+        "tier1": ["반려동물", "펫", "강아지", "고양이"],
+        "tier2": ["로얄캐닌", "힐스", "오리젠", "펫샵"],
+        "tier3": ["펫 상담", "사료 추천", "건강 문의"],
+        "sort": "accuracy",
+        "size": 35,
+        "focus": ["사육상담", "건강문의", "제품추천", "행동상담"]
+      }
+    },
+
+    "12_육아_교육": {
+      "blog": {
+        "tier1": ["육아", "유아", "교육", "아이"],
+        "tier2": ["이유식", "장난감", "유모차", "카시트", "교구"],
+        "tier3": ["육아 후기", "제품 리뷰", "교육법"],
+        "sort": "recency",
+        "size": 45,
+        "focus": ["육아후기", "제품리뷰", "교육정보", "발달정보"]
+      },
+      "cafe": {
+        "tier1": ["육아", "맘", "아이", "교육"],
+        "tier2": ["어린이집", "유치원", "초등학교", "학원"],
+        "tier3": ["육아 상담", "교육 정보", "제품 추천"],
+        "sort": "accuracy",
+        "size": 40,
+        "focus": ["육아상담", "교육정보", "제품추천", "경험공유"]
+      }
+    },
+
+    "13_문구_사무": {
+      "blog": {
+        "tier1": ["문구", "사무용품", "필기구", "노트"],
+        "tier2": ["볼펜", "다이어리", "프린터", "복사기"],
+        "tier3": ["문구 후기", "사무용품 리뷰", "업무 팁"],
+        "sort": "recency",
+        "size": 30,
+        "focus": ["제품리뷰", "사용후기", "업무팁", "효율성"]
+      },
+      "cafe": {
+        "tier1": ["사무", "문구", "업무", "오피스"],
+        "tier2": ["모나미", "파버카스텔", "HP", "캐논"],
+        "tier3": ["사무용품 추천", "업무 팁", "문구 정보"],
+        "sort": "accuracy",
+        "size": 25,
+        "focus": ["제품추천", "업무효율", "사용팁", "구매정보"]
+      }
+    },
+
+    "14_인테리어_가구": {
+      "blog": {
+        "tier1": ["인테리어", "가구", "홈데코", "리모델링"],
+        "tier2": ["소파", "침대", "테이블", "조명", "커튼"],
+        "tier3": ["인테리어 후기", "가구 리뷰", "꾸미기 팁"],
+        "sort": "recency",
+        "size": 40,
+        "focus": ["인테리어후기", "가구리뷰", "꾸미기팁", "공간활용"]
+      },
+      "cafe": {
+        "tier1": ["인테리어", "가구", "홈", "데코"],
+        "tier2": ["이케아", "한샘", "리바트", "현대리바트"],
+        "tier3": ["인테리어 상담", "가구 추천", "꾸미기 팁"],
+        "sort": "accuracy",
+        "size": 35,
+        "focus": ["인테리어상담", "가구추천", "꾸미기팁", "공간설계"]
+      }
+    },
+
+    "15_건축_자재": {
+      "blog": {
+        "tier1": ["건축", "자재", "시공", "리모델링"],
+        "tier2": ["타일", "페인트", "목재", "철물", "단열재"],
+        "tier3": ["자재 후기", "시공 과정", "DIY"],
+        "sort": "recency",
+        "size": 30,
+        "focus": ["자재리뷰", "시공후기", "DIY팁", "성능비교"]
+      },
+      "cafe": {
+        "tier1": ["건축", "시공", "자재", "공사"],
+        "tier2": ["타일", "페인트", "목재", "시멘트"],
+        "tier3": ["시공 문의", "자재 상담", "업체 추천"],
+        "sort": "accuracy",
+        "size": 25,
+        "focus": ["시공상담", "자재문의", "업체추천", "기술정보"]
+      }
+    },
+
+    "16_의료_복지": {
+      "blog": {
+        "tier1": ["의료기기", "건강관리", "재활", "복지"],
+        "tier2": ["혈압계", "혈당계", "마사지기", "휠체어"],
+        "tier3": ["의료기기 후기", "건강 정보", "사용법"],
+        "sort": "recency",
+        "size": 35,
+        "focus": ["제품리뷰", "건강정보", "사용후기", "효과분석"]
+      },
+      "cafe": {
+        "tier1": ["건강", "의료", "복지", "간병"],
+        "tier2": ["병원", "약국", "요양", "재활"],
+        "tier3": ["건강 상담", "의료 정보", "복지 문의"],
+        "sort": "accuracy",
+        "size": 30,
+        "focus": ["건강상담", "의료정보", "복지문의", "경험공유"]
+      }
+    },
+
+    "17_여행_캠핑": {
+      "blog": {
+        "tier1": ["여행", "캠핑", "등산", "아웃도어"],
+        "tier2": ["텐트", "침낭", "백팩", "등산화", "캠핑용품"],
+        "tier3": ["여행 후기", "캠핑 장비 리뷰", "등산 팁"],
+        "sort": "recency",
+        "size": 40,
+        "focus": ["여행후기", "장비리뷰", "캠핑팁", "코스정보"]
+      },
+      "cafe": {
+        "tier1": ["여행", "캠핑", "등산", "낚시"],
+        "tier2": ["코베아", "네이처하이크", "빅아그네스"],
+        "tier3": ["여행 정보", "캠핑 팁", "장비 추천"],
+        "sort": "accuracy",
+        "size": 35,
+        "focus": ["여행정보", "캠핑팁", "장비추천", "코스추천"]
+      }
+    },
+
+    "18_취미_문화": {
+      "blog": {
+        "tier1": ["취미", "문화", "예술", "창작"],
+        "tier2": ["악기", "미술", "수공예", "독서", "수집"],
+        "tier3": ["취미 후기", "작품 만들기", "문화 체험"],
+        "sort": "recency",
+        "size": 35,
+        "focus": ["취미후기", "작품소개", "문화체험", "창작팁"]
+      },
+      "cafe": {
+        "tier1": ["취미", "문화", "예술", "동호회"],
+        "tier2": ["기타", "피아노", "그림", "독서"],
+        "tier3": ["취미 정보", "동호회", "문화 활동"],
+        "sort": "accuracy",
+        "size": 30,
+        "focus": ["취미정보", "동호회활동", "문화정보", "창작공유"]
+      }
+    },
+
+    "19_게임_엔터": {
+      "blog": {
+        "tier1": ["게임", "엔터테인먼트", "영화", "음악"],
+        "tier2": ["플스5", "닌텐도", "Xbox", "PC게임", "모바일게임"],
+        "tier3": ["게임 리뷰", "공략", "엔터 소식"],
+        "sort": "recency",
+        "size": 40,
+        "focus": ["게임리뷰", "엔터소식", "공략정보", "신작정보"]
+      },
+      "cafe": {
+        "tier1": ["게임", "엔터", "오락", "콘텐츠"],
+        "tier2": ["롤", "배그", "피파", "마인크래프트"],
+        "tier3": ["게임 정보", "공략", "엔터 소식"],
+        "sort": "accuracy",
+        "size": 35,
+        "focus": ["게임정보", "공략공유", "엔터소식", "커뮤니티"]
+      }
+    },
+
+    "20_계절_이벤트": {
+      "blog": {
+        "tier1": ["계절용품", "이벤트", "선물", "파티"],
+        "tier2": ["여름용품", "겨울용품", "크리스마스", "생일"],
+        "tier3": ["계절 준비", "이벤트 후기", "선물 추천"],
+        "sort": "recency",
+        "size": 35,
+        "focus": ["계절정보", "이벤트후기", "선물가이드", "준비팁"]
+      },
+      "cafe": {
+        "tier1": ["계절", "이벤트", "선물", "기념일"],
+        "tier2": ["명절", "휴가", "파티", "축제"],
+        "tier3": ["이벤트 정보", "선물 추천", "준비 팁"],
+        "sort": "accuracy",
+        "size": 30,
+        "focus": ["이벤트정보", "선물추천", "준비팁", "아이디어"]
+      }
+    }
+  },
+
+  "tier_rotation_strategy": {
+    "daily_rotation": {
+      "tier1_coverage": 100,
+      "tier2_coverage": 40,
+      "tier3_coverage": 20,
+      "categories_per_day": 10,
+      "keywords_per_category": 20
+    },
+    "weekly_rotation": {
+      "tier1_coverage": 100,
+      "tier2_coverage": 80,
+      "tier3_coverage": 50,
+      "full_category_cycle": true
+    },
+    "monthly_evaluation": {
+      "performance_analysis": true,
+      "keyword_effectiveness": true,
+      "category_rebalancing": true,
+      "tier_adjustment": true
+    }
+  },
+
+  "quality_control": {
+    "content_filters": {
+      "min_content_length": 100,
+      "max_ad_ratio": 0.2,
+      "exclude_keywords": ["판매", "구매", "홍보", "광고", "스팸", "도배"],
+      "prefer_keywords": ["후기", "사용", "경험", "추천", "정보", "분석", "팁", "방법"],
+      "freshness_preference": 0.3,
+      "authority_boost": 0.2
+    },
+    
+    "diversity_rules": {
+      "max_same_domain": 5,
+      "max_same_author": 3,
+      "prefer_different_sources": true,
+      "temporal_distribution": true,
+      "category_balance": true,
+      "platform_balance": true
+    },
+    
+    "relevance_scoring": {
+      "title_keyword_match": 0.4,
+      "content_keyword_match": 0.3,
+      "platform_relevance": 0.15,
+      "freshness": 0.1,
+      "engagement": 0.05,
+      "min_threshold": 0.65
+    },
+
+    "mega_expansion_filters": {
+      "ingredient_focus": 0.8,
+      "brand_preference": 0.7,
+      "category_depth": 0.6,
+      "subcategory_relevance": 0.75,
+      "tier_consistency": 0.7
+    }
+  },
+
+  "retry_logic": {
+    "zero_results": {
+      "enabled": true,
+      "strategies": [
+        "tier_downgrade",
+        "keyword_simplification", 
+        "spacing_adjustment",
+        "synonym_expansion",
+        "category_fallback"
+      ],
+      "max_attempts": 5,
+      "backoff_factor": 1.2
+    },
+    
+    "low_quality": {
+      "enabled": true,
+      "threshold": 0.6,
+      "actions": [
+        "refine_keywords",
+        "adjust_sort",
+        "increase_size",
+        "tier_upgrade"
+      ],
+      "quality_boost_attempts": 3
+    },
+    
+    "api_errors": {
+      "network_retry": 3,
+      "backoff_factor": 2.0,
+      "quota_pause": 600,
+      "circuit_breaker": true,
+      "fallback_tier": "tier1"
+    }
+  },
+
+  "performance_monitoring": {
+    "success_rate_tracking": {
+      "blog": "target 95%",
+      "cafe": "target 90%",
+      "combined": "target 92%",
+      "tier1": "target 95%",
+      "tier2": "target 85%",
+      "tier3": "target 70%"
+    },
+    
+    "quality_metrics": {
+      "avg_relevance_score": "target 0.75",
+      "content_diversity": "target 0.85",
+      "freshness_ratio": "target 0.7",
+      "engagement_rate": "target 0.6"
+    },
+    
+    "mega_expansion_metrics": {
+      "category_coverage": "target 100%",
+      "subcategory_penetration": "target 80%",
+      "ingredient_keyword_success": "target 85%",
+      "brand_keyword_success": "target 80%",
+      "daily_collection_volume": "target 2500+"
+    },
+    
+    "alerts": {
+      "success_rate_below": 80,
+      "quality_score_below": 0.6,
+      "zero_results_streak": 5,
+      "category_failure_rate": 30,
+      "daily_volume_below": 2000
+    }
+  },
+
+  "daily_operations": {
+    "mega_tier_schedule": {
+      "tier1_keywords": {
+        "frequency": "매일",
+        "coverage": "100%",
+        "services": ["blog", "cafe"],
+        "rotation_interval": 24,
+        "priority": "highest"
+      },
+      "tier2_keywords": {
+        "frequency": "격일",
+        "coverage": "50%", 
+        "services": ["blog", "cafe"],
+        "rotation_interval": 48,
+        "priority": "medium"
+      },
+      "tier3_keywords": {
+        "frequency": "주 3회",
+        "coverage": "35%",
+        "services": ["blog", "cafe"],
+        "rotation_interval": 72,
+        "priority": "low"
+      }
+    },
+
+    "category_scheduling": {
+      "peak_categories": {
+        "morning": ["뷰티_화장품", "건강_영양", "육아_교육"],
+        "afternoon": ["생활용품", "주방_식품", "패션_의류"],
+        "evening": ["전자_디지털", "게임_엔터", "취미_문화"]
+      },
+      "specialized_timing": {
+        "농업_원예": "농번기 집중",
+        "계절_이벤트": "시즌별 집중",
+        "자동차_교통": "주말 집중"
+      }
+    }
+  },
+
+  "endpoint_configuration": {
+    "kakao_api": {
+      "base_url": "https://dapi.kakao.com/v2/search",
+      "blog_endpoint": "/blog",
+      "cafe_endpoint": "/cafe",
+      "auth_header": "Authorization: KakaoAK {API_KEY}",
+      "rate_limits": {
+        "requests_per_second": 5,
+        "daily_quota": 100000,
+        "burst_limit": 20
+      },
+      "mega_expansion_limits": {
+        "concurrent_requests": 8,
+        "category_batch_size": 5,
+        "keyword_batch_size": 10,
+        "adaptive_throttling": true
+      }
+    }
+  },
+
+  "metadata": {
+    "platform": "kakao",
+    "active_services": 2,
+    "inactive_services": 3,
+    "focus": "mega_expansion_blog_cafe_maximization",
+    "total_categories": 20,
+    "total_subcategories": 150,
+    "total_keywords": 5000,
+    "expected_daily_collection": "2500-3500건",
+    "target_consistency": "95%",
+    "optimization_level": "maximum_coverage",
+    "last_optimization": "2025-05-26"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "keyword": "미국 아마존 판매 방법",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "lastBuildDate": "Fri, 30 May 2025 19:27:38 +0900",
+      "total": 4187257,
+      "start": 1,
+      "display": 5,
+      "items": [
+        {
+          "title": "<b>아마존</b> 북미 마켓플레이스",
+          "link": "https://sell.amazon.co.kr/global-selling/north-america",
+          "description": "<b>아마존</b> <b>미국</b>, <b>아마존</b> 캐나다, <b>아마존</b> 멕시코 등 <b>아마존</b> 북미 마켓플레이스에서의 <b>판매</b>를 고려하고 계신가요? 해외 시장 진출의 가장 빠른 진입로가 되어 줄 <b>아마존</b> 대표 마켓플레이스에 대해 자세히 확인해보세요."
+        },
+        {
+          "title": "<b>아마존</b> 셀러로 <b>판매</b>하는 <b>방법</b>, 한국에서 <b>아마존 판매</b> 시작하기",
+          "link": "https://blog.hectodata.co.kr/amajon-selreoro-panmaehaneun-bangbeob-hangugeseo-amajon-panmae-sijaghagi/",
+          "description": "FBA는 제품을 <b>아마존</b> 창고로 보내면 <b>아마존</b>이 배송과 고객 서비스를 대신 처리하는 방식으로, 초보자에게 추천됩니다. 반면, FBM은 셀러가 직접 배송과 반품을 관리하는 방식으로, 초기 비용 절약에 유리합니다. 또한, <b>미국</b> 내 <b>판매</b>를 위해서는 세금 등록과 IRS의 EIN 발급 여부를 확인해야 합니다."
+        },
+        {
+          "title": "<b>아마존 판매</b> 상품 등록 <b>방법</b>",
+          "link": "https://sell.amazon.co.kr/start/listing",
+          "description": "<b>아마존</b>에서 <b>판매</b> 가능한 상품 요건을 확인하고, 카테고리 승인, 브랜드 승인 및 바코드 등록 여부 등을 확인함으로써 <b>아마존</b>에 상품을 리스팅하는 <b>방법</b>을 살펴보세요."
+        },
+        {
+          "title": "<b>아마존</b> 셀러 계정 등록 <b>방법</b>",
+          "link": "https://sell.amazon.co.kr/start/registration",
+          "description": "🌍 보다 원활한 <b>판매</b>를 위해 추가적인 <b>판매</b> 도구들을 이용해 볼 수 있지만, 필수적인 <b>판매</b> 준비 3단계 (계정 가입, 상품 리스팅 및 FBA 발송 완료)를 완료하는 것만으로도 <b>아마존 판매</b> 개시가 가능합니다. <b>아마존 판매</b>를 결심하셨다면, 다음의 <b>판매</b> 절차 A-to-Z 시리즈를 따라 필수 <b>판매</b> 준비 3단계를 함께 준비해보도록 하겠습니다."
+        },
+        {
+          "title": "아이포터-<b>아마존</b>직구<b>방법</b>",
+          "link": "https://www.iporter.com/ko/shopping-info/shopping-guide",
+          "description": "전 세계 많은 쇼퍼들에게 다양한 제품을 최저가로 <b>판매</b>하고 있습니다. 또한 <b>아마존</b> 닷컴은 없는 게 없는 쇼핑몰이기 때문에 <b>아마존</b> 직구<b>방법</b>만 알고 있어도 실속적인 해외직구가 가능합니다. <b>아마존</b>닷컴은 글로벌 온라인 쇼핑몰의 웹 표준으로서 <b>아마존</b>닷컴의 쇼핑패턴은 많은 해외 온라인 쇼핑몰의 주문<b>방법</b>과 동일한 패턴이 적용됩니다. 그럼, <b>아마존</b>닷컴의 쇼핑<b>방법</b>에 대해..."
+        }
+      ]
+    }
+  },
+  "timestamp": "2025-05-30T19:27:38.825690",
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-05-30T19:27:38.825727",
+    "query_type": "keyword",
+    "keyword": "미국 아마존 판매 방법",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-05-30\\20250530_192738_naver_web_미국_아마존_판매_방법.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

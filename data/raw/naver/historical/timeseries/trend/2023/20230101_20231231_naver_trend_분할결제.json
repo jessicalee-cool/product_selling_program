@@ -1,0 +1,272 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "분할결제",
+      "keywords": [
+        "분할결제"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 45.21739
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 49.56521
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 47.82608
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 48.26086
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 43.91304
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 53.69565
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 52.82608
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 47.60869
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 48.04347
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 49.34782
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 50.43478
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 45.43478
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 47.60869
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 49.7826
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 41.73913
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 45.86956
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 46.30434
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 47.60869
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 40.86956
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 45.65217
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 39.56521
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 43.26086
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 41.08695
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 45
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 42.60869
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 100
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 84.56521
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 57.60869
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 64.13043
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 57.82608
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 48.26086
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 47.82608
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 50
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 48.04347
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 50.65217
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 51.95652
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 51.30434
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 44.7826
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 49.34782
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 36.08695
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 41.95652
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 48.04347
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 42.17391
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 52.3913
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 48.69565
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 42.82608
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 45.21739
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 57.60869
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 60.43478
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 49.56521
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 56.08695
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 52.60869
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 45.86956
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:13:57.993722",
+    "query_type": "keyword",
+    "keyword": "분할결제",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_분할결제.json",
+    "api_module": "trend",
+    "safe_keyword": "분할결제",
+    "collected_at": "2025-07-29T22:13:57.994137",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

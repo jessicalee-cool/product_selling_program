@@ -1,0 +1,232 @@
+{
+  "success": true,
+  "data": [
+    {
+      "title": "화장품 OEM 성공",
+      "category": [
+        "50000002"
+      ],
+      "data": [
+        {
+          "period": "2025-05-02",
+          "ratio": 81.26091
+        },
+        {
+          "period": "2025-05-03",
+          "ratio": 81.74104
+        },
+        {
+          "period": "2025-05-04",
+          "ratio": 80.79624
+        },
+        {
+          "period": "2025-05-05",
+          "ratio": 86.55401
+        },
+        {
+          "period": "2025-05-06",
+          "ratio": 98.79129
+        },
+        {
+          "period": "2025-05-07",
+          "ratio": 97.16442
+        },
+        {
+          "period": "2025-05-08",
+          "ratio": 95.53286
+        },
+        {
+          "period": "2025-05-09",
+          "ratio": 90.50271
+        },
+        {
+          "period": "2025-05-10",
+          "ratio": 89.84091
+        },
+        {
+          "period": "2025-05-11",
+          "ratio": 99.51346
+        },
+        {
+          "period": "2025-05-12",
+          "ratio": 100
+        },
+        {
+          "period": "2025-05-13",
+          "ratio": 96.20095
+        },
+        {
+          "period": "2025-05-14",
+          "ratio": 91.93746
+        },
+        {
+          "period": "2025-05-15",
+          "ratio": 86.18673
+        },
+        {
+          "period": "2025-05-16",
+          "ratio": 75.76321
+        },
+        {
+          "period": "2025-05-17",
+          "ratio": 72.45508
+        },
+        {
+          "period": "2025-05-18",
+          "ratio": 83.65603
+        },
+        {
+          "period": "2025-05-19",
+          "ratio": 85.94523
+        },
+        {
+          "period": "2025-05-20",
+          "ratio": 83.01077
+        },
+        {
+          "period": "2025-05-21",
+          "ratio": 80.62429
+        },
+        {
+          "period": "2025-05-22",
+          "ratio": 79.60396
+        },
+        {
+          "period": "2025-05-23",
+          "ratio": 71.68917
+        },
+        {
+          "period": "2025-05-24",
+          "ratio": 68.8952
+        },
+        {
+          "period": "2025-05-25",
+          "ratio": 76.96413
+        },
+        {
+          "period": "2025-05-26",
+          "ratio": 79.65004
+        },
+        {
+          "period": "2025-05-27",
+          "ratio": 77.12766
+        },
+        {
+          "period": "2025-05-28",
+          "ratio": 74.39055
+        },
+        {
+          "period": "2025-05-29",
+          "ratio": 71.59146
+        },
+        {
+          "period": "2025-05-30",
+          "ratio": 65.42748
+        },
+        {
+          "period": "2025-05-31",
+          "ratio": 74.00375
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "search_time": "2025-06-01T22:56:30.713956",
+    "query_type": "keyword",
+    "keyword": "화장품 OEM 성공",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-06-01\\20250601_225630_naver_shopping_insight_화장품_OEM_성공.json",
+    "data_type": "shopping_insight"
+  },
+  "trend_analysis": {
+    "data_points": 30,
+    "start_date": "2025-05-02",
+    "end_date": "2025-05-31",
+    "min_value": 65.42748,
+    "max_value": 100.0,
+    "avg_value": 83.22736666666667,
+    "std_dev": 9.73717777401055,
+    "volatility": 0.11699490400806326,
+    "trend_direction": "하락",
+    "growth_rate": -16.51,
+    "trend_slope": -0.7454604004449386,
+    "trend_strength": "보통",
+    "recent_trend": {
+      "avg": 74.16501,
+      "growth": -3.8464411927998157,
+      "volatility": 0.06269981420116702
+    }
+  },
+  "pattern_analysis": {
+    "weekly_pattern": {
+      "월": {
+        "avg": 88.04,
+        "count": 4
+      },
+      "화": {
+        "avg": 88.78,
+        "count": 4
+      },
+      "수": {
+        "avg": 86.03,
+        "count": 4
+      },
+      "목": {
+        "avg": 83.23,
+        "count": 4
+      },
+      "금": {
+        "avg": 76.93,
+        "count": 5
+      },
+      "토": {
+        "avg": 77.39,
+        "count": 5
+      },
+      "일": {
+        "avg": 85.23,
+        "count": 4
+      }
+    },
+    "peak_days": [
+      "화"
+    ],
+    "low_days": [
+      "금"
+    ],
+    "cyclical_pattern": "주간"
+  },
+  "predictions": {
+    "next_day": 73.42,
+    "next_week": 68.95,
+    "confidence": "중간",
+    "method": "단순이동평균",
+    "next_day_range": {
+      "min": 63.68,
+      "max": 83.16
+    },
+    "next_week_range": {
+      "min": 54.34,
+      "max": 83.56
+    }
+  },
+  "composite_metrics": {
+    "trend_score": 20,
+    "stability_score": 70,
+    "momentum_score": 50,
+    "overall_score": 44,
+    "market_phase": "조정기"
+  },
+  "trend_summary": {
+    "main_trend": "하락 트렌드 (-16.5% 감소)",
+    "key_insights": [
+      "주요 검색일: 화"
+    ],
+    "recommendations": [],
+    "risk_level": "높음"
+  },
+  "mapping_confidence": 1.0,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

@@ -1,0 +1,53 @@
+{
+  "api_version": "v1",
+  "base_url": "https://openapi.naver.com",
+  "last_updated": "2025-06-12",
+  "supported_collectors": ["basic", "enhanced"],
+  "endpoints": {
+    "search": {
+      "web": "/v1/search/webkr",
+      "blog": "/v1/search/blog",
+      "news": "/v1/search/news",
+      "shop": "/v1/search/shop"
+    },
+    "trend": {
+      "datalab": "/v1/datalab/search"
+    },
+    "shopping_insight": {
+      "age": "/v1/datalab/shopping/category/keyword/age",
+      "gender": "/v1/datalab/shopping/category/keyword/gender",
+      "device": "/v1/datalab/shopping/category/keyword/device"
+    }
+  },
+  "request_timeout": 30,
+  "default_headers": {
+    "User-Agent": "구매대행분석/1.0",
+    "Accept": "application/json"
+  },
+  "request_delay_ms": 100,
+  "retry": {
+    "max_retries": 3,
+    "backoff_factor": 1.5,
+    "status_forcelist": [429, 500, 502, 503, 504]
+  },
+  "shopping_insight_config": {
+    "method": "POST",
+    "content_type": "application/json",
+    "auth_required": true,
+    "request_format": {
+      "category": "string",
+      "keyword": "string",
+      "device": "string",
+      "ages": "array",
+      "gender": "string"
+    },
+    "supported_categories": [
+      "50000000", "50000001", "50000002", "50000003", "50000004",
+      "50000005", "50000006", "50000007", "50000008", "50000009",
+      "50000010", "50000011", "50000012", "50000013", "50000014"
+    ],
+    "supported_time_units": ["date", "week", "month"],
+    "supported_devices": ["pc", "mo"],
+    "supported_genders": ["m", "f"]
+  }
+}

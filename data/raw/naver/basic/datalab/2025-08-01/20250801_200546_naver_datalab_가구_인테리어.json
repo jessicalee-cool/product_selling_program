@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "results": {
+    "가구/인테리어": {
+      "avg_score": 0,
+      "rank": 1,
+      "error": "데이터 없음"
+    }
+  },
+  "search_volume_comparison": {
+    "가구/인테리어": {
+      "avg_score": 0,
+      "rank": 1,
+      "error": "데이터 없음"
+    }
+  },
+  "ranking_summary": [],
+  "metadata": {
+    "keywords": [
+      "가구/인테리어"
+    ],
+    "period": "2025-06-20 ~ 2025-08-01",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-01T20:05:46.893712",
+    "search_time": "2025-08-01T20:05:46.893730",
+    "query_type": "keyword",
+    "keyword": "가구/인테리어",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-01\\20250801_200546_naver_datalab_가구_인테리어.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.7,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

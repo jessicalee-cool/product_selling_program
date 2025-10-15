@@ -1,0 +1,195 @@
+{
+  "expansion_info": {
+    "type": "keyword",
+    "original_keyword": "검버섯관리성분",
+    "group_count": 5,
+    "expanded_count": 25,
+    "group_size": 5,
+    "expansion_method": "multi_call_keyword",
+    "source": "recovery_from_save",
+    "data_type": "trend"
+  },
+  "startDate": "2025-07-14",
+  "endDate": "2025-08-17",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "검버섯관리성분_그룹1",
+      "keywords": [
+        "하이드로퀴논",
+        "레티노이드",
+        "아데노신",
+        "펩타이드",
+        "레스베라트롤"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 93.04548
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 84.54895
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 95.69776
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 76.34541
+        }
+      ]
+    },
+    {
+      "title": "검버섯관리성분_그룹2",
+      "keywords": [
+        "비타민E",
+        "글루타티온",
+        "비타민A",
+        "글리콜산",
+        "락틱산"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 83.93215
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 76.46877
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 73.9707
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 81.26445
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 72.81418
+        }
+      ]
+    },
+    {
+      "title": "검버섯관리성분_그룹3",
+      "keywords": [
+        "시트르산",
+        "피틴산",
+        "리놀레산",
+        "선인장추출물",
+        "알로에폴리사카라이드"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 8.12644
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 6.21434
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 5.64379
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 6.22976
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 5.18118
+        }
+      ]
+    },
+    {
+      "title": "검버섯관리성분_그룹4",
+      "keywords": [
+        "키토산",
+        "콘드로이틴설페이트",
+        "황금추출물",
+        "황련추출물",
+        "백작약추출물"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 19.75327
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 18.36545
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 17.54818
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 19.33693
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 16.43793
+        }
+      ]
+    },
+    {
+      "title": "검버섯관리성분_그룹5",
+      "keywords": [
+        "시호추출물",
+        "매실추출물",
+        "산수유추출물",
+        "구기자추출물",
+        "루신"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 4.98072
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 3.02235
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 1.85042
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 2.43639
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 2.63685
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-08-17T18:25:47.505514",
+    "query_type": "keyword",
+    "keyword": "검버섯관리성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-17\\20250817_182547_naver_trend_검버섯관리성분.json",
+    "data_type": "trend"
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

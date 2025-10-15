@@ -1,0 +1,598 @@
+{
+  "version": "2.0.0",
+  "last_updated": "2025-06-01",
+  "changelog": [
+    {
+      "version": "2.0.0",
+      "date": "2025-06-01", 
+      "description": "13개 확장 카테고리 추가 - 탈모/검버섯/구매대행/마케팅/뉴스 카테고리"
+    },
+    {
+      "version": "1.0.0",
+      "date": "2025-05-07",
+      "description": "네이버 카테고리 향상 파일 최초 생성 - 플랫폼별 분리 마스터 플랜 적용"
+    }
+  ],
+  "enabled": true,
+  "settings": {
+    "min_confidence": 0.7,
+    "max_results": 5,
+    "cache_ttl": 86400,
+    "use_ai_assistance": true,
+    "fallback_strategy": "keyword_matching",
+    "normalize_input": true,
+    "context_awareness": true
+  },
+  "classification_strategies": {
+    "exact_match": {
+      "enabled": true,
+      "confidence": 1.0,
+      "priority": 1,
+      "case_sensitive": false,
+      "normalize_whitespace": true
+    },
+    "partial_match": {
+      "enabled": true,
+      "min_confidence": 0.6,
+      "priority": 2,
+      "min_match_length": 3,
+      "max_distance": 2,
+      "word_boundary_match": true
+    },
+    "similarity_match": {
+      "enabled": true,
+      "min_confidence": 0.3,
+      "priority": 3,
+      "algorithm": "levenshtein",
+      "max_distance": 5,
+      "use_ngram": true,
+      "ngram_size": 3
+    },
+    "semantic_match": {
+      "enabled": true,
+      "min_confidence": 0.5,
+      "priority": 4,
+      "use_embeddings": true,
+      "embedding_model": "universal",
+      "cosine_threshold": 0.7
+    },
+    "context_match": {
+      "enabled": true,
+      "min_confidence": 0.6,
+      "priority": 5,
+      "use_surrounding_text": true,
+      "window_size": 10,
+      "use_product_description": true
+    },
+    "// ===== 262번 문서 핵심 구상 - ingredient_match 전략 추가 =====": "구분선",
+    "ingredient_match": {
+      "enabled": true,
+      "min_confidence": 0.7,
+      "priority": 6,
+      "use_paths_ingredients": true,
+      "ingredients_source": "config/paths/ingredients/",
+      "trend_based_boost": true,
+      "seasonal_adjustment": true,
+      "category_cross_reference": true
+    }
+  },
+  "keyword_weights": {
+    "title": 1.0,
+    "brand": 0.8,
+    "model": 0.9,
+    "description": 0.6,
+    "attributes": 0.7,
+    "tags": 0.5
+  },
+  "category_boosts": {
+    "패션의류": 1.2,
+    "디지털": 1.1,
+    "가구/인테리어": 1.0,
+    "패션잡화": 1.1,
+    "뷰티": 1.1,
+    "// ===== 2025-06-01 확장 카테고리 부스트 설정 =====": "구분선",
+    "탈모관리": 1.3,
+    "검버섯관리": 1.3,
+    "화장품마케팅": 1.2,
+    "건강기능식품마케팅": 1.2,
+    "중국구매대행전망": 1.4,
+    "해외역구매대행": 1.4,
+    "명품구매대행": 1.3,
+    "아마존입점": 1.4,
+    "매일경제톱10": 1.2,
+    "한국경제톱10": 1.2,
+    "조선일보톱10": 1.1,
+    "중앙일보톱10": 1.1,
+    "동아일보톱10": 1.1,
+    "화장품성분": 1.5,
+    "건강기능식품성분": 1.5
+  },
+  "category_keywords": {
+    "패션의류": {
+      "primary": ["의류", "옷", "패션", "의상", "복장", "의복", "웨어"],
+      "secondary": ["셔츠", "바지", "코트", "자켓", "스커트", "드레스", "정장"],
+      "excluded": ["가방", "신발", "액세서리", "소품"]
+    },
+    "패션잡화": {
+      "primary": ["잡화", "액세서리", "소품", "패션소품"],
+      "secondary": ["가방", "신발", "모자", "벨트", "지갑", "장갑", "스카프"],
+      "excluded": ["의류", "화장품", "전자제품"]
+    },
+    "뷰티": {
+      "primary": ["화장품", "미용", "뷰티", "코스메틱", "스킨케어"],
+      "secondary": ["립스틱", "파운데이션", "마스카라", "아이섀도우", "크림", "로션", "세럼"],
+      "excluded": ["의류", "가구", "전자제품"],
+      "// ===== 262번 문서 핵심 구상 - ingredients 섹션 =====": "구분선",
+      "ingredients": {
+        "trending_ingredients": {
+          "나이아신아마이드": {
+            "trend": 9.5,
+            "growth_rate": "+47%",
+            "효능": ["미백", "모공관리", "톤업"],
+            "category": "미백성분",
+            "boost_weight": 2.0,
+            "source": "config/paths/ingredients/cosmetics.json"
+          },
+          "히알루론산": {
+            "trend": 9.5,
+            "growth_rate": "+38%",
+            "효능": ["보습", "탄력", "수분보유"],
+            "category": "보습성분",
+            "boost_weight": 2.0,
+            "source": "config/paths/ingredients/cosmetics.json"
+          },
+          "센텔라아시아티카": {
+            "trend": 9.5,
+            "growth_rate": "+35%",
+            "효능": ["진정", "민감성분"],
+            "category": "진정성분",
+            "boost_weight": 1.8,
+            "source": "config/paths/ingredients/cosmetics.json"
+          },
+          "레티놀": {
+            "trend": 9.2,
+            "growth_rate": "+42%",
+            "효능": ["노화방지", "주름개선"],
+            "category": "안티에이징성분",
+            "boost_weight": 1.7,
+            "source": "config/paths/ingredients/cosmetics.json"
+          }
+        },
+        "ingredient_categories": {
+          "미백성분": ["나이아신아마이드", "비타민C", "알부틴", "트라넥삼산"],
+          "보습성분": ["히알루론산", "세라마이드", "글리세린", "콜라겐"],
+          "진정성분": ["센텔라아시아티카", "어성초", "티트리", "알로에"],
+          "안티에이징성분": ["레티놀", "펩타이드", "아데노신", "콜라겐"]
+        },
+        "seasonal_patterns": {
+          "봄": ["진정성분", "민감성분"],
+          "여름": ["자외선차단", "오일컨트롤", "진정성분"],
+          "가을": ["보습성분", "영양성분"],
+          "겨울": ["고보습", "재생성분", "안티에이징성분"]
+        },
+        "paths_integration": {
+          "enabled": true,
+          "source_path": "config/paths/ingredients/",
+          "auto_sync": true,
+          "update_frequency": "daily"
+        }
+      }
+    },
+    "디지털": {
+      "primary": ["전자제품", "디지털", "가전", "전자기기", "IT", "테크"],
+      "secondary": ["스마트폰", "태블릿", "노트북", "컴퓨터", "카메라", "이어폰", "헤드폰"],
+      "excluded": ["의류", "가구", "화장품"]
+    },
+    "가구/인테리어": {
+      "primary": ["가구", "인테리어", "홈퍼니싱", "가정용품", "홈데코"],
+      "secondary": ["소파", "침대", "책상", "의자", "테이블", "조명", "수납장"],
+      "excluded": ["의류", "전자제품", "화장품"]
+    },
+    
+    "// ===== 2025-06-01 확장 카테고리 키워드 매핑 =====": "구분선",
+    "// === 상품 관련 확장 카테고리 ===": "구분선",
+    
+    "탈모관리": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_상품관련",
+      "primary": ["탈모", "발모", "두피케어", "모발관리", "탈모치료"],
+      "secondary": ["탈모샴푸", "발모제", "미녹시딜", "피나스테리드", "두피토닉", "모발이식"],
+      "excluded": ["염색", "파마", "헤어스타일", "미용실"],
+      "// ===== 262번 문서 핵심 구상 - 탈모관리 ingredients =====": "구분선",
+      "ingredients": {
+        "trending_ingredients": {
+          "비오틴": {
+            "trend": 9.0,
+            "growth_rate": "+35%",
+            "효능": ["모발강화", "두피건강"],
+            "category": "발모성분",
+            "boost_weight": 2.0,
+            "source": "config/paths/ingredients/cosmetics.json > 발모/두피케어성분"
+          },
+          "미녹시딜": {
+            "trend": 9.0,
+            "growth_rate": "+40%",
+            "효능": ["발모촉진", "혈행개선"],
+            "category": "발모성분",
+            "boost_weight": 2.0,
+            "source": "config/paths/ingredients/cosmetics.json > 발모/두피케어성분"
+          },
+          "쏘팔메토": {
+            "trend": 8.5,
+            "growth_rate": "+30%",
+            "효능": ["DHT억제", "탈모방지"],
+            "category": "발모성분",
+            "boost_weight": 1.8,
+            "source": "config/paths/ingredients/cosmetics.json > 발모/두피케어성분"
+          }
+        },
+        "paths_integration": {
+          "enabled": true,
+          "source_path": "config/paths/ingredients/cosmetics.json",
+          "target_section": "발모/두피케어성분",
+          "auto_expansion": true
+        }
+      }
+    },
+    
+    "검버섯관리": {
+      "_added_date": "2025-06-01", 
+      "_category_type": "확장_상품관련",
+      "primary": ["검버섯", "색소침착", "기미", "잡티", "멜라닌"],
+      "secondary": ["미백크림", "레이저토닝", "하이드로퀴논", "트레티노인", "색소개선"],
+      "excluded": ["주름", "탄력", "보습", "클렌징"],
+      "// ===== 262번 문서 핵심 구상 - 검버섯관리 ingredients =====": "구분선",
+      "ingredients": {
+        "trending_ingredients": {
+          "하이드로퀴논": {
+            "trend": 8.0,
+            "growth_rate": "+25%",
+            "효능": ["멜라닌억제", "미백"],
+            "category": "미백성분",
+            "boost_weight": 2.0,
+            "source": "config/paths/ingredients/cosmetics.json > 검버섯/색소침착케어성분"
+          },
+          "레티노이드": {
+            "trend": 8.5,
+            "growth_rate": "+32%",
+            "효능": ["색소개선", "각질제거"],
+            "category": "미백성분",
+            "boost_weight": 1.8,
+            "source": "config/paths/ingredients/cosmetics.json > 검버섯/색소침착케어성분"
+          },
+          "트라넥삼산": {
+            "trend": 8.5,
+            "growth_rate": "+28%",
+            "효능": ["멜라닌억제", "진정"],
+            "category": "미백성분",
+            "boost_weight": 1.7,
+            "source": "config/paths/ingredients/cosmetics.json > 검버섯/색소침착케어성분"
+          }
+        },
+        "paths_integration": {
+          "enabled": true,
+          "source_path": "config/paths/ingredients/cosmetics.json",
+          "target_section": "검버섯/색소침착케어성분",
+          "auto_expansion": true
+        }
+      }
+    },
+    
+    "중국구매대행전망": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_상품관련", 
+      "primary": ["중국구매대행", "타오바오", "중국직구", "배송대행"],
+      "secondary": ["관세", "통관", "환율", "중국쇼핑", "대행업체", "중국상품"],
+      "excluded": ["국내쇼핑", "한국제품", "직접구매"]
+    },
+    
+    "해외역구매대행": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_상품관련",
+      "primary": ["해외판매", "역직구", "글로벌진출", "수출대행"],
+      "secondary": ["아마존셀러", "이베이", "해외쇼핑몰", "K뷰티", "K푸드"],
+      "excluded": ["국내판매", "직접판매", "오프라인"]
+    },
+    
+    "화장품마케팅": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_상품관련",
+      "primary": ["뷰티마케팅", "화장품광고", "브랜드전략", "마케팅전략"],
+      "secondary": ["인플루언서마케팅", "SNS마케팅", "브랜딩", "제품런칭"],
+      "excluded": ["제품개발", "성분연구", "제조공정"],
+      "ingredients_link": "cosmetics.json > 전체"
+    },
+    
+    "건강기능식품마케팅": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_상품관련",
+      "primary": ["건기식마케팅", "홈쇼핑", "건강식품광고", "영양제마케팅"],
+      "secondary": ["TV광고", "온라인마케팅", "브랜드마케팅", "타겟마케팅"],
+      "excluded": ["제품개발", "임상시험", "허가신청"],
+      "ingredients_link": "health_supplements.json > 전체"
+    },
+    
+    "명품구매대행": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_상품관련",
+      "primary": ["명품대행", "럭셔리", "명품직구", "해외명품"],
+      "secondary": ["정품인증", "명품할인", "면세점", "아울렛", "진품검증"],
+      "excluded": ["짝퉁", "레플리카", "가품", "모조품"]
+    },
+    
+    "아마존입점": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_상품관련",
+      "primary": ["아마존셀러", "아마존FBA", "글로벌셀링", "해외판매"],
+      "secondary": ["아마존광고", "키워드최적화", "리뷰관리", "FBM"],
+      "excluded": ["국내쇼핑몰", "오프라인판매", "직접판매"]
+    },
+    
+    "// === 뉴스 관련 확장 카테고리 ===": "구분선",
+    
+    "매일경제톱10": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_뉴스관련",
+      "primary": ["매일경제", "경제뉴스", "증시뉴스", "부동산뉴스"],
+      "secondary": ["경제정책", "기업뉴스", "금융뉴스", "투자정보"],
+      "excluded": ["연예뉴스", "스포츠뉴스", "사회뉴스"]
+    },
+    
+    "한국경제톱10": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_뉴스관련", 
+      "primary": ["한국경제", "기업뉴스", "산업뉴스", "경제분석"],
+      "secondary": ["기업실적", "산업전망", "투자정보", "M&A"],
+      "excluded": ["정치뉴스", "사회뉴스", "문화뉴스"]
+    },
+    
+    "조선일보톱10": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_뉴스관련",
+      "primary": ["조선일보", "정치뉴스", "사회뉴스", "종합뉴스"],
+      "secondary": ["정치분석", "사회이슈", "오피니언", "사설"],
+      "excluded": ["경제전문", "스포츠전문", "연예전문"]
+    },
+    
+    "중앙일보톱10": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_뉴스관련",
+      "primary": ["중앙일보", "종합뉴스", "정치분석", "사회분석"],
+      "secondary": ["경제전망", "문화뉴스", "라이프뉴스", "JTBC"],
+      "excluded": ["전문지", "업계지", "지역지"]
+    },
+    
+    "동아일보톱10": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_뉴스관련",
+      "primary": ["동아일보", "교육뉴스", "과학뉴스", "종합뉴스"],
+      "secondary": ["교육정책", "과학기술", "문화예술", "사회공헌"],
+      "excluded": ["경제전문", "정치전문", "스포츠전문"]
+    },
+    
+    "// === 성분 중심 확장 카테고리 (2개) ===": "구분선",
+    
+    "화장품성분": {
+      "_added_date": "2025-06-04",
+      "_category_type": "확장_성분중심",
+      "primary": ["화장품성분", "뷰티성분", "스킨케어성분", "코스메틱성분", "미용성분"],
+      "secondary": ["히알루론산", "레티놀", "나이아신아마이드", "비타민C", "세라마이드", "콜라겐", "펩타이드", "아데노신"],
+      "excluded": ["화장품브랜드", "화장품가격", "화장품리뷰", "화장품추천"],
+      "ingredients": {
+        "trending_ingredients": {
+          "히알루론산": {
+            "trend": 9.5,
+            "growth_rate": "+38%",
+            "효능": ["보습", "탄력", "수분보유"],
+            "category": "보습성분",
+            "boost_weight": 2.0,
+            "source": "config/paths/ingredients/cosmetics.json"
+          },
+          "레티놀": {
+            "trend": 9.2,
+            "growth_rate": "+42%",
+            "효능": ["노화방지", "주름개선"],
+            "category": "안티에이징성분",
+            "boost_weight": 1.9,
+            "source": "config/paths/ingredients/cosmetics.json"
+          },
+          "나이아신아마이드": {
+            "trend": 9.5,
+            "growth_rate": "+47%",
+            "효능": ["미백", "모공관리", "톤업"],
+            "category": "미백성분",
+            "boost_weight": 2.0,
+            "source": "config/paths/ingredients/cosmetics.json"
+          },
+          "세라마이드": {
+            "trend": 8.8,
+            "growth_rate": "+35%",
+            "효능": ["장벽강화", "보습"],
+            "category": "보습성분",
+            "boost_weight": 1.8,
+            "source": "config/paths/ingredients/cosmetics.json"
+          }
+        },
+        "paths_integration": {
+          "enabled": true,
+          "source_path": "config/paths/ingredients/cosmetics.json",
+          "auto_expansion": true
+        }
+      }
+    },
+    
+    "건강기능식품성분": {
+      "_added_date": "2025-06-04",
+      "_category_type": "확장_성분중심",
+      "primary": ["건강기능식품성분", "건기식성분", "영양성분", "기능성원료", "건강성분"],
+      "secondary": ["오메가3", "루테인", "홍삼", "유산균", "비타민D", "마그네슘", "아연", "비오틴"],
+      "excluded": ["건기식브랜드", "건기식가격", "건기식리뷰", "건기식추천"],
+      "ingredients": {
+        "trending_ingredients": {
+          "홍삼": {
+            "trend": 9.8,
+            "growth_rate": "+55%",
+            "효능": ["면역력증진", "피로회복"],
+            "category": "면역성분",
+            "boost_weight": 2.2,
+            "source": "config/paths/ingredients/health_supplements.json"
+          },
+          "루테인": {
+            "trend": 9.0,
+            "growth_rate": "+40%",
+            "효능": ["눈건강", "시력보호"],
+            "category": "눈건강성분",
+            "boost_weight": 1.9,
+            "source": "config/paths/ingredients/health_supplements.json"
+          },
+          "오메가3": {
+            "trend": 8.5,
+            "growth_rate": "+30%",
+            "효능": ["심혈관건강", "뇌건강"],
+            "category": "지방산성분",
+            "boost_weight": 1.7,
+            "source": "config/paths/ingredients/health_supplements.json"
+          },
+          "유산균": {
+            "trend": 8.8,
+            "growth_rate": "+35%",
+            "효능": ["장건강", "면역력"],
+            "category": "프로바이오틱스",
+            "boost_weight": 1.8,
+            "source": "config/paths/ingredients/health_supplements.json"
+          }
+        },
+        "paths_integration": {
+          "enabled": true,
+          "source_path": "config/paths/ingredients/health_supplements.json",
+          "auto_expansion": true
+        }
+      }
+    }
+  },
+  "attribute_mappings": {
+    "color": {
+      "aliases": ["색상", "컬러", "colour"],
+      "values": {
+        "black": ["검정", "검은색", "블랙"],
+        "white": ["흰색", "화이트", "하얀색"],
+        "red": ["빨간색", "빨강", "레드"],
+        "blue": ["파란색", "파랑", "블루"],
+        "green": ["녹색", "초록", "그린"]
+      },
+      "weight": 0.7
+    },
+    "size": {
+      "aliases": ["사이즈", "크기", "규격"],
+      "values": {
+        "small": ["소형", "S", "스몰"],
+        "medium": ["중형", "M", "미디움"],
+        "large": ["대형", "L", "라지"],
+        "extra_large": ["특대형", "XL", "엑스라지"]
+      },
+      "weight": 0.6
+    },
+    "material": {
+      "aliases": ["소재", "재질", "재료"],
+      "values": {
+        "cotton": ["면", "코튼", "순면"],
+        "polyester": ["폴리에스터", "폴리", "합성섬유"],
+        "leather": ["가죽", "레더", "천연가죽"],
+        "metal": ["금속", "메탈", "철제"],
+        "wood": ["나무", "목재", "우드"]
+      },
+      "weight": 0.8
+    }
+  },
+  "brand_category_affinity": {
+    "애플": ["디지털"],
+    "삼성전자": ["디지털", "가전제품"],
+    "LG전자": ["디지털", "가전제품"],
+    "자라": ["패션의류", "패션잡화"],
+    "H&M": ["패션의류"],
+    "이케아": ["가구/인테리어"],
+    "한샘": ["가구/인테리어"],
+    "에뛰드": ["뷰티"],
+    "이니스프리": ["뷰티"]
+  },
+  "synonyms": {
+    "스마트폰": ["휴대폰", "핸드폰", "모바일폰", "셀폰"],
+    "노트북": ["랩탑", "컴퓨터", "PC", "맥북"],
+    "TV": ["텔레비전", "티비", "텔레비젼", "모니터"],
+    "운동화": ["스니커즈", "신발", "러닝화", "스포츠화"],
+    "소파": ["쇼파", "쿠치", "카우치", "다이반"],
+    "화장품": ["메이크업", "코스메틱", "뷰티제품", "미용품"]
+  },
+  "ai_enhancement": {
+    "enabled": true,
+    "confidence_threshold": 0.5,
+    "model": "claude-processor",
+    "use_product_context": true,
+    "use_user_history": true,
+    "use_trending_data": true,
+    "fallback_to_rules": true,
+    "max_processing_time_ms": 500,
+    "// ===== 262번 문서 핵심 구상 - AI Enhancement 확장 =====": "구분선",
+    "ingredients_integration": {
+      "enabled": true,
+      "source_path": "config/paths/ingredients/",
+      "auto_expansion": true,
+      "trend_based_priority": true,
+      "seasonal_adjustment": true,
+      "age_based_filtering": true,
+      "use_ingredients_data": true,
+      "auto_ingredient_expansion": true
+    },
+    "advanced_optimization": {
+      "semantic_analysis": true,
+      "context_awareness": true,
+      "multi_dimensional_scoring": true,
+      "real_time_adaptation": true,
+      "ingredient_based_expansion": true
+    },
+    "api_optimization": {
+      "blog_optimization": {
+        "ingredient_query_patterns": [
+          "{ingredient} 후기",
+          "{ingredient} 효과", 
+          "{ingredient} 사용법",
+          "{ingredient} 부작용",
+          "{ingredient} vs {alternative}"
+        ]
+      },
+      "shopping_optimization": {
+        "ingredient_search_patterns": [
+          "{ingredient} 함유",
+          "{ingredient} {percentage}%",
+          "{ingredient} 고함량",
+          "{ingredient} 세럼"
+        ]
+      },
+      "insight_optimization": {
+        "ingredient_analysis_dimensions": [
+          "검색량_트렌드",
+          "연령별_선호도",
+          "계절별_패턴",
+          "브랜드별_점유율"
+        ]
+      }
+    }
+  },
+  "naver_specific": {
+    "use_naver_shopping_categories": true,
+    "use_naver_trend_data": true,
+    "api_integration": {
+      "enabled": true,
+      "endpoint": "/v1/search/shop/categories",
+      "rate_limit": 100,
+      "timeout_ms": 3000
+    },
+    "category_id_format": "numeric_with_subcategory"
+  },
+  "metadata": {
+    "platform": "naver",
+    "creator": "구매대행분석 시스템",
+    "update_schedule": "monthly",
+    "last_training": "2025-05-01"
+  }
+}

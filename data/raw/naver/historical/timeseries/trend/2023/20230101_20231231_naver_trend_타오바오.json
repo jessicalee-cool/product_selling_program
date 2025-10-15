@@ -1,0 +1,272 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "타오바오",
+      "keywords": [
+        "타오바오"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 74.49823
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 84.51131
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 85.9876
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 73.93043
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 77.93961
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 88.95746
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 92.10753
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 89.98938
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 88.30325
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 84.98037
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 89.60179
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 87.16271
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 90.27328
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 87.77001
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 87.01212
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 89.6561
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 91.06821
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 85.70864
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 79.58377
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 84.22741
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 84.29407
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 79.4949
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 84.23729
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 82.49932
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 84.99024
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 82.24504
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 84.52366
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 79.54427
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 87.10099
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 79.18384
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 75.33265
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 74.62167
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 80.61816
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 77.74952
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 84.0867
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 88.14279
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 88.28844
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 89.93013
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 84.71375
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 65.85281
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 81.74142
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 88.05885
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 87.94282
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 86.96027
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 95.38845
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 100
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 95.23045
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 90.77196
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 90.38931
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 90.52015
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 87.08618
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 74.71301
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 69.69906
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:14:13.130443",
+    "query_type": "keyword",
+    "keyword": "타오바오",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_타오바오.json",
+    "api_module": "trend",
+    "safe_keyword": "타오바오",
+    "collected_at": "2025-07-29T22:14:13.130911",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

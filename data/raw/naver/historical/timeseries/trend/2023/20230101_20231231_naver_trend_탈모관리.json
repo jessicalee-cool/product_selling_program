@@ -1,0 +1,276 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "탈모관리",
+      "keywords": [
+        "탈모관리"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 85.81235
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 87.29977
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 89.5881
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 84.43935
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 87.87185
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 89.01601
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 100
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 92.67734
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 85.01144
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 89.01601
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 80.32036
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 87.5286
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 90.16018
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 83.63844
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 79.97711
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 82.03661
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 81.92219
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 82.72311
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 78.26086
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 95.65217
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 81.69336
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 79.40503
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 76.08695
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 56.40732
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 57.6659
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 61.78489
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 52.40274
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 54.2334
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 49.88558
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 60.41189
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 66.24713
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 72.88329
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 60.52631
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 74.82837
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 71.05263
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 76.20137
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 72.31121
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 74.25629
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 77.91762
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 60.64073
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 75.0572
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 73.68421
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 75.85812
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 71.96796
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 65.78947
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 68.87871
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 64.87414
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 72.42562
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 66.59038
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 67.62013
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 64.98855
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 66.24713
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 64.53089
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    },
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:12:31.609227",
+    "query_type": "keyword",
+    "keyword": "탈모관리",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_탈모관리.json",
+    "api_module": "trend",
+    "safe_keyword": "탈모관리",
+    "collected_at": "2025-07-29T22:12:31.609562",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

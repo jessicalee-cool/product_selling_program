@@ -1,0 +1,213 @@
+{
+  "version": "3.0",
+  "description": "Historical data processing configuration",
+  "created_date": "2025-08-15",
+  
+  "historical": {
+    "data_range": {
+      "start_date": "2023-01-01",
+      "end_date": "2025-07-31",
+      "total_months": 31,
+      "data_points_target": 31000
+    },
+    
+    "data_sources": {
+      "primary": {
+        "type": "existing_raw",
+        "path": "data/raw/naver/historical",
+        "format": "json",
+        "structure": {
+          "year_folder": true,
+          "month_folder": true,
+          "file_pattern": "*_keyword.json"
+        }
+      },
+      "secondary": {
+        "type": "processed_archive",
+        "path": "data/processed/naver/archive",
+        "format": "json",
+        "available": false
+      }
+    },
+    
+    "processing_strategy": {
+      "method": "reprocess_existing",
+      "description": "Reprocess existing RAW data with current pipeline",
+      "batch_size": 100,
+      "parallel_processing": false,
+      "memory_optimization": true,
+      "checkpoint_interval": 500
+    },
+    
+    "reprocessing_rules": {
+      "apply_current_pipeline": true,
+      "levels_to_process": ["level0", "level1", "level2", "level3"],
+      "skip_level4": true,
+      "quality_threshold_override": {
+        "enabled": false,
+        "reason": "Use same quality standards for consistency"
+      },
+      "preserve_original_metadata": true
+    },
+    
+    "data_validation": {
+      "check_completeness": true,
+      "required_fields": [
+        "keyword",
+        "date",
+        "source",
+        "data"
+      ],
+      "date_format": "YYYY-MM-DD",
+      "handle_missing": {
+        "strategy": "interpolate",
+        "max_gap_days": 7,
+        "fallback": "skip"
+      }
+    },
+    
+    "analysis_settings": {
+      "time_series": {
+        "minimum_data_points": 6,
+        "aggregation_level": "monthly",
+        "missing_data_threshold": 0.3,
+        "interpolation_method": "linear"
+      },
+      
+      "seasonality_detection": {
+        "enabled": true,
+        "methods": ["decomposition", "fourier", "autocorrelation"],
+        "period_detection": "auto",
+        "confidence_threshold": 0.7
+      },
+      
+      "trend_calculation": {
+        "enabled": true,
+        "methods": ["linear_regression", "moving_average", "exponential_smoothing"],
+        "window_sizes": [7, 30, 90],
+        "smoothing_factor": 0.3
+      },
+      
+      "anomaly_detection": {
+        "enabled": true,
+        "methods": ["z_score", "isolation_forest", "seasonal_decomposition"],
+        "sensitivity": "medium",
+        "threshold": 3.0
+      }
+    },
+    
+    "prediction_settings": {
+      "methods": {
+        "linear": {
+          "enabled": true,
+          "weight": 0.2,
+          "description": "Simple linear projection"
+        },
+        "seasonal": {
+          "enabled": true,
+          "weight": 0.4,
+          "description": "Seasonal ARIMA model"
+        },
+        "ml_based": {
+          "enabled": true,
+          "weight": 0.4,
+          "description": "Machine learning ensemble",
+          "models": ["random_forest", "gradient_boosting"]
+        }
+      },
+      
+      "horizon_months": 5,
+      "confidence_intervals": [0.5, 0.8, 0.95],
+      "validation_method": "time_series_cv",
+      "min_training_months": 12
+    },
+    
+    "storage_optimization": {
+      "compression": {
+        "enabled": true,
+        "algorithm": "gzip",
+        "level": 6
+      },
+      "archiving": {
+        "enabled": true,
+        "older_than_months": 12,
+        "archive_path": "data/archive/historical"
+      },
+      "sampling": {
+        "enabled": false,
+        "rate": 1.0,
+        "reason": "Keep all data for accuracy"
+      }
+    },
+    
+    "performance_optimization": {
+      "chunk_processing": {
+        "enabled": true,
+        "chunk_size_mb": 50,
+        "max_memory_mb": 2048
+      },
+      "caching": {
+        "enabled": true,
+        "cache_processed_results": true,
+        "cache_ttl_hours": 168
+      },
+      "progress_tracking": {
+        "enabled": true,
+        "checkpoint_file": "logs/historical_progress.json",
+        "resume_on_failure": true
+      }
+    },
+    
+    "output_structure": {
+      "historical_analysis": {
+        "path": "data/processed/naver/historical_analysis",
+        "structure": {
+          "timeline": {
+            "description": "Time series data by period",
+            "format": "json",
+            "files": ["monthly.json", "weekly.json", "daily.json"]
+          },
+          "trends": {
+            "description": "Trend analysis results",
+            "format": "json",
+            "files": ["overall_trend.json", "seasonal_patterns.json", "anomalies.json"]
+          },
+          "statistics": {
+            "description": "Statistical summaries",
+            "format": "json",
+            "files": ["summary_stats.json", "correlations.json", "distributions.json"]
+          }
+        }
+      },
+      
+      "predictions": {
+        "path": "data/processed/naver/predictions",
+        "format": "json",
+        "files": ["forecast.json", "confidence_intervals.json", "model_performance.json"]
+      }
+    },
+    
+    "reporting": {
+      "generate_report": true,
+      "report_format": "json",
+      "include_visualizations": false,
+      "report_sections": [
+        "executive_summary",
+        "data_coverage",
+        "trend_analysis",
+        "seasonality_patterns",
+        "anomalies_detected",
+        "future_predictions",
+        "confidence_metrics"
+      ]
+    },
+    
+    "error_handling": {
+      "on_missing_data": "interpolate_or_skip",
+      "on_processing_error": "log_and_continue",
+      "on_validation_failure": "mark_as_invalid",
+      "max_errors_before_abort": 100,
+      "error_log_path": "logs/historical_errors.log"
+    }
+  }
+}

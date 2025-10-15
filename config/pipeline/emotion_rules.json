@@ -1,0 +1,159 @@
+{
+  "version": "3.0",
+  "description": "Emotion and sentiment analysis rules for Level 2 processing",
+  "created_date": "2025-08-15",
+  
+  "sentiment_analysis": {
+    "basic_sentiment": {
+      "description": "Basic positive/negative/neutral classification",
+      "categories": {
+        "positive": {
+          "score_range": [0.6, 1.0],
+          "keywords": ["good", "excellent", "recommend", "satisfied", "best", "love", "perfect", "great"],
+          "korean_keywords": ["좋아요", "추천", "만족", "최고", "훌륭", "좋음", "굿", "베스트"]
+        },
+        "neutral": {
+          "score_range": [0.4, 0.6],
+          "keywords": ["okay", "normal", "average", "so-so", "typical"],
+          "korean_keywords": ["보통", "그저그래", "평범", "일반적", "무난"]
+        },
+        "negative": {
+          "score_range": [0.0, 0.4],
+          "keywords": ["bad", "poor", "terrible", "worst", "hate", "disappoint", "awful"],
+          "korean_keywords": ["별로", "최악", "나쁨", "실망", "불만", "안좋음", "비추"]
+        }
+      }
+    },
+    
+    "emotion_categories": {
+      "description": "Detailed emotion classification",
+      "primary_emotions": {
+        "joy": {
+          "indicators": ["happy", "excited", "delighted", "pleased"],
+          "korean_indicators": ["기쁨", "행복", "즐거움", "만족감"],
+          "weight": 1.2
+        },
+        "trust": {
+          "indicators": ["reliable", "trustworthy", "authentic", "genuine"],
+          "korean_indicators": ["믿음직", "신뢰", "진짜", "정품"],
+          "weight": 1.5
+        },
+        "fear": {
+          "indicators": ["worried", "concerned", "afraid", "risky"],
+          "korean_indicators": ["걱정", "불안", "우려", "위험"],
+          "weight": 0.7
+        },
+        "surprise": {
+          "indicators": ["unexpected", "amazing", "shocking", "unbelievable"],
+          "korean_indicators": ["놀라움", "대박", "충격", "믿기지않음"],
+          "weight": 1.0
+        },
+        "sadness": {
+          "indicators": ["disappointed", "sad", "unhappy", "regret"],
+          "korean_indicators": ["실망", "슬픔", "후회", "아쉬움"],
+          "weight": 0.6
+        },
+        "disgust": {
+          "indicators": ["disgusting", "terrible", "horrible", "unacceptable"],
+          "korean_indicators": ["역겨움", "최악", "끔찍", "못쓰겠음"],
+          "weight": 0.4
+        },
+        "anger": {
+          "indicators": ["angry", "furious", "mad", "irritated"],
+          "korean_indicators": ["화남", "분노", "짜증", "열받음"],
+          "weight": 0.5
+        },
+        "anticipation": {
+          "indicators": ["looking forward", "expecting", "hope", "waiting"],
+          "korean_indicators": ["기대", "희망", "설렘", "기다림"],
+          "weight": 1.1
+        }
+      }
+    },
+    
+    "context_modifiers": {
+      "description": "Context-based sentiment modification",
+      "negation": {
+        "keywords": ["not", "no", "never", "without", "hardly"],
+        "korean_keywords": ["아니", "안", "못", "없", "절대"],
+        "impact": "reverse_sentiment"
+      },
+      "intensifiers": {
+        "strong": {
+          "keywords": ["very", "extremely", "really", "absolutely", "totally"],
+          "korean_keywords": ["매우", "정말", "진짜", "완전", "너무"],
+          "multiplier": 1.5
+        },
+        "moderate": {
+          "keywords": ["quite", "pretty", "fairly", "somewhat"],
+          "korean_keywords": ["꽤", "제법", "상당히", "어느정도"],
+          "multiplier": 1.2
+        },
+        "weak": {
+          "keywords": ["slightly", "a bit", "a little", "somewhat"],
+          "korean_keywords": ["약간", "조금", "살짝", "다소"],
+          "multiplier": 0.8
+        }
+      }
+    },
+    
+    "domain_specific": {
+      "description": "Domain-specific sentiment patterns",
+      "shopping": {
+        "positive_indicators": ["fast delivery", "good price", "authentic", "worth buying"],
+        "negative_indicators": ["fake", "overpriced", "slow delivery", "poor quality"],
+        "weight_adjustment": 1.2
+      },
+      "blog": {
+        "positive_indicators": ["detailed review", "helpful", "informative", "honest"],
+        "negative_indicators": ["advertisement", "sponsored", "biased", "shallow"],
+        "weight_adjustment": 1.0
+      },
+      "news": {
+        "positive_indicators": ["breakthrough", "success", "innovation", "growth"],
+        "negative_indicators": ["crisis", "failure", "problem", "controversy"],
+        "weight_adjustment": 0.9
+      },
+      "cafe": {
+        "positive_indicators": ["community favorite", "recommended", "verified", "experienced"],
+        "negative_indicators": ["spam", "misleading", "complaint", "warning"],
+        "weight_adjustment": 1.1
+      }
+    },
+    
+    "scoring_method": {
+      "base_score_calculation": "keyword_matching + context_analysis",
+      "final_score_formula": "base_score * context_modifier * domain_weight",
+      "confidence_calculation": {
+        "high": {"min_indicators": 5, "confidence": 0.9},
+        "medium": {"min_indicators": 3, "confidence": 0.7},
+        "low": {"min_indicators": 1, "confidence": 0.5}
+      }
+    },
+    
+    "output_format": {
+      "sentiment_score": "float (0.0 to 1.0)",
+      "sentiment_label": "string (positive/neutral/negative)",
+      "emotion_scores": {
+        "joy": "float",
+        "trust": "float",
+        "fear": "float",
+        "surprise": "float",
+        "sadness": "float",
+        "disgust": "float",
+        "anger": "float",
+        "anticipation": "float"
+      },
+      "confidence": "float (0.0 to 1.0)",
+      "dominant_emotion": "string",
+      "context_notes": "array of strings"
+    },
+    
+    "processing_rules": {
+      "min_text_length": 20,
+      "language_detection": true,
+      "mixed_language_support": true,
+      "emoji_analysis": true,
+      "save_emotion_report": true
+    }
+}

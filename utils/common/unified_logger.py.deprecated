@@ -1,0 +1,360 @@
+"""
+통합 로깅 시스템 - 전면 개선 버전
+모든 모듈에서 일관되게 사용할 수 있는 로깅 인터페이스
+"""
+
+import json
+import logging
+import logging.config
+import os
+import sys
+from datetime import datetime
+from pathlib import Path
+from typing import Dict, Optional, Any, Union
+from functools import wraps
+import traceback
+
+# 기존 logging_utils 임포트
+from utils.common.logging_utils import get_logging_utils, LoggingUtils
+
+
+class UnifiedLogger:
+    """통합 로거 클래스 - 모든 모듈에서 사용"""
+    
+    _instance = None
+    _loggers = {}
+    
+    def __new__(cls):
+        if cls._instance is None:
+            cls._instance = super().__new__(cls)
+            cls._instance._initialized = False
+        return cls._instance
+    
+    def __init__(self):
+        if self._initialized:
+            return
+        
+        self.base_utils = get_logging_utils()
+        self._setup_unified_logging()
+        self._initialized = True
+    
+    def _setup_unified_logging(self):
+        """통합 로깅 시스템 초기화"""
+        # 로그 디렉토리 생성
+        log_dir = Path("D:/구매대행분석/logs")
+        log_dir.mkdir(parents=True, exist_ok=True)
+        
+        # 카테고리별 하위 디렉토리 생성
+        categories = ['api', 'collectors', 'utils', 'errors', 'performance']
+        for category in categories:
+            (log_dir / category).mkdir(exist_ok=True)
+    
+    @classmethod
+    def get_logger(cls, name: str, category: str = 'general') -> logging.Logger:
+        """
+        통합 로거 가져오기
+        
+        Args:
+            name: 모듈명 (__name__ 사용 권장)
+            category: 로그 카테고리 (api, collectors, utils, errors, performance)
+        
+        Returns:
+            설정된 로거 인스턴스
+        """
+        instance = cls()
+        
+        # 캐시 확인
+        logger_key = f"{category}.{name}"
+        if logger_key in cls._loggers:
+            return cls._loggers[logger_key]
+        
+        # 새 로거 생성
+        logger = instance.base_utils.get_logger(logger_key)
+        
+        # JSON 포맷터 추가
+        instance._add_json_handler(logger, category)
+        
+        # 성능 모니터링 추가
+        instance._add_performance_tracking(logger)
+        
+        # 캐시 저장
+        cls._loggers[logger_key] = logger
+        
+        return logger
+    
+    def _add_json_handler(self, logger: logging.Logger, category: str):
+        """JSON 형식 핸들러 추가"""
+        json_file = Path(f"D:/구매대행분석/logs/{category}/{category}.json")
+        
+        # JSON 파일 핸들러
+        json_handler = logging.handlers.RotatingFileHandler(
+            json_file,
+            maxBytes=10*1024*1024,  # 10MB
+            backupCount=5,
+            encoding='utf-8'
+        )
+        json_handler.setLevel(logging.DEBUG)
+        
+        # JSON 포맷터
+        json_handler.setFormatter(JsonLogFormatter())
+        logger.addHandler(json_handler)
+    
+    def _add_performance_tracking(self, logger: logging.Logger):
+        """성능 추적 기능 추가"""
+        original_debug = logger.debug
+        original_info = logger.info
+        
+        def tracked_log(level_func, msg, *args, **kwargs):
+            # 성능 메타데이터 추가
+            extra = kwargs.get('extra', {})
+            extra['timestamp'] = datetime.now().isoformat()
+            extra['thread_id'] = threading.get_ident()
+            kwargs['extra'] = extra
+            
+            return level_func(msg, *args, **kwargs)
+        
+        logger.debug = lambda msg, *args, **kwargs: tracked_log(original_debug, msg, *args, **kwargs)
+        logger.info = lambda msg, *args, **kwargs: tracked_log(original_info, msg, *args, **kwargs)
+    
+    @staticmethod
+    def log_api_call(func):
+        """API 호출 로깅 데코레이터"""
+        @wraps(func)
+        def wrapper(*args, **kwargs):
+            logger = UnifiedLogger.get_logger(func.__module__, 'api')
+            
+            # 시작 로그
+            logger.info(f"API Call Started: {func.__name__}", extra={
+                'function': func.__name__,
+                'args_count': len(args),
+                'kwargs_keys': list(kwargs.keys())
+            })
+            
+            start_time = datetime.now()
+            
+            try:
+                result = func(*args, **kwargs)
+                
+                # 성공 로그
+                elapsed = (datetime.now() - start_time).total_seconds()
+                logger.info(f"API Call Success: {func.__name__}", extra={
+                    'function': func.__name__,
+                    'elapsed_seconds': elapsed,
+                    'status': 'success'
+                })
+                
+                return result
+                
+            except Exception as e:
+                # 에러 로그
+                elapsed = (datetime.now() - start_time).total_seconds()
+                logger.error(f"API Call Failed: {func.__name__}", extra={
+                    'function': func.__name__,
+                    'elapsed_seconds': elapsed,
+                    'status': 'error',
+                    'error_type': type(e).__name__,
+                    'error_message': str(e),
+                    'traceback': traceback.format_exc()
+                })
+                raise
+        
+        return wrapper
+    
+    @staticmethod
+    def log_collector_action(action: str):
+        """수집기 액션 로깅 데코레이터"""
+        def decorator(func):
+            @wraps(func)
+            def wrapper(*args, **kwargs):
+                logger = UnifiedLogger.get_logger(func.__module__, 'collectors')
+                
+                logger.info(f"Collector Action: {action}", extra={
+                    'action': action,
+                    'function': func.__name__
+                })
+                
+                try:
+                    result = func(*args, **kwargs)
+                    logger.debug(f"Collector Action Complete: {action}")
+                    return result
+                except Exception as e:
+                    logger.error(f"Collector Action Failed: {action}", extra={
+                        'error': str(e)
+                    })
+                    raise
+            
+            return wrapper
+        return decorator
+
+
+class JsonLogFormatter(logging.Formatter):
+    """JSON 로그 포맷터"""
+    
+    def format(self, record: logging.LogRecord) -> str:
+        log_data = {
+            'timestamp': datetime.fromtimestamp(record.created).isoformat(),
+            'level': record.levelname,
+            'logger': record.name,
+            'message': record.getMessage(),
+            'module': record.module,
+            'function': record.funcName,
+            'line': record.lineno
+        }
+        
+        # extra 필드 추가
+        if hasattr(record, 'extra'):
+            for key, value in record.__dict__.items():
+                if key not in ['name', 'msg', 'args', 'created', 'filename', 
+                              'funcName', 'levelname', 'levelno', 'lineno', 
+                              'module', 'msecs', 'message', 'pathname', 'process',
+                              'processName', 'relativeCreated', 'thread', 'threadName']:
+                    log_data[key] = value
+        
+        # 에러 정보 추가
+        if record.exc_info:
+            log_data['exception'] = self.formatException(record.exc_info)
+        
+        return json.dumps(log_data, ensure_ascii=False, default=str)
+
+
+class LoggerFactory:
+    """로거 팩토리 - 카테고리별 로거 생성"""
+    
+    @staticmethod
+    def get_api_logger(name: str) -> logging.Logger:
+        """API 로거 생성"""
+        return UnifiedLogger.get_logger(name, 'api')
+    
+    @staticmethod
+    def get_collector_logger(name: str) -> logging.Logger:
+        """수집기 로거 생성"""
+        return UnifiedLogger.get_logger(name, 'collectors')
+    
+    @staticmethod
+    def get_util_logger(name: str) -> logging.Logger:
+        """유틸리티 로거 생성"""
+        return UnifiedLogger.get_logger(name, 'utils')
+    
+    @staticmethod
+    def get_error_logger(name: str) -> logging.Logger:
+        """에러 로거 생성"""
+        return UnifiedLogger.get_logger(name, 'errors')
+    
+    @staticmethod
+    def get_performance_logger(name: str) -> logging.Logger:
+        """성능 로거 생성"""
+        return UnifiedLogger.get_logger(name, 'performance')
+
+
+# 간편 사용을 위한 함수
+def get_logger(name: str = None, category: str = 'general') -> logging.Logger:
+    """
+    로거 가져오기 (간편 함수)
+    
+    사용 예:
+        logger = get_logger(__name__, 'api')
+        logger.info("API 호출 시작")
+    """
+    if name is None:
+        import inspect
+        frame = inspect.currentframe()
+        if frame and frame.f_back:
+            name = frame.f_back.f_globals.get('__name__', 'unknown')
+        else:
+            name = 'unknown'
+    
+    return UnifiedLogger.get_logger(name, category)
+
+
+# 로그 레벨별 간편 함수
+def log_debug(message: str, **kwargs):
+    """디버그 로그"""
+    logger = get_logger()
+    logger.debug(message, **kwargs)
+
+def log_info(message: str, **kwargs):
+    """정보 로그"""
+    logger = get_logger()
+    logger.info(message, **kwargs)
+
+def log_warning(message: str, **kwargs):
+    """경고 로그"""
+    logger = get_logger()
+    logger.warning(message, **kwargs)
+
+def log_error(message: str, **kwargs):
+    """에러 로그"""
+    logger = get_logger()
+    logger.error(message, **kwargs)
+
+def log_critical(message: str, **kwargs):
+    """심각한 에러 로그"""
+    logger = get_logger()
+    logger.critical(message, **kwargs)
+
+
+# 성능 측정 데코레이터
+def measure_performance(category: str = 'performance'):
+    """함수 성능 측정 데코레이터"""
+    def decorator(func):
+        @wraps(func)
+        def wrapper(*args, **kwargs):
+            logger = get_logger(func.__module__, category)
+            
+            start_time = datetime.now()
+            
+            try:
+                result = func(*args, **kwargs)
+                elapsed = (datetime.now() - start_time).total_seconds()
+                
+                logger.info(f"Performance: {func.__name__}", extra={
+                    'function': func.__name__,
+                    'elapsed_seconds': elapsed,
+                    'status': 'success'
+                })
+                
+                return result
+                
+            except Exception as e:
+                elapsed = (datetime.now() - start_time).total_seconds()
+                
+                logger.error(f"Performance Error: {func.__name__}", extra={
+                    'function': func.__name__,
+                    'elapsed_seconds': elapsed,
+                    'status': 'error',
+                    'error': str(e)
+                })
+                raise
+        
+        return wrapper
+    return decorator
+
+
+if __name__ == "__main__":
+    # 테스트
+    import threading
+    
+    # 기본 로거 테스트
+    logger = get_logger("test_module", "api")
+    logger.info("테스트 로그 메시지")
+    logger.error("테스트 에러 메시지")
+    
+    # 팩토리 테스트
+    api_logger = LoggerFactory.get_api_logger("test_api")
+    api_logger.info("API 로거 테스트")
+    
+    # 데코레이터 테스트
+    @UnifiedLogger.log_api_call
+    def test_api_function():
+        return "Success"
+    
+    @measure_performance()
+    def test_performance():
+        import time
+        time.sleep(0.1)
+        return "Done"
+    
+    test_api_function()
+    test_performance()
+    
+    print("로깅 시스템 테스트 완료")

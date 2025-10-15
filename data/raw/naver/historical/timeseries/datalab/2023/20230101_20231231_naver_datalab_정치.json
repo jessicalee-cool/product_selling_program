@@ -1,0 +1,142 @@
+{
+  "success": true,
+  "results": [
+    "개정",
+    "국정감사",
+    "국정원",
+    "국회",
+    "대통령",
+    "법안",
+    "선거",
+    "야당",
+    "여당",
+    "의원",
+    "장관",
+    "정당",
+    "정부",
+    "정책",
+    "정치",
+    "정치갈등",
+    "정치개혁",
+    "정치뉴스",
+    "정치인",
+    "정치일정"
+  ],
+  "startDate": "2023-01-01",
+  "endDate": "2023-12-31",
+  "expansion_type": "keyword_expansion",
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "정치",
+    "expanded_count": 20,
+    "group_count": 4,
+    "group_size": 5,
+    "expansion_method": "config.paths.current_affairs_loader",
+    "structure_unified": "ingredient_compatible"
+  },
+  "group_results": {
+    "정치_그룹1": {
+      "keywords": [
+        "개정",
+        "국정감사",
+        "국정원",
+        "국회",
+        "대통령"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": []
+    },
+    "정치_그룹2": {
+      "keywords": [
+        "법안",
+        "선거",
+        "야당",
+        "여당",
+        "의원"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": []
+    },
+    "정치_그룹3": {
+      "keywords": [
+        "장관",
+        "정당",
+        "정부",
+        "정책",
+        "정치"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": []
+    },
+    "정치_그룹4": {
+      "keywords": [
+        "정치갈등",
+        "정치개혁",
+        "정치뉴스",
+        "정치인",
+        "정치일정"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": []
+    }
+  },
+  "metadata": {
+    "source": "naver",
+    "type": "datalab_search",
+    "timestamp": 1753801207.7818701,
+    "successful_groups": 4,
+    "structure": "ingredient_unified",
+    "compatibility": "100%",
+    "search_time": "2025-07-30T00:00:07.781887",
+    "query_type": "keyword",
+    "keyword": "정치",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\datalab\\2023\\20230101_20231231_naver_datalab_정치.json",
+    "api_module": "datalab",
+    "safe_keyword": "정치",
+    "collected_at": "2025-07-30T00:00:07.782380",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

@@ -1,0 +1,20 @@
+{
+  "api_type": "blog",
+  "keyword": "test_keyword",
+  "collected_at": "2025-08-26T18:39:10.193453",
+  "data": {
+    "items": [
+      {
+        "title": "Test Item 1",
+        "link": "http://test1.com"
+      },
+      {
+        "title": "Test Item 2",
+        "link": "http://test2.com"
+      }
+    ],
+    "metadata": {
+      "test": true
+    }
+  }
+}

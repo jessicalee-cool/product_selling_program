@@ -1,0 +1,169 @@
+{
+  "version": "3.0",
+  "description": "Quality assessment rules for Level 1 processing",
+  "created_date": "2025-08-15",
+  
+  "quality_metrics": {
+    "text_quality": {
+      "weight": 0.3,
+      "description": "Text content quality assessment",
+      "criteria": {
+        "length": {
+          "min_chars": 50,
+          "optimal_chars": 500,
+          "max_chars": 5000,
+          "score_weight": 0.2
+        },
+        "readability": {
+          "min_words": 10,
+          "sentence_completeness": true,
+          "score_weight": 0.3
+        },
+        "information_density": {
+          "keywords_per_100_chars": 2,
+          "unique_words_ratio": 0.4,
+          "score_weight": 0.3
+        },
+        "formatting": {
+          "has_structure": true,
+          "has_paragraphs": false,
+          "score_weight": 0.2
+        }
+      }
+    },
+    
+    "data_completeness": {
+      "weight": 0.25,
+      "description": "Data field completeness check",
+      "required_fields": {
+        "blog": ["title", "description", "link", "bloggername"],
+        "cafe": ["title", "description", "link", "cafename"],
+        "kin": ["title", "description", "link"],
+        "shopping": ["title", "mallName", "link", "price"],
+        "news": ["title", "description", "link", "originallink"],
+        "web": ["title", "description", "link"]
+      },
+      "scoring": {
+        "all_required": 100,
+        "missing_one": 80,
+        "missing_two": 60,
+        "missing_three_plus": 40
+      }
+    },
+    
+    "reliability": {
+      "weight": 0.25,
+      "description": "Source reliability assessment",
+      "source_scores": {
+        "blog": {
+          "influencer": 95,
+          "power_blogger": 85,
+          "regular": 70,
+          "new_blogger": 60
+        },
+        "cafe": {
+          "official": 95,
+          "major_cafe": 85,
+          "regular_cafe": 70,
+          "small_cafe": 60
+        },
+        "shopping": {
+          "major_mall": 90,
+          "verified_seller": 80,
+          "regular_seller": 70,
+          "new_seller": 60
+        },
+        "news": {
+          "major_media": 95,
+          "specialized_media": 85,
+          "local_media": 75,
+          "unknown_media": 60
+        },
+        "kin": {
+          "expert_answer": 85,
+          "verified_answer": 75,
+          "regular_answer": 65
+        },
+        "web": {
+          "official_site": 90,
+          "verified_site": 80,
+          "regular_site": 70
+        }
+      }
+    },
+    
+    "temporal_relevance": {
+      "weight": 0.1,
+      "description": "Time-based relevance scoring",
+      "scoring": {
+        "today": 100,
+        "this_week": 90,
+        "this_month": 80,
+        "last_3_months": 70,
+        "last_6_months": 60,
+        "last_year": 50,
+        "older": 40
+      }
+    },
+    
+    "noise_ratio": {
+      "weight": 0.1,
+      "description": "Noise and spam detection",
+      "indicators": {
+        "spam_keywords": {
+          "list": ["click here", "buy now", "limited offer", "free", "discount"],
+          "penalty_per_keyword": -5
+        },
+        "duplicate_content": {
+          "threshold": 0.8,
+          "penalty": -20
+        },
+        "excessive_links": {
+          "max_links": 5,
+          "penalty_per_extra": -3
+        },
+        "all_caps_ratio": {
+          "threshold": 0.2,
+          "penalty": -10
+        }
+      }
+    }
+  },
+  
+  "grade_calculation": {
+    "method": "weighted_average",
+    "formula": "sum(metric_score * metric_weight)",
+    "grade_thresholds": {
+      "A": {"min": 90, "max": 100, "description": "Excellent quality"},
+      "B": {"min": 80, "max": 89, "description": "Good quality"},
+      "C": {"min": 70, "max": 79, "description": "Acceptable quality"},
+      "D": {"min": 60, "max": 69, "description": "Below average"},
+      "E": {"min": 50, "max": 59, "description": "Poor quality"},
+      "F": {"min": 0, "max": 49, "description": "Very poor quality"}
+    }
+  },
+  
+  "special_rules": {
+    "shopping_priority": {
+      "description": "Shopping data gets bonus points",
+      "bonus": 5
+    },
+    "official_source_priority": {
+      "description": "Official sources get bonus points",
+      "bonus": 10
+    },
+    "keyword_match_bonus": {
+      "description": "Exact keyword match gets bonus",
+      "exact_match": 10,
+      "partial_match": 5
+    }
+  },
+  
+  "processing_rules": {
+    "skip_if_below": "F",
+    "auto_approve_if_above": "A",
+    "manual_review_range": ["B", "C"],
+    "batch_processing": true,
+    "save_quality_report": true
+  }
+}

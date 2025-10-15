@@ -1,0 +1,276 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "아마존",
+      "keywords": [
+        "아마존"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 58.86726
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 61.19022
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 65.03846
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 57.93914
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 65.59036
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 71.11117
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 66.47057
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 63.80511
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 61.90539
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 63.11656
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 58.90808
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 59.16096
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 60.80513
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 55.46889
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 58.88146
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 60.54782
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 58.31802
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 60.80336
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 55.61973
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 56.37571
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 57.77765
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 56.9986
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 57.0128
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 61.39785
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 63.66136
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 58.46177
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 56.3908
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 57.50791
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 65.8326
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 61.3038
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 60.51676
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 68.32681
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 62.96927
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 58.92494
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 57.31714
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 55.9853
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 58.2985
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 55.40146
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 52.78302
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 45.80261
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 50.31011
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 57.01724
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 52.66057
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 56.48397
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 58.68093
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 60.98703
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 66.78556
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 100
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 67.08547
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 58.31802
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 55.36419
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 49.85137
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 46.89576
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    },
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:14:01.668532",
+    "query_type": "keyword",
+    "keyword": "아마존",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_아마존.json",
+    "api_module": "trend",
+    "safe_keyword": "아마존",
+    "collected_at": "2025-07-29T22:14:01.670071",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

@@ -1,0 +1,39 @@
+{
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "AI",
+    "expanded_count": 20,
+    "group_count": 4,
+    "group_size": 5,
+    "expansion_method": "config.paths.current_affairs_loader",
+    "structure_unified": "ingredient_compatible"
+  },
+  "items": [],
+  "total": 0,
+  "expansion_type": "keyword_expansion",
+  "group_results": {},
+  "metadata": {
+    "source": "naver",
+    "type": "shopping_insight_search",
+    "timestamp": 1755078058.7825472,
+    "successful_groups": 0,
+    "structure": "ingredient_unified",
+    "compatibility": "100%",
+    "search_time": "2025-08-13T18:40:58.782557",
+    "query_type": "keyword",
+    "keyword": "AI",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-08-13\\20250813_184058_naver_shopping_insight_AI.json",
+    "data_type": "shopping_insight"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

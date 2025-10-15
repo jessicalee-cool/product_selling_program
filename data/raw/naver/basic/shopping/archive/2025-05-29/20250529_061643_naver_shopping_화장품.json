@@ -1,0 +1,68 @@
+{
+  "lastBuildDate": "Thu, 29 May 2025 06:16:42 +0900",
+  "total": 24936463,
+  "start": 1,
+  "display": 3,
+  "items": [
+    {
+      "title": "피디알엔 재생 크림 (피부과 레이저 EGF 시카 미백 탄력 영양 보습 수분 크림)",
+      "link": "https://smartstore.naver.com/main/products/3238401934",
+      "image": "https://shopping-phinf.pstatic.net/main_8073614/80736146383.34.jpg",
+      "lprice": "16000",
+      "hprice": "",
+      "mallName": "스킨프리",
+      "productId": "80736146383",
+      "productType": "2",
+      "brand": "",
+      "maker": "",
+      "category1": "화장품/미용",
+      "category2": "스킨케어",
+      "category3": "크림",
+      "category4": ""
+    },
+    {
+      "title": "군대 PX 달팽이 닥터지 블랙 스네일 크림 50ml 고보습 크림 탄력 영양 수분",
+      "link": "https://smartstore.naver.com/main/products/8241387491",
+      "image": "https://shopping-phinf.pstatic.net/main_8578588/85785887814.4.jpg",
+      "lprice": "11500",
+      "hprice": "",
+      "mallName": "레드밤",
+      "productId": "85785887814",
+      "productType": "2",
+      "brand": "닥터지",
+      "maker": "한국콜마",
+      "category1": "화장품/미용",
+      "category2": "스킨케어",
+      "category3": "크림",
+      "category4": ""
+    },
+    {
+      "title": "라로슈포제 시카플라스트 밤 B5+ 100ml, 1개",
+      "link": "https://search.shopping.naver.com/catalog/51929231339",
+      "image": "https://shopping-phinf.pstatic.net/main_5192923/51929231339.20241213210100.jpg",
+      "lprice": "16860",
+      "hprice": "",
+      "mallName": "네이버",
+      "productId": "51929231339",
+      "productType": "1",
+      "brand": "라로슈포제",
+      "maker": "라로슈포제",
+      "category1": "화장품/미용",
+      "category2": "스킨케어",
+      "category3": "크림",
+      "category4": ""
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-05-29T06:16:43.205283",
+    "query_type": "keyword",
+    "keyword": "화장품",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping\\2025-05-29\\20250529_061643_naver_shopping_화장품.json",
+    "data_type": "shopping"
+  },
+  "api_module": "shopping",
+  "service_type": "shop"
+}

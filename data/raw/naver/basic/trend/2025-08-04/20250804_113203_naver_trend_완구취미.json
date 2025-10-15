@@ -1,0 +1,32 @@
+{
+  "startDate": "2025-06-30",
+  "endDate": "2025-08-04",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "완구취미",
+      "keywords": [
+        "완구취미"
+      ],
+      "data": []
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-08-04T11:32:03.327341",
+    "query_type": "keyword",
+    "keyword": "완구취미",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-04\\20250804_113203_naver_trend_완구취미.json",
+    "data_type": "trend"
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

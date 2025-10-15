@@ -1,0 +1,234 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "original_keyword": "화장품성분",
+    "expanded_count": 0,
+    "group_count": 1,
+    "group_size": 0,
+    "expansion_method": "no_expansion"
+  },
+  "keyword": "화장품성분",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "lastBuildDate": "Wed, 20 Aug 2025 12:30:45 +0900",
+      "total": 13665242,
+      "start": 1,
+      "display": 5,
+      "items": [
+        {
+          "title": "<b>성분</b>사전 소개 - 대한<b>화장품</b>협회",
+          "link": "https://kcia.or.kr/cid/about/intro_01.php",
+          "description": "대한<b>화장품</b>협회에서는 2002년 4월부터 식약처 용역연구개발사업으로 “<b>화장품</b> 전<b>성분</b> 인데스화 연구”를 수행하여 그 연구 결과를 바탕으로 전<b>성분</b> 표시제에 대비하여 <b>화장품 성분</b> 명칭의 표준화를 시작하였습니다. 2008년 <b>화장품 성분</b>명 표준화 위원회를 발족하였으며, 「<b>화장품</b>법」 제12조 및 동법 시행규칙 제21조제2호에 의거하여 협회 <b>성분</b>명 표준화 위원회에서는 <b>화장품</b> 성..."
+        },
+        {
+          "title": "<b>화장품 성분</b>사전 - 대한<b>화장품</b>협회",
+          "link": "https://kcia.or.kr/cid/main/",
+          "description": "2025년 제16차 위원회 (예정) 회의 개최일 : 2025-08-20 ; 2025년 제17차 위원회 (예정) 회의 개최일 : 2025-09-10"
+        },
+        {
+          "title": "<b>성분</b>명 검색 - 대한<b>화장품</b>협회",
+          "link": "https://kcia.or.kr/cid/search/ingd_list.php",
+          "description": "<b>화장품 성분</b>사전은 &quot;<b>화장품</b> 전<b>성분</b> 표시&quot;에 사용하는 표준화 명칭을 제공하기 위한 것으로, <b>성분</b>사전에 등재된 모든 원료들이 <b>화장품</b>에 반드시 사용할 수 있다는 것은 아닙니다. <b>화장품</b> 원료의 사용가부를 판단하실 때는 <b>화장품</b>법 &lt;<b>화장품</b> 안전기준 등에 관한 규정&gt;, &lt;<b>화장품</b> 색소종류 기준 및 시험방법&gt;등을 확인하시기 바랍니다. AND (검색결과에 반드시 포함되어야 할 단어) : 결..."
+        },
+        {
+          "title": "국내외 <b>화장품</b> 원료정보",
+          "link": "https://www.kcii.re.kr/cis",
+          "description": "▶소개 국가별 <b>화장품</b> 통합 정보 시스템은 국가별로 상이한 <b>화장품</b> 원료의 규제 정보(사용금지, 사용한도)와 한국, 미국, 유럽에서 사용되는 <b>화장품</b> 원료에 대한 안전성 평가 정보를 제공하고 있습니다."
+        },
+        {
+          "title": "식약처 <b>화장품성분</b> - 네이버 지식백과",
+          "link": "https://terms.naver.com/list.nhn?cid=42816&categoryId=42816",
+          "description": "식약처 <b>화장품성분</b>에 관한 정보 제공"
+        }
+      ],
+      "metadata": {
+        "source": "naver",
+        "type": "web_search",
+        "timestamp": "2025-08-20T12:30:43.400368",
+        "request_params": {
+          "keyword": "화장품성분",
+          "sources": [
+            "blog",
+            "shopping"
+          ],
+          "categories": [
+            {
+              "category": "화장품성분",
+              "relevance": 1.0,
+              "keywords": []
+            }
+          ],
+          "mappings": {
+            "category_id": "50000002_skincare",
+            "confidence": 0.8,
+            "demographics": {
+              "주요연령대": [
+                "20대",
+                "30대",
+                "40대"
+              ],
+              "주요성별": "공통",
+              "보조연령대": [],
+              "보조성별": "",
+              "age_codes": {
+                "20대": [
+                  "3",
+                  "4"
+                ],
+                "30대": [
+                  "5",
+                  "6"
+                ],
+                "40대": [
+                  "7",
+                  "8"
+                ]
+              },
+              "advanced_metrics": {
+                "소득수준": "중",
+                "교육수준": "대졸이상",
+                "관심사": [
+                  "일반"
+                ],
+                "구매빈도": "분기당 1회",
+                "평균지출": 100000
+              },
+              "category_id": "50000002_skincare"
+            },
+            "price_range": {
+              "price_category": "중가",
+              "typical_range": {
+                "min": 10000,
+                "max": 100000,
+                "median": 40000
+              },
+              "sub_ranges": {
+                "보급형": {
+                  "range": "₩10,000~₩30,000",
+                  "min": 10000,
+                  "max": 30000
+                },
+                "중급형": {
+                  "range": "₩30,001~₩70,000",
+                  "min": 30001,
+                  "max": 70000
+                },
+                "프리미엄": {
+                  "range": "₩70,001~",
+                  "min": 70001,
+                  "max": null
+                }
+              },
+              "trending": "상승",
+              "price_category_info": {
+                "range": "₩50,001~₩200,000",
+                "min": 50001,
+                "max": 200000,
+                "display_name": "5만원~20만원",
+                "api_parameter": "50001:200000"
+              },
+              "category_id": "50000002_skincare",
+              "api_parameter": "50001:200000"
+            },
+            "search_config": {
+              "category_id": "50000002_skincare",
+              "search_type": "화장품(여성용)"
+            }
+          },
+          "display": 5,
+          "category_id": null,
+          "category_name": null,
+          "category_confidence": 0.0,
+          "enable_ingredient_expansion": true,
+          "start": 1,
+          "sort": "sim"
+        }
+      },
+      "expansion_type": "none",
+      "group_results": {
+        "화장품성분_원본": {
+          "keywords": [
+            "화장품성분"
+          ],
+          "data": [
+            {
+              "title": "<b>성분</b>사전 소개 - 대한<b>화장품</b>협회",
+              "link": "https://kcia.or.kr/cid/about/intro_01.php",
+              "description": "대한<b>화장품</b>협회에서는 2002년 4월부터 식약처 용역연구개발사업으로 “<b>화장품</b> 전<b>성분</b> 인데스화 연구”를 수행하여 그 연구 결과를 바탕으로 전<b>성분</b> 표시제에 대비하여 <b>화장품 성분</b> 명칭의 표준화를 시작하였습니다. 2008년 <b>화장품 성분</b>명 표준화 위원회를 발족하였으며, 「<b>화장품</b>법」 제12조 및 동법 시행규칙 제21조제2호에 의거하여 협회 <b>성분</b>명 표준화 위원회에서는 <b>화장품</b> 성..."
+            },
+            {
+              "title": "<b>화장품 성분</b>사전 - 대한<b>화장품</b>협회",
+              "link": "https://kcia.or.kr/cid/main/",
+              "description": "2025년 제16차 위원회 (예정) 회의 개최일 : 2025-08-20 ; 2025년 제17차 위원회 (예정) 회의 개최일 : 2025-09-10"
+            },
+            {
+              "title": "<b>성분</b>명 검색 - 대한<b>화장품</b>협회",
+              "link": "https://kcia.or.kr/cid/search/ingd_list.php",
+              "description": "<b>화장품 성분</b>사전은 &quot;<b>화장품</b> 전<b>성분</b> 표시&quot;에 사용하는 표준화 명칭을 제공하기 위한 것으로, <b>성분</b>사전에 등재된 모든 원료들이 <b>화장품</b>에 반드시 사용할 수 있다는 것은 아닙니다. <b>화장품</b> 원료의 사용가부를 판단하실 때는 <b>화장품</b>법 &lt;<b>화장품</b> 안전기준 등에 관한 규정&gt;, &lt;<b>화장품</b> 색소종류 기준 및 시험방법&gt;등을 확인하시기 바랍니다. AND (검색결과에 반드시 포함되어야 할 단어) : 결..."
+            },
+            {
+              "title": "국내외 <b>화장품</b> 원료정보",
+              "link": "https://www.kcii.re.kr/cis",
+              "description": "▶소개 국가별 <b>화장품</b> 통합 정보 시스템은 국가별로 상이한 <b>화장품</b> 원료의 규제 정보(사용금지, 사용한도)와 한국, 미국, 유럽에서 사용되는 <b>화장품</b> 원료에 대한 안전성 평가 정보를 제공하고 있습니다."
+            },
+            {
+              "title": "식약처 <b>화장품성분</b> - 네이버 지식백과",
+              "link": "https://terms.naver.com/list.nhn?cid=42816&categoryId=42816",
+              "description": "식약처 <b>화장품성분</b>에 관한 정보 제공"
+            }
+          ]
+        }
+      },
+      "group_count": 1
+    }
+  },
+  "items": [
+    {
+      "title": "<b>성분</b>사전 소개 - 대한<b>화장품</b>협회",
+      "link": "https://kcia.or.kr/cid/about/intro_01.php",
+      "description": "대한<b>화장품</b>협회에서는 2002년 4월부터 식약처 용역연구개발사업으로 “<b>화장품</b> 전<b>성분</b> 인데스화 연구”를 수행하여 그 연구 결과를 바탕으로 전<b>성분</b> 표시제에 대비하여 <b>화장품 성분</b> 명칭의 표준화를 시작하였습니다. 2008년 <b>화장품 성분</b>명 표준화 위원회를 발족하였으며, 「<b>화장품</b>법」 제12조 및 동법 시행규칙 제21조제2호에 의거하여 협회 <b>성분</b>명 표준화 위원회에서는 <b>화장품</b> 성..."
+    },
+    {
+      "title": "<b>화장품 성분</b>사전 - 대한<b>화장품</b>협회",
+      "link": "https://kcia.or.kr/cid/main/",
+      "description": "2025년 제16차 위원회 (예정) 회의 개최일 : 2025-08-20 ; 2025년 제17차 위원회 (예정) 회의 개최일 : 2025-09-10"
+    },
+    {
+      "title": "<b>성분</b>명 검색 - 대한<b>화장품</b>협회",
+      "link": "https://kcia.or.kr/cid/search/ingd_list.php",
+      "description": "<b>화장품 성분</b>사전은 &quot;<b>화장품</b> 전<b>성분</b> 표시&quot;에 사용하는 표준화 명칭을 제공하기 위한 것으로, <b>성분</b>사전에 등재된 모든 원료들이 <b>화장품</b>에 반드시 사용할 수 있다는 것은 아닙니다. <b>화장품</b> 원료의 사용가부를 판단하실 때는 <b>화장품</b>법 &lt;<b>화장품</b> 안전기준 등에 관한 규정&gt;, &lt;<b>화장품</b> 색소종류 기준 및 시험방법&gt;등을 확인하시기 바랍니다. AND (검색결과에 반드시 포함되어야 할 단어) : 결..."
+    },
+    {
+      "title": "국내외 <b>화장품</b> 원료정보",
+      "link": "https://www.kcii.re.kr/cis",
+      "description": "▶소개 국가별 <b>화장품</b> 통합 정보 시스템은 국가별로 상이한 <b>화장품</b> 원료의 규제 정보(사용금지, 사용한도)와 한국, 미국, 유럽에서 사용되는 <b>화장품</b> 원료에 대한 안전성 평가 정보를 제공하고 있습니다."
+    },
+    {
+      "title": "식약처 <b>화장품성분</b> - 네이버 지식백과",
+      "link": "https://terms.naver.com/list.nhn?cid=42816&categoryId=42816",
+      "description": "식약처 <b>화장품성분</b>에 관한 정보 제공"
+    }
+  ],
+  "timestamp": "2025-08-20T12:30:43.400643",
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.8,
+  "metadata": {
+    "search_time": "2025-08-20T12:30:43.400657",
+    "query_type": "keyword",
+    "keyword": "화장품성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-08-20\\20250820_123043_naver_web_화장품성분.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

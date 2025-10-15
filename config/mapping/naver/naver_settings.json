@@ -1,0 +1,77 @@
+{
+  "version": "1.0.0",
+  "enabled": true,
+  "platform": "naver",
+  "description": "네이버 쇼핑 크롤링 및 데이터 수집을 위한 설정",
+  "features": {
+    "subcategory_collection": true,
+    "category_mapping": true,
+    "search_optimization": true,
+    "trends_analysis": true
+  },
+  "api": {
+    "enabled": true,
+    "version": "latest",
+    "base_url": "https://openapi.naver.com",
+    "endpoints": {
+      "search": "/v1/search/shop.json",
+      "category": "/v1/search/shop/categories",
+      "trend": "/v1/datalab/shopping/categories"
+    },
+    "rate_limit": {
+      "requests_per_second": 5,
+      "max_daily_requests": 25000
+    },
+    "timeout": 30000
+  },
+  "cache": {
+    "enabled": true,
+    "path": "D:\\구매대행분석\\src\\collectors\\base_collectors\\naver\\utils\\cache\\data",
+    "ttl": 86400,
+    "max_size_mb": 500,
+    "auto_cleanup": true,
+    "cleanup_interval": 604800
+  },
+  "data_collection": {
+    "max_depth": 3,
+    "min_confidence": 0.7,
+    "max_items_per_category": 1000,
+    "max_items_per_request": 100,
+    "sort_options": ["sim", "date", "asc", "dsc"],
+    "default_sort": "sim",
+    "include_fields": [
+      "title",
+      "link",
+      "image",
+      "lprice",
+      "hprice", 
+      "mallName",
+      "brand",
+      "maker",
+      "category1",
+      "category2",
+      "category3",
+      "category4"
+    ]
+  },
+  "logging": {
+    "level": "info",
+    "file": "D:\\구매대행분석\\logs\\naver.log",
+    "rotation": "daily",
+    "max_files": 30,
+    "encoding": "utf-8"
+  },
+  "error_handling": {
+    "retry_count": 3,
+    "retry_delay": 1000,
+    "exponential_backoff": true,
+    "report_threshold": 10
+  },
+  "backup": {
+    "enabled": true,
+    "path": "D:\\구매대행분석\\backups\\naver",
+    "interval": "daily",
+    "max_backups": 14,
+    "compression": true
+  }
+}

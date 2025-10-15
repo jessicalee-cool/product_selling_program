@@ -1,0 +1,60 @@
+{
+  "keyword": "검버섯관리",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "lastBuildDate": "Sun, 01 Jun 2025 23:47:04 +0900",
+      "total": 401275,
+      "start": 1,
+      "display": 5,
+      "items": [
+        {
+          "title": "서울시 50플러스포털 | [50+포털]기미, <b>검버섯</b> 없애는 방법 간단하다. 봄철 햇볕 아래 피부 <b>관리</b> 포인트는?",
+          "link": "https://www.50plus.or.kr/detail.do?id=23646",
+          "description": "<b>검버섯</b>은 보통 CO2라는 레이저로 반점 깊이만큼 깎아내는데, 반점이 피부 밖으로 나와 있어서 주근깨나 잡티에 비해 오히려 더 깨끗하게 제거되죠. 최근엔 남성분들도 여성분의 손에 이끌려 많이 방문하는데, 효과에 아주 만족스러워합니다."
+        },
+        {
+          "title": "꼭 안 없애도 돼요…‘<b>검버섯</b>’ 오해와 진실 5",
+          "link": "http://www.k-health.com/news/articleView.html?idxno=71587",
+          "description": "<b>검버섯 관리</b>, 3가지는 꼭! 1. 자외선차단제 꼼꼼하게 바르기(실내에 있어도 아침 세안 후 발라야 함) 2. 레이저치료 후에는 재생테이프나 연고 사용하고 치료부위 손대지 말기 3. 비타민C 챙겨 먹기(자외선에 의해..."
+        },
+        {
+          "title": "<b>검버섯</b> 제거 후 <b>관리</b>법 – 건강한 피부를 위한 가이드",
+          "link": "https://blog.naver.com/wanggun02/223761297291",
+          "description": "이번 글에서는 <b>검버섯</b> 제거 후 <b>관리</b>법과 회복 기간에 대해 자세히 알아보겠습니다. 1. <b>검버섯</b> 제거 후 피부 <b>관리</b>의 중요성 <b>검버섯</b>을 제거한 후 피부는 민감하고 연약한 상태가 됩니다. 따라서 철저한 <b>관리</b>가..."
+        },
+        {
+          "title": "<b>검버섯</b> 레이저와 레이저 시술 후 <b>관리</b>방법",
+          "link": "https://ziyegain.tistory.com/entry/%EA%B2%80%EB%B2%84%EC%84%AF-%EB%A0%88%EC%9D%B4%EC%A0%80%EC%99%80-%EB%A0%88%EC%9D%B4%EC%A0%80-%EC%8B%9C%EC%88%A0-%ED%9B%84-%EA%B4%80%EB%A6%AC%EB%B0%A9%EB%B2%95",
+          "description": "<b>검버섯</b> 뿐만이 아니라 나이가 좀 많고 노화가 진행되신 분들은 피부의 재생속도 즉 턴오버(재생주기)가 느려졌기 때문에 안색도 쉽게 칙칙해지고 피부의 착색이나 기미도 젊을때와 다르게 잘 없어지지 않게 되는겁니다. 그래서 <b>검버섯</b>이 심한 경우 피부과 레이저의 도움을 받는걸 추천드립니다."
+        },
+        {
+          "title": "<b>검버섯</b> 없애는 법 6가지, <b>검버섯</b> 제거 식초는 '이것'",
+          "link": "https://beaute02.com/%EA%B2%80%EB%B2%84%EC%84%AF-%EC%97%86%EC%95%A0%EB%8A%94-%EB%B2%95/",
+          "description": "그래서 레몬즙을 <b>검버섯</b>에 바르는 것만으로도 효과가 좋다고 하는데요, 레몬즙은 알다시피 산성 성분입니다. 이 산성 성분이 멜라닌 색소를 분해하는 효능을 가지고 있습니다. 준비하는 과정도 간편합니다. 레몬으로 즙을 만들어서 발라주고 30분 정도 지난 후에 차가운 물로 씻어주면 된다고 합니다."
+        }
+      ]
+    }
+  },
+  "timestamp": "2025-06-01T23:47:04.649754",
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-06-01T23:47:04.649765",
+    "query_type": "keyword",
+    "keyword": "검버섯관리",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-06-01\\20250601_234704_naver_web_검버섯관리.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

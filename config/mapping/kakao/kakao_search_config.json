@@ -1,0 +1,501 @@
+{
+  "version": "4.0_AUTO_25_KEYWORDS",
+  "last_updated": "2025-06-09",
+  "description": "25개 키워드 자동 수집 설정 추가 - 검증된 키워드 tier1 등록",
+  "changelog": [
+    {
+      "version": "4.0_AUTO_25",
+      "date": "2025-06-09",
+      "description": "25개 테스트 키워드를 자동 수집 대상으로 추가 등록"
+    },
+    {
+      "version": "3.0_MEGA",
+      "date": "2025-05-26",
+      "description": "메가 확장 - 4개→20개 카테고리, 키워드 전략 대폭 강화"
+    },
+    {
+      "version": "2.0.0",
+      "date": "2025-05-26",
+      "description": "web/shopping/category 제거, 블로그/카페 성공률 극대화"
+    }
+  ],
+
+  "enabled_services": ["blog", "cafe"],
+  "disabled_services": {
+    "web": "0% 성공률로 인한 비활성화",
+    "shopping": "API 엔드포인트 없음",
+    "category": "API 엔드포인트 없음"
+  },
+
+  "service_settings": {
+    "blog": {
+      "default_sort": "recency",
+      "default_size": 50,
+      "max_size": 50,
+      "api_parameters": {
+        "query": "",
+        "sort": "recency",
+        "page": 1,
+        "size": 50
+      },
+      "optimization": {
+        "keyword_enhancement": true,
+        "spacing_optimization": true,
+        "content_quality_filter": true,
+        "recency_boost": 0.3,
+        "tier_rotation": true
+      },
+      "target_content": {
+        "reviews": 1.0,
+        "usage_guides": 0.9,
+        "comparisons": 0.8,
+        "experiences": 0.7,
+        "ingredient_analysis": 0.9,
+        "brand_reviews": 0.8
+      },
+      "exclude_patterns": ["광고", "홍보", "판매", "스팸", "도배"],
+      "success_target": "95%"
+    },
+    
+    "cafe": {
+      "default_sort": "accuracy",
+      "default_size": 40,
+      "max_size": 40,
+      "api_parameters": {
+        "query": "",
+        "sort": "accuracy", 
+        "page": 1,
+        "size": 40
+      },
+      "optimization": {
+        "community_enhancement": true,
+        "intent_detection": true,
+        "relevance_boost": 0.4,
+        "engagement_preference": true,
+        "tier_rotation": true
+      },
+      "target_content": {
+        "recommendations": 1.0,
+        "questions": 0.9,
+        "discussions": 0.8,
+        "information": 0.7,
+        "purchase_advice": 0.9,
+        "professional_advice": 0.8
+      },
+      "community_signals": {
+        "comments": 0.3,
+        "engagement": 0.2,
+        "expert_responses": 0.4,
+        "qa_quality": 0.3
+      },
+      "success_target": "90%"
+    }
+  },
+
+  "auto_25_keywords": {
+    "21_정식등록_성분": {
+      "priority": 1,
+      "enabled": true,
+      "auto_collect": true,
+      "description": "검증된 정식 등록 성분 키워드 - 최우선 수집",
+      "blog": {
+        "tier1": ["화장품성분", "탈모관리성분", "검버섯관리성분", "건강기능식품성분", "건강식품성분"],
+        "sort": "recency",
+        "size": 50,
+        "frequency": "매일",
+        "focus": ["성분분석", "효능정보", "사용후기", "전문정보"]
+      },
+      "cafe": {
+        "tier1": ["화장품성분", "탈모관리성분", "검버섯관리성분", "건강기능식품성분", "건강식품성분"],
+        "sort": "accuracy",
+        "size": 40,
+        "frequency": "매일",
+        "focus": ["성분문의", "효과상담", "제품추천", "전문조언"]
+      }
+    },
+
+    "22_화장품구매대행": {
+      "priority": 2,
+      "enabled": true,
+      "auto_collect": true,
+      "description": "화장품 글로벌 구매대행 키워드",
+      "blog": {
+        "tier1": [
+          "미국화장품구매대행", "미국화장품역구매대행",
+          "유럽화장품구매대행", "유럽화장품역구매대행", 
+          "일본화장품구매대행", "일본화장품역구매대행",
+          "중국화장품구매대행", "중국화장품역구매대행",
+          "동남아화장품구매대행", "동남아화장품역구매대행"
+        ],
+        "sort": "recency",
+        "size": 50,
+        "frequency": "매일",
+        "focus": ["해외구매", "직구후기", "브랜드정보", "가격비교"]
+      },
+      "cafe": {
+        "tier1": [
+          "미국화장품구매대행", "미국화장품역구매대행",
+          "유럽화장품구매대행", "유럽화장품역구매대행",
+          "일본화장품구매대행", "일본화장품역구매대행", 
+          "중국화장품구매대행", "중국화장품역구매대행",
+          "동남아화장품구매대행", "동남아화장품역구매대행"
+        ],
+        "sort": "accuracy",
+        "size": 40,
+        "frequency": "매일",
+        "focus": ["구매상담", "업체추천", "배송문의", "세관정보"]
+      }
+    },
+
+    "23_건강기능식품구매대행": {
+      "priority": 2,
+      "enabled": true, 
+      "auto_collect": true,
+      "description": "건강기능식품 글로벌 구매대행 키워드",
+      "blog": {
+        "tier1": [
+          "미국건강기능식품구매대행", "미국건강기능식품역구매대행",
+          "유럽건강기능식품구매대행", "유럽건강기능식품역구매대행",
+          "일본건강기능식품구매대행", "일본건강기능식품역구매대행",
+          "중국건강기능식품구매대행", "중국건강기능식품역구매대행", 
+          "동남아건강기능식품구매대행", "동남아건강기능식품역구매대행"
+        ],
+        "sort": "recency",
+        "size": 50,
+        "frequency": "매일",
+        "focus": ["해외건기식", "직구정보", "성분비교", "효과후기"]
+      },
+      "cafe": {
+        "tier1": [
+          "미국건강기능식품구매대행", "미국건강기능식품역구매대행",
+          "유럽건강기능식품구매대행", "유럽건강기능식품역구매대행",
+          "일본건강기능식품구매대행", "일본건강기능식품역구매대행",
+          "중국건강기능식품구매대행", "중국건강기능식품역구매대행",
+          "동남아건강기능식품구매대행", "동남아건강기능식품역구매대행"
+        ],
+        "sort": "accuracy", 
+        "size": 40,
+        "frequency": "매일",
+        "focus": ["구매문의", "업체정보", "통관절차", "안전성상담"]
+      }
+    }
+  },
+
+  "mega_keyword_strategies": {
+    "01_뷰티_화장품": {
+      "blog": {
+        "tier1": ["화장품", "스킨케어", "크림", "에센스", "세럼", "메이크업"],
+        "tier2": ["히알루론산", "콜라겐", "레티놀", "나이아신아마이드", "비타민C", "세라마이드"],
+        "tier3": ["화장품 후기", "스킨케어 루틴", "성분 분석", "브랜드 비교"],
+        "sort": "recency",
+        "size": 50,
+        "focus": ["성분리뷰", "사용법", "효과분석", "브랜드비교"]
+      },
+      "cafe": {
+        "tier1": ["화장품", "스킨케어", "메이크업", "기초화장"],
+        "tier2": ["아모레퍼시픽", "LG생활건강", "올리브영", "코스맥스"],
+        "tier3": ["화장품 추천", "스킨케어 문의", "메이크업 팁", "제품 후기"],
+        "sort": "accuracy",
+        "size": 40,
+        "focus": ["제품추천", "구매문의", "사용법문의", "부작용상담"]
+      }
+    }
+    "02_건강_영양": {
+      "blog": {
+        "tier1": ["영양제", "비타민", "건강기능식품", "오메가3", "프로바이오틱스"],
+        "tier2": ["비타민D", "마그네슘", "아연", "코엔자임Q10", "밀크씨슬", "루테인"],
+        "tier3": ["영양제 후기", "성분 효과", "건기식 분석", "복용법"],
+        "sort": "recency", 
+        "size": 50,
+        "focus": ["성분효과", "복용후기", "부작용", "효능분석"]
+      },
+      "cafe": {
+        "tier1": ["영양제", "비타민", "건기식", "보충제", "건강식품"],
+        "tier2": ["종근당", "나우푸드", "아이허브", "코스트코영양제"],
+        "tier3": ["영양제 추천", "비타민 문의", "건기식 정보", "복용 상담"],
+        "sort": "accuracy",
+        "size": 40,
+        "focus": ["제품추천", "복용상담", "부작용문의", "효능정보"]
+      }
+    },
+
+    "03_생활용품": {
+      "blog": {
+        "tier1": ["세탁세제", "청소용품", "수납용품", "생활용품"],
+        "tier2": ["섬유유연제", "다목적세제", "정리함", "수납박스", "방향제"],
+        "tier3": ["세제 후기", "청소 팁", "수납 정리법", "생활 꿀팁"],
+        "sort": "recency",
+        "size": 45,
+        "focus": ["사용후기", "효과비교", "활용팁", "구매가이드"]
+      },
+      "cafe": {
+        "tier1": ["청소", "세탁", "수납", "정리"],
+        "tier2": ["락스", "베이킹소다", "이케아", "다이소"],
+        "tier3": ["청소 방법", "세탁 팁", "수납 아이디어", "정리 노하우"],
+        "sort": "accuracy",
+        "size": 35,
+        "focus": ["방법문의", "팁공유", "제품추천", "노하우"]
+      }
+    },
+
+    "04_주방_식품": {
+      "blog": {
+        "tier1": ["주방용품", "조리도구", "에어프라이어", "믹서기"],
+        "tier2": ["후라이팬", "냄비", "압력솥", "식기세척기", "정수기"],
+        "tier3": ["주방용품 후기", "조리법", "레시피", "사용법"],
+        "sort": "recency",
+        "size": 45,
+        "focus": ["제품리뷰", "조리법", "사용팁", "레시피"]
+      },
+      "cafe": {
+        "tier1": ["요리", "레시피", "주방", "조리"],
+        "tier2": ["쿠쿠", "쿠첸", "SK매직", "코웨이"],
+        "tier3": ["요리 팁", "레시피 공유", "주방용품 추천"],
+        "sort": "accuracy",
+        "size": 35,
+        "focus": ["레시피공유", "요리팁", "제품문의", "구매상담"]
+      }
+    },
+
+    "05_패션_의류": {
+      "blog": {
+        "tier1": ["패션", "의류", "옷", "스타일링"],
+        "tier2": ["원피스", "자켓", "청바지", "코트", "니트"],
+        "tier3": ["패션 후기", "스타일링 팁", "코디 추천"],
+        "sort": "recency",
+        "size": 40,
+        "focus": ["코디후기", "스타일링", "브랜드리뷰", "사이즈정보"]
+      },
+      "cafe": {
+        "tier1": ["패션", "옷", "코디", "스타일"],
+        "tier2": ["유니클로", "자라", "무신사", "브랜디"],
+        "tier3": ["코디 추천", "옷 문의", "사이즈 질문"],
+        "sort": "accuracy",
+        "size": 35,
+        "focus": ["코디추천", "사이즈문의", "브랜드정보", "구매상담"]
+      }
+    },
+
+    "06_농업_원예": {
+      "blog": {
+        "tier1": ["농기계", "원예", "농업", "정원"],
+        "tier2": ["예초기", "관리기", "분무기", "화분", "식물"],
+        "tier3": ["농기계 후기", "원예 팁", "식물 키우기"],
+        "sort": "recency",
+        "size": 35,
+        "focus": ["제품리뷰", "사용법", "재배팁", "관리법"]
+      },
+      "cafe": {
+        "tier1": ["농업", "원예", "농사", "재배"],
+        "tier2": ["벼농사", "채소", "과수", "화훼"],
+        "tier3": ["농업 정보", "재배 상담", "농기계 문의"],
+        "sort": "accuracy",
+        "size": 30,
+        "focus": ["기술상담", "재배정보", "장비문의", "경험공유"]
+      }
+    }
+  },
+
+  "tier_rotation_strategy": {
+    "auto_25_keywords": {
+      "daily_rotation": {
+        "tier1_coverage": 100,
+        "keywords_per_day": 25,
+        "frequency": "매일",
+        "priority": "최우선",
+        "rotation_order": [
+          "정식등록_성분",
+          "건강기능식품구매대행",
+          "화장품구매대행"
+        ]
+      },
+      "success_monitoring": {
+        "min_results_per_keyword": 150,
+        "target_success_rate": "100%",
+        "failure_threshold": 0,
+        "auto_retry": true
+      }
+    },
+    "daily_rotation": {
+      "tier1_coverage": 100,
+      "tier2_coverage": 40,
+      "tier3_coverage": 20,
+      "categories_per_day": 10,
+      "keywords_per_category": 20
+    },
+    "weekly_rotation": {
+      "tier1_coverage": 100,
+      "tier2_coverage": 80,
+      "tier3_coverage": 50,
+      "full_category_cycle": true
+    },
+    "monthly_evaluation": {
+      "performance_analysis": true,
+      "keyword_effectiveness": true,
+      "category_rebalancing": true,
+      "tier_adjustment": true
+    }
+  },
+
+  "quality_control": {
+    "content_filters": {
+      "min_content_length": 100,
+      "max_ad_ratio": 0.2,
+      "exclude_keywords": ["판매", "구매", "홍보", "광고", "스팸", "도배"],
+      "prefer_keywords": ["후기", "사용", "경험", "추천", "정보", "분석", "팁", "방법"],
+      "freshness_preference": 0.3,
+      "authority_boost": 0.2
+    },
+    
+    "diversity_rules": {
+      "max_same_domain": 5,
+      "max_same_author": 3,
+      "prefer_different_sources": true,
+      "temporal_distribution": true,
+      "category_balance": true,
+      "platform_balance": true
+    },
+    
+    "relevance_scoring": {
+      "title_keyword_match": 0.4,
+      "content_keyword_match": 0.3,
+      "platform_relevance": 0.15,
+      "freshness": 0.1,
+      "engagement": 0.05,
+      "min_threshold": 0.65
+    },
+
+    "auto_25_keywords_filters": {
+      "verified_keywords_boost": 1.0,
+      "purchase_agency_relevance": 0.9,
+      "ingredient_analysis_boost": 0.95,
+      "global_commerce_focus": 0.85
+    }
+  },
+
+  "retry_logic": {
+    "zero_results": {
+      "enabled": true,
+      "strategies": [
+        "tier_downgrade",
+        "keyword_simplification", 
+        "spacing_adjustment",
+        "synonym_expansion",
+        "category_fallback"
+      ],
+      "max_attempts": 5,
+      "backoff_factor": 1.2
+    },
+    
+    "low_quality": {
+      "enabled": true,
+      "threshold": 0.6,
+      "actions": [
+        "refine_keywords",
+        "adjust_sort",
+        "increase_size",
+        "tier_upgrade"
+      ],
+      "quality_boost_attempts": 3
+    },
+    
+    "api_errors": {
+      "network_retry": 3,
+      "backoff_factor": 2.0,
+      "quota_pause": 600,
+      "circuit_breaker": true,
+      "fallback_tier": "tier1"
+    }
+  },
+
+  "performance_monitoring": {
+    "auto_25_keywords_tracking": {
+      "daily_collection_target": "6000건",
+      "keyword_success_rate": "100%",
+      "avg_results_per_keyword": "240건",
+      "quality_threshold": "95%",
+      "priority_execution": true
+    },
+    "success_rate_tracking": {
+      "blog": "target 95%",
+      "cafe": "target 90%",
+      "combined": "target 92%",
+      "tier1": "target 95%",
+      "tier2": "target 85%",
+      "tier3": "target 70%"
+    },
+    
+    "quality_metrics": {
+      "avg_relevance_score": "target 0.75",
+      "content_diversity": "target 0.85",
+      "freshness_ratio": "target 0.7",
+      "engagement_rate": "target 0.6"
+    },
+    
+    "alerts": {
+      "auto_25_keywords_failure": 1,
+      "success_rate_below": 80,
+      "quality_score_below": 0.6,
+      "zero_results_streak": 5,
+      "daily_volume_below": 5000
+    }
+  },
+
+  "daily_operations": {
+    "auto_25_keywords_schedule": {
+      "execution_time": "매일 00:00, 06:00, 12:00, 18:00",
+      "priority": "최우선",
+      "execution_order": [
+        "정식등록_성분_키워드_5개",
+        "건강기능식품구매대행_키워드_10개",
+        "화장품구매대행_키워드_10개"
+      ],
+      "success_guarantee": true,
+      "auto_retry_on_failure": true
+    },
+    "mega_tier_schedule": {
+      "tier1_keywords": {
+        "frequency": "매일",
+        "coverage": "100%",
+        "services": ["blog", "cafe"],
+        "rotation_interval": 24,
+        "priority": "high"
+      }
+    }
+  },
+
+  "endpoint_configuration": {
+    "kakao_api": {
+      "base_url": "https://dapi.kakao.com/v2/search",
+      "blog_endpoint": "/blog",
+      "cafe_endpoint": "/cafe",
+      "auth_header": "Authorization: KakaoAK {API_KEY}",
+      "rate_limits": {
+        "requests_per_second": 5,
+        "daily_quota": 100000,
+        "burst_limit": 20
+      },
+      "auto_25_keywords_limits": {
+        "concurrent_requests": 10,
+        "keyword_batch_size": 5,
+        "priority_queue": true,
+        "dedicated_quota": 15000
+      }
+    }
+  },
+
+  "metadata": {
+    "platform": "kakao",
+    "active_services": 2,
+    "inactive_services": 3,
+    "focus": "auto_25_keywords_plus_mega_expansion",
+    "total_categories": 23,
+    "total_subcategories": 150,
+    "total_keywords": 5025,
+    "auto_25_keywords": 25,
+    "expected_daily_collection": "8500-9500건",
+    "target_consistency": "100%",
+    "optimization_level": "maximum_coverage_with_verified_keywords",
+    "last_optimization": "2025-06-09"
+  }
+}

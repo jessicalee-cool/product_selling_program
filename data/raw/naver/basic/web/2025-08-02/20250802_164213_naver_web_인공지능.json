@@ -1,0 +1,821 @@
+{
+  "keyword": "인공지능",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "lastBuildDate": "Sat, 02 Aug 2025 16:42:14 +0900",
+      "total": 48552147,
+      "start": 1,
+      "display": 75,
+      "items": [
+        {
+          "title": "<b>인공 지능</b>(AI)이란? | 용어 해설 | HPE 대한민국",
+          "link": "https://www.hpe.com/kr/ko/what-is/artificial-intelligence.html",
+          "description": "<b>인공 지능</b>은 컴퓨터가 과거의 방대한 데이터를 사용하여 행동을 모방하도록 프로그래밍된, 인간과 유사한 행동을 보이는 시스템입니다. | HPE 대한민국"
+        },
+        {
+          "title": "<b>인공 지능</b>의 정의와 활용 방안 | SAS KOREA",
+          "link": "https://www.sas.com/ko_kr/insights/analytics/what-is-artificial-intelligence.html",
+          "description": "SAS에서 <b>인공 지능</b> (Artificial Intelligence)의 정의와 중요성, AI의 역사와 활용 방법에 대해서 알아 보실 수 있습니다."
+        },
+        {
+          "title": "<b>인공지능</b> - 위키백과 한국어",
+          "link": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+          "description": "<b>인공지능</b> (人工智能, 영어: artificial intelligence, AI )은 인간의 학습능력, 추론능력, 지각능력을 <b>인공</b>적으로 구현하려는 컴퓨터 과학의 세부분야 중 하나이다. 정보공학 분야에 있어 하나의 인프라 기술이기도 하다. 인간을 포함한 동물이 갖고 있는 <b>지능</b> 즉, 자연 <b>지능</b>(natural intelligence)과는 다른 개념..."
+        },
+        {
+          "title": "<b>인공지능</b> - 나무위키",
+          "link": "https://namu.wiki/w/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+          "description": "<b>인공지능</b>(人工智能, artificial intelligence/AI)은 인간의 학습능력, 추론능력, 지각능력을 <b>인공</b>적으로 구현시키는 컴퓨터과학 의 분야로, 인간의 <b>지능</b>을 기계 등에 <b>인공</b>적으로 구현한 것이다. 일반적으로 범용 컴퓨터에 적용한다고 가정한다. 혹은 이와 같은 <b>지능</b>을 만들 수 있는 방법론이나 실현 가능성 등을 ..."
+        },
+        {
+          "title": "<b>인공지능</b>(AI)이란 무엇인가요?",
+          "link": "https://cloud.google.com/learn/what-is-artificial-intelligence?hl=ko",
+          "description": "<b>인공지능</b>은 이미지 분석 및 음성 인식과 같은 태스크를 생성, 분류, 수행할 수 있게 해주는 기술입니다."
+        },
+        {
+          "title": "<b>인공 지능</b>이란? | 비즈니스의 AI",
+          "link": "https://www.sap.com/korea/products/artificial-intelligence/what-is-artificial-intelligence.html",
+          "description": "<b>인공 지능</b>(AI, Artificial Intelligence)은 기계가 목표를 성공적으로 달성하기 위해 사람과 같은 방식으로 태스크를 학습하고 수행하는 능력을 말합니다. 비즈니스에서 AI가 어떻게 활용되는지 알아보세요."
+        },
+        {
+          "title": "<b>인공지능</b>의 역사 - 위키백과 한국어",
+          "link": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%9D%98_%EC%97%AD%EC%82%AC",
+          "description": "<b>인공지능</b>(AI)의 역사 는 고대에 장인이 <b>지능</b>이나 의식을 부여한 <b>인공</b> 존재에 대한 신화, 이야기, 소문과 함께 시작되었다. 현대 AI의 씨앗은 인간의 사고 과정을 기호의 기계적 조작으로 설명하려는 철학자들에 의해 심어졌다. 이 작업은 1940년대에 수학적 추론의 추상적 본질에 기반한 기계인 프로그래밍 가능한..."
+        },
+        {
+          "title": "생성형 <b>인공지능</b> - 위키백과 한국어",
+          "link": "https://ko.wikipedia.org/wiki/%EC%83%9D%EC%84%B1%ED%98%95_%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+          "description": "생성형 <b>인공지능</b> (生成型人工智能, generative artificial intelligence) 또는 생성형 AI (generative AI)는 프롬프트에 대응하여 텍스트, 이미지, 기타 미디어를 생성할 수 있는 일종의 <b>인공지능</b>(AI) 시스템이다. 생성형 AI는 입력 트레이닝 데이터의 패턴과 구조를 학습한 다음 유사 특징이 있는 새로운 데이터..."
+        },
+        {
+          "title": "<b>인공 지능</b>(AI)이란, AI가 중요한 이유 | NetApp",
+          "link": "https://www.netapp.com/ko/artificial-intelligence/what-is-artificial-intelligence/",
+          "description": "<b>인공 지능</b>(AI)이란? AI는 동적 컴퓨팅 환경에 내장된 알고리즘을 생성하고 적용하여 인간의 <b>지능</b>을 모방하는 기초 <b>지능</b>입니다. AI가 중요한 이유를 알아보십시오."
+        },
+        {
+          "title": "<b>인공지능</b>의 개요 - 위키백과 한국어",
+          "link": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%9D%98_%EA%B0%9C%EC%9A%94",
+          "description": "다음 개요는 <b>인공지능</b>의 전반적 개요를 제공한다. <b>인공지능</b>(Artificial intelligence, AI) 이라 함은 기계나 소프트웨어에 의해 표출되는 <b>지능</b>이다. <b>지능</b>적 행위를 할 수 있는 컴퓨터와 컴퓨터 소프트웨어를 만드는 방법을 연구하는 자연 계열의 이름이기도 하다. <b>인공지능</b>의 유형 <b>지능</b> 형태 합성 <b>지능</b> - 가짜가 ..."
+        },
+        {
+          "title": "AI란 무엇인가요? - <b>인공 지능</b> 설명 - AWS",
+          "link": "https://aws.amazon.com/ko/what-is/artificial-intelligence/",
+          "description": "<b>인공 지능</b>(AI), AI의 역사, AI의 사용 사례 및 실제 응용 분야에 대해 자세히 알아보세요."
+        },
+        {
+          "title": "AI-Hub",
+          "link": "https://www.aihub.or.kr/",
+          "description": "AI 허브는 AI 기술 및 제품·서비스 개발에 필요한 AI 인프라를 지원함으로써 누구나 활용하고 참여하는 AI 통합 플랫폼입니다."
+        },
+        {
+          "title": "Artificial intelligence",
+          "link": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+          "description": "Artificial intelligence ( AI ) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving..."
+        },
+        {
+          "title": "생성형 <b>인공지능</b> - 나무위키",
+          "link": "https://namu.wiki/w/%EC%83%9D%EC%84%B1%ED%98%95%20%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+          "description": "Generative AI 생성형 <b>인공지능</b> 또는 생성형 AI는 프롬프트에 대응하여 텍스트, 이미지, 기타 미디어를 생성할 수 있는 약<b>인공지능</b>이다. 단순히 기존 데이터를 분석하는 것이 아닌, 새로운 콘텐츠를 창조해내는 <b>인공지능</b> 모델 및 그에 기반한 서비스를 말한다."
+        },
+        {
+          "title": "1. <b>인공지능</b>이란 무엇일까요?",
+          "link": "https://www.nise.go.kr/sedu/pw/pw2/pw2_1/page01.html",
+          "description": "활동 목표 <b>인공지능</b>의 의미를 이해하고, 생활 속 <b>인공지능</b>을 알아보고 체험하는 과정을 통해 <b>인공지능</b>의 필요성을 이해할 수 있습니다."
+        },
+        {
+          "title": "바둑/<b>인공지능</b> - 나무위키",
+          "link": "https://namu.wiki/w/%EB%B0%94%EB%91%91/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+          "description": "지금까지 사용되었던 바둑프로그램의 <b>인공지능</b>을 요약하면 다음과 같다. 출처는 기사를 참고, 요약했다."
+        },
+        {
+          "title": "대화형 <b>인공지능</b> - 나무위키",
+          "link": "https://namu.wiki/w/%EB%8C%80%ED%99%94%ED%98%95%20%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+          "description": "Conversational AI 자연어 처리(NLP) 및 생성형 <b>인공지능</b>을 통해 사용자와 인간과 같은 대화를 나눌 수 있는 <b>인공 지능</b> 시스템. 이러한 시스템은 고객 서비스 챗봇, 개인 비서 또는 음성 인식 비서 서비스와 같은 다양한 애플리케이션에 활용될 수 있다. 대화형 <b>인공지능</b>의 목표는 인간과 기계 간의 커뮤니케이션..."
+        },
+        {
+          "title": "<b>인공지능</b>은 어떻게 발달해왔는가, <b>인공지능</b>의 역사 | 인사이트리포트",
+          "link": "https://www.samsungsds.com/kr/insights/091517_cx_cvp3.html",
+          "description": "딥러닝의 등장 이후 <b>인공지능</b>은 빠른 발전을 보이고 있습니다만 2018년 어떤 기술이 화두가 될지 전혀 예측할 수가 없을 정도로 급격하게 변화하고 있습니다. B2B산업에서 <b>인공지능</b> 적용을 살펴 보면, GE사의 Brilliant Factory의 Predix는 다양한 기계학습, 딥러닝 기반 데이터분석기술로 가동중지를 예방하는 의사결정을 내리고, 최적의 생산..."
+        },
+        {
+          "title": "<b>인공</b> 일반 <b>지능</b> - 위키백과 한국어",
+          "link": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B3%B5_%EC%9D%BC%EB%B0%98_%EC%A7%80%EB%8A%A5",
+          "description": "<b>인공</b> 일반 <b>지능</b> (人工一般智能, 영어: artificial general intelligence, AGI )은 인간이 할 수 있는 어떠한 지적인 업무도 성공적으로 해낼 수 있는 (가상적인) 기계의 <b>지능</b>을 말한다. 이는 <b>인공지능</b> 연구의 주요 목표이며, SF 작가들이나 미래학자들의 중요한 소재이다. <b>인공</b> 일반 <b>지능</b>은 강한 AI , 완전 AI , ..."
+        },
+        {
+          "title": "What is artificial intelligence (AI)?",
+          "link": "https://www.ibm.com/think/topics/artificial-intelligence",
+          "description": "What is artificial intelligence (AI)? Authors Cole Stryker Editorial Lead, AI Models Eda Kavlakoglu Program Manager What is AI? Artificial intelligence (AI) is technology that enables..."
+        },
+        {
+          "title": "그림 <b>인공지능</b> - 나무위키",
+          "link": "https://namu.wiki/w/%EA%B7%B8%EB%A6%BC%20%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+          "description": "AI Image Generator <b>인공지능</b>을 활용해 이미지 작업 및 생성을 하는 기술 및 소프트웨어다."
+        },
+        {
+          "title": "Artificial intelligence (AI) | Definition, Examples, Types, Applications, Companies, &amp; Facts | Britannica",
+          "link": "https://www.britannica.com/technology/artificial-intelligence",
+          "description": "artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly associated with intelligent beings. The term is frequently applied to..."
+        },
+        {
+          "title": "<b>인공지능</b>(AI)란? | Oracle 대한민국",
+          "link": "https://www.oracle.com/kr/artificial-intelligence/what-is-ai/",
+          "description": "<b>인공지능</b>을 의미하는 AI 기술은 인간 <b>지능</b>을 모방하여 작업을 수행하고 수집한 정보를 기반으로 반복적으로 개선할 수 있는 시스템 또는 기계를 의미합니다."
+        },
+        {
+          "title": "<b>인공 지능</b>의 미래",
+          "link": "https://www.ibm.com/kr-ko/think/insights/artificial-intelligence-future",
+          "description": "AI의 미래: 향후 10년을 형성하는 트렌드 작성자 Tim Mucci IBM Writer Gather <b>인공 지능</b>의 미래 1950년대에 튜링... ChatGPT와 같은 모델이 더욱 <b>지능</b>화되고 인간 언어의 뉘앙스를 더 정확히 이해할 수 있게 되면서..."
+        },
+        {
+          "title": "<b>인공지능</b>&amp;빅데이터쇼",
+          "link": "https://smarttechkorea.com/aibigdatashow",
+          "description": "2026 <b>인공지능</b> &amp; 빅데이터 쇼 AI &amp; Big Data Show 코엑스 Hall A"
+        },
+        {
+          "title": "<b>인공지능</b> | 국내도서 - 교보문고",
+          "link": "https://product.kyobobook.co.kr/category/KOR/330143",
+          "description": "교보문고에서 제공하는 <b>인공지능</b> 분야의 베스트셀러, 신작, 추천도서를 확인해 보세요."
+        },
+        {
+          "title": "<b>인공지능</b> | ITWorld",
+          "link": "https://www.itworld.co.kr/artificial-intelligence/",
+          "description": "안전한 LLM 통합을 위한 모델 컨텍스트 프로토콜 보안 구현법 ; 모델 컨텍스트 프로토콜(MCP)은 LLM과 API 통합을 훨씬 간단하게 만든다. MCP 클라이언트와 서버가 안전하게 통신하는 방식을 살펴본다."
+        },
+        {
+          "title": "AIIA 한국<b>인공지능</b>산업협회 - 홈페이지",
+          "link": "https://www.k-ai.or.kr/",
+          "description": "과학기술정보통신부의 인허가를 받은 최초의 한국 <b>인공지능</b>산업 분야 대표 협회"
+        },
+        {
+          "title": "<b>인공지능</b>, 머신러닝, 딥러닝 개념",
+          "link": "https://brunch.co.kr/@gdhan/10",
+          "description": "[<b>인공지능</b> 이야기] 정의, 주요 개념 구분, 종류, 예시 | 알파고 이후 <b>인공지능</b>, 머신러닝, 딥러닝 이라는 용어가 유행하고 있으며, <b>인공지능</b>은 머신러닝, 딥러닝과 거의 같은 개념으로 이해되고 있다. 하지만 이들 개념에는 엄연한 차이가 있다. 여기서는 <b>인공지능</b>과 머신러닝, 딥러닝의 개념에 대해 간략하게 살펴보자. 이를 위해 당초 [<b>인공지능</b> 이야기 시리..."
+        },
+        {
+          "title": "(사)한국<b>인공지능</b>협회",
+          "link": "https://koraia.org/",
+          "description": "한국<b>인공지능</b>협회는 2012년부터 <b>인공지능</b> 생태계의 진흥을 이끄는 대한민국 대표 단체입니다."
+        },
+        {
+          "title": "<b>인공지능</b>/역사 - 나무위키",
+          "link": "https://namu.wiki/w/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%97%AD%EC%82%AC",
+          "description": "<b>인공지능</b>의 역사에 대해 정리한 문서. <b>인공지능</b> 연구는 크게 기호주의 접근법과 연결주의 접근법으로 나뉘어 발전해왔다. 20세기 중반 이후로 여러 차례의 부흥기(AI Spring)와 침체기(AI Winter)를 겪으며 현재에 이른다."
+        },
+        {
+          "title": "AIRI <b>인공지능</b>연구원",
+          "link": "https://airi.kr/",
+          "description": "<b>인공지능</b>연구원(AIRI)은 AI 기술을 활용하여 우리 산업과 사회 문제를 해결하여 보다 살기 좋은 세상을 만드는 인간 중심의 AI Innovation Leader를 지향합니다."
+        },
+        {
+          "title": "<b>인공지능</b> - MIT 테크놀로지 리뷰 | MIT Technology Review Korea",
+          "link": "https://www.technologyreview.kr/category/ai/",
+          "description": "앤트로픽 수석과학자가 전망하는 2025년 ‘AI 에이전트’의 4대 혁신 ; 2024년 AI 분야 최악의 실패 사례들 ; 구글의 ‘프로젝트 아스트라’는 생성형 AI의 킬러앱이 될 수 있을까"
+        },
+        {
+          "title": "[논문]<b>인공지능</b>이 인간사회에 미치는 영향에 대한 연구",
+          "link": "https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=JAKO201916936725244",
+          "description": "기술의 발전으로 <b>인공지능</b>은 계속해서 그 모습을 달리하며 금융, 제조, 의료, 서비스, 예술과 같은 다양한 산업 분야에 새롭게 적용되고 있다. 항상 발전하는 분야인 만큼 <b>인공지능</b>이 현대의 인간사회에 어떠한 변화를 가져오고 있는지 알 필요가 있다. 본 논문에서는 <b>인공지능</b>의 개념과 <b>인공지능</b> 기술이 현대의 산업분야에 구현된 방식에 대한 분석을 통해 사회에 미..."
+        },
+        {
+          "title": "<b>인공지능</b>/논란 - 나무위키",
+          "link": "https://namu.wiki/w/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EB%85%BC%EB%9E%80",
+          "description": "<b>인공지능</b>의 기술 역시 다른 기술들처럼 문화 지체라는 문제가 존재한다. 그 여파는 다른 기술에 비해 압도적이다. 규모를 비교할만한 대상으로는 복제인간 문제를 안고 있는 생명 공학 정도 밖에 없을 정도. 때문에 공학계에서는 물론이고 철학계 등 다양한 학계에서 <b>인공지능</b>에 대한 논의가 지속적으로 오가고 있..."
+        },
+        {
+          "title": "연세대학교/학부/<b>인공지능</b>융합대학",
+          "link": "https://namu.wiki/w/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%99%EB%B6%80/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%9C%B5%ED%95%A9%EB%8C%80%ED%95%99",
+          "description": "College of Computing 연세대학교의 정보대학 2022년에 설립되었으며 공과대학에서 <b>인공지능</b>융합대학으로 소속을 변경한 컴퓨터과학과와, 2022년 함께 설립된 <b>인공지능</b>학과로 이루어져있다. 2023년 기존 공과대학소속이던 글로벌융합공학부가 IT융합공학부로 명칭 변경되고 <b>인공지능</b>융합대학으로 소속 변경되었다..."
+        },
+        {
+          "title": "<b>인공지능</b>산업융합사업단",
+          "link": "https://www.aica-gj.kr/",
+          "description": "<b>인공지능</b>산업융합사업단 소개, AICA, AI 산업융합 집적단지, AI 데이터센터. 실증센터 구축, AI 창업 및 기업 지원, AI 인재 양성"
+        },
+        {
+          "title": "<b>인공지능</b>팩토리",
+          "link": "https://aifactory.space/",
+          "description": "<b>인공지능</b> 실습 교육부터 AI 경진대회 상금 획득까지! 지금 바로 <b>인공지능</b>팩토리로 오세요!"
+        },
+        {
+          "title": "연합전공<b>인공지능</b> - 서울대학교 연합전공 <b>인공지능</b>",
+          "link": "https://imai.snu.ac.kr/",
+          "description": "INTERDISCIPLINARY MAJOR IN ARTIFICIAL INTELLIGENCE창의성 및 인성교육 강화를 위한 자율적이고 융합적인 교육체계자세히보기INTERDISCIPLINARY MAJOR IN ARTIFICIAL INTELLIGENCE창의성 및 인성교육..."
+        },
+        {
+          "title": "왜 최근에 빌 게이츠, 일론 머스크, 스티븐 호킹 등 많은 유명인들이 <b>인공지능</b>을 경계하라고 호소하는가? | cool....",
+          "link": "https://coolspeed.wordpress.com/2016/01/03/the_ai_revolution_1_korean/",
+          "description": "번역: coolspeed. <b>인공지능</b>은 인류의 영생이나 멸종을 초래할 수 있는데 이 모든 것은 모두 우리가 살아있을 때 일어날 수 있다. 우리는 지금 격변의 변두리에 서있다. 이런 격변은 인류의 출현과 맞먹을 만큼 의미가 중대하다."
+        },
+        {
+          "title": "Gemini(<b>인공지능</b> 모델)",
+          "link": "https://namu.wiki/w/Gemini(%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%20%EB%AA%A8%EB%8D%B8)",
+          "description": "Gemini(Generalized Multimodal Intelligence Network, 이하 제미나이)는 구글과 딥마인드가 개발한 멀티모달(LMM) 생성형 <b>인공지능</b> 모델이다."
+        },
+        {
+          "title": "<b>인공지능</b>응용학과",
+          "link": "https://aai.seoultech.ac.kr/",
+          "description": "<b>인공지능</b>응용학과"
+        },
+        {
+          "title": "서강대학교-<b>인공지능</b>학과",
+          "link": "https://ai.sogang.ac.kr/",
+          "description": "25 · MAR ; [원격교육지원센터] GPT-4o 서비스 안내 · 원격교육지원센터에서 시범운영중인 GPT-4o 서비스 안내를 드리오니, 적극 활용하시기 바랍니다. 가입절차 1. LLM 허브 서비스 접속 https://sgllm.sogang.ac.kr2. 개별 회원 가입 (ID는..."
+        },
+        {
+          "title": "<b>인공지능</b>/창작물 - 나무위키",
+          "link": "https://namu.wiki/w/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%B0%BD%EC%9E%91%EB%AC%BC",
+          "description": "창작물에 등장하는 <b>인공지능</b> 캐릭터, <b>인공지능</b>의 클리셰를 다루는 문서."
+        },
+        {
+          "title": "고려대학교 <b>인공지능</b>학과",
+          "link": "http://xai.korea.ac.kr/",
+          "description": "고려대학교 <b>인공지능</b>학과"
+        },
+        {
+          "title": "<b>인공 지능</b> 솔루션 | Dell 대한민국",
+          "link": "https://www.dell.com/ko-kr/shop/scc/sc/artificial-intelligence",
+          "description": "오랜 생산 모드 혁신. KMM(Kennedy Miller Mitchell)은 Dell의 AI 지원 솔루션과 Dell AI Factory 기반 Generative AI의 성능을 활용하여 역동적인 글로벌 프로덕션 협업 속에서 창의적인 비전을 현실로 신속하게 구현합니다."
+        },
+        {
+          "title": "AI(<b>인공지능</b>)와 빅데이터 주요 차이점은?",
+          "link": "https://hddl.tistory.com/entry/AI%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%99%80-%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A3%BC%EC%9A%94-%EC%B0%A8%EC%9D%B4%EC%A0%90%EC%9D%80",
+          "description": "<b>인공지능</b>은 인간의 <b>지능</b>을 모방하여 기계가 학습하고 예측하는 기술을 의미하며, 빅데이터는 대량의 데이터를 처리하고 분석하는 기술을 말합니다. AI는 데이터를 분석하여 패턴을 찾아내고 결정을 내리는 데 중점을 두고, 빅데이터는 그러한 분석에 필요한 데이터를 수집하고 저장하는 데 주력합니다. 구글서칰콘솔 색인생성 요청(재크롤링) 챗GPT활용 블로그글쓰기 팁..."
+        },
+        {
+          "title": "<b>인공지능</b>신문",
+          "link": "https://www.aitimes.kr/",
+          "description": "인터넷 신문 ... 美 트럼프 행정부, '미국 AI 행동 계획' 발표... &quot;강력한 AI 경쟁 승리로 미국의 황금 시대 열 것&quot; ; 트럼프 행정부가 앞으로 몇 주, 몇 달 안에 시행할 혁신 가속화, 미국 AI 인프라 구축, 국제 외교 및 안보 선도라는 세 가지 축으로 90개 이상의 연방 정책 조치를 명시 백악관이 23일(현지시간) 도널드 트럼프 대통령의 1월 행정 명령인 '미국 AI 리더십 장벽 제거(Removing Barriers to American L..."
+        },
+        {
+          "title": "대한의료<b>인공지능</b>학회",
+          "link": "https://www.kosaim.org/",
+          "description": "대한의료<b>인공지능</b>학회"
+        },
+        {
+          "title": "이화여자대학교 | 대학·대학원 | 대학 | <b>인공지능</b>대학 | 대학정보",
+          "link": "https://www.ewha.ac.kr/ewha/academics/Al-Intelgence.do",
+          "description": "'4차 산업혁명 시대를 주도할 여성 AI 인재 양성'이라는 시대적 소명 아래, 본교는 AI 분야 교육 및 연구를 선도하기 위하여 <b>인공지능</b>대학을 설립하였습니다. <b>인공지능</b>대학은 통찰력과 전문성을 갖춘 AI 인재 양성을 목표로 현재 2개 학과(컴퓨터공학과, 사이버보안학과), 1개 학부 및 2개 전공(<b>인공지능</b>데이터사이언스학부 <b>인공지능</b>전공, 데이터사이언스전공)으로 운영하고 있습니..."
+        },
+        {
+          "title": "아주대학교 <b>인공지능</b>학과",
+          "link": "http://ai.ajou.ac.kr/",
+          "description": "설명 문구 ... SCROLLDOWN 커뮤니티 학과 공지사항 [2025.05.01(목)] AI대학원/SW학과 의료<b>인공지능</b> 세미나 안내 대학원 <b>인공지능</b>학과 및 SW학과에서는 'AI대학원/SW학과 의료<b>인공지능</b> 세미나'를 5월 1일(목) 오전 10시 30분 , 팔달관 407호에서 개최"
+        },
+        {
+          "title": "<b>인공지능</b> | Digital Transformation",
+          "link": "https://www.hanwhasystems.com/kr/business/digital/2/view.do",
+          "description": "2030 Global Top AI Platform / Solution Provider 데이터 분석 뿐 아니라 인프라 엔지니어에서부터 전략/기획자까지 AI의 모든 분야의 전문가가 모여 시너지를 발휘하고 있습니다."
+        },
+        {
+          "title": "<b>인공지능</b> | 현대오토에버",
+          "link": "https://www.hyundai-autoever.com/kor/business-area/core-technology/ai/contents.do?cntnSeq=362",
+          "description": "현대오토에버는 <b>인공지능</b> 관련 분야의 업무를 효율적으로 연구할 수 있는 딥러닝 플랫폼을 구축하고 이를 안전하게 운영하는 서비스를 제공합니다."
+        },
+        {
+          "title": "<b>인공지능</b> - 혁신융합대학",
+          "link": "https://coss.ac.kr/intro/intro_ai",
+          "description": "<b>인공지능</b> 분야 혁신융합대학 사업단은 AI 전문인력 및 AI+X 융합인력 2만명 양성을 통해 <b>인공지능</b> 기술을 사회 및 산업 각 분야에 적용할 수 있는 인재 발굴과 <b>인공지능</b> 분야 플랫폼 구축 및 확산에 노력하고 있습니다. 4차 산업혁명 시대 본격화에 따라 첨단 분야 중심으로 신기술 혁신 인재를 양성합니다. 전공에 관계없이 자유롭게 신기술 분야 교육과정에 참여하여 학위 및 인증..."
+        },
+        {
+          "title": "<b>인공지능</b> - OUTSTANDING",
+          "link": "https://outstanding.kr/tag/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+          "description": "270억 투자받은 AI 스타트업이 임금 체불 사태를 겪고 있습니다 ; 하정우 AI수석 임명을 둘러싼 막전막후.. 그의 머릿속에 담긴 3가지 키워드 ; 국가 AI 컴퓨팅센터 사업 신청 기업이 '0'인 이유"
+        },
+        {
+          "title": "무료 AI 그림 사이트 베스트 51",
+          "link": "https://wjdqhzld.com/ai%EA%B0%80-%EA%B7%B8%EB%A6%BC-%EA%B7%B8%EB%A0%A4%EC%A3%BC%EB%8A%94-%EC%82%AC%EC%9D%B4%ED%8A%B8/",
+          "description": "예술 창작의 세계는 항상 변화하고 있습니다. 과거에는 캔버스와 붓, 물감을 사용해 한 획 한 획 신중하게 그려야 했지만, 오늘날 디지털 시대의 도래로 그림 그리기는 한층 더 간편해졌습니다. 이제, 실수를 하더라도 되돌리기 키를 눌러 쉽게 수정할 수 있죠. 하지만 이것이 전부가 아닙니다. 최근 AI 기술의 눈부신 발전으로 상상만으로 놀라운 그림을 창조할 수 있는 AI 그림 사..."
+        },
+        {
+          "title": "법령 &gt; 본문 &gt; <b>인공지능</b> 발전과 신뢰 기반 조성 등에 관한 기본법",
+          "link": "https://www.law.go.kr/lsInfoP.do?lsiSeq=268543",
+          "description": "제1조(목적) 이 법은 <b>인공지능</b>의 건전한 발전과 신뢰 기반 조성에... “<b>인공지능</b>”이란 학습, 추론, 지각, 판단, 언어의 이해 등 인간이 가진 지적 능력을 전자적 방법으로 구현한 것을 말한다. 2. “<b>인공지능</b>시..."
+        },
+        {
+          "title": "사단법인 국제<b>인공지능</b>윤리협회",
+          "link": "https://iaae.ai/",
+          "description": "IAAE 국제<b>인공지능</b>윤리협회는 <b>인공지능</b> 기술과 윤리의 조화로운 진흥을 통해 인류의 혁신과 번영을 목적으로 하는 글로벌 AI 기관입니다."
+        },
+        {
+          "title": "<b>인공지능</b> - 서울대학교 평생교육원",
+          "link": "https://snui.snu.ac.kr/el/course/course_info_form.acl?COURSE_SEQ=559&LECTURE_SEQ=857",
+          "description": "<b>인공지능</b>의 기본 개념과 이론, <b>인공지능</b>의 문제 정의 및 문제 풀이 방법, 기계 학습, 자연어 이해 등을 배워 <b>인공지능</b> 시스템의 원리와 특징을 이해한다. 지식 표현 및 추론, 해 탐색, 게임 놀이, 규칙 기반 모델, 전문가 시스템, 계산 학습 이론, 퍼지 이론과 최근 연구 동향을 살펴본다. &lt;학습목표&gt; 본 교과목은 <b>인공지능</b> 기초 과목으로서 <b>인공지능</b>의 주요 개념과 핵심 요소, 역사, ..."
+        },
+        {
+          "title": "<b>인공지능</b>이 찾은 물질도 임상시험 실패한다… AI 신약개발의 성공 조건은",
+          "link": "https://www.hankookilbo.com/News/Read/A2025021909340002064",
+          "description": "영국 신약개발사 '익센시아'는 지난 2020년 <b>인공지능</b>(AI)으로 항암제를 설계해 임상시험에 진입했다. 챗GPT 공개보다 2년이나 앞서서 AI"
+        },
+        {
+          "title": "한양대학교 <b>인공지능</b>융합대학원",
+          "link": "https://gsai.hanyang.ac.kr/",
+          "description": "한양대학교 <b>인공지능</b>융합대학원"
+        },
+        {
+          "title": "<b>인공지능</b> - AI HUB",
+          "link": "https://www.aifor.kr/main/curriculum/ai/list",
+          "description": "대구<b>인공지능</b>,대구빅데이터,대구AI,대구파이썬,대구머신러닝,대구딥러닝,대구블록체인,대구코딩,대구소프트웨어,대구IT,대구키트,대구아두이노,대구라즈베리파이,대구젯슨나노,대구소프트웨어"
+        },
+        {
+          "title": "그림 <b>인공지능</b>/논란 및 사건 사고",
+          "link": "https://namu.wiki/w/%EA%B7%B8%EB%A6%BC%20%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EB%85%BC%EB%9E%80%20%EB%B0%8F%20%EC%82%AC%EA%B1%B4%20%EC%82%AC%EA%B3%A0",
+          "description": "그림 <b>인공지능</b>의 논란 및 사건 사고를 정리한 문서. 여러 사건을 추가로 파악하고 싶다면 일본에서 정리한 AI 그림 사건 사고 사이트를 # 참조해 보는 것도 도움이 될 것이다."
+        },
+        {
+          "title": "GIS의 <b>인공 지능</b> | 공간정보 AI",
+          "link": "https://www.esri.com/ko-kr/geospatial-artificial-intelligence/overview",
+          "description": "리더들은 공간정보 AI를 사용하여 자동화, 예측, 최적화를 추진하고 있습니다. GIS의 <b>인공 지능</b>으로 복잡한 운영 및 전략적 과제를 더욱 빠르게 해결할 수 있습니다."
+        },
+        {
+          "title": "이루다(<b>인공지능</b>)",
+          "link": "https://namu.wiki/w/%EC%9D%B4%EB%A3%A8%EB%8B%A4(%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5)",
+          "description": "에서 서비스하는 열린 주제 대화형 <b>인공지능</b> (Open-domain Conversational AI)<b>인공지능</b> 컴패니언이다."
+        },
+        {
+          "title": "성균관대학교 <b>인공지능</b>융합학과",
+          "link": "https://xai.skku.edu/",
+          "description": "성균관대학교 <b>인공지능</b>융합학과"
+        },
+        {
+          "title": "연세대학교 첨단컴퓨팅학부 | 연구 | 연구실 | <b>인공지능</b>",
+          "link": "https://ai.yonsei.ac.kr/csai/research/researchAI.do",
+          "description": "강화학습 및 로봇학습 연구실 👤지도교수: 이영운 🔬연구분야: 강화학습, 로봇러닝, 머신러닝 📍연구실: 공학원 439A호"
+        },
+        {
+          "title": "서울로봇<b>인공지능</b>과학관 - 서울시립과학관",
+          "link": "https://science.seoul.go.kr/RAIM/main.do",
+          "description": "서울로봇<b>인공지능</b>과학관"
+        },
+        {
+          "title": "브런치 키워드: <b>인공지능</b>",
+          "link": "https://brunch.co.kr/keyword/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+          "description": "<b>인공지능</b> 시대의 소프트웨어 공학 ; 논문을 훑어보며 &lt;컨텍스트 엔지니어링 프레임워크&gt;를 쓴 후에 다시 훑어보았습니다. 누락된 내용 중에서 공유하고 기억하고 싶은 내용을 추가로 담는 글입니다. 컨텍스트 엔지니어링 분류 체계 논문의 앞부분에는 컨텍스트 엔지니어링 개념이나 용어의 분류에 해당하는 taxonomy 트리가 있었습니다. 여기에는 &lt;컨텍스트 엔지니어링 프레임워크..."
+        },
+        {
+          "title": "이솦 | EBS 소프트웨어·<b>인공지능</b> 교육",
+          "link": "https://www.ebssw.kr/",
+          "description": "이솦 | EBS 소프트웨어·<b>인공지능</b> 교육"
+        },
+        {
+          "title": "AI 관련주 TOP 10: 테마주 &amp; 대장주 | <b>인공지능</b> 수혜주",
+          "link": "https://stockuniverse.co.kr/themed/ai/",
+          "description": "AI 관련주, 테마주, 대장주 | <b>인공지능</b> 수혜주 1.폴라리스오피스 2.이스트소프트 3.셀바스AI 4.바이브컴퍼니 5.솔트룩스 6.플리토 | 그 외 관련 종목과 선정 이유는 본문 내용을 확인하세요."
+        },
+        {
+          "title": "LLM <b>인공지능</b>, llm 정의? LLM 서비스 대표 기업 5곳",
+          "link": "https://pt1000.tistory.com/195",
+          "description": "안녕하십니까, 부매경입니다. 오늘은 요즘 핫한 LLM <b>인공지능</b>에 대해서 알아보도록 하겠습니다. LLM? 뭐지? 하시겠지만, 다들 아시는 Chat(챗) GPT의 기술입니다. LLM 정의? 뜻? Large Language Model <b>인공지능</b> 언어 모델 중 하나 아주 큰 모델과 아주 많은 덱스트 사용하여 자연어를 이해, 생성하도록 학습된 모델 LLM은 기존..."
+        },
+        {
+          "title": "AI <b>인공지능</b> 어플 다운 추천 순위 BEST5",
+          "link": "https://wjsjtps72.tistory.com/entry/AI-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%96%B4%ED%94%8C-%EB%8B%A4%EC%9A%B4-%EC%B6%94%EC%B2%9C-%EC%88%9C%EC%9C%84-BEST5",
+          "description": "AI <b>인공지능</b> 앱은 우리 삶의 많은 부분에 스며들어 다양한 편의를 제공하고 있습니다. 단순한 정보 검색을 넘어, 창의적인 작업, 학습, 그리고 일상적인 업무까지 돕는 강력한 도구로 자리매김하고 있습니다. 이번에는 나의 삶의 도움을 주고 사용하기 편리한 AI <b>인공지능</b> 어플 5가지의 각 장점과 특징들을 알아보도록 하겠습니다. <b>인공지능</b> 어플 다운하기 고려사..."
+        },
+        {
+          "title": "AI <b>인공지능</b> 관련주 대장주 테마주 41종목 총정리",
+          "link": "https://no8888.tistory.com/45",
+          "description": "AI <b>인공지능</b>이란? 컴퓨터에서 인간과 같이 사고하고 생각하고 학습하고 판단하는 논리적인 방식을 사용하는 인간<b>지능</b>을 본 딴 고급 컴퓨터프로그램을 말한다. 과거의 <b>인공지능</b>은 확정된 환경에서 유한개의 솔루션을 탐색하는 일이었다. <b>인공지능</b>은 곧 논리였고, 이에 따른 탐색이었다. 하지만 현실은 환경도 매우 불확정적이고, 솔루션도 미리 유한개로 정해져있지 않은..."
+        },
+        {
+          "title": "<b>인공지능</b> 개발보드/모듈/키트",
+          "link": "https://www.devicemart.co.kr/goods/catalog?code=0004001100110001",
+          "description": "NVIDIA Jetson Nano Development Kit-B01 [102110417] ; Google Coral USB Accelerator 국내 정품 ; Google Coral Dev Board (1GB RAM)"
+        }
+      ],
+      "metadata": {
+        "source": "naver",
+        "type": "web_search",
+        "timestamp": "2025-08-02T16:42:13.184085",
+        "request_params": {
+          "keyword": "인공지능",
+          "sources": [
+            "blog",
+            "shopping"
+          ],
+          "categories": [],
+          "mappings": {
+            "category_id": null,
+            "confidence": 0.0,
+            "demographics": {},
+            "price_range": {},
+            "search_config": {}
+          },
+          "display": 100,
+          "start": 1,
+          "sort": "sim"
+        }
+      },
+      "expansion_type": "none",
+      "expansion_info": {
+        "type": "none",
+        "original_keyword": "인공지능",
+        "expanded_count": 0,
+        "group_count": 1,
+        "group_size": 0,
+        "expansion_method": "no_expansion"
+      },
+      "group_results": {
+        "인공지능_원본": {
+          "keywords": [
+            "인공지능"
+          ],
+          "data": [
+            {
+              "title": "<b>인공 지능</b>(AI)이란? | 용어 해설 | HPE 대한민국",
+              "link": "https://www.hpe.com/kr/ko/what-is/artificial-intelligence.html",
+              "description": "<b>인공 지능</b>은 컴퓨터가 과거의 방대한 데이터를 사용하여 행동을 모방하도록 프로그래밍된, 인간과 유사한 행동을 보이는 시스템입니다. | HPE 대한민국"
+            },
+            {
+              "title": "<b>인공 지능</b>의 정의와 활용 방안 | SAS KOREA",
+              "link": "https://www.sas.com/ko_kr/insights/analytics/what-is-artificial-intelligence.html",
+              "description": "SAS에서 <b>인공 지능</b> (Artificial Intelligence)의 정의와 중요성, AI의 역사와 활용 방법에 대해서 알아 보실 수 있습니다."
+            },
+            {
+              "title": "<b>인공지능</b> - 위키백과 한국어",
+              "link": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+              "description": "<b>인공지능</b> (人工智能, 영어: artificial intelligence, AI )은 인간의 학습능력, 추론능력, 지각능력을 <b>인공</b>적으로 구현하려는 컴퓨터 과학의 세부분야 중 하나이다. 정보공학 분야에 있어 하나의 인프라 기술이기도 하다. 인간을 포함한 동물이 갖고 있는 <b>지능</b> 즉, 자연 <b>지능</b>(natural intelligence)과는 다른 개념..."
+            },
+            {
+              "title": "<b>인공지능</b> - 나무위키",
+              "link": "https://namu.wiki/w/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+              "description": "<b>인공지능</b>(人工智能, artificial intelligence/AI)은 인간의 학습능력, 추론능력, 지각능력을 <b>인공</b>적으로 구현시키는 컴퓨터과학 의 분야로, 인간의 <b>지능</b>을 기계 등에 <b>인공</b>적으로 구현한 것이다. 일반적으로 범용 컴퓨터에 적용한다고 가정한다. 혹은 이와 같은 <b>지능</b>을 만들 수 있는 방법론이나 실현 가능성 등을 ..."
+            },
+            {
+              "title": "<b>인공지능</b>(AI)이란 무엇인가요?",
+              "link": "https://cloud.google.com/learn/what-is-artificial-intelligence?hl=ko",
+              "description": "<b>인공지능</b>은 이미지 분석 및 음성 인식과 같은 태스크를 생성, 분류, 수행할 수 있게 해주는 기술입니다."
+            },
+            {
+              "title": "<b>인공 지능</b>이란? | 비즈니스의 AI",
+              "link": "https://www.sap.com/korea/products/artificial-intelligence/what-is-artificial-intelligence.html",
+              "description": "<b>인공 지능</b>(AI, Artificial Intelligence)은 기계가 목표를 성공적으로 달성하기 위해 사람과 같은 방식으로 태스크를 학습하고 수행하는 능력을 말합니다. 비즈니스에서 AI가 어떻게 활용되는지 알아보세요."
+            },
+            {
+              "title": "<b>인공지능</b>의 역사 - 위키백과 한국어",
+              "link": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%9D%98_%EC%97%AD%EC%82%AC",
+              "description": "<b>인공지능</b>(AI)의 역사 는 고대에 장인이 <b>지능</b>이나 의식을 부여한 <b>인공</b> 존재에 대한 신화, 이야기, 소문과 함께 시작되었다. 현대 AI의 씨앗은 인간의 사고 과정을 기호의 기계적 조작으로 설명하려는 철학자들에 의해 심어졌다. 이 작업은 1940년대에 수학적 추론의 추상적 본질에 기반한 기계인 프로그래밍 가능한..."
+            },
+            {
+              "title": "생성형 <b>인공지능</b> - 위키백과 한국어",
+              "link": "https://ko.wikipedia.org/wiki/%EC%83%9D%EC%84%B1%ED%98%95_%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+              "description": "생성형 <b>인공지능</b> (生成型人工智能, generative artificial intelligence) 또는 생성형 AI (generative AI)는 프롬프트에 대응하여 텍스트, 이미지, 기타 미디어를 생성할 수 있는 일종의 <b>인공지능</b>(AI) 시스템이다. 생성형 AI는 입력 트레이닝 데이터의 패턴과 구조를 학습한 다음 유사 특징이 있는 새로운 데이터..."
+            },
+            {
+              "title": "<b>인공 지능</b>(AI)이란, AI가 중요한 이유 | NetApp",
+              "link": "https://www.netapp.com/ko/artificial-intelligence/what-is-artificial-intelligence/",
+              "description": "<b>인공 지능</b>(AI)이란? AI는 동적 컴퓨팅 환경에 내장된 알고리즘을 생성하고 적용하여 인간의 <b>지능</b>을 모방하는 기초 <b>지능</b>입니다. AI가 중요한 이유를 알아보십시오."
+            },
+            {
+              "title": "<b>인공지능</b>의 개요 - 위키백과 한국어",
+              "link": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%9D%98_%EA%B0%9C%EC%9A%94",
+              "description": "다음 개요는 <b>인공지능</b>의 전반적 개요를 제공한다. <b>인공지능</b>(Artificial intelligence, AI) 이라 함은 기계나 소프트웨어에 의해 표출되는 <b>지능</b>이다. <b>지능</b>적 행위를 할 수 있는 컴퓨터와 컴퓨터 소프트웨어를 만드는 방법을 연구하는 자연 계열의 이름이기도 하다. <b>인공지능</b>의 유형 <b>지능</b> 형태 합성 <b>지능</b> - 가짜가 ..."
+            },
+            {
+              "title": "AI란 무엇인가요? - <b>인공 지능</b> 설명 - AWS",
+              "link": "https://aws.amazon.com/ko/what-is/artificial-intelligence/",
+              "description": "<b>인공 지능</b>(AI), AI의 역사, AI의 사용 사례 및 실제 응용 분야에 대해 자세히 알아보세요."
+            },
+            {
+              "title": "AI-Hub",
+              "link": "https://www.aihub.or.kr/",
+              "description": "AI 허브는 AI 기술 및 제품·서비스 개발에 필요한 AI 인프라를 지원함으로써 누구나 활용하고 참여하는 AI 통합 플랫폼입니다."
+            },
+            {
+              "title": "Artificial intelligence",
+              "link": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+              "description": "Artificial intelligence ( AI ) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving..."
+            },
+            {
+              "title": "생성형 <b>인공지능</b> - 나무위키",
+              "link": "https://namu.wiki/w/%EC%83%9D%EC%84%B1%ED%98%95%20%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+              "description": "Generative AI 생성형 <b>인공지능</b> 또는 생성형 AI는 프롬프트에 대응하여 텍스트, 이미지, 기타 미디어를 생성할 수 있는 약<b>인공지능</b>이다. 단순히 기존 데이터를 분석하는 것이 아닌, 새로운 콘텐츠를 창조해내는 <b>인공지능</b> 모델 및 그에 기반한 서비스를 말한다."
+            },
+            {
+              "title": "1. <b>인공지능</b>이란 무엇일까요?",
+              "link": "https://www.nise.go.kr/sedu/pw/pw2/pw2_1/page01.html",
+              "description": "활동 목표 <b>인공지능</b>의 의미를 이해하고, 생활 속 <b>인공지능</b>을 알아보고 체험하는 과정을 통해 <b>인공지능</b>의 필요성을 이해할 수 있습니다."
+            },
+            {
+              "title": "바둑/<b>인공지능</b> - 나무위키",
+              "link": "https://namu.wiki/w/%EB%B0%94%EB%91%91/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+              "description": "지금까지 사용되었던 바둑프로그램의 <b>인공지능</b>을 요약하면 다음과 같다. 출처는 기사를 참고, 요약했다."
+            },
+            {
+              "title": "대화형 <b>인공지능</b> - 나무위키",
+              "link": "https://namu.wiki/w/%EB%8C%80%ED%99%94%ED%98%95%20%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+              "description": "Conversational AI 자연어 처리(NLP) 및 생성형 <b>인공지능</b>을 통해 사용자와 인간과 같은 대화를 나눌 수 있는 <b>인공 지능</b> 시스템. 이러한 시스템은 고객 서비스 챗봇, 개인 비서 또는 음성 인식 비서 서비스와 같은 다양한 애플리케이션에 활용될 수 있다. 대화형 <b>인공지능</b>의 목표는 인간과 기계 간의 커뮤니케이션..."
+            },
+            {
+              "title": "<b>인공지능</b>은 어떻게 발달해왔는가, <b>인공지능</b>의 역사 | 인사이트리포트",
+              "link": "https://www.samsungsds.com/kr/insights/091517_cx_cvp3.html",
+              "description": "딥러닝의 등장 이후 <b>인공지능</b>은 빠른 발전을 보이고 있습니다만 2018년 어떤 기술이 화두가 될지 전혀 예측할 수가 없을 정도로 급격하게 변화하고 있습니다. B2B산업에서 <b>인공지능</b> 적용을 살펴 보면, GE사의 Brilliant Factory의 Predix는 다양한 기계학습, 딥러닝 기반 데이터분석기술로 가동중지를 예방하는 의사결정을 내리고, 최적의 생산..."
+            },
+            {
+              "title": "<b>인공</b> 일반 <b>지능</b> - 위키백과 한국어",
+              "link": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B3%B5_%EC%9D%BC%EB%B0%98_%EC%A7%80%EB%8A%A5",
+              "description": "<b>인공</b> 일반 <b>지능</b> (人工一般智能, 영어: artificial general intelligence, AGI )은 인간이 할 수 있는 어떠한 지적인 업무도 성공적으로 해낼 수 있는 (가상적인) 기계의 <b>지능</b>을 말한다. 이는 <b>인공지능</b> 연구의 주요 목표이며, SF 작가들이나 미래학자들의 중요한 소재이다. <b>인공</b> 일반 <b>지능</b>은 강한 AI , 완전 AI , ..."
+            },
+            {
+              "title": "What is artificial intelligence (AI)?",
+              "link": "https://www.ibm.com/think/topics/artificial-intelligence",
+              "description": "What is artificial intelligence (AI)? Authors Cole Stryker Editorial Lead, AI Models Eda Kavlakoglu Program Manager What is AI? Artificial intelligence (AI) is technology that enables..."
+            },
+            {
+              "title": "그림 <b>인공지능</b> - 나무위키",
+              "link": "https://namu.wiki/w/%EA%B7%B8%EB%A6%BC%20%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+              "description": "AI Image Generator <b>인공지능</b>을 활용해 이미지 작업 및 생성을 하는 기술 및 소프트웨어다."
+            },
+            {
+              "title": "Artificial intelligence (AI) | Definition, Examples, Types, Applications, Companies, &amp; Facts | Britannica",
+              "link": "https://www.britannica.com/technology/artificial-intelligence",
+              "description": "artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly associated with intelligent beings. The term is frequently applied to..."
+            },
+            {
+              "title": "<b>인공지능</b>(AI)란? | Oracle 대한민국",
+              "link": "https://www.oracle.com/kr/artificial-intelligence/what-is-ai/",
+              "description": "<b>인공지능</b>을 의미하는 AI 기술은 인간 <b>지능</b>을 모방하여 작업을 수행하고 수집한 정보를 기반으로 반복적으로 개선할 수 있는 시스템 또는 기계를 의미합니다."
+            },
+            {
+              "title": "<b>인공 지능</b>의 미래",
+              "link": "https://www.ibm.com/kr-ko/think/insights/artificial-intelligence-future",
+              "description": "AI의 미래: 향후 10년을 형성하는 트렌드 작성자 Tim Mucci IBM Writer Gather <b>인공 지능</b>의 미래 1950년대에 튜링... ChatGPT와 같은 모델이 더욱 <b>지능</b>화되고 인간 언어의 뉘앙스를 더 정확히 이해할 수 있게 되면서..."
+            },
+            {
+              "title": "<b>인공지능</b>&amp;빅데이터쇼",
+              "link": "https://smarttechkorea.com/aibigdatashow",
+              "description": "2026 <b>인공지능</b> &amp; 빅데이터 쇼 AI &amp; Big Data Show 코엑스 Hall A"
+            },
+            {
+              "title": "<b>인공지능</b> | 국내도서 - 교보문고",
+              "link": "https://product.kyobobook.co.kr/category/KOR/330143",
+              "description": "교보문고에서 제공하는 <b>인공지능</b> 분야의 베스트셀러, 신작, 추천도서를 확인해 보세요."
+            },
+            {
+              "title": "<b>인공지능</b> | ITWorld",
+              "link": "https://www.itworld.co.kr/artificial-intelligence/",
+              "description": "안전한 LLM 통합을 위한 모델 컨텍스트 프로토콜 보안 구현법 ; 모델 컨텍스트 프로토콜(MCP)은 LLM과 API 통합을 훨씬 간단하게 만든다. MCP 클라이언트와 서버가 안전하게 통신하는 방식을 살펴본다."
+            },
+            {
+              "title": "AIIA 한국<b>인공지능</b>산업협회 - 홈페이지",
+              "link": "https://www.k-ai.or.kr/",
+              "description": "과학기술정보통신부의 인허가를 받은 최초의 한국 <b>인공지능</b>산업 분야 대표 협회"
+            },
+            {
+              "title": "<b>인공지능</b>, 머신러닝, 딥러닝 개념",
+              "link": "https://brunch.co.kr/@gdhan/10",
+              "description": "[<b>인공지능</b> 이야기] 정의, 주요 개념 구분, 종류, 예시 | 알파고 이후 <b>인공지능</b>, 머신러닝, 딥러닝 이라는 용어가 유행하고 있으며, <b>인공지능</b>은 머신러닝, 딥러닝과 거의 같은 개념으로 이해되고 있다. 하지만 이들 개념에는 엄연한 차이가 있다. 여기서는 <b>인공지능</b>과 머신러닝, 딥러닝의 개념에 대해 간략하게 살펴보자. 이를 위해 당초 [<b>인공지능</b> 이야기 시리..."
+            },
+            {
+              "title": "(사)한국<b>인공지능</b>협회",
+              "link": "https://koraia.org/",
+              "description": "한국<b>인공지능</b>협회는 2012년부터 <b>인공지능</b> 생태계의 진흥을 이끄는 대한민국 대표 단체입니다."
+            },
+            {
+              "title": "<b>인공지능</b>/역사 - 나무위키",
+              "link": "https://namu.wiki/w/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%97%AD%EC%82%AC",
+              "description": "<b>인공지능</b>의 역사에 대해 정리한 문서. <b>인공지능</b> 연구는 크게 기호주의 접근법과 연결주의 접근법으로 나뉘어 발전해왔다. 20세기 중반 이후로 여러 차례의 부흥기(AI Spring)와 침체기(AI Winter)를 겪으며 현재에 이른다."
+            },
+            {
+              "title": "AIRI <b>인공지능</b>연구원",
+              "link": "https://airi.kr/",
+              "description": "<b>인공지능</b>연구원(AIRI)은 AI 기술을 활용하여 우리 산업과 사회 문제를 해결하여 보다 살기 좋은 세상을 만드는 인간 중심의 AI Innovation Leader를 지향합니다."
+            },
+            {
+              "title": "<b>인공지능</b> - MIT 테크놀로지 리뷰 | MIT Technology Review Korea",
+              "link": "https://www.technologyreview.kr/category/ai/",
+              "description": "앤트로픽 수석과학자가 전망하는 2025년 ‘AI 에이전트’의 4대 혁신 ; 2024년 AI 분야 최악의 실패 사례들 ; 구글의 ‘프로젝트 아스트라’는 생성형 AI의 킬러앱이 될 수 있을까"
+            },
+            {
+              "title": "[논문]<b>인공지능</b>이 인간사회에 미치는 영향에 대한 연구",
+              "link": "https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=JAKO201916936725244",
+              "description": "기술의 발전으로 <b>인공지능</b>은 계속해서 그 모습을 달리하며 금융, 제조, 의료, 서비스, 예술과 같은 다양한 산업 분야에 새롭게 적용되고 있다. 항상 발전하는 분야인 만큼 <b>인공지능</b>이 현대의 인간사회에 어떠한 변화를 가져오고 있는지 알 필요가 있다. 본 논문에서는 <b>인공지능</b>의 개념과 <b>인공지능</b> 기술이 현대의 산업분야에 구현된 방식에 대한 분석을 통해 사회에 미..."
+            },
+            {
+              "title": "<b>인공지능</b>/논란 - 나무위키",
+              "link": "https://namu.wiki/w/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EB%85%BC%EB%9E%80",
+              "description": "<b>인공지능</b>의 기술 역시 다른 기술들처럼 문화 지체라는 문제가 존재한다. 그 여파는 다른 기술에 비해 압도적이다. 규모를 비교할만한 대상으로는 복제인간 문제를 안고 있는 생명 공학 정도 밖에 없을 정도. 때문에 공학계에서는 물론이고 철학계 등 다양한 학계에서 <b>인공지능</b>에 대한 논의가 지속적으로 오가고 있..."
+            },
+            {
+              "title": "연세대학교/학부/<b>인공지능</b>융합대학",
+              "link": "https://namu.wiki/w/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90/%ED%95%99%EB%B6%80/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%9C%B5%ED%95%A9%EB%8C%80%ED%95%99",
+              "description": "College of Computing 연세대학교의 정보대학 2022년에 설립되었으며 공과대학에서 <b>인공지능</b>융합대학으로 소속을 변경한 컴퓨터과학과와, 2022년 함께 설립된 <b>인공지능</b>학과로 이루어져있다. 2023년 기존 공과대학소속이던 글로벌융합공학부가 IT융합공학부로 명칭 변경되고 <b>인공지능</b>융합대학으로 소속 변경되었다..."
+            },
+            {
+              "title": "<b>인공지능</b>산업융합사업단",
+              "link": "https://www.aica-gj.kr/",
+              "description": "<b>인공지능</b>산업융합사업단 소개, AICA, AI 산업융합 집적단지, AI 데이터센터. 실증센터 구축, AI 창업 및 기업 지원, AI 인재 양성"
+            },
+            {
+              "title": "<b>인공지능</b>팩토리",
+              "link": "https://aifactory.space/",
+              "description": "<b>인공지능</b> 실습 교육부터 AI 경진대회 상금 획득까지! 지금 바로 <b>인공지능</b>팩토리로 오세요!"
+            },
+            {
+              "title": "연합전공<b>인공지능</b> - 서울대학교 연합전공 <b>인공지능</b>",
+              "link": "https://imai.snu.ac.kr/",
+              "description": "INTERDISCIPLINARY MAJOR IN ARTIFICIAL INTELLIGENCE창의성 및 인성교육 강화를 위한 자율적이고 융합적인 교육체계자세히보기INTERDISCIPLINARY MAJOR IN ARTIFICIAL INTELLIGENCE창의성 및 인성교육..."
+            },
+            {
+              "title": "왜 최근에 빌 게이츠, 일론 머스크, 스티븐 호킹 등 많은 유명인들이 <b>인공지능</b>을 경계하라고 호소하는가? | cool....",
+              "link": "https://coolspeed.wordpress.com/2016/01/03/the_ai_revolution_1_korean/",
+              "description": "번역: coolspeed. <b>인공지능</b>은 인류의 영생이나 멸종을 초래할 수 있는데 이 모든 것은 모두 우리가 살아있을 때 일어날 수 있다. 우리는 지금 격변의 변두리에 서있다. 이런 격변은 인류의 출현과 맞먹을 만큼 의미가 중대하다."
+            },
+            {
+              "title": "Gemini(<b>인공지능</b> 모델)",
+              "link": "https://namu.wiki/w/Gemini(%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%20%EB%AA%A8%EB%8D%B8)",
+              "description": "Gemini(Generalized Multimodal Intelligence Network, 이하 제미나이)는 구글과 딥마인드가 개발한 멀티모달(LMM) 생성형 <b>인공지능</b> 모델이다."
+            },
+            {
+              "title": "<b>인공지능</b>응용학과",
+              "link": "https://aai.seoultech.ac.kr/",
+              "description": "<b>인공지능</b>응용학과"
+            },
+            {
+              "title": "서강대학교-<b>인공지능</b>학과",
+              "link": "https://ai.sogang.ac.kr/",
+              "description": "25 · MAR ; [원격교육지원센터] GPT-4o 서비스 안내 · 원격교육지원센터에서 시범운영중인 GPT-4o 서비스 안내를 드리오니, 적극 활용하시기 바랍니다. 가입절차 1. LLM 허브 서비스 접속 https://sgllm.sogang.ac.kr2. 개별 회원 가입 (ID는..."
+            },
+            {
+              "title": "<b>인공지능</b>/창작물 - 나무위키",
+              "link": "https://namu.wiki/w/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EC%B0%BD%EC%9E%91%EB%AC%BC",
+              "description": "창작물에 등장하는 <b>인공지능</b> 캐릭터, <b>인공지능</b>의 클리셰를 다루는 문서."
+            },
+            {
+              "title": "고려대학교 <b>인공지능</b>학과",
+              "link": "http://xai.korea.ac.kr/",
+              "description": "고려대학교 <b>인공지능</b>학과"
+            },
+            {
+              "title": "<b>인공 지능</b> 솔루션 | Dell 대한민국",
+              "link": "https://www.dell.com/ko-kr/shop/scc/sc/artificial-intelligence",
+              "description": "오랜 생산 모드 혁신. KMM(Kennedy Miller Mitchell)은 Dell의 AI 지원 솔루션과 Dell AI Factory 기반 Generative AI의 성능을 활용하여 역동적인 글로벌 프로덕션 협업 속에서 창의적인 비전을 현실로 신속하게 구현합니다."
+            },
+            {
+              "title": "AI(<b>인공지능</b>)와 빅데이터 주요 차이점은?",
+              "link": "https://hddl.tistory.com/entry/AI%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%99%80-%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A3%BC%EC%9A%94-%EC%B0%A8%EC%9D%B4%EC%A0%90%EC%9D%80",
+              "description": "<b>인공지능</b>은 인간의 <b>지능</b>을 모방하여 기계가 학습하고 예측하는 기술을 의미하며, 빅데이터는 대량의 데이터를 처리하고 분석하는 기술을 말합니다. AI는 데이터를 분석하여 패턴을 찾아내고 결정을 내리는 데 중점을 두고, 빅데이터는 그러한 분석에 필요한 데이터를 수집하고 저장하는 데 주력합니다. 구글서칰콘솔 색인생성 요청(재크롤링) 챗GPT활용 블로그글쓰기 팁..."
+            },
+            {
+              "title": "<b>인공지능</b>신문",
+              "link": "https://www.aitimes.kr/",
+              "description": "인터넷 신문 ... 美 트럼프 행정부, '미국 AI 행동 계획' 발표... &quot;강력한 AI 경쟁 승리로 미국의 황금 시대 열 것&quot; ; 트럼프 행정부가 앞으로 몇 주, 몇 달 안에 시행할 혁신 가속화, 미국 AI 인프라 구축, 국제 외교 및 안보 선도라는 세 가지 축으로 90개 이상의 연방 정책 조치를 명시 백악관이 23일(현지시간) 도널드 트럼프 대통령의 1월 행정 명령인 '미국 AI 리더십 장벽 제거(Removing Barriers to American L..."
+            },
+            {
+              "title": "대한의료<b>인공지능</b>학회",
+              "link": "https://www.kosaim.org/",
+              "description": "대한의료<b>인공지능</b>학회"
+            },
+            {
+              "title": "이화여자대학교 | 대학·대학원 | 대학 | <b>인공지능</b>대학 | 대학정보",
+              "link": "https://www.ewha.ac.kr/ewha/academics/Al-Intelgence.do",
+              "description": "'4차 산업혁명 시대를 주도할 여성 AI 인재 양성'이라는 시대적 소명 아래, 본교는 AI 분야 교육 및 연구를 선도하기 위하여 <b>인공지능</b>대학을 설립하였습니다. <b>인공지능</b>대학은 통찰력과 전문성을 갖춘 AI 인재 양성을 목표로 현재 2개 학과(컴퓨터공학과, 사이버보안학과), 1개 학부 및 2개 전공(<b>인공지능</b>데이터사이언스학부 <b>인공지능</b>전공, 데이터사이언스전공)으로 운영하고 있습니..."
+            },
+            {
+              "title": "아주대학교 <b>인공지능</b>학과",
+              "link": "http://ai.ajou.ac.kr/",
+              "description": "설명 문구 ... SCROLLDOWN 커뮤니티 학과 공지사항 [2025.05.01(목)] AI대학원/SW학과 의료<b>인공지능</b> 세미나 안내 대학원 <b>인공지능</b>학과 및 SW학과에서는 'AI대학원/SW학과 의료<b>인공지능</b> 세미나'를 5월 1일(목) 오전 10시 30분 , 팔달관 407호에서 개최"
+            },
+            {
+              "title": "<b>인공지능</b> | Digital Transformation",
+              "link": "https://www.hanwhasystems.com/kr/business/digital/2/view.do",
+              "description": "2030 Global Top AI Platform / Solution Provider 데이터 분석 뿐 아니라 인프라 엔지니어에서부터 전략/기획자까지 AI의 모든 분야의 전문가가 모여 시너지를 발휘하고 있습니다."
+            },
+            {
+              "title": "<b>인공지능</b> | 현대오토에버",
+              "link": "https://www.hyundai-autoever.com/kor/business-area/core-technology/ai/contents.do?cntnSeq=362",
+              "description": "현대오토에버는 <b>인공지능</b> 관련 분야의 업무를 효율적으로 연구할 수 있는 딥러닝 플랫폼을 구축하고 이를 안전하게 운영하는 서비스를 제공합니다."
+            },
+            {
+              "title": "<b>인공지능</b> - 혁신융합대학",
+              "link": "https://coss.ac.kr/intro/intro_ai",
+              "description": "<b>인공지능</b> 분야 혁신융합대학 사업단은 AI 전문인력 및 AI+X 융합인력 2만명 양성을 통해 <b>인공지능</b> 기술을 사회 및 산업 각 분야에 적용할 수 있는 인재 발굴과 <b>인공지능</b> 분야 플랫폼 구축 및 확산에 노력하고 있습니다. 4차 산업혁명 시대 본격화에 따라 첨단 분야 중심으로 신기술 혁신 인재를 양성합니다. 전공에 관계없이 자유롭게 신기술 분야 교육과정에 참여하여 학위 및 인증..."
+            },
+            {
+              "title": "<b>인공지능</b> - OUTSTANDING",
+              "link": "https://outstanding.kr/tag/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+              "description": "270억 투자받은 AI 스타트업이 임금 체불 사태를 겪고 있습니다 ; 하정우 AI수석 임명을 둘러싼 막전막후.. 그의 머릿속에 담긴 3가지 키워드 ; 국가 AI 컴퓨팅센터 사업 신청 기업이 '0'인 이유"
+            },
+            {
+              "title": "무료 AI 그림 사이트 베스트 51",
+              "link": "https://wjdqhzld.com/ai%EA%B0%80-%EA%B7%B8%EB%A6%BC-%EA%B7%B8%EB%A0%A4%EC%A3%BC%EB%8A%94-%EC%82%AC%EC%9D%B4%ED%8A%B8/",
+              "description": "예술 창작의 세계는 항상 변화하고 있습니다. 과거에는 캔버스와 붓, 물감을 사용해 한 획 한 획 신중하게 그려야 했지만, 오늘날 디지털 시대의 도래로 그림 그리기는 한층 더 간편해졌습니다. 이제, 실수를 하더라도 되돌리기 키를 눌러 쉽게 수정할 수 있죠. 하지만 이것이 전부가 아닙니다. 최근 AI 기술의 눈부신 발전으로 상상만으로 놀라운 그림을 창조할 수 있는 AI 그림 사..."
+            },
+            {
+              "title": "법령 &gt; 본문 &gt; <b>인공지능</b> 발전과 신뢰 기반 조성 등에 관한 기본법",
+              "link": "https://www.law.go.kr/lsInfoP.do?lsiSeq=268543",
+              "description": "제1조(목적) 이 법은 <b>인공지능</b>의 건전한 발전과 신뢰 기반 조성에... “<b>인공지능</b>”이란 학습, 추론, 지각, 판단, 언어의 이해 등 인간이 가진 지적 능력을 전자적 방법으로 구현한 것을 말한다. 2. “<b>인공지능</b>시..."
+            },
+            {
+              "title": "사단법인 국제<b>인공지능</b>윤리협회",
+              "link": "https://iaae.ai/",
+              "description": "IAAE 국제<b>인공지능</b>윤리협회는 <b>인공지능</b> 기술과 윤리의 조화로운 진흥을 통해 인류의 혁신과 번영을 목적으로 하는 글로벌 AI 기관입니다."
+            },
+            {
+              "title": "<b>인공지능</b> - 서울대학교 평생교육원",
+              "link": "https://snui.snu.ac.kr/el/course/course_info_form.acl?COURSE_SEQ=559&LECTURE_SEQ=857",
+              "description": "<b>인공지능</b>의 기본 개념과 이론, <b>인공지능</b>의 문제 정의 및 문제 풀이 방법, 기계 학습, 자연어 이해 등을 배워 <b>인공지능</b> 시스템의 원리와 특징을 이해한다. 지식 표현 및 추론, 해 탐색, 게임 놀이, 규칙 기반 모델, 전문가 시스템, 계산 학습 이론, 퍼지 이론과 최근 연구 동향을 살펴본다. &lt;학습목표&gt; 본 교과목은 <b>인공지능</b> 기초 과목으로서 <b>인공지능</b>의 주요 개념과 핵심 요소, 역사, ..."
+            },
+            {
+              "title": "<b>인공지능</b>이 찾은 물질도 임상시험 실패한다… AI 신약개발의 성공 조건은",
+              "link": "https://www.hankookilbo.com/News/Read/A2025021909340002064",
+              "description": "영국 신약개발사 '익센시아'는 지난 2020년 <b>인공지능</b>(AI)으로 항암제를 설계해 임상시험에 진입했다. 챗GPT 공개보다 2년이나 앞서서 AI"
+            },
+            {
+              "title": "한양대학교 <b>인공지능</b>융합대학원",
+              "link": "https://gsai.hanyang.ac.kr/",
+              "description": "한양대학교 <b>인공지능</b>융합대학원"
+            },
+            {
+              "title": "<b>인공지능</b> - AI HUB",
+              "link": "https://www.aifor.kr/main/curriculum/ai/list",
+              "description": "대구<b>인공지능</b>,대구빅데이터,대구AI,대구파이썬,대구머신러닝,대구딥러닝,대구블록체인,대구코딩,대구소프트웨어,대구IT,대구키트,대구아두이노,대구라즈베리파이,대구젯슨나노,대구소프트웨어"
+            },
+            {
+              "title": "그림 <b>인공지능</b>/논란 및 사건 사고",
+              "link": "https://namu.wiki/w/%EA%B7%B8%EB%A6%BC%20%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5/%EB%85%BC%EB%9E%80%20%EB%B0%8F%20%EC%82%AC%EA%B1%B4%20%EC%82%AC%EA%B3%A0",
+              "description": "그림 <b>인공지능</b>의 논란 및 사건 사고를 정리한 문서. 여러 사건을 추가로 파악하고 싶다면 일본에서 정리한 AI 그림 사건 사고 사이트를 # 참조해 보는 것도 도움이 될 것이다."
+            },
+            {
+              "title": "GIS의 <b>인공 지능</b> | 공간정보 AI",
+              "link": "https://www.esri.com/ko-kr/geospatial-artificial-intelligence/overview",
+              "description": "리더들은 공간정보 AI를 사용하여 자동화, 예측, 최적화를 추진하고 있습니다. GIS의 <b>인공 지능</b>으로 복잡한 운영 및 전략적 과제를 더욱 빠르게 해결할 수 있습니다."
+            },
+            {
+              "title": "이루다(<b>인공지능</b>)",
+              "link": "https://namu.wiki/w/%EC%9D%B4%EB%A3%A8%EB%8B%A4(%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5)",
+              "description": "에서 서비스하는 열린 주제 대화형 <b>인공지능</b> (Open-domain Conversational AI)<b>인공지능</b> 컴패니언이다."
+            },
+            {
+              "title": "성균관대학교 <b>인공지능</b>융합학과",
+              "link": "https://xai.skku.edu/",
+              "description": "성균관대학교 <b>인공지능</b>융합학과"
+            },
+            {
+              "title": "연세대학교 첨단컴퓨팅학부 | 연구 | 연구실 | <b>인공지능</b>",
+              "link": "https://ai.yonsei.ac.kr/csai/research/researchAI.do",
+              "description": "강화학습 및 로봇학습 연구실 👤지도교수: 이영운 🔬연구분야: 강화학습, 로봇러닝, 머신러닝 📍연구실: 공학원 439A호"
+            },
+            {
+              "title": "서울로봇<b>인공지능</b>과학관 - 서울시립과학관",
+              "link": "https://science.seoul.go.kr/RAIM/main.do",
+              "description": "서울로봇<b>인공지능</b>과학관"
+            },
+            {
+              "title": "브런치 키워드: <b>인공지능</b>",
+              "link": "https://brunch.co.kr/keyword/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+              "description": "<b>인공지능</b> 시대의 소프트웨어 공학 ; 논문을 훑어보며 &lt;컨텍스트 엔지니어링 프레임워크&gt;를 쓴 후에 다시 훑어보았습니다. 누락된 내용 중에서 공유하고 기억하고 싶은 내용을 추가로 담는 글입니다. 컨텍스트 엔지니어링 분류 체계 논문의 앞부분에는 컨텍스트 엔지니어링 개념이나 용어의 분류에 해당하는 taxonomy 트리가 있었습니다. 여기에는 &lt;컨텍스트 엔지니어링 프레임워크..."
+            },
+            {
+              "title": "이솦 | EBS 소프트웨어·<b>인공지능</b> 교육",
+              "link": "https://www.ebssw.kr/",
+              "description": "이솦 | EBS 소프트웨어·<b>인공지능</b> 교육"
+            },
+            {
+              "title": "AI 관련주 TOP 10: 테마주 &amp; 대장주 | <b>인공지능</b> 수혜주",
+              "link": "https://stockuniverse.co.kr/themed/ai/",
+              "description": "AI 관련주, 테마주, 대장주 | <b>인공지능</b> 수혜주 1.폴라리스오피스 2.이스트소프트 3.셀바스AI 4.바이브컴퍼니 5.솔트룩스 6.플리토 | 그 외 관련 종목과 선정 이유는 본문 내용을 확인하세요."
+            },
+            {
+              "title": "LLM <b>인공지능</b>, llm 정의? LLM 서비스 대표 기업 5곳",
+              "link": "https://pt1000.tistory.com/195",
+              "description": "안녕하십니까, 부매경입니다. 오늘은 요즘 핫한 LLM <b>인공지능</b>에 대해서 알아보도록 하겠습니다. LLM? 뭐지? 하시겠지만, 다들 아시는 Chat(챗) GPT의 기술입니다. LLM 정의? 뜻? Large Language Model <b>인공지능</b> 언어 모델 중 하나 아주 큰 모델과 아주 많은 덱스트 사용하여 자연어를 이해, 생성하도록 학습된 모델 LLM은 기존..."
+            },
+            {
+              "title": "AI <b>인공지능</b> 어플 다운 추천 순위 BEST5",
+              "link": "https://wjsjtps72.tistory.com/entry/AI-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%96%B4%ED%94%8C-%EB%8B%A4%EC%9A%B4-%EC%B6%94%EC%B2%9C-%EC%88%9C%EC%9C%84-BEST5",
+              "description": "AI <b>인공지능</b> 앱은 우리 삶의 많은 부분에 스며들어 다양한 편의를 제공하고 있습니다. 단순한 정보 검색을 넘어, 창의적인 작업, 학습, 그리고 일상적인 업무까지 돕는 강력한 도구로 자리매김하고 있습니다. 이번에는 나의 삶의 도움을 주고 사용하기 편리한 AI <b>인공지능</b> 어플 5가지의 각 장점과 특징들을 알아보도록 하겠습니다. <b>인공지능</b> 어플 다운하기 고려사..."
+            },
+            {
+              "title": "AI <b>인공지능</b> 관련주 대장주 테마주 41종목 총정리",
+              "link": "https://no8888.tistory.com/45",
+              "description": "AI <b>인공지능</b>이란? 컴퓨터에서 인간과 같이 사고하고 생각하고 학습하고 판단하는 논리적인 방식을 사용하는 인간<b>지능</b>을 본 딴 고급 컴퓨터프로그램을 말한다. 과거의 <b>인공지능</b>은 확정된 환경에서 유한개의 솔루션을 탐색하는 일이었다. <b>인공지능</b>은 곧 논리였고, 이에 따른 탐색이었다. 하지만 현실은 환경도 매우 불확정적이고, 솔루션도 미리 유한개로 정해져있지 않은..."
+            },
+            {
+              "title": "<b>인공지능</b> 개발보드/모듈/키트",
+              "link": "https://www.devicemart.co.kr/goods/catalog?code=0004001100110001",
+              "description": "NVIDIA Jetson Nano Development Kit-B01 [102110417] ; Google Coral USB Accelerator 국내 정품 ; Google Coral Dev Board (1GB RAM)"
+            }
+          ]
+        }
+      },
+      "group_count": 1
+    }
+  },
+  "timestamp": "2025-08-02T16:42:13.184375",
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-08-02T16:42:13.184385",
+    "query_type": "keyword",
+    "keyword": "인공지능",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-08-02\\20250802_164213_naver_web_인공지능.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

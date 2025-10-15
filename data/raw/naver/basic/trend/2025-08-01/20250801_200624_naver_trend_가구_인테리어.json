@@ -1,0 +1,32 @@
+{
+  "startDate": "2025-06-30",
+  "endDate": "2025-08-01",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "가구/인테리어",
+      "keywords": [
+        "가구/인테리어"
+      ],
+      "data": []
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.7,
+  "metadata": {
+    "search_time": "2025-08-01T20:06:24.867522",
+    "query_type": "keyword",
+    "keyword": "가구/인테리어",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-01\\20250801_200624_naver_trend_가구_인테리어.json",
+    "data_type": "trend"
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

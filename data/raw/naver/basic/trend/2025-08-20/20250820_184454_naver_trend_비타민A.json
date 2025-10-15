@@ -1,0 +1,79 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "original_keyword": "비타민A",
+    "group_count": 1,
+    "expanded_count": 1,
+    "group_size": 1,
+    "expansion_method": "no_expansion",
+    "source": "recovery_from_save",
+    "data_type": "trend"
+  },
+  "_TREND_VERIFICATION_GUIDE": {
+    "WARNING": "⚠️ TREND 모듈 데이터 검증 시 주의사항",
+    "CRITICAL_NOTICE": "🔥 results 필드는 빈 배열이지만 실제 데이터는 keywordGroups에 있음!",
+    "VERIFICATION_STEPS": [
+      "1. results 필드 확인 (보통 빈 배열 [])",
+      "2. ⭐ keywordGroups 필드 반드시 확인 (실제 데이터 위치)",
+      "3. keywordGroups 길이로 실제 데이터 개수 판단",
+      "4. 각 그룹의 keywords와 data 필드 확인"
+    ],
+    "CORRECT_LOGIC": {
+      "WRONG": "len(data.get('results', [])) # 항상 0",
+      "CORRECT": "len(data.get('keywordGroups', [])) # 실제 데이터 개수"
+    },
+    "CURRENT_DATA_INFO": {
+      "results_count": 1,
+      "keywordGroups_count": 0,
+      "total_keywords": 0,
+      "data_status": "NO_DATA"
+    }
+  },
+  "startDate": "2025-07-21",
+  "endDate": "2025-08-20",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "비타민A",
+      "keywords": [
+        "비타민A"
+      ],
+      "data": [
+        {
+          "period": "2025-07-21",
+          "ratio": 90.32258
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 83.68923
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 95.68378
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-18",
+          "ratio": 38.6188
+        }
+      ],
+      "group_name": "비타민A",
+      "source_keyword": "비타민A"
+    }
+  ],
+  "mapping_confidence": 0.8,
+  "metadata": {
+    "search_time": "2025-08-20T18:44:54.487569",
+    "query_type": "keyword",
+    "keyword": "비타민A",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-20\\20250820_184454_naver_trend_비타민A.json",
+    "data_type": "trend"
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

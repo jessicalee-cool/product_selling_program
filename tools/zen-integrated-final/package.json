@@ -1,0 +1,12 @@
+{
+  "name": "@local/zen-integrated-mcp",
+  "version": "1.0.0",
+  "description": "Zen Integrated MCP Server",
+  "main": "index.js",
+  "bin": {
+    "zen-integrated-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}

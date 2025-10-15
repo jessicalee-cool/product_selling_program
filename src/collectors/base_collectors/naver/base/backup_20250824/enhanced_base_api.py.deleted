@@ -1,0 +1,347 @@
+"""
+네이버 API 기본 클래스 (고품질 데이터 수집 버전)
+- 각 API의 특성에 맞는 품질 검증
+- 데이터 보강 및 정제
+- 중복 제거 및 필터링
+"""
+from abc import ABC, abstractmethod
+from typing import Dict, Any, Optional, List, Tuple
+import time
+import logging
+import hashlib
+
+# 표준 메타데이터
+from .standard_metadata_v2 import StandardMetadata
+
+# 품질 지표
+from .quality_metrics import IntegratedQualityManager
+
+# APIs_utils 강제 사용
+from ..modules.apis.APIs_utils.api_utils_manager import get_api_utils_manager
+from ..modules.apis.APIs_utils.mapping_provider import get_api_endpoint
+
+# DateManager 활용
+from utils.common.date_manager import DateManager
+
+# Error Handler 활용
+from ..utils.errors.handlers.base_collector_error_handler import (
+    retry_with_backoff,
+    BasicCollectorErrorContext
+)
+
+# Validation 활용
+from ..utils.errors.validation.base_collector_validator import (
+    validate_search_response,
+    ValidationResult
+)
+
+
+class EnhancedBaseNaverAPI(ABC):
+    """
+    고품질 데이터 수집을 위한 강화된 Base API
+    """
+    
+    # 하위 클래스에서 정의할 속성
+    api_type = None
+    api_name = None
+    quality_threshold = 0.6  # 기본 품질 임계값
+    
+    def __init__(self, utils_manager=None, date_manager=None, **kwargs):
+        """초기화"""
+        self.logger = logging.getLogger(self.__class__.__name__)
+        
+        # 의존성 주입
+        self.utils = utils_manager or get_api_utils_manager()
+        self.date_manager = date_manager or DateManager()
+        self.metadata_creator = StandardMetadata()
+        self.quality_manager = IntegratedQualityManager()
+        
+        # API URL
+        self.api_url = get_api_endpoint("naver", self.api_type)
+        
+        # 설정
+        self.debug_mode = kwargs.get('debug_mode', False)
+        self.use_cache = kwargs.get('use_cache', True)
+        self.retry_count = kwargs.get('retry_count', 3)
+        self.enable_quality_check = kwargs.get('enable_quality_check', True)
+        self.enable_deduplication = kwargs.get('enable_deduplication', True)
+        self.enable_enrichment = kwargs.get('enable_enrichment', True)
+        
+        # 중복 제거를 위한 해시 저장소
+        self.seen_hashes = set()
+    
+    @retry_with_backoff(max_retries=3)
+    def execute(self, request: Dict[str, Any]) -> Dict[str, Any]:
+        """
+        고품질 데이터 수집 실행
+        """
+        start_time = time.time()
+        
+        try:
+            # 1. 날짜 설정
+            if 'start_date' not in request and self.api_type in ['trend', 'datalab']:
+                request['start_date'] = self.date_manager.get_start_date()
+                request['end_date'] = self.date_manager.get_end_date()
+            
+            # 2. 전처리
+            request = self._pre_execute(request)
+            
+            # 3. 파라미터 최적화
+            if hasattr(self.utils, 'optimize_request_params'):
+                request = self.utils.optimize_request_params(request)
+            
+            # 4. API 호출
+            with BasicCollectorErrorContext(request.get('keyword', '')):
+                response = self._call_api(request)
+            
+            # 5. 기본 검증
+            validation = validate_search_response(response, request.get('keyword', ''))
+            if not validation.valid:
+                self.logger.warning(f"Basic validation warning: {validation.message}")
+            
+            # 6. 고품질 처리 파이프라인
+            if self.enable_quality_check:
+                response = self._quality_pipeline(response, request)
+            
+            # 7. 후처리
+            response = self._post_execute(response)
+            
+            # 8. 메타데이터 추가
+            processing_time = time.time() - start_time
+            response = self._add_quality_metadata(response, request, processing_time)
+            
+            return response
+            
+        except Exception as e:
+            self.logger.error(f"API execution failed: {e}")
+            return self._create_error_response(e, request, time.time() - start_time)
+    
+    def _quality_pipeline(self, response: Dict, request: Dict) -> Dict:
+        """
+        고품질 데이터 처리 파이프라인
+        """
+        # 1. 데이터 완전성 검증
+        response = self._validate_completeness(response)
+        
+        # 2. 중복 제거
+        if self.enable_deduplication:
+            response = self._remove_duplicates(response)
+        
+        # 3. 데이터 보강
+        if self.enable_enrichment:
+            response = self._enrich_data(response, request)
+        
+        # 4. 품질 점수 계산
+        response = self._calculate_quality_scores(response)
+        
+        # 5. 저품질 데이터 필터링
+        response = self._filter_low_quality(response)
+        
+        # 6. 정렬 및 순위 지정
+        response = self._rank_by_quality(response)
+        
+        return response
+    
+    def _validate_completeness(self, response: Dict) -> Dict:
+        """
+        데이터 완전성 검증
+        """
+        if 'items' not in response:
+            return response
+        
+        valid_items = []
+        incomplete_count = 0
+        
+        for item in response.get('items', []):
+            is_complete, missing_fields = self._check_required_fields(item)
+            
+            if is_complete:
+                valid_items.append(item)
+            else:
+                incomplete_count += 1
+                if self.debug_mode:
+                    self.logger.debug(f"Incomplete item missing: {missing_fields}")
+        
+        response['items'] = valid_items
+        response['quality_stats'] = response.get('quality_stats', {})
+        response['quality_stats']['incomplete_removed'] = incomplete_count
+        
+        return response
+    
+    def _remove_duplicates(self, response: Dict) -> Dict:
+        """
+        중복 데이터 제거
+        """
+        if 'items' not in response:
+            return response
+        
+        unique_items = []
+        duplicate_count = 0
+        
+        for item in response.get('items', []):
+            item_hash = self._calculate_item_hash(item)
+            
+            if item_hash not in self.seen_hashes:
+                self.seen_hashes.add(item_hash)
+                unique_items.append(item)
+            else:
+                duplicate_count += 1
+        
+        response['items'] = unique_items
+        response['quality_stats'] = response.get('quality_stats', {})
+        response['quality_stats']['duplicates_removed'] = duplicate_count
+        
+        return response
+    
+    def _calculate_item_hash(self, item: Dict) -> str:
+        """
+        아이템 해시 계산 (중복 검출용)
+        """
+        # API별로 고유 식별자가 다름
+        unique_fields = self._get_unique_fields()
+        
+        hash_string = ""
+        for field in unique_fields:
+            if field in item:
+                hash_string += str(item[field])
+        
+        return hashlib.md5(hash_string.encode()).hexdigest()
+    
+    def _filter_low_quality(self, response: Dict) -> Dict:
+        """
+        저품질 데이터 필터링
+        """
+        if 'items' not in response:
+            return response
+        
+        high_quality_items = []
+        low_quality_count = 0
+        
+        for item in response.get('items', []):
+            quality_score = item.get('quality_score', 0)
+            
+            if quality_score >= self.quality_threshold:
+                high_quality_items.append(item)
+            else:
+                low_quality_count += 1
+                if self.debug_mode:
+                    self.logger.debug(f"Low quality item filtered: score={quality_score}")
+        
+        response['items'] = high_quality_items
+        response['quality_stats'] = response.get('quality_stats', {})
+        response['quality_stats']['low_quality_filtered'] = low_quality_count
+        
+        return response
+    
+    def _rank_by_quality(self, response: Dict) -> Dict:
+        """
+        품질 점수로 정렬 및 순위 지정
+        """
+        if 'items' not in response or not response['items']:
+            return response
+        
+        # 품질 점수로 정렬
+        items = response['items']
+        items.sort(key=lambda x: x.get('quality_score', 0), reverse=True)
+        
+        # 순위 지정
+        for rank, item in enumerate(items, 1):
+            item['quality_rank'] = rank
+        
+        response['items'] = items
+        return response
+    
+    def _add_quality_metadata(self, response: Dict, request: Dict, processing_time: float) -> Dict:
+        """
+        품질 관련 메타데이터 추가
+        """
+        # 기본 메타데이터
+        response = self.metadata_creator.create_response_with_metadata(
+            api_type=self.api_type,
+            keyword=request.get('keyword', ''),
+            data=response,
+            expansion_type=self._detect_expansion_type(request, response)
+        )
+        
+        # 품질 통계 추가
+        if 'items' in response:
+            quality_scores = [item.get('quality_score', 0) for item in response['items']]
+            
+            quality_metadata = {
+                'quality_analysis': {
+                    'total_items': len(response['items']),
+                    'average_quality': sum(quality_scores) / len(quality_scores) if quality_scores else 0,
+                    'min_quality': min(quality_scores) if quality_scores else 0,
+                    'max_quality': max(quality_scores) if quality_scores else 0,
+                    'threshold_used': self.quality_threshold,
+                    'processing_time': processing_time
+                }
+            }
+            
+            if 'quality_stats' in response:
+                quality_metadata['quality_analysis'].update(response['quality_stats'])
+                del response['quality_stats']  # 임시 필드 제거
+            
+            response['quality_metadata'] = quality_metadata
+        
+        return response
+    
+    def _detect_expansion_type(self, request: Dict, response: Dict) -> str:
+        """확산 타입 감지"""
+        if 'expansion_type' in request:
+            return request['expansion_type']
+        
+        keyword = request.get('keyword', '')
+        if any(pattern in keyword for pattern in ['성분', '건강기능식품', '화장품성분']):
+            return 'ingredient'
+        elif keyword in ['AI', '경제', '정책', '산업']:
+            return 'keyword_expansion'
+        
+        return 'none'
+    
+    # === 추상 메서드 (하위 클래스에서 구현) ===
+    
+    @abstractmethod
+    def _call_api(self, request: Dict) -> Dict:
+        """실제 API 호출"""
+        pass
+    
+    @abstractmethod
+    def _check_required_fields(self, item: Dict) -> Tuple[bool, List[str]]:
+        """필수 필드 확인"""
+        pass
+    
+    @abstractmethod
+    def _get_unique_fields(self) -> List[str]:
+        """중복 검출용 고유 필드"""
+        pass
+    
+    @abstractmethod
+    def _enrich_data(self, response: Dict, request: Dict) -> Dict:
+        """데이터 보강 (API별 특화)"""
+        pass
+    
+    @abstractmethod
+    def _calculate_quality_scores(self, response: Dict) -> Dict:
+        """품질 점수 계산 (API별 특화)"""
+        pass
+    
+    # === Hook 메서드 ===
+    
+    def _pre_execute(self, request: Dict) -> Dict:
+        """실행 전 처리"""
+        return request
+    
+    def _post_execute(self, response: Dict) -> Dict:
+        """실행 후 처리"""
+        return response
+    
+    def _create_error_response(self, error: Exception, request: Dict, processing_time: float) -> Dict:
+        """에러 응답 생성"""
+        return {
+            'error': str(error),
+            'error_type': type(error).__name__,
+            'keyword': request.get('keyword', ''),
+            'processing_time': processing_time,
+            'items': []
+        }

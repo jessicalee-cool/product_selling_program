@@ -1,0 +1,72 @@
+# Zen 통합 워크플로우 설정
+profiles:
+  simple:
+    description: "간단한 작업"
+    steps:
+      - tool: "zen"
+        method: "chat"
+    use_sequential: false
+    save_memory: false
+    auto_checkpoint: false
+    
+  standard:
+    description: "일반 개발 작업"
+    steps:
+      - tool: "sequential-thinking"
+        condition: "auto"  # 복잡도 자동 판단
+      - tool: "zen"
+        method: "chat"
+      - tool: "memory"
+        condition: "if_important"
+      - tool: "checkpoint"
+        condition: "token > 0.7"
+    use_sequential: auto
+    save_memory: true
+    auto_checkpoint: true
+    
+  complex:
+    description: "복잡한 아키텍처 작업"
+    steps:
+      - tool: "sequential-thinking"
+        required: true
+      - tool: "zen"
+        method: "thinkdeep"
+      - tool: "memory"
+        required: true
+      - tool: "checkpoint"
+        threshold: 0.5
+    use_sequential: true
+    save_memory: true
+    auto_checkpoint: true
+    multiple_checkpoints: true
+    
+  research:
+    description: "연구 및 분석"
+    steps:
+      - tool: "sequential-thinking"
+      - tool: "zen"
+        method: "analyze"
+        use_websearch: true
+      - tool: "memory"
+      - tool: "checkpoint"
+    deep_analysis: true
+
+model_switching:
+  claude_limit: 150000
+  switch_to_gemini: true
+  gemini_model: "gemini-2.5-pro"
+  
+complexity_keywords:
+  - "설계"
+  - "아키텍처"
+  - "분석"
+  - "디버깅"
+  - "최적화"
+  - "구조"
+  - "통합"
+  
+logging:
+  level: "INFO"
+  format: "json"
+  include_timestamps: true
+  log_file: "D:\\구매대행분석\\logs\\zen_integrated.log"

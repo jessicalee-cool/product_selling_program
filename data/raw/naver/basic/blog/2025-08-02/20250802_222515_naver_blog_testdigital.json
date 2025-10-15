@@ -1,0 +1,29 @@
+{
+  "lastBuildDate": "Sat, 02 Aug 2025 22:25:15 +0900",
+  "total": 1,
+  "start": 1,
+  "display": 1,
+  "items": [
+    {
+      "title": "세계 최초의 &quot;올인원&quot; PCB 테스터 - 보드마스터",
+      "link": "https://blog.naver.com/h058/220687794768",
+      "description": "Functional or Truth-table testConnection testVoltage testThermal <b>testDigital</b> V-I test ABI 디지털 IC 시험의 경우 시스템 내부적으로 다음 나열된 14가지 정도의 시험을 빠르게 수행된 후 디바이스에 대한 최종 시험 결과와 분석... ",
+      "bloggername": "인코어테크놀로지(주)",
+      "bloggerlink": "blog.naver.com/h058",
+      "postdate": "20160419"
+    }
+  ],
+  "metadata": {
+    "mapping_confidence": 0.0,
+    "search_time": "2025-08-02T22:25:15.582677",
+    "query_type": "keyword",
+    "keyword": "testdigital",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\blog\\2025-08-02\\20250802_222515_naver_blog_testdigital.json",
+    "data_type": "blog"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "blog",
+  "service_type": "blog"
+}

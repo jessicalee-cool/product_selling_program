@@ -1,0 +1,164 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "독점판매권",
+      "keywords": [
+        "독점판매권"
+      ],
+      "data": [
+        {
+          "period": "2023-01-16",
+          "ratio": 57.89473
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 63.15789
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 63.15789
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 31.57894
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 26.31578
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 52.63157
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 36.8421
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 26.31578
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 57.89473
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 100
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 36.8421
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 26.31578
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 26.31578
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 52.63157
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 26.31578
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 31.57894
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 31.57894
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 26.31578
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 68.42105
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 63.15789
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 52.63157
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 26.31578
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 26.31578
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 31.57894
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 31.57894
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 31.57894
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:15:16.258394",
+    "query_type": "keyword",
+    "keyword": "독점판매권",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_독점판매권.json",
+    "api_module": "trend",
+    "safe_keyword": "독점판매권",
+    "collected_at": "2025-07-29T22:15:16.258775",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

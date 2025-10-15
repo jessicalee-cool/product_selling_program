@@ -1,0 +1,124 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "original_keyword": "화장품성분",
+    "expanded_count": 0,
+    "group_count": 1,
+    "group_size": 0,
+    "expansion_method": "no_expansion"
+  },
+  "lastBuildDate": "Wed, 20 Aug 2025 11:40:49 +0900",
+  "total": 240525,
+  "start": 1,
+  "display": 5,
+  "items": [
+    {
+      "title": "트럼프, 철강·알루미늄 50% 관세 확대…<b>화장품</b>·전기차 부품도 포함(종...",
+      "originallink": "http://www.edaily.co.kr/news/newspath.asp?newsid=02974966642269288",
+      "link": "https://n.news.naver.com/mnews/article/018/0006094148?sid=101",
+      "description": "이를테면 <b>화장품</b> 수출시 용기에 포함된 금속 <b>성분</b>에는 50%, 그외엔 국가별 관세(한국 15%)가 적용된다. 이번 조치는 무역확장법 232조에 근거한 것이다. 이 조항은 특정 품목의 수입이 국가안보를 위협한다고 판단될 경우... ",
+      "pubDate": "Wed, 20 Aug 2025 10:09:00 +0900"
+    },
+    {
+      "title": "진안홍삼, <b>화장품</b> 산업 확장 모색…'브랜드 가치 창출' 세미나",
+      "originallink": "https://www.news1.kr/local/jeonbuk/5884114",
+      "link": "https://n.news.naver.com/mnews/article/421/0008436344?sid=102",
+      "description": "조정훈 아모레퍼시픽 책임연구원은 인삼의 가치 확장을 위한 유효 <b>성분</b>의 <b>화장품</b> 혁신 응용에 관해 설명했다. 토론에서는 주제발표자를 비롯해 전북지역 <b>화장품</b> 기업 대표들이 패널로 나와 진안홍삼의 <b>화장품</b> 원료로서의... ",
+      "pubDate": "Tue, 19 Aug 2025 18:04:00 +0900"
+    },
+    {
+      "title": "뷰티 업계, ‘<b>성분</b>주의’ <b>화장품</b> 부상",
+      "originallink": "http://www.apparelnews.co.kr/news/news_view/?idx=219415",
+      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=219415",
+      "description": "유에스티(대표 방민규)의 코스메틱 ‘토브(TOB)’는 혁신적 <b>성분</b>주의 <b>화장품</b>으로 새롭게 떠오르고 있다. 실제 이 회사는 ‘토브’ 출범 이후, 지난해 대비 올해 8월 6일 기준으로 매출이 208.58%가 증가하기도 했다.... ",
+      "pubDate": "Tue, 19 Aug 2025 22:02:00 +0900"
+    },
+    {
+      "title": "진안 홍삼 <b>화장품</b> 산업 확장…세계 시장 진출 모색",
+      "originallink": "https://news.mtn.co.kr/news-detail/2025081917453575097",
+      "link": "https://news.mtn.co.kr/news-detail/2025081917453575097",
+      "description": "아모레퍼시픽 조정훈 책임연구원은 인삼의 가치 확장을 위해 유효 <b>성분</b>의 <b>화장품</b> 혁신 응용에 관해 설명했다. 전춘성 진안군수와 움베르토 나르디 박사 일행.패널 토론에서는 주제발표자를 비롯해 전북지역 <b>화장품</b> 기업... ",
+      "pubDate": "Wed, 20 Aug 2025 00:54:00 +0900"
+    },
+    {
+      "title": "진안홍삼, <b>화장품</b> 산업 확장 가능성 모색",
+      "originallink": "https://www.nspna.com/news/?mode=view&newsid=772306",
+      "link": "https://www.nspna.com/news/?mode=view&newsid=772306",
+      "description": "유효 <b>성분</b>의 <b>화장품</b> 혁신 응용에 관한 설명이 이어졌다. 이어진 패널 토론에서는 주제발표자를 비롯해 전북지역 <b>화장품</b> 기업 대표들이 패널로 나서 진안홍삼의 <b>화장품</b> 원료로서의 가능성과 브랜드 가치 제고 방안에 대한... ",
+      "pubDate": "Tue, 19 Aug 2025 18:32:00 +0900"
+    }
+  ],
+  "metadata": {
+    "source": "naver",
+    "type": "news",
+    "timestamp": "2025-08-20T11:40:47.425112",
+    "request_params": {
+      "keyword": "화장품성분",
+      "display": 5,
+      "start": 1,
+      "sort": "sim"
+    },
+    "search_time": "2025-08-20T11:40:47.425326",
+    "query_type": "keyword",
+    "keyword": "화장품성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\news\\2025-08-20\\20250820_114047_naver_news_화장품성분.json",
+    "data_type": "news"
+  },
+  "expansion_type": "none",
+  "group_results": {
+    "화장품성분_원본": {
+      "keywords": [
+        "화장품성분"
+      ],
+      "data": [
+        {
+          "title": "트럼프, 철강·알루미늄 50% 관세 확대…<b>화장품</b>·전기차 부품도 포함(종...",
+          "originallink": "http://www.edaily.co.kr/news/newspath.asp?newsid=02974966642269288",
+          "link": "https://n.news.naver.com/mnews/article/018/0006094148?sid=101",
+          "description": "이를테면 <b>화장품</b> 수출시 용기에 포함된 금속 <b>성분</b>에는 50%, 그외엔 국가별 관세(한국 15%)가 적용된다. 이번 조치는 무역확장법 232조에 근거한 것이다. 이 조항은 특정 품목의 수입이 국가안보를 위협한다고 판단될 경우... ",
+          "pubDate": "Wed, 20 Aug 2025 10:09:00 +0900"
+        },
+        {
+          "title": "진안홍삼, <b>화장품</b> 산업 확장 모색…'브랜드 가치 창출' 세미나",
+          "originallink": "https://www.news1.kr/local/jeonbuk/5884114",
+          "link": "https://n.news.naver.com/mnews/article/421/0008436344?sid=102",
+          "description": "조정훈 아모레퍼시픽 책임연구원은 인삼의 가치 확장을 위한 유효 <b>성분</b>의 <b>화장품</b> 혁신 응용에 관해 설명했다. 토론에서는 주제발표자를 비롯해 전북지역 <b>화장품</b> 기업 대표들이 패널로 나와 진안홍삼의 <b>화장품</b> 원료로서의... ",
+          "pubDate": "Tue, 19 Aug 2025 18:04:00 +0900"
+        },
+        {
+          "title": "뷰티 업계, ‘<b>성분</b>주의’ <b>화장품</b> 부상",
+          "originallink": "http://www.apparelnews.co.kr/news/news_view/?idx=219415",
+          "link": "http://www.apparelnews.co.kr/news/news_view/?idx=219415",
+          "description": "유에스티(대표 방민규)의 코스메틱 ‘토브(TOB)’는 혁신적 <b>성분</b>주의 <b>화장품</b>으로 새롭게 떠오르고 있다. 실제 이 회사는 ‘토브’ 출범 이후, 지난해 대비 올해 8월 6일 기준으로 매출이 208.58%가 증가하기도 했다.... ",
+          "pubDate": "Tue, 19 Aug 2025 22:02:00 +0900"
+        },
+        {
+          "title": "진안 홍삼 <b>화장품</b> 산업 확장…세계 시장 진출 모색",
+          "originallink": "https://news.mtn.co.kr/news-detail/2025081917453575097",
+          "link": "https://news.mtn.co.kr/news-detail/2025081917453575097",
+          "description": "아모레퍼시픽 조정훈 책임연구원은 인삼의 가치 확장을 위해 유효 <b>성분</b>의 <b>화장품</b> 혁신 응용에 관해 설명했다. 전춘성 진안군수와 움베르토 나르디 박사 일행.패널 토론에서는 주제발표자를 비롯해 전북지역 <b>화장품</b> 기업... ",
+          "pubDate": "Wed, 20 Aug 2025 00:54:00 +0900"
+        },
+        {
+          "title": "진안홍삼, <b>화장품</b> 산업 확장 가능성 모색",
+          "originallink": "https://www.nspna.com/news/?mode=view&newsid=772306",
+          "link": "https://www.nspna.com/news/?mode=view&newsid=772306",
+          "description": "유효 <b>성분</b>의 <b>화장품</b> 혁신 응용에 관한 설명이 이어졌다. 이어진 패널 토론에서는 주제발표자를 비롯해 전북지역 <b>화장품</b> 기업 대표들이 패널로 나서 진안홍삼의 <b>화장품</b> 원료로서의 가능성과 브랜드 가치 제고 방안에 대한... ",
+          "pubDate": "Tue, 19 Aug 2025 18:32:00 +0900"
+        }
+      ]
+    }
+  },
+  "group_count": 1,
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.8,
+  "api_module": "news",
+  "service_type": "news"
+}

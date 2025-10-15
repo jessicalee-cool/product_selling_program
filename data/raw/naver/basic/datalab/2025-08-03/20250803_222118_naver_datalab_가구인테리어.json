@@ -1,0 +1,126 @@
+{
+  "success": true,
+  "results": {
+    "가구인테리어": {
+      "avg_score": 84.7,
+      "min_value": 69.56521,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        96.52173,
+        69.56521,
+        74.7826,
+        86.08695,
+        100,
+        92.17391,
+        73.91304
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 69.56521,
+        "max_value": 100,
+        "avg_value": 84.7,
+        "std_dev": 12.08,
+        "volatility": 0.143,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 9.7,
+        "trend_strength": "보통",
+        "trend_slope": 0.093,
+        "recent_trend": {
+          "growth": -19.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 80,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "가구인테리어": {
+      "avg_score": 84.7,
+      "min_value": 69.56521,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        96.52173,
+        69.56521,
+        74.7826,
+        86.08695,
+        100,
+        92.17391,
+        73.91304
+      ],
+      "dates": [
+        "2025-06-16",
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 69.56521,
+        "max_value": 100,
+        "avg_value": 84.7,
+        "std_dev": 12.08,
+        "volatility": 0.143,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 9.7,
+        "trend_strength": "보통",
+        "trend_slope": 0.093,
+        "recent_trend": {
+          "growth": -19.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 80,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "가구인테리어",
+      "avg_score": 84.7,
+      "priority_score": 80,
+      "trend_direction": "상승",
+      "stability": "보통"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "가구인테리어"
+    ],
+    "period": "2025-06-22 ~ 2025-08-03",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-03T22:21:18.818542",
+    "search_time": "2025-08-03T22:21:18.818559",
+    "query_type": "keyword",
+    "keyword": "가구인테리어",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-03\\20250803_222118_naver_datalab_가구인테리어.json",
+    "data_type": "datalab"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

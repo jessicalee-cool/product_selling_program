@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "results": {
+    "테스트통합수정확인": {
+      "avg_score": 0,
+      "rank": 1,
+      "error": "데이터 없음"
+    }
+  },
+  "search_volume_comparison": {
+    "테스트통합수정확인": {
+      "avg_score": 0,
+      "rank": 1,
+      "error": "데이터 없음"
+    }
+  },
+  "ranking_summary": [],
+  "metadata": {
+    "keywords": [
+      "테스트통합수정확인"
+    ],
+    "period": "2025-06-24 ~ 2025-08-05",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-05T12:57:17.476492",
+    "search_time": "2025-08-05T12:57:17.476507",
+    "query_type": "keyword",
+    "keyword": "테스트통합수정확인",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-05\\20250805_125717_naver_datalab_테스트통합수정확인.json",
+    "data_type": "datalab"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

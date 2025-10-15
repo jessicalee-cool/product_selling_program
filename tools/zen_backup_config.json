@@ -1,0 +1,12 @@
+{
+  "zen_backup": {
+    "command": "python",
+    "args": [
+      "D:\\구매대행분석\\tools\\zen-mcp-server\\server.py"
+    ],
+    "env": {
+      "GOOGLE_APPLICATION_CREDENTIALS": "D:\\구매대행분석\\tools\\제미나이 키\\gen-lang-client-0595657543-1095fea9775b.json",
+      "GOOGLE_CLOUD_PROJECT": "gen-lang-client-0595657543"
+    }
+  }
+}

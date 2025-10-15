@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>AI Chat - Working</title>
+</head>
+<body style="background:#222; color:#fff; font-family:Arial; padding:20px;">
+    <h1>🚀 AI Collaboration Dashboard</h1>
+    <div id="status" style="padding:10px; background:#333; margin:10px 0;">Connecting...</div>
+    <button onclick="connect()">Connect</button>
+    <button onclick="testMsg()">Test Message</button>
+    <div id="messages" style="height:400px; overflow:auto; border:1px solid #555; padding:10px; margin-top:20px; background:#111;"></div>
+    
+    <script>
+        let ws = null;
+        
+        function addMsg(text) {
+            const d = document.getElementById('messages');
+            const time = new Date().toLocaleTimeString('ko-KR');
+            d.innerHTML += '<div style="margin:5px 0; padding:8px; background:#333; border-radius:5px;">' + 
+                          time + ' - ' + text + '</div>';
+            d.scrollTop = d.scrollHeight;
+        }
+        
+        function connect() {
+            if(ws) ws.close();
+            
+            document.getElementById('status').textContent = 'Connecting to ws://localhost:8768...';
+            
+            ws = new WebSocket('ws://localhost:8768');
+            
+            ws.onopen = function() {
+                document.getElementById('status').textContent = 'Connected!';
+                document.getElementById('status').style.background = '#2a5a2a';
+                addMsg('Connected to server');
+            };
+            
+            ws.onmessage = function(e) {
+                try {
+                    const data = JSON.parse(e.data);
+                    if(data.speaker && data.content) {
+                        addMsg('<b>' + data.speaker + ':</b> ' + data.content);
+                    } else {
+                        addMsg('Data: ' + e.data);
+                    }
+                } catch(err) {
+                    addMsg('Raw: ' + e.data);
+                }
+            };
+            
+            ws.onerror = function() {
+                document.getElementById('status').textContent = 'Error!';
+                document.getElementById('status').style.background = '#5a2a2a';
+            };
+            
+            ws.onclose = function() {
+                document.getElementById('status').textContent = 'Disconnected';
+                document.getElementById('status').style.background = '#333';
+            };
+        }
+        
+        function testMsg() {
+            if(ws && ws.readyState === 1) {
+                ws.send(JSON.stringify({type:'test', message:'Hello from browser'}));
+                addMsg('Sent test message');
+            } else {
+                alert('Not connected!');
+            }
+        }
+        
+        // Auto connect
+        setTimeout(connect, 500);
+    </script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+{
+  "lastBuildDate": "Sun, 03 Aug 2025 13:07:36 +0900",
+  "total": 123412875,
+  "start": 1,
+  "display": 5,
+  "items": [
+    {
+      "title": "삼성전자 갤럭시 버즈3 프로 SM-R630N",
+      "link": "https://search.shopping.naver.com/catalog/53508451505",
+      "image": "https://shopping-phinf.pstatic.net/main_5350845/53508451505.20250512182009.jpg",
+      "lprice": "195000",
+      "hprice": "",
+      "mallName": "네이버",
+      "productId": "53508451505",
+      "productType": "1",
+      "brand": "갤럭시",
+      "maker": "삼성전자",
+      "category1": "디지털/가전",
+      "category2": "음향가전",
+      "category3": "블루투스셋",
+      "category4": "블루투스이어폰/이어셋"
+    },
+    {
+      "title": "맥세이프 클리어 케이스 투명, 갤럭시Z 폴드7",
+      "link": "https://smartstore.naver.com/main/products/12079309363",
+      "image": "https://shopping-phinf.pstatic.net/main_8962382/89623820062.jpg",
+      "lprice": "19800",
+      "hprice": "",
+      "mallName": "에나가드",
+      "productId": "89623820062",
+      "productType": "2",
+      "brand": "에나가드",
+      "maker": "",
+      "category1": "디지털/가전",
+      "category2": "휴대폰액세서리",
+      "category3": "휴대폰케이스",
+      "category4": "갤럭시 케이스"
+    },
+    {
+      "title": "생폰 맥세이프 슬림 케이스 투명, 갤럭시Z 폴드7",
+      "link": "https://smartstore.naver.com/main/products/12057473136",
+      "image": "https://shopping-phinf.pstatic.net/main_8960198/89601983835.jpg",
+      "lprice": "18900",
+      "hprice": "",
+      "mallName": "슈퍼쉘",
+      "productId": "89601983835",
+      "productType": "2",
+      "brand": "",
+      "maker": "",
+      "category1": "디지털/가전",
+      "category2": "휴대폰액세서리",
+      "category3": "휴대폰케이스",
+      "category4": "갤럭시 케이스"
+    },
+    {
+      "title": "닌텐도 스위치 2 마리오 카트 월드 세트",
+      "link": "https://search.shopping.naver.com/catalog/55212038609",
+      "image": "https://shopping-phinf.pstatic.net/main_5521203/55212038609.20250609160635.jpg",
+      "lprice": "688000",
+      "hprice": "",
+      "mallName": "네이버",
+      "productId": "55212038609",
+      "productType": "1",
+      "brand": "닌텐도",
+      "maker": "닌텐도",
+      "category1": "디지털/가전",
+      "category2": "게임기/타이틀",
+      "category3": "휴대용게임기",
+      "category4": ""
+    },
+    {
+      "title": "천연소가죽 지갑 다이어리 케이스 네이비, 갤럭시S25 울트라",
+      "link": "https://smartstore.naver.com/main/products/11256153417",
+      "image": "https://shopping-phinf.pstatic.net/main_8880066/88800663748.5.jpg",
+      "lprice": "22800",
+      "hprice": "",
+      "mallName": "메이드 무드",
+      "productId": "88800663748",
+      "productType": "2",
+      "brand": "",
+      "maker": "",
+      "category1": "디지털/가전",
+      "category2": "휴대폰액세서리",
+      "category3": "휴대폰케이스",
+      "category4": "갤럭시 케이스"
+    }
+  ],
+  "metadata": {
+    "category": {
+      "id": null,
+      "name": null,
+      "path": null
+    },
+    "mapping_confidence": 0.7,
+    "price_range": {
+      "price_category": "중가",
+      "price_category_info": {
+        "range": "₩50,001~₩200,000",
+        "min": 50001,
+        "max": 200000,
+        "display_name": "5만원~20만원",
+        "api_parameter": "50001:200000"
+      },
+      "typical_range": {
+        "min": 50001,
+        "max": 200000,
+        "median": 100000
+      },
+      "sub_ranges": {
+        "보급형": {
+          "range": "₩50,001~₩80,000",
+          "min": 50001,
+          "max": 80000
+        },
+        "중급형": {
+          "range": "₩80,001~₩150,000",
+          "min": 80001,
+          "max": 150000
+        },
+        "프리미엄": {
+          "range": "₩150,001~₩200,000",
+          "min": 150001,
+          "max": 200000
+        }
+      },
+      "trending": "안정",
+      "category_id": "50000003",
+      "api_parameter": "50001:200000"
+    },
+    "search_time": "2025-08-03T13:07:34.415034",
+    "query_type": "keyword",
+    "keyword": "디지털",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping\\2025-08-03\\20250803_130734_naver_shopping_디지털.json",
+    "data_type": "shopping"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.7,
+  "api_module": "shopping",
+  "service_type": "shop"
+}

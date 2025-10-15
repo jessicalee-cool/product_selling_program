@@ -1,0 +1,54 @@
+{
+  "keyword": "아마존 판매전략",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "lastBuildDate": "Tue, 03 Jun 2025 15:41:28 +0900",
+      "total": 2384035,
+      "start": 1,
+      "display": 5,
+      "items": [
+        {
+          "title": "<b>아마존</b> <b>전략</b> 계정 서비스",
+          "link": "https://sell.amazon.co.kr/grow/paid-services",
+          "description": "사업 잠재력이 충분하고, <b>아마존 판매</b> 경험이 있는 셀러이신가요? 그렇다면 <b>아마존 판매</b> 대행보다는 <b>아마존</b>에 대해 가장 잘 아는 전담 매니저로부터 정기적인 <b>판매</b> 컨설팅을 받을 수 있는 <b>아마존</b> <b>전략</b> 계정 서비스를 확인해 보세요."
+        },
+        {
+          "title": "<b>아마존</b> 마케팅을 통해 <b>판매</b>량을 증대 시키는 4가지 팁 | 보더엑스 BorderX",
+          "link": "https://www.borderx.com/blogs/marketing-on-amazon",
+          "description": "<b>아마존</b> 마케팅에 대한 전문적인 조언을 통해 당신의 제품을 성공으로 이끌어 <b>판매</b>량을 증가시키세요. <b>전략</b>적인 키워드 최적화부터 고객 신뢰 구축까지, <b>아마존</b>의 강력한 시장 점유율을 활용하는 방법을 알아볼까요?"
+        },
+        {
+          "title": "<b>아마존</b> 광고 - <b>아마존</b> 글로벌셀링 코리아",
+          "link": "https://sell.amazon.co.kr/grow/advertising",
+          "description": "<b>아마존</b> 사이트 내에 게재되는 스폰서 광고 뿐만 아니라, <b>아마존</b>의 광고 네트워크에 게재되는 DSP 광고를 통해 <b>아마존</b>에서 <b>판매</b>되는 내 상품의 마케팅 플랜을 구체화하고 주목도를 높이는 방법에 대해 자세히 확인해보세요."
+        },
+        {
+          "title": "2025년 꼭 알아야 하는 글로벌 소비 트렌드 9가지",
+          "link": "https://sell.amazon.co.kr/update/amazon-blog/tips/2025-consumer-trend-report",
+          "description": "<b>아마존</b>이 주목한 2025년 글로벌 소비 트렌드 9가지! 인간의 감정을 잘 이해한 AI 기술 발전부터 새로운 세대의 소비 패턴 변화까지, 글로벌 트렌드를 알고 해외 <b>판매 전략</b>을 업그레이드 해보세요."
+        },
+        {
+          "title": "<b>아마존</b> 셀러로 <b>판매</b>하는 방법, 한국에서 <b>아마존 판매</b> 시작하기",
+          "link": "https://blog.hectodata.co.kr/amajon-selreoro-panmaehaneun-bangbeob-hangugeseo-amajon-panmae-sijaghagi/",
+          "description": "한국 셀러가 <b>아마존</b>에서 <b>판매</b>를 시작하려면 철저한 준비와 계획이 필요합니다. <b>아마존</b>은 전 세계적으로 가장 큰 온라인 마켓플레이스 중 하나로, 성공적인 진출을 위해서는 다양한 요소를 고려해야 합니다. <b>아마존 판매</b>를 시작하기 위해 필요한 단계와 준비 과정 1. <b>아마존 판매</b> 계정 개설하기 가장 먼저 해야 할 일은 <b>아마존 판매</b> 계정을 개설하는 것입니다. <b>아마존</b>..."
+        }
+      ]
+    }
+  },
+  "timestamp": "2025-06-03T15:41:27.757554",
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-06-03T15:41:27.757606",
+    "query_type": "keyword",
+    "keyword": "아마존 판매전략",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-06-03\\20250603_154127_naver_web_아마존_판매전략.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

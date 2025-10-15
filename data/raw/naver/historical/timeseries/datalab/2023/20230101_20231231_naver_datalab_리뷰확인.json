@@ -1,0 +1,121 @@
+{
+  "success": true,
+  "results": {
+    "리뷰확인": {
+      "avg_score": 100.0,
+      "min_value": 100,
+      "max_value": 100,
+      "data_points": 1,
+      "values": [
+        100
+      ],
+      "dates": [
+        "2023-11-20"
+      ],
+      "basic_stats": {
+        "min_value": 100,
+        "max_value": 100,
+        "avg_value": 100,
+        "std_dev": 0,
+        "volatility": 0.0,
+        "data_points": 1,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "error": "트렌드 분석을 위한 데이터 부족"
+      },
+      "priority_score": 90,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "리뷰확인": {
+      "avg_score": 100.0,
+      "min_value": 100,
+      "max_value": 100,
+      "data_points": 1,
+      "values": [
+        100
+      ],
+      "dates": [
+        "2023-11-20"
+      ],
+      "basic_stats": {
+        "min_value": 100,
+        "max_value": 100,
+        "avg_value": 100,
+        "std_dev": 0,
+        "volatility": 0.0,
+        "data_points": 1,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "error": "트렌드 분석을 위한 데이터 부족"
+      },
+      "priority_score": 90,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "리뷰확인",
+      "avg_score": 100.0,
+      "priority_score": 90,
+      "trend_direction": "알 수 없음",
+      "stability": "높음"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "리뷰확인"
+    ],
+    "period": "2023-10-02 ~ 2023-12-31",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-07-29T22:15:05.164390",
+    "search_time": "2025-07-29T22:15:05.164407",
+    "query_type": "keyword",
+    "keyword": "리뷰확인",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\datalab\\2023\\20230101_20231231_naver_datalab_리뷰확인.json",
+    "api_module": "datalab",
+    "safe_keyword": "리뷰확인",
+    "collected_at": "2025-07-29T22:15:05.164735",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

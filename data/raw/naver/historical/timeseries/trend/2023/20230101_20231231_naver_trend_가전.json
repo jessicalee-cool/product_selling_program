@@ -1,0 +1,272 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "가전",
+      "keywords": [
+        "가전"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 75.039
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 97.42589
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 79.87519
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 82.91731
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 77.84711
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 89.07956
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 88.45553
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 80.88923
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 85.1014
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 79.64118
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 95.2418
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 90.32761
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 87.6755
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 93.29173
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 92.04368
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 96.02184
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 96.02184
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 96.72386
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 82.99531
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 92.97971
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 93.60374
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 89.15756
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 81.35725
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 91.57566
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 83.85335
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 95.1638
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 94.07176
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 85.56942
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 78.86115
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 77.92511
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 74.88299
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 74.41497
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 70.82683
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 69.89079
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 84.63338
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 80.34321
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 83.22932
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 83.93135
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 86.50546
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 58.26833
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 68.40873
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 75.97503
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 78.93915
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 70.59282
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 82.13728
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 89.31357
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 100
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 92.35569
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 81.82527
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 81.66926
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 86.58346
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 69.73478
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 60.76443
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:12:09.370093",
+    "query_type": "keyword",
+    "keyword": "가전",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_가전.json",
+    "api_module": "trend",
+    "safe_keyword": "가전",
+    "collected_at": "2025-07-29T22:12:09.370438",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

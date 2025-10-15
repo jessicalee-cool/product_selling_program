@@ -1,0 +1,272 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "해외쇼핑몰",
+      "keywords": [
+        "해외쇼핑몰"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 66.87763
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 72.15189
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 84.81012
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 65.40084
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 87.1308
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 89.66244
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 100
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 89.2405
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 85.23206
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 81.01265
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 92.19409
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 77.42616
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 76.16033
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 77.21518
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 87.97468
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 86.07594
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 83.75527
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 91.35021
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 81.22362
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 81.22362
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 70.88607
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 85.86497
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 75.94936
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 78.90295
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 74.68354
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 75.52742
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 79.53586
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 75.94936
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 79.53586
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 75.10548
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 81.43459
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 73.83966
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 77.63713
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 83.96624
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 83.33333
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 71.94092
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 85.02109
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 83.12236
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 85.654
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 71.94092
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 80.16877
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 77.42616
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 77.8481
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 80.59071
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 85.654
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 92.827
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 88.81856
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 91.56118
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 75.94936
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 77.63713
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 77.42616
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 65.82278
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 67.93248
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:14:24.227426",
+    "query_type": "keyword",
+    "keyword": "해외쇼핑몰",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_해외쇼핑몰.json",
+    "api_module": "trend",
+    "safe_keyword": "해외쇼핑몰",
+    "collected_at": "2025-07-29T22:14:24.227910",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

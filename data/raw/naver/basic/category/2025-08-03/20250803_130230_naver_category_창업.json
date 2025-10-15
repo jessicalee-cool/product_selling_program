@@ -1,0 +1,2146 @@
+{
+  "success": true,
+  "items": [
+    {
+      "id": "50000000",
+      "name": "패션의류",
+      "level": 1,
+      "enabled": true,
+      "priority": 1,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000000_women_clothing",
+      "name": "여성의류",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "여성",
+        "여성복",
+        "여성의류"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000000_men_clothing",
+      "name": "남성의류",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "남성",
+        "남성복",
+        "남성의류"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000000_outerwear",
+      "name": "아우터",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "자켓",
+        "코트",
+        "패딩",
+        "점퍼"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000000_tops",
+      "name": "상의",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "티셔츠",
+        "블라우스",
+        "셔츠",
+        "니트",
+        "맨투맨"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000000_bottoms",
+      "name": "하의",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "바지",
+        "청바지",
+        "스커트",
+        "레깅스"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000000_dresses",
+      "name": "원피스",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "드레스",
+        "원피스"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000000_underwear",
+      "name": "언더웨어",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "속옷",
+        "브라",
+        "팬티",
+        "란제리"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001",
+      "name": "패션잡화",
+      "level": 1,
+      "enabled": true,
+      "priority": 2,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001_bags",
+      "name": "가방",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "백팩",
+        "숄더백",
+        "클러치",
+        "토트백"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001_shoes",
+      "name": "신발",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "운동화",
+        "구두",
+        "샌들",
+        "로퍼",
+        "슬리퍼"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001_hats",
+      "name": "모자",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "캡",
+        "비니",
+        "버킷햇"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001_jewelry",
+      "name": "쥬얼리",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "귀걸이",
+        "목걸이",
+        "반지",
+        "팔찌"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001_watches",
+      "name": "시계",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "손목시계",
+        "스마트워치"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001_eyewear",
+      "name": "안경",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "선글라스",
+        "안경"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001_belts",
+      "name": "벨트",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "허리띠",
+        "벨트"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002",
+      "name": "뷰티",
+      "level": 1,
+      "enabled": true,
+      "priority": 3,
+      "keywords": [
+        "화장품",
+        "뷰티",
+        "미용",
+        "코스메틱"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002_skincare",
+      "name": "스킨케어",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "스킨",
+        "스킨케어",
+        "로션",
+        "에센스",
+        "세럼",
+        "크림",
+        "마스크팩",
+        "화장품"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002_makeup",
+      "name": "메이크업",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "메이크업",
+        "파운데이션",
+        "립스틱",
+        "아이섀도우",
+        "블러셔",
+        "마스카라",
+        "화장품"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002_perfume",
+      "name": "향수",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "향수",
+        "오드퍼퓸",
+        "바디미스트"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002_haircare",
+      "name": "헤어케어",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "샴푸",
+        "컨디셔너",
+        "트리트먼트",
+        "염색약"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002_bodycare",
+      "name": "바디케어",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "바디워시",
+        "바디로션",
+        "바디스크럽"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002_nails",
+      "name": "네일",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "네일칼라",
+        "매니큐어",
+        "페디큐어"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002_beauty_devices",
+      "name": "미용기기",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "마사지기",
+        "피부관리기",
+        "고데기"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003",
+      "name": "디지털",
+      "level": 1,
+      "enabled": true,
+      "priority": 4,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003_smartphones",
+      "name": "스마트폰",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "휴대폰",
+        "핸드폰",
+        "아이폰",
+        "갤럭시"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003_tablets",
+      "name": "태블릿",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "아이패드",
+        "갤럭시탭"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003_laptops",
+      "name": "노트북",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "맥북",
+        "그램",
+        "노트북",
+        "랩탑"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003_cameras",
+      "name": "카메라",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "디카",
+        "디지털카메라",
+        "미러리스",
+        "DSLR"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003_wearables",
+      "name": "웨어러블",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "스마트워치",
+        "갤럭시워치",
+        "애플워치"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003_audio",
+      "name": "오디오",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "이어폰",
+        "헤드폰",
+        "스피커",
+        "블루투스"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003_gaming",
+      "name": "게임기",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "플레이스테이션",
+        "닌텐도",
+        "엑스박스"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004",
+      "name": "가구/인테리어",
+      "level": 1,
+      "enabled": true,
+      "priority": 5,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004_sofas",
+      "name": "소파",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "쇼파",
+        "소파",
+        "리클라이너"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004_beds",
+      "name": "침대",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "침대",
+        "매트리스",
+        "토퍼"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004_tables",
+      "name": "테이블",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "책상",
+        "식탁",
+        "커피테이블"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004_chairs",
+      "name": "의자",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "의자",
+        "스툴",
+        "벤치"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004_lighting",
+      "name": "조명",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "스탠드",
+        "천장등",
+        "무드등"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004_storage",
+      "name": "수납/정리",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "수납장",
+        "옷장",
+        "서랍장"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004_decor",
+      "name": "인테리어소품",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "쿠션",
+        "거울",
+        "액자",
+        "화분"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000005",
+      "name": "공구",
+      "level": 1,
+      "enabled": true,
+      "priority": 6,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000005_power_tools",
+      "name": "전동공구",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "전동드릴",
+        "임팩트드라이버",
+        "그라인더",
+        "전기톱"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000005_hand_tools",
+      "name": "수공구",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "망치",
+        "드라이버",
+        "렌치",
+        "펜치"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000005_measuring_tools",
+      "name": "측정공구",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "줄자",
+        "수평계",
+        "각도기",
+        "디지털계측기"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000005_garden_tools",
+      "name": "정원공구",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "원예가위",
+        "잔디깎이",
+        "분무기",
+        "삽"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000006",
+      "name": "농기계",
+      "level": 1,
+      "enabled": true,
+      "priority": 7,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000006_cultivation_machinery",
+      "name": "경작기계",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "경운기",
+        "관리기",
+        "트랙터"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000006_harvesting_machinery",
+      "name": "수확기계",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "콤바인",
+        "예취기",
+        "탈곡기"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000006_maintenance_machinery",
+      "name": "관리기계",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "분무기",
+        "제초기",
+        "파종기"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000006_agricultural_equipment",
+      "name": "농업용장비",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "농업용드론",
+        "급수장치",
+        "비닐하우스시설"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    }
+  ],
+  "total": 75,
+  "categories": [
+    {
+      "id": "50000000",
+      "name": "패션의류",
+      "level": 1,
+      "enabled": true,
+      "priority": 1,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000000_women_clothing",
+      "name": "여성의류",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "여성",
+        "여성복",
+        "여성의류"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000000_men_clothing",
+      "name": "남성의류",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "남성",
+        "남성복",
+        "남성의류"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000000_outerwear",
+      "name": "아우터",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "자켓",
+        "코트",
+        "패딩",
+        "점퍼"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000000_tops",
+      "name": "상의",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "티셔츠",
+        "블라우스",
+        "셔츠",
+        "니트",
+        "맨투맨"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000000_bottoms",
+      "name": "하의",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "바지",
+        "청바지",
+        "스커트",
+        "레깅스"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000000_dresses",
+      "name": "원피스",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "드레스",
+        "원피스"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000000_underwear",
+      "name": "언더웨어",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "속옷",
+        "브라",
+        "팬티",
+        "란제리"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001",
+      "name": "패션잡화",
+      "level": 1,
+      "enabled": true,
+      "priority": 2,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001_bags",
+      "name": "가방",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "백팩",
+        "숄더백",
+        "클러치",
+        "토트백"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001_shoes",
+      "name": "신발",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "운동화",
+        "구두",
+        "샌들",
+        "로퍼",
+        "슬리퍼"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001_hats",
+      "name": "모자",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "캡",
+        "비니",
+        "버킷햇"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001_jewelry",
+      "name": "쥬얼리",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "귀걸이",
+        "목걸이",
+        "반지",
+        "팔찌"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001_watches",
+      "name": "시계",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "손목시계",
+        "스마트워치"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001_eyewear",
+      "name": "안경",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "선글라스",
+        "안경"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000001_belts",
+      "name": "벨트",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "허리띠",
+        "벨트"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002",
+      "name": "뷰티",
+      "level": 1,
+      "enabled": true,
+      "priority": 3,
+      "keywords": [
+        "화장품",
+        "뷰티",
+        "미용",
+        "코스메틱"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002_skincare",
+      "name": "스킨케어",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "스킨",
+        "스킨케어",
+        "로션",
+        "에센스",
+        "세럼",
+        "크림",
+        "마스크팩",
+        "화장품"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002_makeup",
+      "name": "메이크업",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "메이크업",
+        "파운데이션",
+        "립스틱",
+        "아이섀도우",
+        "블러셔",
+        "마스카라",
+        "화장품"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002_perfume",
+      "name": "향수",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "향수",
+        "오드퍼퓸",
+        "바디미스트"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002_haircare",
+      "name": "헤어케어",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "샴푸",
+        "컨디셔너",
+        "트리트먼트",
+        "염색약"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002_bodycare",
+      "name": "바디케어",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "바디워시",
+        "바디로션",
+        "바디스크럽"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002_nails",
+      "name": "네일",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "네일칼라",
+        "매니큐어",
+        "페디큐어"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000002_beauty_devices",
+      "name": "미용기기",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "마사지기",
+        "피부관리기",
+        "고데기"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003",
+      "name": "디지털",
+      "level": 1,
+      "enabled": true,
+      "priority": 4,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003_smartphones",
+      "name": "스마트폰",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "휴대폰",
+        "핸드폰",
+        "아이폰",
+        "갤럭시"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003_tablets",
+      "name": "태블릿",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "아이패드",
+        "갤럭시탭"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003_laptops",
+      "name": "노트북",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "맥북",
+        "그램",
+        "노트북",
+        "랩탑"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003_cameras",
+      "name": "카메라",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "디카",
+        "디지털카메라",
+        "미러리스",
+        "DSLR"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003_wearables",
+      "name": "웨어러블",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "스마트워치",
+        "갤럭시워치",
+        "애플워치"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003_audio",
+      "name": "오디오",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "이어폰",
+        "헤드폰",
+        "스피커",
+        "블루투스"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000003_gaming",
+      "name": "게임기",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "플레이스테이션",
+        "닌텐도",
+        "엑스박스"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004",
+      "name": "가구/인테리어",
+      "level": 1,
+      "enabled": true,
+      "priority": 5,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004_sofas",
+      "name": "소파",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "쇼파",
+        "소파",
+        "리클라이너"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004_beds",
+      "name": "침대",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "침대",
+        "매트리스",
+        "토퍼"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004_tables",
+      "name": "테이블",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "책상",
+        "식탁",
+        "커피테이블"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004_chairs",
+      "name": "의자",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "의자",
+        "스툴",
+        "벤치"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004_lighting",
+      "name": "조명",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "스탠드",
+        "천장등",
+        "무드등"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004_storage",
+      "name": "수납/정리",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "수납장",
+        "옷장",
+        "서랍장"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000004_decor",
+      "name": "인테리어소품",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "쿠션",
+        "거울",
+        "액자",
+        "화분"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000005",
+      "name": "공구",
+      "level": 1,
+      "enabled": true,
+      "priority": 6,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000005_power_tools",
+      "name": "전동공구",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "전동드릴",
+        "임팩트드라이버",
+        "그라인더",
+        "전기톱"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000005_hand_tools",
+      "name": "수공구",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "망치",
+        "드라이버",
+        "렌치",
+        "펜치"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000005_measuring_tools",
+      "name": "측정공구",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "줄자",
+        "수평계",
+        "각도기",
+        "디지털계측기"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000005_garden_tools",
+      "name": "정원공구",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "원예가위",
+        "잔디깎이",
+        "분무기",
+        "삽"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000006",
+      "name": "농기계",
+      "level": 1,
+      "enabled": true,
+      "priority": 7,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000006_cultivation_machinery",
+      "name": "경작기계",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "경운기",
+        "관리기",
+        "트랙터"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000006_harvesting_machinery",
+      "name": "수확기계",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "콤바인",
+        "예취기",
+        "탈곡기"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000006_maintenance_machinery",
+      "name": "관리기계",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "분무기",
+        "제초기",
+        "파종기"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000006_agricultural_equipment",
+      "name": "농업용장비",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "농업용드론",
+        "급수장치",
+        "비닐하우스시설"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000007",
+      "name": "생활용품",
+      "level": 1,
+      "enabled": true,
+      "priority": 8,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000007_bathroom_supplies",
+      "name": "욕실용품",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "샴푸",
+        "비누",
+        "수건",
+        "치약"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000007_kitchen_supplies",
+      "name": "주방용품",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "프라이팬",
+        "냄비",
+        "식기",
+        "조리도구"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000007_storage_organization",
+      "name": "수납/정리",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "행거",
+        "수납박스",
+        "옷걸이",
+        "서랍장"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000007_cleaning_supplies",
+      "name": "청소용품",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "청소기",
+        "걸레",
+        "세제",
+        "먼지떨이"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000008",
+      "name": "시즌상품",
+      "level": 1,
+      "enabled": true,
+      "priority": 9,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000008_summer",
+      "name": "여름",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "수영복",
+        "선풍기",
+        "에어컨",
+        "선크림"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000008_winter",
+      "name": "겨울",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "전기히터",
+        "온열매트",
+        "겨울장갑",
+        "목도리"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000008_holidays",
+      "name": "명절",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "설선물세트",
+        "추석선물",
+        "명절음식",
+        "제수용품"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000008_special_days",
+      "name": "기념일",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "크리스마스트리",
+        "발렌타인데이",
+        "할로윈",
+        "생일파티용품"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000009",
+      "name": "연령층상품",
+      "level": 1,
+      "enabled": true,
+      "priority": 10,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000009_teens",
+      "name": "10대",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "학생가방",
+        "틴트",
+        "학용품",
+        "교복"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000009_twenties",
+      "name": "20대",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "면접정장",
+        "취업용품",
+        "대학생용품",
+        "원룸가구",
+        "다이어트보조제",
+        "피부영양제",
+        "수험생영양제"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000009_thirties",
+      "name": "30대",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "유아용품",
+        "출산준비물",
+        "신혼용품",
+        "직장인용품",
+        "임신영양제",
+        "엽산",
+        "철분제"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000009_middle_age",
+      "name": "40~50대",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "골프웨어",
+        "건강기능식품",
+        "안티에이징",
+        "등산용품",
+        "관절영양제",
+        "혈관건강"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000009_seniors",
+      "name": "60대이상",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "건강보조식품",
+        "실버용품",
+        "효도선물",
+        "편의용품",
+        "골다공증",
+        "혈압관리"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000010",
+      "name": "건강/영양",
+      "level": 1,
+      "enabled": true,
+      "priority": 11,
+      "keywords": [],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000010_health_functional_food",
+      "name": "건강기능식품",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "건강기능식품",
+        "건기식",
+        "영양제",
+        "비타민",
+        "미네랄",
+        "건강기능식품성분",
+        "건강기능식품선호하는성분",
+        "홈쇼핑건기식성분",
+        "건기식추천성분",
+        "영양제성분분석",
+        "건기식성분",
+        "영양성분"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000010_diet_supplement",
+      "name": "다이어트",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "다이어트",
+        "체중감량",
+        "슬리밍",
+        "다이어트보조제",
+        "가르시니아",
+        "녹차추출물"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000010_protein",
+      "name": "단백질",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "단백질",
+        "프로틴",
+        "아미노산",
+        "BCAA",
+        "크레아틴",
+        "웨이프로틴"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000010_omega",
+      "name": "오메가",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "오메가3",
+        "피쉬오일",
+        "EPA",
+        "DHA",
+        "뇌건강",
+        "심혈관"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000010_probiotics",
+      "name": "유산균",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "유산균",
+        "프로바이오틱스",
+        "장건강",
+        "소화개선",
+        "면역력"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000010_vitamins",
+      "name": "비타민",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "비타민C",
+        "비타민D",
+        "비타민B",
+        "종합비타민",
+        "멀티비타민",
+        "면역비타민"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000010_womens_health",
+      "name": "여성건강",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "철분",
+        "엽산",
+        "임산부영양제",
+        "여성호르몬",
+        "갱년기",
+        "콜라겐"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    },
+    {
+      "id": "50000010_mens_health",
+      "name": "남성건강",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "아연",
+        "마카",
+        "쏘팔메토",
+        "남성호르몬",
+        "전립선",
+        "정력"
+      ],
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "expansion_method": "config.paths.current_affairs_loader_style",
+      "note": "카테고리는 키워드 무관 동일 결과"
+    }
+  ],
+  "expansion_type": "keyword_expansion",
+  "expansion_summary": {
+    "total_groups": 4,
+    "total_items": 75,
+    "total_keywords": 20,
+    "successful_groups": 4,
+    "group_distribution": "uniform",
+    "expansion_type": "keyword_expansion",
+    "note": "Category data is keyword-independent"
+  },
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "창업",
+    "expanded_count": 20,
+    "group_count": 4,
+    "group_size": 5,
+    "expansion_method": "config.paths.current_affairs_loader",
+    "structure_unified": "ingredient_compatible",
+    "note": "카테고리는 키워드 무관하여 모든 그룹에서 동일한 결과"
+  },
+  "group_results": {
+    "창업_그룹1": {
+      "keywords": [
+        "가맹점",
+        "사업",
+        "사업아이템",
+        "사업자금",
+        "소상공인"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 75,
+      "failed_keywords": []
+    },
+    "창업_그룹2": {
+      "keywords": [
+        "스타트업",
+        "액셀러레이터",
+        "온라인사업",
+        "인큐베이터",
+        "자영업"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 75,
+      "failed_keywords": []
+    },
+    "창업_그룹3": {
+      "keywords": [
+        "창업",
+        "창업교육",
+        "창업대출",
+        "창업방법",
+        "창업아이템"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 75,
+      "failed_keywords": []
+    },
+    "창업_그룹4": {
+      "keywords": [
+        "창업자금",
+        "창업정보",
+        "창업지원",
+        "투자유치",
+        "프랜차이즈"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 75,
+      "failed_keywords": []
+    }
+  },
+  "metadata": {
+    "source": "naver",
+    "type": "category",
+    "timestamp": 1754193750.872734,
+    "successful_groups": 4,
+    "structure": "ingredient_unified",
+    "compatibility": "100%",
+    "search_time": "2025-08-03T13:02:30.872823",
+    "api_module": "category",
+    "query_type": "keyword",
+    "keyword": "창업",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\category\\2025-08-03\\20250803_130230_naver_category_창업.json",
+    "data_type": "category"
+  },
+  "matched_categories": [],
+  "matched_count": 0,
+  "keyword": "창업",
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "category",
+  "service_type": "category"
+}

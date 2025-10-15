@@ -1,0 +1,811 @@
+{
+  "keyword": "test_datalab_integration",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "lastBuildDate": "Sun, 03 Aug 2025 18:19:57 +0900",
+      "total": 1867,
+      "start": 1,
+      "display": 74,
+      "items": [
+        {
+          "title": "Home - <b>DATALAB</b> A.U.Th.",
+          "link": "https://datalab.csd.auth.gr/",
+          "description": "Welcome to the <b>DATALAB</b> A.U.Th. website. <b>DATALAB</b> is an active research group engaged in R&amp;D on ICT complex data science and engineering technologies, offering end-to-end multi way and multi scope analytics."
+        },
+        {
+          "title": "DEV login · Issue #1 · <b>datalab</b>-api/go_api-rest · GitHub",
+          "link": "https://github.com/datalab-api/go_api-rest/issues/1",
+          "description": "dev <b>test</b> <b>integration</b>"
+        },
+        {
+          "title": "GitHub - ruc-<b>datalab</b>/Unicorn",
+          "link": "https://github.com/ruc-datalab/Unicorn",
+          "description": "Code Structure ; -- data # datasets for 20 matching tasks · -- figs # figures · -- main.py # pre-train Unicorn under unified prediction setting with the given 20 datasets (section 5.2 in paper) · -- main-zero.py # pre-train Unicorn under zero-shot setting (section 5.3 in paper) · -- main-zero-ins.py # pre-train Unicorn under zero-shot setting with instruction instruction (section 5.3 in paper) · -- finetune.py # fine-tune Unicorn with new dataset · -- <b>test</b>.py # <b>test</b> new dataset with ..."
+        },
+        {
+          "title": "GitHub - <b>datalab</b>-to/marker: Convert PDF to markdown + JSON quickly with high accuracy",
+          "link": "https://github.com/datalab-to/marker",
+          "description": "Converts PDF, image, PPTX, DOCX, XLSX, HTML, EPUB files in all languages ; Formats tables, forms, equations, inline math, links, references, and code blocks ; Extracts and saves images"
+        },
+        {
+          "title": "웹로그 데이터를 빅쿼리를 이용하여 리포팅 하기 :: Cloud Life",
+          "link": "https://whitechoi.tistory.com/38",
+          "description": "“bq_<b>test</b>”라는 이름으로 생성한다. 테이블을 생성하기 위해 앞에서 생성한 데이터셋(“bq_<b>test</b>”)의 우측의 +모양의... bq_<b>test</b> table access_log time_format %s time_field time fetch_schema true..."
+        },
+        {
+          "title": "Workflow runs · <b>datalab</b>-to/marker · GitHub",
+          "link": "https://github.com/datalab-to/marker/actions",
+          "description": "Mijn wijzigingen ; Marker CLA Assistant #1928: Pull request #733 synchronize by ; Marker CLA Assistant #1927: Pull request #733 synchronize by ; Marker CLA Assistant #1926: Pull request #733 opened by ; truncated image ; Headings in Markdown Output Are mostly all Flat (No consistent Hierarchy)"
+        },
+        {
+          "title": "Workflow runs · <b>datalab</b>-to/pdftext · GitHub",
+          "link": "https://github.com/datalab-to/pdftext/actions",
+          "description": "Performance improvements ; <b>Integration</b> <b>test</b> #45: Commit 4021f6e pushed by VikParuchuri ; Unit tests #45: Commit 4021f6e pushed by VikParuchuri"
+        },
+        {
+          "title": "CUDA Out-of-Memory Error on Linux with LLM <b>Integration</b> - VM Environment · Issue #711 · <b>datalab</b>-to/marke....",
+          "link": "https://github.com/datalab-to/marker/issues/711",
+          "description": "Environment Details ; OS: Ubuntu with VM/PCIe passthrough · GPU: NVIDIA GeForce GTX 1070 (8GB VRAM) · Driver: 570.133.07 · CUDA: 12.6 (PyTorch 2.7.0+cu126) · Python: 3.10 · marker-pdf: 1.7.3 (upgraded from 1.6.2) · surya-ocr: 0.14.2 (upgraded from 0.13.1)"
+        },
+        {
+          "title": "FAQ - cleanlab",
+          "link": "https://docs.cleanlab.ai/stable/tutorials/faq.html",
+          "description": "from cleanlab import <b>Datalab</b> ; from datasets import Dataset, Features, Value, ClassLabel ; # Example 1: Labels as a list of strings"
+        },
+        {
+          "title": "Workflow runs · <b>datalab</b>-to/surya · GitHub",
+          "link": "https://github.com/datalab-to/surya/actions",
+          "description": "surya_ocr is constantly crashing when processing a 600 dpi image or pdf ; Unit tests #403: Commit acc205a pushed by VikParuchuri ; <b>Integration</b> <b>test</b> #403: Commit acc205a pushed by VikParuchuri"
+        },
+        {
+          "title": "Ecosystem · OData - the Best Way to REST",
+          "link": "https://www.odata.org/ecosystem/",
+          "description": "1C: Enterprise built-in OData service, 1C:Enterprise, leading platform for business automation in Russia and CIS (more than 1M installations and 300k developers) now provides an OData service for access its data. ; API Server, The CData API Server creates bidirectional OData entrypoints to SaaS &amp; on-premise data sources. This lightweight application supports the creation of OData feeds for a variety of popular data sources, including: QuickBooks, Salesforce, SharePoint, NetSuite CRM &amp; ERP, Dynamics CRM, Twitter, MySQL, Oracle DB, SQLite, Excel Files, and more. ; Acumatica, Acumatica is a cloud- and browser-based enterprise resource planning (ERP) solution. Business data and lists created in generic inquiries can be exposed as OData endpoints. ; Blue Spatial Server, Blue Spatial Server allows you to upload data in various spatial formats and optionally expose those layers as OData. Blue Spatial also supports Esri REST (Geoservices REST Spec) and WMS. ; BrightstarDB, A SQL Server <b>Integration</b> Services script for importing OData into SQL Server. ; Conduit, Conduit provides businesses with a secure data transit solution that connects data systems and sources to any business intelligence visualization tools. The SQL to Odata connector in Conduit exposes SQL data as an Odata quickly and easily without any development or engineering effort required. ; Dashjoin Low Code Development Platform, The Dashjoin Open Source &amp; Cloud Native Low Code Development Platform connects to relational, document, and graph databases and makes them available via OData. The platform offers powerful access control mechanisms, a query editor, and graphical layout designers. ; Databoom, Databoom is a BaaS (Backend as a Service) that uses OData and SPARQL for graph database access. ; GeoREST, GeoREST is a web-centric framework for distributing geospatial data. It allows RESTful feature-based access to spatial data sources, including full editing capabilities, through a MapGuide server or directly via FDO. ; Gizur OData server, Open source OData..."
+        },
+        {
+          "title": "GitHub - d2as2/<b>datalab</b>",
+          "link": "https://github.com/d2as2/datalab",
+          "description": "Type ; containers · redirect stderr to /dev/null for &quot;docker tag -f&quot; (#2016) ; docs · Remove files for Sphinx docs; they go on other repo now. ; sources · Compare against referer header if no origin header present (#2013)"
+        },
+        {
+          "title": "Labels · <b>datalab</b>-org/<b>datalab</b> · GitHub",
+          "link": "https://github.com/datalab-org/datalab/labels",
+          "description": "33 labels ; API · For issues/PRs pertaining to the API ; blocked ; bug · Something isn't working ; build · For issues/PRs pertaining to the build or deployment of the package ; CI · For issues/PRs regarding the continuous <b>integration</b> ; datablock · An issue pertaining to a specific datablock ; dependency_updates · For issues/PRs that update the dependencies of the package ; design-discussion · For issues describing broader design decisions and functionality. ..."
+        },
+        {
+          "title": "Resample an Imbalanced Dataset | <b>DataLab</b>",
+          "link": "https://www.datacamp.com/datalab/templates/template-python-resample-a-dataset",
+          "description": "Resampling is an important technique when you have a classification problem with an imbalance in classes. An imbalanced dataset can cause machine learning models to perform poorly and overpredict the majority class. In some settings, this type of bias can result in major costs (such as fraud detection and medical diagnosis). Balancing a dataset can be a way to avoid the issues that arise from a class imbalance and ensure that your classification model performs well. You can use this template to ..."
+        },
+        {
+          "title": "Cases Archive - JADS",
+          "link": "https://www.jads.nl/cases/",
+          "description": "Data science and AI in accountancy: greater efficiency at BGH | Rademaker ; Optimizing plant-based meat production with LiveKindly Collective ; Automated reporting: Kortels' data <b>integration</b> with PowerBI"
+        },
+        {
+          "title": "Align AI vs. <b>DataLab</b> Comparison",
+          "link": "https://sourceforge.net/software/compare/Align-AI-vs-DataLab/",
+          "description": "Related Products ; Google Cloud BigQuery ; DataBuck is an AI-powered data validation platform that automates risk detection across dynamic, high-volume, and evolving data environments. DataBuck empowers your teams to: ✅ Enhance trust in analytics and reports, ensuring they are built on accurate and reliable data. ✅ Reduce maintenance costs by minimizing manual intervention. ✅ Scale operations 10x faster compared to traditional tools, enabling seamless adaptability in ever-changing data eco..."
+        },
+        {
+          "title": "AI Chatbot intergration on Cell Level and Notebook Level · livebook-dev livebook · Discussion #2696 · ....",
+          "link": "https://github.com/livebook-dev/livebook/discussions/2696",
+          "description": "hi I was <b>test</b> one of platform hmm <b>datalab</b> from datacamp which is where are implemented ai chatbot which is handle cell level and notebook level of code handling i apprieate if try to implement, you..."
+        },
+        {
+          "title": "<b>DataLab</b> vs. SayData Comparison",
+          "link": "https://sourceforge.net/software/compare/DataLab-vs-SayData/",
+          "description": "Related Products ; Google Cloud BigQuery ; DataBuck is an AI-powered data validation platform that automates risk detection across dynamic, high-volume, and evolving data environments. DataBuck empowers your teams to: ✅ Enhance trust in analytics and reports, ensuring they are built on accurate and reliable data. ✅ Reduce maintenance costs by minimizing manual intervention. ✅ Scale operations 10x faster compared to traditional tools, enabling seamless adaptability in ever-changing data eco..."
+        },
+        {
+          "title": "GitHub - TU-Wien-<b>dataLAB</b>/pynix: Onboarding project for new devs",
+          "link": "https://github.com/TU-Wien-dataLAB/pynix",
+          "description": "Initial setup ; Create a branch to work in · git switch -c &lt;branchname&gt; ; Install the requirements · (venv) cd pynix &amp;&amp; python -m pip install -r requirements.txt ; Install pynix in development mode · (venv) python -m pip install -e ."
+        },
+        {
+          "title": "<b>DataLab</b> Reviews in 2025",
+          "link": "https://sourceforge.net/software/product/DataLab/",
+          "description": "IBM Cognos Analytics ; Beye ; SayData ; Brewit"
+        },
+        {
+          "title": "datalabs · PyPI",
+          "link": "https://pypi.org/project/datalabs/",
+          "description": "Data Diagnostics: <b>DataLab</b> allows for analysis and understanding of data to uncover undesirable traits such as hate speech, gender bias, or label imbalance. ; Operation Standardization: <b>DataLab</b> provides and standardizes a large number of data processing operations, including aggregating, preprocessing, featurizing, editing and prompting operations. ; Data Search: <b>DataLab</b> provides a semantic dataset search tool to help identify appropriate datasets given a textual description of an idea."
+        },
+        {
+          "title": "Try MongoDB Atlas Products",
+          "link": "https://www.mongodb.com/try",
+          "description": "MongoDB Atlas · MongoDB Enterprise Advanced · MongoDB Community Edition · Tools · Atlas SQL Interface"
+        },
+        {
+          "title": "add a unit <b>test</b> that `<b>datalab</b>.issues` solely contains numeric and boolean values · Issue #937 · cleanla....",
+          "link": "https://github.com/cleanlab/cleanlab/issues/937",
+          "description": "Can go in this file: https://github.com/cleanlab/cleanlab/blob/master/tests/<b>datalab</b>/<b>test_datalab</b>.py Also add a second unit <b>test</b> that <b>datalab</b>.issue_summary solely contains numeric values."
+        },
+        {
+          "title": "Releases · cleanlab/cleanlab",
+          "link": "https://github.com/cleanlab/cleanlab/releases",
+          "description": "What's Changed ; Added issue manager for detecting identifier columns by @MaxJoas in #1120 ; Fixed numpy2 compatibility by @GaetanLepage in #1224 ; Updated CI to macos-13 instead of 12 by @jwmueller in #1219"
+        },
+        {
+          "title": "jamovi - open statistical software for the desktop and cloud",
+          "link": "https://www.jamovi.org/",
+          "description": "Help me choose ; stats made simple ; R <b>integration</b> ; Free and open"
+        },
+        {
+          "title": "Orchestrated Backup and Disaster Recovery with NetApp <b>Integration</b>",
+          "link": "https://www.veeam.com/blog/netapp-ontap-integration-dr-orchestration.html",
+          "description": "Backup, orchestration and NetApp <b>integration</b> ; Technology continues to evolve to support business operations, helping streamline meeting the day-to-day demands of the modern world. As the data center grows to support a multitude of applications, more factors should be considered when it comes to protecting data and recovering from data loss and/or downtime. When it comes to eliminating data loss and combating downtime due to some type of disaster, a DR plan should be in place for every business...."
+        },
+        {
+          "title": "GitHub - koslab/ansible-pydatalab: Ansible playbook for creating a python based <b>datalab</b>",
+          "link": "https://github.com/koslab/ansible-pydatalab",
+          "description": "Type ; config · refactor playbook into smaller components ; libs · add jupyterhub ; notebooks · use dimplejs to render spark demo data"
+        },
+        {
+          "title": "GitHub - omeos-fork/<b>datalab</b>-to.marker: Convert PDF to markdown + JSON quickly with high accuracy",
+          "link": "https://github.com/omeos-fork/datalab-to.marker",
+          "description": "Converts PDF, image, PPTX, DOCX, XLSX, HTML, EPUB files in all languages ; Formats tables, forms, equations, inline math, links, references, and code blocks ; Extracts and saves images"
+        },
+        {
+          "title": "Dashboard [Jenkins]",
+          "link": "https://ci-builds.apache.org/",
+          "description": "This is a public build and <b>test</b> server for projects of the Apache Software Foundation. All... CXF ― ― ― - <b>DataLab</b> ― ― ― - DB ― ― ― - DeltaSpike ― ― ― - Directory..."
+        },
+        {
+          "title": "DataCore SANsymphony plug-in now Available!",
+          "link": "https://www.veeam.com/blog/datacore-sansymphony-plugin.html",
+          "description": "There is one unique, additional aspect that is provided by the DataCore SANsymphony plug-in, however. SANsymphony can present a storage virtualization capability for dissimilar storage systems. What is also noteworthy is that this is a software-only solution! This can introduce even more storage devices where you can have a Veeam-integrated experience. The plug-in’s main capabilities are what brings the best backup experience, let’s overview them now: I really enjoy the Veeam Explorer for St..."
+        },
+        {
+          "title": "Brewit vs. <b>DataLab</b> Comparison",
+          "link": "https://sourceforge.net/software/compare/Brewit-vs-DataLab/",
+          "description": "Related Products ; Google Cloud BigQuery ; DataBuck ; icCube ; DbVisualizer ; Quaeris ; Kubit ; Windocks ; Google Cloud SQL ; Vertex AI ; IBM Watson Discovery"
+        },
+        {
+          "title": "GitHub - cyxxy/dataproc-initialization-actions: Run in all nodes of your cluster before the cluster start....",
+          "link": "https://github.com/cyxxy/dataproc-initialization-actions",
+          "description": "Cloud Dataproc Initialization Actions ; When creating a Google Cloud Dataproc cluster, you can specify initialization actions in executables and/or scripts that Cloud Dataproc will run on all nodes in your Cloud Dataproc cluster immediately after the cluster is set up. Initialization actions often set up job dependencies, such as installing Python packages, so that jobs can be submitted to the cluster without having to install dependencies when the jobs are run. Initialization actions are stored..."
+        },
+        {
+          "title": "GitHub - canoas/<b>DataLab</b>",
+          "link": "https://github.com/canoas/DataLab",
+          "description": "Type ; ConfigTool · merge config file simplification (no local debug, yet) ; DAISY · original commit - Updated to Azure SDK 1.6 ; DataLoader · removed out of date storage credentials with replacement tokens"
+        },
+        {
+          "title": "CircuitVerse - Online Digital Logic Circuit Simulator",
+          "link": "https://circuitverse.org/",
+          "description": "Explore Digital circuits online with CircuitVerse. With our easy to use simulator interface, you will be building circuits in no time."
+        },
+        {
+          "title": "GitHub - nikg/<b>DataLab</b>",
+          "link": "https://github.com/nikg/DataLab",
+          "description": "Type ; ConfigTool · merge config file simplification (no local debug, yet) ; DAISY · original commit - Updated to Azure SDK 1.6 ; DataLoader · removed out of date storage credentials with replacement tokens"
+        },
+        {
+          "title": "cleanvision/tests/<b>test_</b>visualize.py at main · cleanlab/cleanvision · GitHub",
+          "link": "https://github.com/cleanlab/cleanvision/blob/main/tests/test_visualize.py",
+          "description": "import random · from unittest.mock import patch · import pytest · from PIL import Image · import cleanvision · from cleanvision import Imagelab · from cleanvision.utils.utils import get_filepaths · @pytest.fixture() · def folder_imagelab(generate_local_dataset): imagelab = Imagelab(data_path=generate_local_dataset) · return imagelab · @pytest.fixture() · def hf_imagelab(hf_dataset): imagelab = Imagelab(hf_dataset=hf_dataset, image_key=&quot;image&quot;) · return imagelab · @pytes..."
+        },
+        {
+          "title": "GitHub - umang-sh/<b>datalab</b>: Interactive tools and developer experiences for Big Data on Google Cloud Platf....",
+          "link": "https://github.com/umang-sh/datalab",
+          "description": "Google Cloud <b>DataLab</b> ; Google Cloud <b>DataLab</b> provides a productive, interactive, and integrated tool to explore, visualize, analyze and transform data, bringing together the power of Python, SQL, JavaScript, and the Google Cloud Platform with services such as BigQuery and Storage. <b>DataLab</b> builds on the interactive notebooks, and the foundation of Jupyter (formerly IPython) to enable developers, data scientists and data analysts to easily work with their data from exploration to developing and dep..."
+        },
+        {
+          "title": "News | <b>DATALAB</b> A.U.Th.",
+          "link": "https://datalab-old.csd.auth.gr/news/",
+          "description": "The 3rd issue of the RAINBOW newsletter is out! ; Online workshop on “Data Analytics to strengthen Healthcare Cybersecurity – The example of the CUREX project” ; Entrepreneurship in the Covid Era Workshop"
+        },
+        {
+          "title": "GitHub - uds-<b>datalab</b>/PDBF: PDBF - A Toolkit for Creating Janiform Data Documents",
+          "link": "https://github.com/uds-datalab/PDBF",
+          "description": "Lukas Lange updated documentation ; data · updated documentation ; examples · versioning 1.2.7 ; external-tools · - Updated phantomjs for windows and linux to version 2.1.1"
+        },
+        {
+          "title": "GitHub - digsci/datalabs: A Cloud-Native Virtual <b>DataLab</b>",
+          "link": "https://github.com/digsci/datalabs",
+          "description": "Graham Dean Added citation link to customisation ; cloud-native · Updated to relect move to JupyterHub ; container-based · Added citation link to customisation ; doc · Added in useful features of JupyterHub"
+        },
+        {
+          "title": "16 Best Data Masking Software in 2025",
+          "link": "https://www.softwaresuggest.com/data-masking-software",
+          "description": "PHEMI Health <b>DataLab</b> ; IRI FieldShield ; Objective Redact ; Oracle Data Masking and Subsetting ; IBM Security Guardium Data Encryption"
+        },
+        {
+          "title": "GitHub - bbc/connected-data-pseudocone",
+          "link": "https://github.com/bbc/connected-data-pseudocone",
+          "description": "Bettiher =NO-TICKET: Change table structure used as input ; app · =NO-TICKET: Change table structure used as input ; tests · =NO-TICKET: Change table structure used as input ; .drone.yml · + <b>DATALAB</b>-676: change database.py to load data dump in memory only on…"
+        },
+        {
+          "title": "Onboarding for Veeam Recovery Orchestrator - Step 6 DataLabs and Virtual Labs | Veeam Community Resource ....",
+          "link": "https://community.veeam.com/onboarding-for-veeam-recovery-orchestrator-175/onboarding-for-veeam-recovery-orchestrator-step-6-datalabs-and-virtual-labs-10213",
+          "description": "Virtual Lab · Virtual Lab builds a Linux virtual machine (proxy appliance) that acts like a router and gateway between your production and Isolated Networks. Isolated network and Re-IP settings are configured in the Virtual Labs wizard. Virtual Labs is a standalone, independent feature in Veeam Backup &amp; Replication. Veeam Recovery Orchestrator leverages this functionality for DataLabs. DataLabs · DataLabs requires a Virtual Lab to be built in your Veeam Backup &amp; Replication console. When you..."
+        },
+        {
+          "title": "GPG Suite",
+          "link": "https://gpgtools.com/",
+          "description": "Everything you need to get started with secure communication and encrypting files in one simple package leveraging the power of OpenPGP/GPG"
+        },
+        {
+          "title": "Microdata: Personal Income of Migrants, Australia",
+          "link": "https://www.abs.gov.au/statistics/microdata-tablebuilder/available-microdata-tablebuilder/personal-income-migrants-australia",
+          "description": "Employee income · Own unincorporated business income · Investment income · Other income (excludes Government pensions and allowances) · Total income (excludes Government pensions and allowances)"
+        },
+        {
+          "title": "GitHub - <b>datalab</b>-to/docext: An on-premises, OCR-free unstructured data extraction, markdown conversion an....",
+          "link": "https://github.com/datalab-to/docext",
+          "description": "docext ; We're excited to announce the release of Nanonets-OCR-s, a compact 3B parameter model specifically trained for efficient image to markdown conversion with semantic understanding for images, signatures, watermarks, etc.! · 📢 Read the full announcement | 🤗 Hugging Face model · docext is a comprehensive on-premises document intelligence toolkit powered by vision-language models (VLMs). It provides three core capabilities: 📄 PDF &amp; Image to Markdown Conversion: Transform documents ..."
+        },
+        {
+          "title": "GitHub - awkgroupag/<b>datalab</b>: Set-up and control your own Eraneos Data Lab using a Jupyter Notebook",
+          "link": "https://github.com/awkgroupag/datalab",
+          "description": "Type ; lab · Revert: helm: ensure helm repos are up-to-date ; .gitignore · Update .gitignore: add .gitattributes ; README.md · Update readme"
+        },
+        {
+          "title": "Onboarding for Veeam Recovery Orchestrator | Veeam Community Resource Hub",
+          "link": "https://community.veeam.com/onboarding-for-veeam-recovery-orchestrator-175",
+          "description": "9 Topics ; Onboarding for Veeam Recovery Orchestrator ; Onboarding for Veeam Recovery Orchestrator - Summary of useful resources ; Onboarding for Veeam Recovery Orchestrator - Step 7 Testing orchestration plans &amp; configuring reports"
+        },
+        {
+          "title": "GitHub - 42technologies/dataproc-initialization-actions: Run in all nodes of your cluster before the clus....",
+          "link": "https://github.com/42technologies/dataproc-initialization-actions",
+          "description": "Type ; alluxio · [alluxio] Edit text, also clarify component/init action order. (Googl… ; atlas · [atlas]: remove dependency on bdutil_helpers (GoogleCloudDataproc#785) ; beam · Add a notice for using regional init action buckets. (GoogleCloudData…"
+        },
+        {
+          "title": "Google Cloud Platform Blog: Live from Next Paris: Empowering Developers to Build Smart Applications",
+          "link": "https://cloudplatform.googleblog.com/2015/10/live-from-Next-Paris-empowering-developers-to-build-smart-applications.html",
+          "description": "Cloud <b>Datalab</b> is an interactive tool that enables you to write code to: ; Explore, transform, visualize and process data in Google Cloud Platform. ; Combine code from multiple languages seamlessly: Python, SQL and JavaScript (BigQuery UDF). ; Build and <b>test</b> data pipeline for deployment to BigQuery."
+        },
+        {
+          "title": "GitHub - UCA-<b>Datalab</b>/covid-npi: Non-pharmaceutical interventions during COVID",
+          "link": "https://github.com/UCA-Datalab/covid-npi",
+          "description": "Type ; covidnpi · Rename files to English ; data · Move datos to data ; images · README new format ; <b>test</b> · Translate &quot;medidas&quot; to &quot;interventions&quot; .gitignore · Update script stores the output in zip file ; README.md · Merge branch 'develop' ; environment.yml · Update environment and setup ; setup.py · Merge pull request #13 from UCA-<b>Datalab</b>/dependabot/pip/pip-21.1 ; update.sh · Update script zip field scores"
+        },
+        {
+          "title": "Releases · apache/incubator-<b>datalab</b>",
+          "link": "https://github.com/apache/incubator-datalab/releases",
+          "description": "Now <b>DataLab</b> user can: View the list of own and shared custom images; View additional info about custom image; View activities on sharing/stopping sharing custom images; Share custom images with selected users or user groups; Stop sharing custom images with selected users or user groups; Terminate custom images. <b>DataLab</b> administrators can grant permission to user for: Sharing own custom images; Terminating own custom images; Notebook creation based on own custom images; Notebook creation based on..."
+        },
+        {
+          "title": "Actions · isnow890/naver-search-mcp · GitHub",
+          "link": "https://github.com/isnow890/naver-search-mcp/actions",
+          "description": "MCP server for Naver Search API <b>integration</b>. Provides comprehensive search capabilities across Naver services (web, news, blog, shopping, etc) and data trend analysis tools via <b>DataLab</b> API. - Actio..."
+        },
+        {
+          "title": "GitHub - surajwate/<b>DataLab</b>: <b>DataLab</b> is a versatile toolkit designed to simplify data exploration, analysi....",
+          "link": "https://github.com/surajwate/DataLab",
+          "description": "Features ; Categorical Analysis: Effortlessly analyze and visualize categorical data in relation to target variables. ; Numerical Analysis: Detect, analyze, and visualize outliers in numerical data. ; Data Cleaning: Automatically handle rare categories in your datasets."
+        },
+        {
+          "title": "GitHub - odashi/<b>DataLab</b>: The unified platform for data-related resources.",
+          "link": "https://github.com/odashi/DataLab",
+          "description": "text_classification import * res = dataset[&quot;<b>test</b>&quot;].apply(get_statistics) Acknowledgment <b>DataLab</b> originated from a fork of the awesome Huggingface Datasets and TensorFlow Datasets. We highly..."
+        },
+        {
+          "title": "GitHub - fcomte/onyxia-ui: Web UI for the Onyxia <b>Datalab</b>",
+          "link": "https://github.com/fcomte/onyxia-ui",
+          "description": "Type ; docs · Fix docs (InseeFrLab#44) ; public · Initial commit ; scripts · Update deploy.sh ; src · Refactor nouveau-service component (InseeFrLab#73) ; dockerignore · Initial commit ; editorconfig · Initial commit ; env · Externalize homepage content ; eslintrc · Initial commit ; gitignore · Lazy Accueil page (InseeFrLab#29) ; prettierrc · Improve bundle report &amp; add prettier configuration (InseeFrLab#10) ; sonarcloud.properties · Init Travis pipeline (InseeFrLab#4) ; tr..."
+        },
+        {
+          "title": "Microdata,TableBuilder: Preschool Education, Australia",
+          "link": "https://www.abs.gov.au/statistics/microdata-tablebuilder/available-microdata-tablebuilder/preschool-education-australia",
+          "description": "Accessing the data ; Microdata: Preschool Education, Australia is compiled with data from the National Early Childhood Education and Care Collection (NECECC). The collection is derived from administrative data provided by state and territory and Australian Government education departments and the Catholic Education Office of the Archdiocese of Canberra and Goulburn. The collection date is the first Friday in August each year and has been conducted annually since 2010 and contains statistics on c..."
+        },
+        {
+          "title": "Turilli, Matteo, et al. “ExaWorks software development kit: a robust and scalable collection of interope....",
+          "link": "https://www.ie.edu/ieresearchdatalab/news-events/2024/10/turilli-matteo-et-al-exaworks-software-development-kit-a-robust-and-scalable-collection-of-interoperable-workflows-technologies-frontiers-in-high-performance-computing-2-2024-1394615/",
+          "description": "IE School of Science &amp; Technology ; IE Business School · IE School of Politics, Economics and Global Affairs · IE Lifelong learning · IE Foundation · IE EDU · IE Summer School ; IE University · IE Law School · IE School of Architecture and Design · IE School of Science &amp; Technology · IE School of Humanities"
+        },
+        {
+          "title": "GitHub - Ragatzino/onyxia-ui: Web UI for the Onyxia <b>Datalab</b>",
+          "link": "https://github.com/Ragatzino/onyxia-ui",
+          "description": "master ; This branch is 54 commits ahead of, 4023 commits behind · InseeFrLab/onyxia:main ."
+        },
+        {
+          "title": "GitHub - gerard-bisama/DHIS2-fhir-lab-app: Lab <b>integration</b> app to exchange laboratory data in Fhir format",
+          "link": "https://github.com/gerard-bisama/DHIS2-fhir-lab-app",
+          "description": "FHIR Lab <b>Integration</b> Application ; In the manifest.webapp, configure the following values: ; The authentication requires an account that is also configured on DHIS2 with admin privileges. ; Install the application using docker:"
+        },
+        {
+          "title": "naver-search-mcp/.gitignore at main · isnow890/naver-search-mcp · GitHub",
+          "link": "https://github.com/isnow890/naver-search-mcp/blob/main/.gitignore",
+          "description": "MCP server for Naver Search API <b>integration</b>. Provides comprehensive search capabilities across Naver services (web, news, blog, shopping, etc) and data trend analysis tools via <b>DataLab</b> API. - naver..."
+        },
+        {
+          "title": "PISA publications",
+          "link": "https://www.oecd.org/en/about/programmes/pisa/pisa-publications.html",
+          "description": "Agriculture and fisheries · Climate change · Development · Digital · Economy · Education and skills · Employment · Environment · Finance and investment · Governance · Health · Industry, business and entrepreneurship · Regional, rural and urban development · Science, technology and innovation · Society · Taxation · Trade · Energy · Nuclear energy · Transport"
+        },
+        {
+          "title": "Software and Systems Developer",
+          "link": "https://www.linkedin.com/jobs/view/software-and-systems-developer-at-ns2-mission-4091922458",
+          "description": "직급 : 신입, 고용형태 : 풀타임, 직종 : 공학 및 IT, 업계 : 국방 및 우주 제조"
+        },
+        {
+          "title": "Ramez Chreide - Undergraduate",
+          "link": "https://www.datacamp.com/portfolio/chreideramez",
+          "description": "project · Extracting TV Data Insights ; <b>DataLab</b> · Project: Examining the History of Lego Sets ; <b>DataLab</b> · Project: Data-Driven Product Management: Conducting a Market Analysis"
+        },
+        {
+          "title": "Arthur Lutz, Software engineer &amp; systems administrator at Logilab",
+          "link": "https://www.slideshare.net/arthurlutz",
+          "description": "Présentation éclair &quot;Retours d'experience data.bnf.fr&quot; - datapride Nantes · 12 years ago • 835 Views ; Présentation &quot;Outils agiles : revue de code &amp; publication continue&quot; · 12 years ago • 2144 Views ; Générer des stats sur son infra salt · 10 years ago • 903 Views"
+        },
+        {
+          "title": "Senior SQL Developer",
+          "link": "https://www.linkedin.com/jobs/view/senior-sql-developer-at-harmonia-holdings-group-llc-4233790450",
+          "description": "직급 : 과장·부장, 고용형태 : 풀타임, 직종 : IT, 업계 : 소프트웨어 개발 ; LinkedIn이 처음이세요? 회원 가입 가입이나 로그인을 하기 위해 계속 버튼을 클릭하면 LinkedIn 사용자약관, 개인정보 처리방침, 쿠키정책에 동의하게 됩니다."
+        },
+        {
+          "title": "Microdata,TableBuilder: Permanent migrants in Australia",
+          "link": "https://www.abs.gov.au/statistics/microdata-tablebuilder/available-microdata-tablebuilder/permanent-migrants-australia",
+          "description": "Data items relating to a person’s visa characteristics include: ; the visa class of a person's entry into Australia ; their country of citizenship ; whether the visa was granted onshore or offshore (available in 2011 and 2016 only)"
+        },
+        {
+          "title": "Oracle APEX Developer",
+          "link": "https://www.linkedin.com/jobs/view/oracle-apex-developer-at-triaem-llc-4253524311",
+          "description": "직급 : 신입, 고용형태 : 풀타임, 직종 : IT, 업계 : 국방 및 우주 제조 ; ADP WFN <b>Test</b> Company 3 ; LightFeather ; <b>DataLab</b> USA ; Snowrelic Inc ; Halvik ; Interclypse"
+        },
+        {
+          "title": "BigQuery backend by tsdlovell · Pull Request #1170 · ibis-project/ibis · GitHub",
+          "link": "https://github.com/ibis-project/ibis/pull/1170",
+          "description": "importorskip('google.<b>datalab</b>.bigquery') Author tsdlovell on Oct 16, 2017 addressed in TST... jreback reviewed on Oct 16, 2017 View changes appveyor.yml Outdated @@ -30,7 +30,7 @@ <b>test</b>..."
+        },
+        {
+          "title": "docext/README.md at main · <b>datalab</b>-to/docext · GitHub",
+          "link": "https://github.com/datalab-to/docext/blob/main/README.md",
+          "description": "docext ; We're excited to announce the release of Nanonets-OCR-s, a compact 3B parameter model specifically trained for efficient image to markdown conversion with semantic understanding for images, signatures, watermarks, etc.! · 📢 Read the full announcement | 🤗 Hugging Face model · docext is a comprehensive on-premises document intelligence toolkit powered by vision-language models (VLMs). It provides three core capabilities: 📄 PDF &amp; Image to Markdown Conversion: Transform documents ..."
+        },
+        {
+          "title": "65 business analyst Jobs in Germantown, MD, July 2025",
+          "link": "https://www.glassdoor.com/Job/germantown-md-business-analyst-jobs-SRCH_IL.0,13_IC1153854_KO14,30.htm",
+          "description": "relevant <b>Datalab</b> USA 3.7 Business Systems Analyst (BSA)... Work closely with IT teams to design, <b>test</b>, and implement... and <b>integration</b> of products for sample preparation, cell separation..."
+        },
+        {
+          "title": "Software Engineer Manager",
+          "link": "https://www.linkedin.com/jobs/view/software-engineer-manager-at-datalab-usa-4249433266",
+          "description": "<b>DataLab</b> USA에서 제공한 연봉 범위입니다. 실제 연봉은 회원의 보유기술과 경력에 따라 달라집니다. 자세한 내용은 리크루터와 논의하세요."
+        },
+        {
+          "title": "Dist 29 gcp_serverless_web_app_development | PPT",
+          "link": "https://www.slideshare.net/shosuz/dist-29-gcpserverlesswebappdevelopment",
+          "description": "Tech summit 2018_ad15_ver_1106 ; Enterprise agile dev ops-and-xr-techonology-adoption-for-fintech-20180324Shotaro Suzuki ; 7.9 elasticstackandcloudtechnicalenablement excitingnewfeatures-jpn0827Shotaro Suzuki"
+        },
+        {
+          "title": "Cloud Data Engineer",
+          "link": "https://www.linkedin.com/jobs/view/cloud-data-engineer-at-datalab-usa-4264214016",
+          "description": "<b>DataLab</b> USA에서 제공한 연봉 범위입니다. 실제 연봉은 회원의 보유기술과 경력에 따라 달라집니다. 자세한 내용은 리크루터와 논의하세요."
+        }
+      ],
+      "metadata": {
+        "source": "naver",
+        "type": "web_search",
+        "timestamp": "2025-08-03T18:19:56.038158",
+        "request_params": {
+          "keyword": "test_datalab_integration",
+          "sources": [
+            "blog",
+            "shopping"
+          ],
+          "categories": [],
+          "mappings": {
+            "category_id": null,
+            "confidence": 0.0,
+            "demographics": {},
+            "price_range": {},
+            "search_config": {}
+          },
+          "display": 100,
+          "start": 1,
+          "sort": "sim"
+        }
+      },
+      "expansion_type": "none",
+      "expansion_info": {
+        "type": "none",
+        "original_keyword": "test_datalab_integration",
+        "expanded_count": 0,
+        "group_count": 1,
+        "group_size": 0,
+        "expansion_method": "no_expansion"
+      },
+      "group_results": {
+        "test_datalab_integration_원본": {
+          "keywords": [
+            "test_datalab_integration"
+          ],
+          "data": [
+            {
+              "title": "Home - <b>DATALAB</b> A.U.Th.",
+              "link": "https://datalab.csd.auth.gr/",
+              "description": "Welcome to the <b>DATALAB</b> A.U.Th. website. <b>DATALAB</b> is an active research group engaged in R&amp;D on ICT complex data science and engineering technologies, offering end-to-end multi way and multi scope analytics."
+            },
+            {
+              "title": "DEV login · Issue #1 · <b>datalab</b>-api/go_api-rest · GitHub",
+              "link": "https://github.com/datalab-api/go_api-rest/issues/1",
+              "description": "dev <b>test</b> <b>integration</b>"
+            },
+            {
+              "title": "GitHub - ruc-<b>datalab</b>/Unicorn",
+              "link": "https://github.com/ruc-datalab/Unicorn",
+              "description": "Code Structure ; -- data # datasets for 20 matching tasks · -- figs # figures · -- main.py # pre-train Unicorn under unified prediction setting with the given 20 datasets (section 5.2 in paper) · -- main-zero.py # pre-train Unicorn under zero-shot setting (section 5.3 in paper) · -- main-zero-ins.py # pre-train Unicorn under zero-shot setting with instruction instruction (section 5.3 in paper) · -- finetune.py # fine-tune Unicorn with new dataset · -- <b>test</b>.py # <b>test</b> new dataset with ..."
+            },
+            {
+              "title": "GitHub - <b>datalab</b>-to/marker: Convert PDF to markdown + JSON quickly with high accuracy",
+              "link": "https://github.com/datalab-to/marker",
+              "description": "Converts PDF, image, PPTX, DOCX, XLSX, HTML, EPUB files in all languages ; Formats tables, forms, equations, inline math, links, references, and code blocks ; Extracts and saves images"
+            },
+            {
+              "title": "웹로그 데이터를 빅쿼리를 이용하여 리포팅 하기 :: Cloud Life",
+              "link": "https://whitechoi.tistory.com/38",
+              "description": "“bq_<b>test</b>”라는 이름으로 생성한다. 테이블을 생성하기 위해 앞에서 생성한 데이터셋(“bq_<b>test</b>”)의 우측의 +모양의... bq_<b>test</b> table access_log time_format %s time_field time fetch_schema true..."
+            },
+            {
+              "title": "Workflow runs · <b>datalab</b>-to/marker · GitHub",
+              "link": "https://github.com/datalab-to/marker/actions",
+              "description": "Mijn wijzigingen ; Marker CLA Assistant #1928: Pull request #733 synchronize by ; Marker CLA Assistant #1927: Pull request #733 synchronize by ; Marker CLA Assistant #1926: Pull request #733 opened by ; truncated image ; Headings in Markdown Output Are mostly all Flat (No consistent Hierarchy)"
+            },
+            {
+              "title": "Workflow runs · <b>datalab</b>-to/pdftext · GitHub",
+              "link": "https://github.com/datalab-to/pdftext/actions",
+              "description": "Performance improvements ; <b>Integration</b> <b>test</b> #45: Commit 4021f6e pushed by VikParuchuri ; Unit tests #45: Commit 4021f6e pushed by VikParuchuri"
+            },
+            {
+              "title": "CUDA Out-of-Memory Error on Linux with LLM <b>Integration</b> - VM Environment · Issue #711 · <b>datalab</b>-to/marke....",
+              "link": "https://github.com/datalab-to/marker/issues/711",
+              "description": "Environment Details ; OS: Ubuntu with VM/PCIe passthrough · GPU: NVIDIA GeForce GTX 1070 (8GB VRAM) · Driver: 570.133.07 · CUDA: 12.6 (PyTorch 2.7.0+cu126) · Python: 3.10 · marker-pdf: 1.7.3 (upgraded from 1.6.2) · surya-ocr: 0.14.2 (upgraded from 0.13.1)"
+            },
+            {
+              "title": "FAQ - cleanlab",
+              "link": "https://docs.cleanlab.ai/stable/tutorials/faq.html",
+              "description": "from cleanlab import <b>Datalab</b> ; from datasets import Dataset, Features, Value, ClassLabel ; # Example 1: Labels as a list of strings"
+            },
+            {
+              "title": "Workflow runs · <b>datalab</b>-to/surya · GitHub",
+              "link": "https://github.com/datalab-to/surya/actions",
+              "description": "surya_ocr is constantly crashing when processing a 600 dpi image or pdf ; Unit tests #403: Commit acc205a pushed by VikParuchuri ; <b>Integration</b> <b>test</b> #403: Commit acc205a pushed by VikParuchuri"
+            },
+            {
+              "title": "Ecosystem · OData - the Best Way to REST",
+              "link": "https://www.odata.org/ecosystem/",
+              "description": "1C: Enterprise built-in OData service, 1C:Enterprise, leading platform for business automation in Russia and CIS (more than 1M installations and 300k developers) now provides an OData service for access its data. ; API Server, The CData API Server creates bidirectional OData entrypoints to SaaS &amp; on-premise data sources. This lightweight application supports the creation of OData feeds for a variety of popular data sources, including: QuickBooks, Salesforce, SharePoint, NetSuite CRM &amp; ERP, Dynamics CRM, Twitter, MySQL, Oracle DB, SQLite, Excel Files, and more. ; Acumatica, Acumatica is a cloud- and browser-based enterprise resource planning (ERP) solution. Business data and lists created in generic inquiries can be exposed as OData endpoints. ; Blue Spatial Server, Blue Spatial Server allows you to upload data in various spatial formats and optionally expose those layers as OData. Blue Spatial also supports Esri REST (Geoservices REST Spec) and WMS. ; BrightstarDB, A SQL Server <b>Integration</b> Services script for importing OData into SQL Server. ; Conduit, Conduit provides businesses with a secure data transit solution that connects data systems and sources to any business intelligence visualization tools. The SQL to Odata connector in Conduit exposes SQL data as an Odata quickly and easily without any development or engineering effort required. ; Dashjoin Low Code Development Platform, The Dashjoin Open Source &amp; Cloud Native Low Code Development Platform connects to relational, document, and graph databases and makes them available via OData. The platform offers powerful access control mechanisms, a query editor, and graphical layout designers. ; Databoom, Databoom is a BaaS (Backend as a Service) that uses OData and SPARQL for graph database access. ; GeoREST, GeoREST is a web-centric framework for distributing geospatial data. It allows RESTful feature-based access to spatial data sources, including full editing capabilities, through a MapGuide server or directly via FDO. ; Gizur OData server, Open source OData..."
+            },
+            {
+              "title": "GitHub - d2as2/<b>datalab</b>",
+              "link": "https://github.com/d2as2/datalab",
+              "description": "Type ; containers · redirect stderr to /dev/null for &quot;docker tag -f&quot; (#2016) ; docs · Remove files for Sphinx docs; they go on other repo now. ; sources · Compare against referer header if no origin header present (#2013)"
+            },
+            {
+              "title": "Labels · <b>datalab</b>-org/<b>datalab</b> · GitHub",
+              "link": "https://github.com/datalab-org/datalab/labels",
+              "description": "33 labels ; API · For issues/PRs pertaining to the API ; blocked ; bug · Something isn't working ; build · For issues/PRs pertaining to the build or deployment of the package ; CI · For issues/PRs regarding the continuous <b>integration</b> ; datablock · An issue pertaining to a specific datablock ; dependency_updates · For issues/PRs that update the dependencies of the package ; design-discussion · For issues describing broader design decisions and functionality. ..."
+            },
+            {
+              "title": "Resample an Imbalanced Dataset | <b>DataLab</b>",
+              "link": "https://www.datacamp.com/datalab/templates/template-python-resample-a-dataset",
+              "description": "Resampling is an important technique when you have a classification problem with an imbalance in classes. An imbalanced dataset can cause machine learning models to perform poorly and overpredict the majority class. In some settings, this type of bias can result in major costs (such as fraud detection and medical diagnosis). Balancing a dataset can be a way to avoid the issues that arise from a class imbalance and ensure that your classification model performs well. You can use this template to ..."
+            },
+            {
+              "title": "Cases Archive - JADS",
+              "link": "https://www.jads.nl/cases/",
+              "description": "Data science and AI in accountancy: greater efficiency at BGH | Rademaker ; Optimizing plant-based meat production with LiveKindly Collective ; Automated reporting: Kortels' data <b>integration</b> with PowerBI"
+            },
+            {
+              "title": "Align AI vs. <b>DataLab</b> Comparison",
+              "link": "https://sourceforge.net/software/compare/Align-AI-vs-DataLab/",
+              "description": "Related Products ; Google Cloud BigQuery ; DataBuck is an AI-powered data validation platform that automates risk detection across dynamic, high-volume, and evolving data environments. DataBuck empowers your teams to: ✅ Enhance trust in analytics and reports, ensuring they are built on accurate and reliable data. ✅ Reduce maintenance costs by minimizing manual intervention. ✅ Scale operations 10x faster compared to traditional tools, enabling seamless adaptability in ever-changing data eco..."
+            },
+            {
+              "title": "AI Chatbot intergration on Cell Level and Notebook Level · livebook-dev livebook · Discussion #2696 · ....",
+              "link": "https://github.com/livebook-dev/livebook/discussions/2696",
+              "description": "hi I was <b>test</b> one of platform hmm <b>datalab</b> from datacamp which is where are implemented ai chatbot which is handle cell level and notebook level of code handling i apprieate if try to implement, you..."
+            },
+            {
+              "title": "<b>DataLab</b> vs. SayData Comparison",
+              "link": "https://sourceforge.net/software/compare/DataLab-vs-SayData/",
+              "description": "Related Products ; Google Cloud BigQuery ; DataBuck is an AI-powered data validation platform that automates risk detection across dynamic, high-volume, and evolving data environments. DataBuck empowers your teams to: ✅ Enhance trust in analytics and reports, ensuring they are built on accurate and reliable data. ✅ Reduce maintenance costs by minimizing manual intervention. ✅ Scale operations 10x faster compared to traditional tools, enabling seamless adaptability in ever-changing data eco..."
+            },
+            {
+              "title": "GitHub - TU-Wien-<b>dataLAB</b>/pynix: Onboarding project for new devs",
+              "link": "https://github.com/TU-Wien-dataLAB/pynix",
+              "description": "Initial setup ; Create a branch to work in · git switch -c &lt;branchname&gt; ; Install the requirements · (venv) cd pynix &amp;&amp; python -m pip install -r requirements.txt ; Install pynix in development mode · (venv) python -m pip install -e ."
+            },
+            {
+              "title": "<b>DataLab</b> Reviews in 2025",
+              "link": "https://sourceforge.net/software/product/DataLab/",
+              "description": "IBM Cognos Analytics ; Beye ; SayData ; Brewit"
+            },
+            {
+              "title": "datalabs · PyPI",
+              "link": "https://pypi.org/project/datalabs/",
+              "description": "Data Diagnostics: <b>DataLab</b> allows for analysis and understanding of data to uncover undesirable traits such as hate speech, gender bias, or label imbalance. ; Operation Standardization: <b>DataLab</b> provides and standardizes a large number of data processing operations, including aggregating, preprocessing, featurizing, editing and prompting operations. ; Data Search: <b>DataLab</b> provides a semantic dataset search tool to help identify appropriate datasets given a textual description of an idea."
+            },
+            {
+              "title": "Try MongoDB Atlas Products",
+              "link": "https://www.mongodb.com/try",
+              "description": "MongoDB Atlas · MongoDB Enterprise Advanced · MongoDB Community Edition · Tools · Atlas SQL Interface"
+            },
+            {
+              "title": "add a unit <b>test</b> that `<b>datalab</b>.issues` solely contains numeric and boolean values · Issue #937 · cleanla....",
+              "link": "https://github.com/cleanlab/cleanlab/issues/937",
+              "description": "Can go in this file: https://github.com/cleanlab/cleanlab/blob/master/tests/<b>datalab</b>/<b>test_datalab</b>.py Also add a second unit <b>test</b> that <b>datalab</b>.issue_summary solely contains numeric values."
+            },
+            {
+              "title": "Releases · cleanlab/cleanlab",
+              "link": "https://github.com/cleanlab/cleanlab/releases",
+              "description": "What's Changed ; Added issue manager for detecting identifier columns by @MaxJoas in #1120 ; Fixed numpy2 compatibility by @GaetanLepage in #1224 ; Updated CI to macos-13 instead of 12 by @jwmueller in #1219"
+            },
+            {
+              "title": "jamovi - open statistical software for the desktop and cloud",
+              "link": "https://www.jamovi.org/",
+              "description": "Help me choose ; stats made simple ; R <b>integration</b> ; Free and open"
+            },
+            {
+              "title": "Orchestrated Backup and Disaster Recovery with NetApp <b>Integration</b>",
+              "link": "https://www.veeam.com/blog/netapp-ontap-integration-dr-orchestration.html",
+              "description": "Backup, orchestration and NetApp <b>integration</b> ; Technology continues to evolve to support business operations, helping streamline meeting the day-to-day demands of the modern world. As the data center grows to support a multitude of applications, more factors should be considered when it comes to protecting data and recovering from data loss and/or downtime. When it comes to eliminating data loss and combating downtime due to some type of disaster, a DR plan should be in place for every business...."
+            },
+            {
+              "title": "GitHub - koslab/ansible-pydatalab: Ansible playbook for creating a python based <b>datalab</b>",
+              "link": "https://github.com/koslab/ansible-pydatalab",
+              "description": "Type ; config · refactor playbook into smaller components ; libs · add jupyterhub ; notebooks · use dimplejs to render spark demo data"
+            },
+            {
+              "title": "GitHub - omeos-fork/<b>datalab</b>-to.marker: Convert PDF to markdown + JSON quickly with high accuracy",
+              "link": "https://github.com/omeos-fork/datalab-to.marker",
+              "description": "Converts PDF, image, PPTX, DOCX, XLSX, HTML, EPUB files in all languages ; Formats tables, forms, equations, inline math, links, references, and code blocks ; Extracts and saves images"
+            },
+            {
+              "title": "Dashboard [Jenkins]",
+              "link": "https://ci-builds.apache.org/",
+              "description": "This is a public build and <b>test</b> server for projects of the Apache Software Foundation. All... CXF ― ― ― - <b>DataLab</b> ― ― ― - DB ― ― ― - DeltaSpike ― ― ― - Directory..."
+            },
+            {
+              "title": "DataCore SANsymphony plug-in now Available!",
+              "link": "https://www.veeam.com/blog/datacore-sansymphony-plugin.html",
+              "description": "There is one unique, additional aspect that is provided by the DataCore SANsymphony plug-in, however. SANsymphony can present a storage virtualization capability for dissimilar storage systems. What is also noteworthy is that this is a software-only solution! This can introduce even more storage devices where you can have a Veeam-integrated experience. The plug-in’s main capabilities are what brings the best backup experience, let’s overview them now: I really enjoy the Veeam Explorer for St..."
+            },
+            {
+              "title": "Brewit vs. <b>DataLab</b> Comparison",
+              "link": "https://sourceforge.net/software/compare/Brewit-vs-DataLab/",
+              "description": "Related Products ; Google Cloud BigQuery ; DataBuck ; icCube ; DbVisualizer ; Quaeris ; Kubit ; Windocks ; Google Cloud SQL ; Vertex AI ; IBM Watson Discovery"
+            },
+            {
+              "title": "GitHub - cyxxy/dataproc-initialization-actions: Run in all nodes of your cluster before the cluster start....",
+              "link": "https://github.com/cyxxy/dataproc-initialization-actions",
+              "description": "Cloud Dataproc Initialization Actions ; When creating a Google Cloud Dataproc cluster, you can specify initialization actions in executables and/or scripts that Cloud Dataproc will run on all nodes in your Cloud Dataproc cluster immediately after the cluster is set up. Initialization actions often set up job dependencies, such as installing Python packages, so that jobs can be submitted to the cluster without having to install dependencies when the jobs are run. Initialization actions are stored..."
+            },
+            {
+              "title": "GitHub - canoas/<b>DataLab</b>",
+              "link": "https://github.com/canoas/DataLab",
+              "description": "Type ; ConfigTool · merge config file simplification (no local debug, yet) ; DAISY · original commit - Updated to Azure SDK 1.6 ; DataLoader · removed out of date storage credentials with replacement tokens"
+            },
+            {
+              "title": "CircuitVerse - Online Digital Logic Circuit Simulator",
+              "link": "https://circuitverse.org/",
+              "description": "Explore Digital circuits online with CircuitVerse. With our easy to use simulator interface, you will be building circuits in no time."
+            },
+            {
+              "title": "GitHub - nikg/<b>DataLab</b>",
+              "link": "https://github.com/nikg/DataLab",
+              "description": "Type ; ConfigTool · merge config file simplification (no local debug, yet) ; DAISY · original commit - Updated to Azure SDK 1.6 ; DataLoader · removed out of date storage credentials with replacement tokens"
+            },
+            {
+              "title": "cleanvision/tests/<b>test_</b>visualize.py at main · cleanlab/cleanvision · GitHub",
+              "link": "https://github.com/cleanlab/cleanvision/blob/main/tests/test_visualize.py",
+              "description": "import random · from unittest.mock import patch · import pytest · from PIL import Image · import cleanvision · from cleanvision import Imagelab · from cleanvision.utils.utils import get_filepaths · @pytest.fixture() · def folder_imagelab(generate_local_dataset): imagelab = Imagelab(data_path=generate_local_dataset) · return imagelab · @pytest.fixture() · def hf_imagelab(hf_dataset): imagelab = Imagelab(hf_dataset=hf_dataset, image_key=&quot;image&quot;) · return imagelab · @pytes..."
+            },
+            {
+              "title": "GitHub - umang-sh/<b>datalab</b>: Interactive tools and developer experiences for Big Data on Google Cloud Platf....",
+              "link": "https://github.com/umang-sh/datalab",
+              "description": "Google Cloud <b>DataLab</b> ; Google Cloud <b>DataLab</b> provides a productive, interactive, and integrated tool to explore, visualize, analyze and transform data, bringing together the power of Python, SQL, JavaScript, and the Google Cloud Platform with services such as BigQuery and Storage. <b>DataLab</b> builds on the interactive notebooks, and the foundation of Jupyter (formerly IPython) to enable developers, data scientists and data analysts to easily work with their data from exploration to developing and dep..."
+            },
+            {
+              "title": "News | <b>DATALAB</b> A.U.Th.",
+              "link": "https://datalab-old.csd.auth.gr/news/",
+              "description": "The 3rd issue of the RAINBOW newsletter is out! ; Online workshop on “Data Analytics to strengthen Healthcare Cybersecurity – The example of the CUREX project” ; Entrepreneurship in the Covid Era Workshop"
+            },
+            {
+              "title": "GitHub - uds-<b>datalab</b>/PDBF: PDBF - A Toolkit for Creating Janiform Data Documents",
+              "link": "https://github.com/uds-datalab/PDBF",
+              "description": "Lukas Lange updated documentation ; data · updated documentation ; examples · versioning 1.2.7 ; external-tools · - Updated phantomjs for windows and linux to version 2.1.1"
+            },
+            {
+              "title": "GitHub - digsci/datalabs: A Cloud-Native Virtual <b>DataLab</b>",
+              "link": "https://github.com/digsci/datalabs",
+              "description": "Graham Dean Added citation link to customisation ; cloud-native · Updated to relect move to JupyterHub ; container-based · Added citation link to customisation ; doc · Added in useful features of JupyterHub"
+            },
+            {
+              "title": "16 Best Data Masking Software in 2025",
+              "link": "https://www.softwaresuggest.com/data-masking-software",
+              "description": "PHEMI Health <b>DataLab</b> ; IRI FieldShield ; Objective Redact ; Oracle Data Masking and Subsetting ; IBM Security Guardium Data Encryption"
+            },
+            {
+              "title": "GitHub - bbc/connected-data-pseudocone",
+              "link": "https://github.com/bbc/connected-data-pseudocone",
+              "description": "Bettiher =NO-TICKET: Change table structure used as input ; app · =NO-TICKET: Change table structure used as input ; tests · =NO-TICKET: Change table structure used as input ; .drone.yml · + <b>DATALAB</b>-676: change database.py to load data dump in memory only on…"
+            },
+            {
+              "title": "Onboarding for Veeam Recovery Orchestrator - Step 6 DataLabs and Virtual Labs | Veeam Community Resource ....",
+              "link": "https://community.veeam.com/onboarding-for-veeam-recovery-orchestrator-175/onboarding-for-veeam-recovery-orchestrator-step-6-datalabs-and-virtual-labs-10213",
+              "description": "Virtual Lab · Virtual Lab builds a Linux virtual machine (proxy appliance) that acts like a router and gateway between your production and Isolated Networks. Isolated network and Re-IP settings are configured in the Virtual Labs wizard. Virtual Labs is a standalone, independent feature in Veeam Backup &amp; Replication. Veeam Recovery Orchestrator leverages this functionality for DataLabs. DataLabs · DataLabs requires a Virtual Lab to be built in your Veeam Backup &amp; Replication console. When you..."
+            },
+            {
+              "title": "GPG Suite",
+              "link": "https://gpgtools.com/",
+              "description": "Everything you need to get started with secure communication and encrypting files in one simple package leveraging the power of OpenPGP/GPG"
+            },
+            {
+              "title": "Microdata: Personal Income of Migrants, Australia",
+              "link": "https://www.abs.gov.au/statistics/microdata-tablebuilder/available-microdata-tablebuilder/personal-income-migrants-australia",
+              "description": "Employee income · Own unincorporated business income · Investment income · Other income (excludes Government pensions and allowances) · Total income (excludes Government pensions and allowances)"
+            },
+            {
+              "title": "GitHub - <b>datalab</b>-to/docext: An on-premises, OCR-free unstructured data extraction, markdown conversion an....",
+              "link": "https://github.com/datalab-to/docext",
+              "description": "docext ; We're excited to announce the release of Nanonets-OCR-s, a compact 3B parameter model specifically trained for efficient image to markdown conversion with semantic understanding for images, signatures, watermarks, etc.! · 📢 Read the full announcement | 🤗 Hugging Face model · docext is a comprehensive on-premises document intelligence toolkit powered by vision-language models (VLMs). It provides three core capabilities: 📄 PDF &amp; Image to Markdown Conversion: Transform documents ..."
+            },
+            {
+              "title": "GitHub - awkgroupag/<b>datalab</b>: Set-up and control your own Eraneos Data Lab using a Jupyter Notebook",
+              "link": "https://github.com/awkgroupag/datalab",
+              "description": "Type ; lab · Revert: helm: ensure helm repos are up-to-date ; .gitignore · Update .gitignore: add .gitattributes ; README.md · Update readme"
+            },
+            {
+              "title": "Onboarding for Veeam Recovery Orchestrator | Veeam Community Resource Hub",
+              "link": "https://community.veeam.com/onboarding-for-veeam-recovery-orchestrator-175",
+              "description": "9 Topics ; Onboarding for Veeam Recovery Orchestrator ; Onboarding for Veeam Recovery Orchestrator - Summary of useful resources ; Onboarding for Veeam Recovery Orchestrator - Step 7 Testing orchestration plans &amp; configuring reports"
+            },
+            {
+              "title": "GitHub - 42technologies/dataproc-initialization-actions: Run in all nodes of your cluster before the clus....",
+              "link": "https://github.com/42technologies/dataproc-initialization-actions",
+              "description": "Type ; alluxio · [alluxio] Edit text, also clarify component/init action order. (Googl… ; atlas · [atlas]: remove dependency on bdutil_helpers (GoogleCloudDataproc#785) ; beam · Add a notice for using regional init action buckets. (GoogleCloudData…"
+            },
+            {
+              "title": "Google Cloud Platform Blog: Live from Next Paris: Empowering Developers to Build Smart Applications",
+              "link": "https://cloudplatform.googleblog.com/2015/10/live-from-Next-Paris-empowering-developers-to-build-smart-applications.html",
+              "description": "Cloud <b>Datalab</b> is an interactive tool that enables you to write code to: ; Explore, transform, visualize and process data in Google Cloud Platform. ; Combine code from multiple languages seamlessly: Python, SQL and JavaScript (BigQuery UDF). ; Build and <b>test</b> data pipeline for deployment to BigQuery."
+            },
+            {
+              "title": "GitHub - UCA-<b>Datalab</b>/covid-npi: Non-pharmaceutical interventions during COVID",
+              "link": "https://github.com/UCA-Datalab/covid-npi",
+              "description": "Type ; covidnpi · Rename files to English ; data · Move datos to data ; images · README new format ; <b>test</b> · Translate &quot;medidas&quot; to &quot;interventions&quot; .gitignore · Update script stores the output in zip file ; README.md · Merge branch 'develop' ; environment.yml · Update environment and setup ; setup.py · Merge pull request #13 from UCA-<b>Datalab</b>/dependabot/pip/pip-21.1 ; update.sh · Update script zip field scores"
+            },
+            {
+              "title": "Releases · apache/incubator-<b>datalab</b>",
+              "link": "https://github.com/apache/incubator-datalab/releases",
+              "description": "Now <b>DataLab</b> user can: View the list of own and shared custom images; View additional info about custom image; View activities on sharing/stopping sharing custom images; Share custom images with selected users or user groups; Stop sharing custom images with selected users or user groups; Terminate custom images. <b>DataLab</b> administrators can grant permission to user for: Sharing own custom images; Terminating own custom images; Notebook creation based on own custom images; Notebook creation based on..."
+            },
+            {
+              "title": "Actions · isnow890/naver-search-mcp · GitHub",
+              "link": "https://github.com/isnow890/naver-search-mcp/actions",
+              "description": "MCP server for Naver Search API <b>integration</b>. Provides comprehensive search capabilities across Naver services (web, news, blog, shopping, etc) and data trend analysis tools via <b>DataLab</b> API. - Actio..."
+            },
+            {
+              "title": "GitHub - surajwate/<b>DataLab</b>: <b>DataLab</b> is a versatile toolkit designed to simplify data exploration, analysi....",
+              "link": "https://github.com/surajwate/DataLab",
+              "description": "Features ; Categorical Analysis: Effortlessly analyze and visualize categorical data in relation to target variables. ; Numerical Analysis: Detect, analyze, and visualize outliers in numerical data. ; Data Cleaning: Automatically handle rare categories in your datasets."
+            },
+            {
+              "title": "GitHub - odashi/<b>DataLab</b>: The unified platform for data-related resources.",
+              "link": "https://github.com/odashi/DataLab",
+              "description": "text_classification import * res = dataset[&quot;<b>test</b>&quot;].apply(get_statistics) Acknowledgment <b>DataLab</b> originated from a fork of the awesome Huggingface Datasets and TensorFlow Datasets. We highly..."
+            },
+            {
+              "title": "GitHub - fcomte/onyxia-ui: Web UI for the Onyxia <b>Datalab</b>",
+              "link": "https://github.com/fcomte/onyxia-ui",
+              "description": "Type ; docs · Fix docs (InseeFrLab#44) ; public · Initial commit ; scripts · Update deploy.sh ; src · Refactor nouveau-service component (InseeFrLab#73) ; dockerignore · Initial commit ; editorconfig · Initial commit ; env · Externalize homepage content ; eslintrc · Initial commit ; gitignore · Lazy Accueil page (InseeFrLab#29) ; prettierrc · Improve bundle report &amp; add prettier configuration (InseeFrLab#10) ; sonarcloud.properties · Init Travis pipeline (InseeFrLab#4) ; tr..."
+            },
+            {
+              "title": "Microdata,TableBuilder: Preschool Education, Australia",
+              "link": "https://www.abs.gov.au/statistics/microdata-tablebuilder/available-microdata-tablebuilder/preschool-education-australia",
+              "description": "Accessing the data ; Microdata: Preschool Education, Australia is compiled with data from the National Early Childhood Education and Care Collection (NECECC). The collection is derived from administrative data provided by state and territory and Australian Government education departments and the Catholic Education Office of the Archdiocese of Canberra and Goulburn. The collection date is the first Friday in August each year and has been conducted annually since 2010 and contains statistics on c..."
+            },
+            {
+              "title": "Turilli, Matteo, et al. “ExaWorks software development kit: a robust and scalable collection of interope....",
+              "link": "https://www.ie.edu/ieresearchdatalab/news-events/2024/10/turilli-matteo-et-al-exaworks-software-development-kit-a-robust-and-scalable-collection-of-interoperable-workflows-technologies-frontiers-in-high-performance-computing-2-2024-1394615/",
+              "description": "IE School of Science &amp; Technology ; IE Business School · IE School of Politics, Economics and Global Affairs · IE Lifelong learning · IE Foundation · IE EDU · IE Summer School ; IE University · IE Law School · IE School of Architecture and Design · IE School of Science &amp; Technology · IE School of Humanities"
+            },
+            {
+              "title": "GitHub - Ragatzino/onyxia-ui: Web UI for the Onyxia <b>Datalab</b>",
+              "link": "https://github.com/Ragatzino/onyxia-ui",
+              "description": "master ; This branch is 54 commits ahead of, 4023 commits behind · InseeFrLab/onyxia:main ."
+            },
+            {
+              "title": "GitHub - gerard-bisama/DHIS2-fhir-lab-app: Lab <b>integration</b> app to exchange laboratory data in Fhir format",
+              "link": "https://github.com/gerard-bisama/DHIS2-fhir-lab-app",
+              "description": "FHIR Lab <b>Integration</b> Application ; In the manifest.webapp, configure the following values: ; The authentication requires an account that is also configured on DHIS2 with admin privileges. ; Install the application using docker:"
+            },
+            {
+              "title": "naver-search-mcp/.gitignore at main · isnow890/naver-search-mcp · GitHub",
+              "link": "https://github.com/isnow890/naver-search-mcp/blob/main/.gitignore",
+              "description": "MCP server for Naver Search API <b>integration</b>. Provides comprehensive search capabilities across Naver services (web, news, blog, shopping, etc) and data trend analysis tools via <b>DataLab</b> API. - naver..."
+            },
+            {
+              "title": "PISA publications",
+              "link": "https://www.oecd.org/en/about/programmes/pisa/pisa-publications.html",
+              "description": "Agriculture and fisheries · Climate change · Development · Digital · Economy · Education and skills · Employment · Environment · Finance and investment · Governance · Health · Industry, business and entrepreneurship · Regional, rural and urban development · Science, technology and innovation · Society · Taxation · Trade · Energy · Nuclear energy · Transport"
+            },
+            {
+              "title": "Software and Systems Developer",
+              "link": "https://www.linkedin.com/jobs/view/software-and-systems-developer-at-ns2-mission-4091922458",
+              "description": "직급 : 신입, 고용형태 : 풀타임, 직종 : 공학 및 IT, 업계 : 국방 및 우주 제조"
+            },
+            {
+              "title": "Ramez Chreide - Undergraduate",
+              "link": "https://www.datacamp.com/portfolio/chreideramez",
+              "description": "project · Extracting TV Data Insights ; <b>DataLab</b> · Project: Examining the History of Lego Sets ; <b>DataLab</b> · Project: Data-Driven Product Management: Conducting a Market Analysis"
+            },
+            {
+              "title": "Arthur Lutz, Software engineer &amp; systems administrator at Logilab",
+              "link": "https://www.slideshare.net/arthurlutz",
+              "description": "Présentation éclair &quot;Retours d'experience data.bnf.fr&quot; - datapride Nantes · 12 years ago • 835 Views ; Présentation &quot;Outils agiles : revue de code &amp; publication continue&quot; · 12 years ago • 2144 Views ; Générer des stats sur son infra salt · 10 years ago • 903 Views"
+            },
+            {
+              "title": "Senior SQL Developer",
+              "link": "https://www.linkedin.com/jobs/view/senior-sql-developer-at-harmonia-holdings-group-llc-4233790450",
+              "description": "직급 : 과장·부장, 고용형태 : 풀타임, 직종 : IT, 업계 : 소프트웨어 개발 ; LinkedIn이 처음이세요? 회원 가입 가입이나 로그인을 하기 위해 계속 버튼을 클릭하면 LinkedIn 사용자약관, 개인정보 처리방침, 쿠키정책에 동의하게 됩니다."
+            },
+            {
+              "title": "Microdata,TableBuilder: Permanent migrants in Australia",
+              "link": "https://www.abs.gov.au/statistics/microdata-tablebuilder/available-microdata-tablebuilder/permanent-migrants-australia",
+              "description": "Data items relating to a person’s visa characteristics include: ; the visa class of a person's entry into Australia ; their country of citizenship ; whether the visa was granted onshore or offshore (available in 2011 and 2016 only)"
+            },
+            {
+              "title": "Oracle APEX Developer",
+              "link": "https://www.linkedin.com/jobs/view/oracle-apex-developer-at-triaem-llc-4253524311",
+              "description": "직급 : 신입, 고용형태 : 풀타임, 직종 : IT, 업계 : 국방 및 우주 제조 ; ADP WFN <b>Test</b> Company 3 ; LightFeather ; <b>DataLab</b> USA ; Snowrelic Inc ; Halvik ; Interclypse"
+            },
+            {
+              "title": "BigQuery backend by tsdlovell · Pull Request #1170 · ibis-project/ibis · GitHub",
+              "link": "https://github.com/ibis-project/ibis/pull/1170",
+              "description": "importorskip('google.<b>datalab</b>.bigquery') Author tsdlovell on Oct 16, 2017 addressed in TST... jreback reviewed on Oct 16, 2017 View changes appveyor.yml Outdated @@ -30,7 +30,7 @@ <b>test</b>..."
+            },
+            {
+              "title": "docext/README.md at main · <b>datalab</b>-to/docext · GitHub",
+              "link": "https://github.com/datalab-to/docext/blob/main/README.md",
+              "description": "docext ; We're excited to announce the release of Nanonets-OCR-s, a compact 3B parameter model specifically trained for efficient image to markdown conversion with semantic understanding for images, signatures, watermarks, etc.! · 📢 Read the full announcement | 🤗 Hugging Face model · docext is a comprehensive on-premises document intelligence toolkit powered by vision-language models (VLMs). It provides three core capabilities: 📄 PDF &amp; Image to Markdown Conversion: Transform documents ..."
+            },
+            {
+              "title": "65 business analyst Jobs in Germantown, MD, July 2025",
+              "link": "https://www.glassdoor.com/Job/germantown-md-business-analyst-jobs-SRCH_IL.0,13_IC1153854_KO14,30.htm",
+              "description": "relevant <b>Datalab</b> USA 3.7 Business Systems Analyst (BSA)... Work closely with IT teams to design, <b>test</b>, and implement... and <b>integration</b> of products for sample preparation, cell separation..."
+            },
+            {
+              "title": "Software Engineer Manager",
+              "link": "https://www.linkedin.com/jobs/view/software-engineer-manager-at-datalab-usa-4249433266",
+              "description": "<b>DataLab</b> USA에서 제공한 연봉 범위입니다. 실제 연봉은 회원의 보유기술과 경력에 따라 달라집니다. 자세한 내용은 리크루터와 논의하세요."
+            },
+            {
+              "title": "Dist 29 gcp_serverless_web_app_development | PPT",
+              "link": "https://www.slideshare.net/shosuz/dist-29-gcpserverlesswebappdevelopment",
+              "description": "Tech summit 2018_ad15_ver_1106 ; Enterprise agile dev ops-and-xr-techonology-adoption-for-fintech-20180324Shotaro Suzuki ; 7.9 elasticstackandcloudtechnicalenablement excitingnewfeatures-jpn0827Shotaro Suzuki"
+            },
+            {
+              "title": "Cloud Data Engineer",
+              "link": "https://www.linkedin.com/jobs/view/cloud-data-engineer-at-datalab-usa-4264214016",
+              "description": "<b>DataLab</b> USA에서 제공한 연봉 범위입니다. 실제 연봉은 회원의 보유기술과 경력에 따라 달라집니다. 자세한 내용은 리크루터와 논의하세요."
+            }
+          ]
+        }
+      },
+      "group_count": 1
+    }
+  },
+  "timestamp": "2025-08-03T18:19:56.038344",
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-08-03T18:19:56.038351",
+    "query_type": "keyword",
+    "keyword": "test_datalab_integration",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-08-03\\20250803_181956_naver_web_test_datalab_integration.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

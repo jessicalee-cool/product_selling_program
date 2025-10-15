@@ -1,0 +1,2261 @@
+{
+  "version": "6.0.0",
+  "last_updated": "2025-06-19",
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2025-05-07",
+      "description": "네이버 검색 최적화 파일 최초 생성 - 플랫폼별 분리 마스터 플랜 적용"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2025-06-04",
+      "description": "성분별 확장 기능 추가 - ingredient_modules 섹션 추가"
+    },
+    {
+      "version": "2.0.0",
+      "date": "2025-06-05",
+      "description": "글로벌 구매대행 시스템 최적화 규칙 추가 - 20개 신규 카테고리 지원"
+    },
+    {
+      "version": "3.0.0",
+      "date": "2025-06-16",
+      "description": "search_trend_config.json 100개 카테고리 완전 동기화 - 85개 카테고리 추가"
+    },
+    {
+      "version": "4.0.0",
+      "date": "2025-06-17",
+      "description": "누락된 24개 카테고리 추가로 100개 카테고리 완전 동기화 완성"
+    },
+    {
+      "version": "5.0.0",
+      "date": "2025-06-19",
+      "description": "11개 카테고리 최적화 완료 - 언론사 편향성 제거 + 실용적 시사 카테고리 추가로 search_trend_config.json과 완전 동기화"
+    },
+    {
+      "version": "6.0.0",
+      "date": "2025-06-19",
+      "description": "search_trend_config.json 11.0 버전과 완벽 동기화 - 11개 제거(언론사+비효율) + 11개 추가(실용시사) = 100개 카테고리 유지"
+    }
+  ],
+  "enabled": true,
+  "settings": {
+    "max_results": 20,
+    "default_sort": "sim",
+    "min_confidence": 0.7,
+    "cache_ttl": 86400,
+    "use_category_filter": true,
+    "use_query_enhancement": true,
+    "boost_brand_keywords": true,
+    "use_advanced_filters": true,
+    "query_expansion": true,
+    "use_synonym_expansion": true
+  },
+  "api_settings": {
+    "shopping": {
+      "default_display": 20,
+      "default_start": 1,
+      "default_sort": "sim",
+      "available_sorts": ["sim", "date", "asc", "dsc"],
+      "available_filters": ["", "naverpay", "discount", "free", "same"],
+      "throttling": {
+        "max_requests_per_second": 5,
+        "max_daily_requests": 25000
+      }
+    },
+    "blog": {
+      "default_display": 10,
+      "default_start": 1,
+      "default_sort": "sim",
+      "available_sorts": ["sim", "date"],
+      "throttling": {
+        "max_requests_per_second": 5,
+        "max_daily_requests": 25000
+      }
+    },
+    "news": {
+      "default_display": 10,
+      "default_start": 1,
+      "default_sort": "date",
+      "available_sorts": ["sim", "date"],
+      "throttling": {
+        "max_requests_per_second": 5,
+        "max_daily_requests": 25000
+      }
+    },
+    "trend": {
+      "default_timeunit": "date",
+      "available_timeunits": ["date", "week", "month"],
+      "default_device": "pc",
+      "available_devices": ["pc", "mo", "all"],
+      "throttling": {
+        "max_requests_per_second": 2,
+        "max_daily_requests": 1000
+      }
+    }
+  },
+  "query_optimization": {
+    "remove_stopwords": true,
+    "normalize_spacing": true,
+    "use_brand_detection": true,
+    "use_model_detection": true,
+    "remove_special_chars": true,
+    "expand_abbreviations": true,
+    "correct_typos": true,
+    "korean_typo_correction": true,
+    "query_rewriting": {
+      "enabled": true,
+      "use_ai": true,
+      "max_length": 50,
+      "min_confidence": 0.8
+    },
+    "stopwords": [
+      "이", "그", "저", "것", "수", "등", "들", "및", "에서", "그리고",
+      "거", "에", "를", "가", "은", "는", "해", "또는", "로", "으로"
+    ]
+  },
+  "category_optimization": {
+    "// ===== 기본 카테고리 (14개) =====": "구분선",
+    
+    "디지털": {
+      "_added_date": "기본",
+      "_category_type": "기본_상품관련",
+      "importance": {
+        "model": 0.9,
+        "spec": 0.8,
+        "brand": 0.7,
+        "price": 0.6,
+        "year": 0.5,
+        "condition": 0.7
+      },
+      "boost_terms": ["스펙", "성능", "리뷰", "신제품", "공식", "정품"],
+      "important_attributes": ["모델명", "사양", "브랜드", "출시년도", "보증"],
+      "query_templates": [
+        "{brand} {model} {year}",
+        "{category} {spec} {condition}",
+        "{model} {brand} 정품"
+      ],
+      "excluded_terms": ["중고", "리퍼", "수리", "불량", "중국산"]
+    },
+
+    "화장품": {
+      "_added_date": "기본",
+      "_category_type": "기본_상품관련",
+      "importance": {
+        "brand": 0.8,
+        "type": 0.7,
+        "ingredient": 0.6,
+        "skin_type": 0.6,
+        "effect": 0.7
+      },
+      "boost_terms": ["정품", "브랜드", "신상", "베스트", "리뷰"],
+      "important_attributes": ["브랜드", "종류", "성분", "피부타입", "효과"],
+      "query_templates": [
+        "{brand} {category}",
+        "{category} {skin_type}",
+        "{effect} {category}"
+      ],
+      "excluded_terms": ["가품", "테스터", "샘플", "중고"]
+    },
+
+    "건강기능식품": {
+      "_added_date": "기본",
+      "_category_type": "기본_상품관련",
+      "importance": {
+        "ingredient": 0.9,
+        "brand": 0.7,
+        "certification": 0.8,
+        "effect": 0.8,
+        "dosage": 0.6
+      },
+      "boost_terms": ["건기식", "영양제", "기능성", "인증", "임상"],
+      "important_attributes": ["성분", "함량", "인증", "효능", "브랜드"],
+      "query_templates": [
+        "{ingredient} {category}",
+        "{brand} {ingredient}",
+        "{effect} 영양제"
+      ],
+      "excluded_terms": ["가품", "미인증", "부작용"]
+    },
+
+    "건강식품": {
+      "_added_date": "기본",
+      "_category_type": "기본_상품관련",
+      "importance": {
+        "natural": 0.8,
+        "organic": 0.7,
+        "ingredient": 0.8,
+        "effect": 0.7,
+        "brand": 0.6
+      },
+      "boost_terms": ["천연", "유기농", "건강", "자연", "무첨가"],
+      "important_attributes": ["천연성분", "유기농", "원산지", "효능", "인증"],
+      "query_templates": [
+        "천연 {category}",
+        "{ingredient} 건강식품",
+        "유기농 {category}"
+      ],
+      "excluded_terms": ["인공", "화학", "첨가물", "가공"]
+    },
+
+    "패션": {
+      "_added_date": "기본",
+      "_category_type": "기본_상품관련",
+      "importance": {
+        "brand": 0.7,
+        "style": 0.8,
+        "season": 0.6,
+        "trend": 0.8,
+        "size": 0.7
+      },
+      "boost_terms": ["패션", "스타일", "트렌드", "신상", "브랜드"],
+      "important_attributes": ["브랜드", "스타일", "사이즈", "색상", "소재"],
+      "query_templates": [
+        "{brand} {category}",
+        "{style} 패션",
+        "{season} {category}"
+      ],
+      "excluded_terms": ["가품", "중고", "하자", "B급"]
+    },
+
+    "생활용품": {
+      "_added_date": "기본",
+      "_category_type": "기본_상품관련",
+      "importance": {
+        "function": 0.8,
+        "brand": 0.6,
+        "quality": 0.7,
+        "price": 0.7,
+        "durability": 0.6
+      },
+      "boost_terms": ["생활", "실용", "편리", "품질", "내구성"],
+      "important_attributes": ["기능", "품질", "가격", "브랜드", "내구성"],
+      "query_templates": [
+        "{function} {category}",
+        "실용적인 {category}",
+        "{brand} 생활용품"
+      ],
+      "excluded_terms": ["불량", "하자", "저품질"]
+    },
+
+    "가구/인테리어": {
+      "_added_date": "기본",
+      "_category_type": "기본_상품관련",
+      "importance": {
+        "material": 0.8,
+        "size": 0.7,
+        "color": 0.6,
+        "style": 0.6,
+        "brand": 0.5
+      },
+      "boost_terms": ["원목", "천연", "조립", "배송", "보증"],
+      "important_attributes": ["소재", "크기", "색상", "스타일", "브랜드"],
+      "query_templates": [
+        "{material} {category} {color}",
+        "{style} {category} {size}",
+        "{category} {brand} {material}"
+      ],
+      "excluded_terms": ["중국산", "하자", "불량", "파손", "반품"]
+    },
+
+    "식품": {
+      "_added_date": "기본",
+      "_category_type": "기본_상품관련",
+      "importance": {
+        "freshness": 0.9,
+        "origin": 0.8,
+        "organic": 0.7,
+        "brand": 0.6,
+        "safety": 0.9
+      },
+      "boost_terms": ["신선", "국산", "유기농", "안전", "무농약"],
+      "important_attributes": ["신선도", "원산지", "유기농", "안전성", "브랜드"],
+      "query_templates": [
+        "신선한 {category}",
+        "국산 {category}",
+        "유기농 {category}"
+      ],
+      "excluded_terms": ["유통기한", "상한", "수입산", "농약"]
+    },
+
+    "가전": {
+      "_added_date": "기본",
+      "_category_type": "기본_상품관련",
+      "importance": {
+        "brand": 0.8,
+        "model": 0.9,
+        "spec": 0.8,
+        "energy": 0.7,
+        "warranty": 0.7
+      },
+      "boost_terms": ["가전", "브랜드", "모델", "스펙", "에너지효율"],
+      "important_attributes": ["브랜드", "모델", "사양", "에너지등급", "보증"],
+      "query_templates": [
+        "{brand} {model}",
+        "{category} {spec}",
+        "에너지효율 {category}"
+      ],
+      "excluded_terms": ["중고", "리퍼", "불량", "고장"]
+    },
+
+    "스포츠/레저": {
+      "_added_date": "기본",
+      "_category_type": "기본_상품관련",
+      "importance": {
+        "brand": 0.7,
+        "performance": 0.8,
+        "material": 0.7,
+        "durability": 0.8,
+        "sport": 0.8
+      },
+      "boost_terms": ["스포츠", "운동", "레저", "아웃도어", "성능"],
+      "important_attributes": ["브랜드", "성능", "소재", "내구성", "종목"],
+      "query_templates": [
+        "{sport} {category}",
+        "{brand} 스포츠",
+        "아웃도어 {category}"
+      ],
+      "excluded_terms": ["불량", "하자", "모조품"]
+    },
+
+    "출산/육아": {
+      "_added_date": "기본",
+      "_category_type": "기본_상품관련",
+      "importance": {
+        "safety": 0.9,
+        "age": 0.8,
+        "brand": 0.7,
+        "certification": 0.8,
+        "material": 0.8
+      },
+      "boost_terms": ["출산", "육아", "안전", "인증", "무독성"],
+      "important_attributes": ["안전성", "연령", "브랜드", "인증", "소재"],
+      "query_templates": [
+        "안전한 {category}",
+        "{age} {category}",
+        "인증 {category}"
+      ],
+      "excluded_terms": ["유해", "독성", "미인증", "위험"]
+    },
+
+    "반려동물": {
+      "_added_date": "기본",
+      "_category_type": "기본_상품관련",
+      "importance": {
+        "pet_type": 0.8,
+        "safety": 0.9,
+        "natural": 0.7,
+        "age": 0.7,
+        "brand": 0.6
+      },
+      "boost_terms": ["반려동물", "펫", "안전", "천연", "무첨가"],
+      "important_attributes": ["동물종류", "안전성", "천연성분", "연령", "브랜드"],
+      "query_templates": [
+        "{pet_type} {category}",
+        "천연 {category}",
+        "안전한 펫용품"
+      ],
+      "excluded_terms": ["유해", "독성", "인공", "화학"]
+    },
+
+    "자동차/공구": {
+      "_added_date": "기본",
+      "_category_type": "기본_상품관련",
+      "importance": {
+        "brand": 0.8,
+        "quality": 0.8,
+        "durability": 0.9,
+        "compatibility": 0.8,
+        "professional": 0.7
+      },
+      "boost_terms": ["자동차", "공구", "품질", "내구성", "전문"],
+      "important_attributes": ["브랜드", "품질", "내구성", "호환성", "전문성"],
+      "query_templates": [
+        "{brand} {category}",
+        "전문 {category}",
+        "고품질 {category}"
+      ],
+      "excluded_terms": ["불량", "호환안됨", "저품질"]
+    },
+
+    "완구/취미": {
+      "_added_date": "기본",
+      "_category_type": "기본_상품관련",
+      "importance": {
+        "age": 0.8,
+        "safety": 0.9,
+        "educational": 0.7,
+        "brand": 0.6,
+        "material": 0.7
+      },
+      "boost_terms": ["완구", "취미", "교육", "안전", "창의"],
+      "important_attributes": ["연령", "안전성", "교육성", "브랜드", "소재"],
+      "query_templates": [
+        "{age} {category}",
+        "교육용 {category}",
+        "안전한 완구"
+      ],
+      "excluded_terms": ["위험", "유해", "미인증", "독성"]
+    },
+
+    "// ===== 확장 카테고리 - 상품관련 (5개) =====": "구분선",
+
+    "탈모관리": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_상품관련",
+      "importance": {
+        "efficacy": 0.9,
+        "ingredient": 0.8,
+        "brand": 0.7,
+        "clinical": 0.8,
+        "safety": 0.8
+      },
+      "boost_terms": ["탈모", "발모", "모발", "두피", "치료"],
+      "important_attributes": ["효능", "성분", "브랜드", "임상", "안전성"],
+      "query_templates": [
+        "탈모 {category}",
+        "{ingredient} 발모",
+        "두피 {category}"
+      ],
+      "excluded_terms": ["부작용", "가짜", "미인증"]
+    },
+
+    "검버섯관리": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_상품관련",
+      "importance": {
+        "whitening": 0.9,
+        "ingredient": 0.8,
+        "safety": 0.8,
+        "dermatology": 0.8,
+        "brand": 0.7
+      },
+      "boost_terms": ["검버섯", "미백", "기미", "색소", "피부과"],
+      "important_attributes": ["미백효과", "성분", "안전성", "피부과추천", "브랜드"],
+      "query_templates": [
+        "검버섯 {category}",
+        "미백 {category}",
+        "기미 {category}"
+      ],
+      "excluded_terms": ["부작용", "즉효", "가짜"]
+    },
+
+    "화장품마케팅": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_상품관련",
+      "importance": {
+        "strategy": 0.8,
+        "trend": 0.8,
+        "target": 0.7,
+        "platform": 0.7,
+        "content": 0.8
+      },
+      "boost_terms": ["마케팅", "광고", "브랜딩", "SNS", "인플루언서"],
+      "important_attributes": ["전략", "트렌드", "타겟", "플랫폼", "콘텐츠"],
+      "query_templates": [
+        "화장품 마케팅",
+        "뷰티 브랜딩",
+        "화장품 광고"
+      ],
+      "excluded_terms": ["불법", "과대광고", "허위"]
+    },
+
+    "건강기능식품마케팅": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_상품관련",
+      "importance": {
+        "regulation": 0.9,
+        "strategy": 0.8,
+        "certification": 0.8,
+        "target": 0.7,
+        "content": 0.8
+      },
+      "boost_terms": ["건기식", "마케팅", "기능성", "인증", "규제"],
+      "important_attributes": ["규제", "전략", "인증", "타겟", "콘텐츠"],
+      "query_templates": [
+        "건기식 마케팅",
+        "영양제 광고",
+        "기능성 브랜딩"
+      ],
+      "excluded_terms": ["과대광고", "허위", "불법"]
+    },
+
+    "아마존입점": {
+      "_added_date": "2025-06-01",
+      "_category_type": "확장_상품관련",
+      "importance": {
+        "platform": 0.9,
+        "strategy": 0.8,
+        "regulation": 0.8,
+        "competition": 0.7,
+        "optimization": 0.8
+      },
+      "boost_terms": ["아마존", "입점", "셀러", "FBA", "글로벌"],
+      "important_attributes": ["플랫폼", "전략", "규제", "경쟁", "최적화"],
+      "query_templates": [
+        "아마존 입점",
+        "아마존 셀러",
+        "FBA 판매"
+      ],
+      "excluded_terms": ["불법", "규제위반", "가품"]
+    },
+
+    "// ===== 확장 카테고리 - 성분중심 (5개) =====": "구분선",
+
+    "탈모관리성분": {
+      "_added_date": "2025-06-06",
+      "_category_type": "확장_성분중심",
+      "importance": {
+        "ingredient": 0.9,
+        "efficacy": 0.8,
+        "safety": 0.8,
+        "research": 0.7,
+        "clinical": 0.7
+      },
+      "boost_terms": ["미녹시딜", "피나스테리드", "비오틴", "쏘팔메토", "임상연구", "효과검증"],
+      "important_attributes": ["성분명", "함량", "효능", "부작용", "임상데이터"],
+      "query_templates": [
+        "{ingredient} 탈모 효과",
+        "{ingredient} 부작용 연구",
+        "탈모성분 {ingredient} 임상"
+      ],
+      "excluded_terms": ["가짜효과", "미인증", "부작용무시"],
+      "ingredient_keywords": ["미녹시딜", "피나스테리드", "비오틴", "쏘팔메토", "아데노신"],
+      "efficacy_keywords": ["발모", "탈모방지", "두피건강", "모발성장", "호르몬억제"]
+    },
+
+    "검버섯관리성분": {
+      "_added_date": "2025-06-06",
+      "_category_type": "확장_성분중심",
+      "importance": {
+        "ingredient": 0.9,
+        "whitening": 0.8,
+        "safety": 0.8,
+        "research": 0.7,
+        "dermatology": 0.8
+      },
+      "boost_terms": ["하이드로퀴논", "트레티노인", "비타민C", "알부틴", "나이아신아마이드", "피부과"],
+      "important_attributes": ["성분명", "농도", "미백효과", "부작용", "피부과추천"],
+      "query_templates": [
+        "{ingredient} 기미 효과",
+        "{ingredient} 농도 안전",
+        "검버섯성분 {ingredient} 피부과"
+      ],
+      "excluded_terms": ["즉효", "무부작용", "만능"],
+      "ingredient_keywords": ["하이드로퀴논", "트레티노인", "비타민C", "알부틴", "나이아신아마이드"],
+      "efficacy_keywords": ["미백", "기미제거", "색소침착", "검버섯", "멜라닌억제"]
+    },
+
+    "화장품성분": {
+      "_added_date": "2025-06-04",
+      "_category_type": "확장_성분중심",
+      "importance": {
+        "ingredient": 0.9,
+        "safety": 0.8,
+        "efficacy": 0.8,
+        "research": 0.7,
+        "natural": 0.7
+      },
+      "boost_terms": ["성분", "원료", "효능", "안전", "연구"],
+      "important_attributes": ["성분명", "효능", "안전성", "연구", "천연성"],
+      "query_templates": [
+        "{ingredient} 효능",
+        "화장품 성분",
+        "{ingredient} 안전성"
+      ],
+      "excluded_terms": ["유해", "독성", "부작용"]
+    },
+
+    "건강기능식품성분": {
+      "_added_date": "2025-06-04",
+      "_category_type": "확장_성분중심",
+      "importance": {
+        "ingredient": 0.9,
+        "efficacy": 0.8,
+        "dosage": 0.8,
+        "interaction": 0.7,
+        "research": 0.8
+      },
+      "boost_terms": ["성분", "영양소", "효능", "함량", "임상"],
+      "important_attributes": ["성분명", "효능", "함량", "상호작용", "연구"],
+      "query_templates": [
+        "{ingredient} 효능",
+        "영양소 {ingredient}",
+        "{ingredient} 함량"
+      ],
+      "excluded_terms": ["부작용", "과다섭취", "금기"]
+    },
+
+    "건강식품성분": {
+      "_added_date": "2025-06-06",
+      "_category_type": "확장_성분중심",
+      "importance": {
+        "natural": 0.9,
+        "organic": 0.8,
+        "traditional": 0.7,
+        "safety": 0.8,
+        "efficacy": 0.7
+      },
+      "boost_terms": ["천연", "자연", "전통", "유기농", "약초"],
+      "important_attributes": ["천연성", "유기농", "전통성", "안전성", "효능"],
+      "query_templates": [
+        "천연 {ingredient}",
+        "약초 {ingredient}",
+        "전통 {ingredient}"
+      ],
+      "excluded_terms": ["인공", "화학", "합성", "첨가물"]
+    },
+
+    "// ===== 글로벌 구매대행 카테고리 (20개) =====": "구분선",
+
+    "미국화장품구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "brand": 0.7,
+        "authenticity": 0.9
+      },
+      "boost_terms": ["아마존", "FDA승인", "정품인증", "직구", "뷰티", "미국직구", "현지가격"],
+      "important_attributes": ["브랜드", "성분", "정품여부", "배송기간", "가격"],
+      "query_templates": [
+        "미국 {brand} {product} 직구",
+        "{product} 아마존 정품 구매대행",
+        "미국화장품 {brand} 구매대행"
+      ],
+      "excluded_terms": ["가품", "중국산", "모조품", "A급", "미러급"],
+      "regional_keywords": ["아마존", "FDA", "미국", "USA", "America"],
+      "direction_keywords": ["구매대행", "직구", "해외구매", "배송대행"]
+    },
+
+    "미국화장품역구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_역구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "brand": 0.7,
+        "market_entry": 0.8
+      },
+      "boost_terms": ["K뷰티", "한국화장품", "해외판매", "수출", "글로벌진출", "미국진출"],
+      "important_attributes": ["브랜드", "성분", "해외인기", "진출전략", "현지수요"],
+      "query_templates": [
+        "K뷰티 미국 진출",
+        "{brand} 미국 수출 판매",
+        "한국화장품 미국 역구매대행"
+      ],
+      "excluded_terms": ["저품질", "B급", "카피"],
+      "regional_keywords": ["미국", "USA", "America", "아메리카"],
+      "direction_keywords": ["역구매대행", "해외판매", "수출", "글로벌진출"]
+    },
+
+    "미국건강기능식품구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "certification": 0.9,
+        "ingredients": 0.8
+      },
+      "boost_terms": ["아마존", "FDA승인", "정품인증", "직구", "건기식", "영양성분", "iHerb"],
+      "important_attributes": ["성분", "함량", "인증", "정품여부", "배송기간"],
+      "query_templates": [
+        "미국 {brand} {ingredient} 직구",
+        "{product} 아마존 FDA승인 구매대행",
+        "미국건기식 {ingredient} 구매대행"
+      ],
+      "excluded_terms": ["가품", "중국산", "미인증"],
+      "regional_keywords": ["아마존", "FDA", "미국", "USA", "iHerb"],
+      "direction_keywords": ["구매대행", "직구", "해외구매", "배송대행"]
+    },
+
+    "미국건강기능식품역구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_역구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "certification": 0.8,
+        "market_entry": 0.8
+      },
+      "boost_terms": ["K헬스", "한국건기식", "해외판매", "수출", "글로벌진출", "미국진출"],
+      "important_attributes": ["성분", "인증", "해외인기", "진출전략", "현지수요"],
+      "query_templates": [
+        "K헬스 미국 진출",
+        "{brand} 미국 수출 판매",
+        "한국건기식 미국 역구매대행"
+      ],
+      "excluded_terms": ["저품질", "B급", "미인증"],
+      "regional_keywords": ["미국", "USA", "America"],
+      "direction_keywords": ["역구매대행", "해외판매", "수출", "글로벌진출"]
+    },
+
+    "유럽화장품구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "premium": 0.9,
+        "certification": 0.8
+      },
+      "boost_terms": ["CE인증", "프리미엄", "독일직구", "유럽직송", "럭셔리", "고품질"],
+      "important_attributes": ["브랜드", "성분", "인증", "품질", "배송"],
+      "query_templates": [
+        "유럽 {brand} {product} 직구",
+        "{product} 독일 프리미엄 구매대행",
+        "유럽화장품 {brand} 구매대행"
+      ],
+      "excluded_terms": ["가품", "중국산", "저품질"],
+      "regional_keywords": ["유럽", "독일", "프랑스", "이탈리아", "CE인증"],
+      "direction_keywords": ["구매대행", "직구", "유럽직송", "배송대행"]
+    },
+
+    "유럽화장품역구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_역구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "premium": 0.8,
+        "market_entry": 0.8
+      },
+      "boost_terms": ["K뷰티", "유럽진출", "한국화장품", "수출", "프리미엄"],
+      "important_attributes": ["브랜드", "품질", "프리미엄", "진출전략", "현지수요"],
+      "query_templates": [
+        "K뷰티 유럽진출",
+        "한국화장품 유럽수출",
+        "유럽 K뷰티"
+      ],
+      "excluded_terms": ["저품질", "B급", "카피"],
+      "regional_keywords": ["유럽", "독일", "프랑스", "이탈리아"],
+      "direction_keywords": ["역구매대행", "수출", "진출", "글로벌"]
+    },
+
+    "유럽건강기능식품구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "premium": 0.9,
+        "certification": 0.8
+      },
+      "boost_terms": ["유럽", "건기식", "프리미엄", "인증", "고품질"],
+      "important_attributes": ["성분", "인증", "품질", "프리미엄", "브랜드"],
+      "query_templates": [
+        "유럽 건기식 직구",
+        "유럽 영양제",
+        "프리미엄 건기식"
+      ],
+      "excluded_terms": ["가품", "저품질", "미인증"],
+      "regional_keywords": ["유럽", "독일", "스위스", "프랑스"],
+      "direction_keywords": ["구매대행", "직구", "수입"]
+    },
+
+    "유럽건강기능식품역구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_역구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "quality": 0.8,
+        "market_entry": 0.8
+      },
+      "boost_terms": ["K헬스", "유럽진출", "한국건기식", "수출", "고품질"],
+      "important_attributes": ["성분", "품질", "인증", "진출전략", "현지수요"],
+      "query_templates": [
+        "K헬스 유럽진출",
+        "한국건기식 유럽수출",
+        "유럽 K헬스"
+      ],
+      "excluded_terms": ["저품질", "미인증", "B급"],
+      "regional_keywords": ["유럽", "독일", "프랑스", "네덜란드"],
+      "direction_keywords": ["역구매대행", "수출", "진출", "글로벌"]
+    },
+
+    "일본화장품구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "quality": 0.9,
+        "brand": 0.8
+      },
+      "boost_terms": ["라쿠텐", "품질우선", "일본직구", "고품질", "J뷰티", "정품"],
+      "important_attributes": ["브랜드", "성분", "품질", "정품여부", "배송"],
+      "query_templates": [
+        "일본 {brand} {product} 직구",
+        "{product} 라쿠텐 고품질 구매대행",
+        "일본화장품 {brand} 구매대행"
+      ],
+      "excluded_terms": ["가품", "중국산", "저품질"],
+      "regional_keywords": ["일본", "라쿠텐", "Japan", "니혼"],
+      "direction_keywords": ["구매대행", "직구", "일본직구", "배송대행"]
+    },
+
+    "일본화장품역구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_역구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "quality": 0.8,
+        "market_entry": 0.8
+      },
+      "boost_terms": ["K뷰티", "일본진출", "한국화장품", "수출", "고품질"],
+      "important_attributes": ["브랜드", "품질", "진출전략", "현지수요", "일본시장"],
+      "query_templates": [
+        "K뷰티 일본진출",
+        "한국화장품 일본수출",
+        "일본 K뷰티"
+      ],
+      "excluded_terms": ["저품질", "B급", "카피"],
+      "regional_keywords": ["일본", "도쿄", "오사카", "라쿠텐"],
+      "direction_keywords": ["역구매대행", "수출", "진출", "글로벌"]
+    },
+
+    "일본건강기능식품구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "quality": 0.9,
+        "traditional": 0.7
+      },
+      "boost_terms": ["일본", "건기식", "고품질", "전통", "장수"],
+      "important_attributes": ["성분", "품질", "전통성", "브랜드", "안전성"],
+      "query_templates": [
+        "일본 건기식 직구",
+        "일본 영양제",
+        "일본 전통건강식품"
+      ],
+      "excluded_terms": ["가품", "저품질", "모조품"],
+      "regional_keywords": ["일본", "라쿠텐", "아마존재팬", "닛폰"],
+      "direction_keywords": ["구매대행", "직구", "수입"]
+    },
+
+    "일본건강기능식품역구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_역구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "quality": 0.8,
+        "market_entry": 0.8
+      },
+      "boost_terms": ["K헬스", "일본진출", "한국건기식", "수출", "고품질"],
+      "important_attributes": ["성분", "품질", "인증", "진출전략", "현지수요"],
+      "query_templates": [
+        "K헬스 일본진출",
+        "한국건기식 일본수출",
+        "일본 K헬스"
+      ],
+      "excluded_terms": ["저품질", "미인증", "B급"],
+      "regional_keywords": ["일본", "도쿄", "오사카", "라쿠텐"],
+      "direction_keywords": ["역구매대행", "수출", "진출", "글로벌"]
+    },
+
+    "중국화장품구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_구매대행",
+      "importance": {
+        "region": 0.8,
+        "product": 0.8,
+        "direction": 0.8,
+        "price": 0.9,
+        "value": 0.8
+      },
+      "boost_terms": ["타오바오", "가성비", "중국직구", "저렴", "C뷰티", "알리"],
+      "important_attributes": ["가격", "성분", "브랜드", "배송기간", "품질"],
+      "query_templates": [
+        "중국 {brand} {product} 직구",
+        "{product} 타오바오 가성비 구매대행",
+        "중국화장품 {brand} 구매대행"
+      ],
+      "excluded_terms": ["가품", "저품질", "모조품"],
+      "regional_keywords": ["타오바오", "알리바바", "중국", "China", "천마오"],
+      "direction_keywords": ["구매대행", "직구", "중국직구", "배송대행"]
+    },
+
+    "중국화장품역구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_역구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "popularity": 0.9,
+        "market_entry": 0.8
+      },
+      "boost_terms": ["K뷰티", "중국진출", "한국화장품", "수출", "중국인기"],
+      "important_attributes": ["브랜드", "중국인기", "진출전략", "현지수요", "중국시장"],
+      "query_templates": [
+        "K뷰티 중국진출",
+        "한국화장품 중국수출",
+        "중국 K뷰티"
+      ],
+      "excluded_terms": ["저품질", "B급", "카피"],
+      "regional_keywords": ["중국", "베이징", "상하이", "타오바오"],
+      "direction_keywords": ["역구매대행", "수출", "진출", "글로벌"]
+    },
+
+    "중국건강기능식품구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_구매대행",
+      "importance": {
+        "region": 0.8,
+        "product": 0.8,
+        "direction": 0.8,
+        "traditional": 0.9,
+        "herbal": 0.9
+      },
+      "boost_terms": ["중국", "건기식", "한방", "전통", "약재"],
+      "important_attributes": ["성분", "전통성", "한방", "브랜드", "품질"],
+      "query_templates": [
+        "중국 건기식 직구",
+        "중국 한방영양제",
+        "중국 전통건강식품"
+      ],
+      "excluded_terms": ["가품", "저품질", "화학첨가"],
+      "regional_keywords": ["중국", "타오바오", "전통한방", "중의학"],
+      "direction_keywords": ["구매대행", "직구", "수입"]
+    },
+
+    "중국건강기능식품역구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_역구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "quality": 0.8,
+        "market_entry": 0.8
+      },
+      "boost_terms": ["K헬스", "중국진출", "한국건기식", "수출", "고품질"],
+      "important_attributes": ["성분", "품질", "인증", "진출전략", "현지수요"],
+      "query_templates": [
+        "K헬스 중국진출",
+        "한국건기식 중국수출",
+        "중국 K헬스"
+      ],
+      "excluded_terms": ["저품질", "미인증", "B급"],
+      "regional_keywords": ["중국", "베이징", "상하이", "광저우"],
+      "direction_keywords": ["역구매대행", "수출", "진출", "글로벌"]
+    },
+
+    "동남아화장품구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_구매대행",
+      "importance": {
+        "region": 0.8,
+        "product": 0.8,
+        "direction": 0.8,
+        "natural": 0.9,
+        "tropical": 0.8
+      },
+      "boost_terms": ["동남아", "천연", "열대", "자연", "허브"],
+      "important_attributes": ["천연성분", "열대식물", "자연추출", "브랜드", "품질"],
+      "query_templates": [
+        "동남아 {brand} {product} 직구",
+        "{product} 동남아 천연 구매대행",
+        "동남아화장품 {brand} 구매대행"
+      ],
+      "excluded_terms": ["가품", "화학첨가", "인공성분"],
+      "regional_keywords": ["동남아", "태국", "베트남", "인도네시아", "말레이시아"],
+      "direction_keywords": ["구매대행", "직구", "동남아직구", "배송대행"]
+    },
+
+    "동남아화장품역구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_역구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "popularity": 0.9,
+        "market_entry": 0.8
+      },
+      "boost_terms": ["K뷰티", "동남아진출", "한국화장품", "수출", "동남아인기"],
+      "important_attributes": ["브랜드", "동남아인기", "진출전략", "현지수요", "동남아시장"],
+      "query_templates": [
+        "K뷰티 동남아진출",
+        "한국화장품 동남아수출",
+        "동남아 K뷰티"
+      ],
+      "excluded_terms": ["저품질", "B급", "카피"],
+      "regional_keywords": ["동남아", "태국", "베트남", "싱가포르"],
+      "direction_keywords": ["역구매대행", "수출", "진출", "글로벌"]
+    },
+
+    "동남아건강기능식품구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_구매대행",
+      "importance": {
+        "region": 0.8,
+        "product": 0.8,
+        "direction": 0.8,
+        "natural": 0.9,
+        "traditional": 0.8
+      },
+      "boost_terms": ["동남아", "건기식", "천연", "전통", "허브"],
+      "important_attributes": ["천연성분", "전통성", "허브", "브랜드", "품질"],
+      "query_templates": [
+        "동남아 건기식 직구",
+        "동남아 천연영양제",
+        "동남아 전통건강식품"
+      ],
+      "excluded_terms": ["가품", "화학첨가", "인공성분"],
+      "regional_keywords": ["동남아", "태국", "인도네시아", "베트남"],
+      "direction_keywords": ["구매대행", "직구", "수입"]
+    },
+
+    "동남아건강기능식품역구매대행": {
+      "_added_date": "2025-06-05",
+      "_category_type": "글로벌_역구매대행",
+      "importance": {
+        "region": 0.9,
+        "product": 0.8,
+        "direction": 0.8,
+        "quality": 0.8,
+        "market_entry": 0.8
+      },
+      "boost_terms": ["K헬스", "동남아진출", "한국건기식", "수출", "고품질"],
+      "important_attributes": ["성분", "품질", "인증", "진출전략", "현지수요"],
+      "query_templates": [
+        "K헬스 동남아진출",
+        "한국건기식 동남아수출",
+        "동남아 K헬스"
+      ],
+      "excluded_terms": ["저품질", "미인증", "B급"],
+      "regional_keywords": ["동남아", "태국", "베트남", "인도네시아"],
+      "direction_keywords": ["역구매대행", "수출", "진출", "글로벌"]
+    },
+
+    "// ===== 신규 추가 카테고리 (45개) =====": "구분선",
+
+    "해외배송비": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_물류배송관련",
+      "importance": {
+        "cost": 0.9,
+        "comparison": 0.8,
+        "service": 0.7,
+        "speed": 0.7,
+        "reliability": 0.8
+      },
+      "boost_terms": ["배송비", "운송료", "물류비", "국제배송", "비교"],
+      "important_attributes": ["비용", "배송기간", "안전성", "추적가능", "보험"],
+      "query_templates": [
+        "해외배송비 비교",
+        "{country} 배송비",
+        "국제배송 요금"
+      ],
+      "excluded_terms": ["무료", "공짜", "할인"]
+    },
+
+    "블랙프라이데이": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_시즌이벤트",
+      "importance": {
+        "discount": 0.9,
+        "timing": 0.8,
+        "deals": 0.9,
+        "strategy": 0.7,
+        "savings": 0.8
+      },
+      "boost_terms": ["할인", "세일", "특가", "쇼핑", "저렴"],
+      "important_attributes": ["할인율", "기간", "상품", "브랜드", "배송"],
+      "query_templates": [
+        "블랙프라이데이 할인",
+        "{brand} 블랙프라이데이",
+        "블랙프라이데이 세일"
+      ],
+      "excluded_terms": ["가품", "속임", "과장"]
+    },
+
+    "화장품OEM": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_B2B비즈니스",
+      "importance": {
+        "manufacturing": 0.9,
+        "quality": 0.8,
+        "certification": 0.8,
+        "minimum_order": 0.7,
+        "customization": 0.8
+      },
+      "boost_terms": ["제조", "생산", "OEM", "위탁제조", "맞춤제작"],
+      "important_attributes": ["품질", "인증", "최소주문량", "가격", "납기"],
+      "query_templates": [
+        "화장품 OEM 제조",
+        "{product} 위탁제조",
+        "화장품 맞춤제작"
+      ],
+      "excluded_terms": ["불법", "무허가", "저품질"]
+    },
+
+    "정품보장": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_고객니즈분석",
+      "importance": {
+        "authenticity": 0.9,
+        "verification": 0.8,
+        "guarantee": 0.8,
+        "trust": 0.7,
+        "certification": 0.8
+      },
+      "boost_terms": ["정품", "진품", "인증", "보장", "검증"],
+      "important_attributes": ["인증방법", "보장기간", "검증과정", "신뢰도", "브랜드"],
+      "query_templates": [
+        "정품 보장",
+        "{brand} 정품 인증",
+        "진품 확인"
+      ],
+      "excluded_terms": ["가품", "모조품", "카피", "A급"]
+    },
+
+    "개인브랜드런칭": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_B2B비즈니스",
+      "importance": {
+        "branding": 0.9,
+        "strategy": 0.8,
+        "marketing": 0.8,
+        "startup": 0.7,
+        "investment": 0.7
+      },
+      "boost_terms": ["브랜드", "런칭", "창업", "마케팅", "개인사업"],
+      "important_attributes": ["브랜딩", "전략", "투자", "마케팅", "성공사례"],
+      "query_templates": [
+        "개인브랜드 런칭",
+        "브랜드 창업",
+        "개인사업 시작"
+      ],
+      "excluded_terms": ["실패", "위험", "사기"]
+    },
+
+    "빠른배송": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_고객니즈분석",
+      "importance": {
+        "speed": 0.9,
+        "reliability": 0.8,
+        "cost": 0.7,
+        "tracking": 0.7,
+        "service": 0.8
+      },
+      "boost_terms": ["신속", "빠른", "즉시", "당일", "익일"],
+      "important_attributes": ["배송속도", "신뢰성", "비용", "추적", "서비스"],
+      "query_templates": [
+        "빠른배송 서비스",
+        "신속 배송",
+        "당일 배송"
+      ],
+      "excluded_terms": ["지연", "늦은", "느린"]
+    },
+
+    "해외배송": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_물류최적화",
+      "importance": {
+        "international": 0.9,
+        "customs": 0.8,
+        "tracking": 0.8,
+        "insurance": 0.7,
+        "cost": 0.8
+      },
+      "boost_terms": ["국제", "해외", "글로벌", "통관", "배송"],
+      "important_attributes": ["국제배송", "통관", "추적", "보험", "비용"],
+      "query_templates": [
+        "해외배송 서비스",
+        "국제 배송",
+        "{country} 배송"
+      ],
+      "excluded_terms": ["국내", "로컬", "지역"]
+    },
+
+    "당일배송": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_고객니즈분석",
+      "importance": {
+        "same_day": 0.9,
+        "urgent": 0.8,
+        "premium": 0.7,
+        "availability": 0.8,
+        "cost": 0.6
+      },
+      "boost_terms": ["당일", "오늘", "즉시", "긴급", "빠른"],
+      "important_attributes": ["당일배송", "긴급성", "프리미엄", "가용성", "비용"],
+      "query_templates": [
+        "당일배송 가능",
+        "오늘 배송",
+        "즉시 배송"
+      ],
+      "excluded_terms": ["내일", "며칠", "지연"]
+    },
+
+    "환율": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_금융분석",
+      "importance": {
+        "exchange_rate": 0.9,
+        "fluctuation": 0.8,
+        "impact": 0.8,
+        "forecast": 0.7,
+        "comparison": 0.7
+      },
+      "boost_terms": ["환율", "달러", "원화", "변동", "예측"],
+      "important_attributes": ["환율", "변동성", "영향", "예측", "비교"],
+      "query_templates": [
+        "환율 변동",
+        "달러 환율",
+        "환율 예측"
+      ],
+      "excluded_terms": ["고정", "변동없음"]
+    },
+
+    "해외결제": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_금융분석",
+      "importance": {
+        "payment": 0.9,
+        "security": 0.8,
+        "convenience": 0.7,
+        "fees": 0.8,
+        "methods": 0.7
+      },
+      "boost_terms": ["결제", "페이먼트", "신용카드", "페이팔", "송금"],
+      "important_attributes": ["결제방법", "보안", "편의성", "수수료", "방식"],
+      "query_templates": [
+        "해외결제 방법",
+        "국제 결제",
+        "{service} 결제"
+      ],
+      "excluded_terms": ["불법", "사기", "위험"]
+    },
+
+    "카드수수료": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_비용분석",
+      "importance": {
+        "fees": 0.9,
+        "comparison": 0.8,
+        "savings": 0.7,
+        "methods": 0.7,
+        "transparency": 0.8
+      },
+      "boost_terms": ["수수료", "비용", "요금", "카드", "결제"],
+      "important_attributes": ["수수료율", "비교", "절약", "방법", "투명성"],
+      "query_templates": [
+        "카드 수수료",
+        "결제 수수료",
+        "수수료 비교"
+      ],
+      "excluded_terms": ["무료", "숨겨진", "사기"]
+    },
+
+    "페이팔": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_결제수단",
+      "importance": {
+        "paypal": 0.9,
+        "security": 0.8,
+        "convenience": 0.8,
+        "global": 0.7,
+        "fees": 0.7
+      },
+      "boost_terms": ["페이팔", "PayPal", "안전결제", "글로벌", "간편"],
+      "important_attributes": ["페이팔", "보안", "편의성", "글로벌", "수수료"],
+      "query_templates": [
+        "페이팔 결제",
+        "PayPal 사용법",
+        "페이팔 안전성"
+      ],
+      "excluded_terms": ["불안", "위험", "사기"]
+    },
+
+    "암호화폐결제": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_결제수단",
+      "importance": {
+        "cryptocurrency": 0.8,
+        "blockchain": 0.7,
+        "innovation": 0.7,
+        "security": 0.8,
+        "adoption": 0.6
+      },
+      "boost_terms": ["암호화폐", "비트코인", "블록체인", "디지털", "결제"],
+      "important_attributes": ["암호화폐", "블록체인", "혁신", "보안", "채택"],
+      "query_templates": [
+        "암호화폐 결제",
+        "비트코인 결제",
+        "블록체인 결제"
+      ],
+      "excluded_terms": ["불법", "사기", "위험"]
+    },
+
+    "분할결제": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_결제수단",
+      "importance": {
+        "installment": 0.9,
+        "convenience": 0.8,
+        "affordability": 0.8,
+        "terms": 0.7,
+        "interest": 0.7
+      },
+      "boost_terms": ["분할", "할부", "무이자", "개월", "결제"],
+      "important_attributes": ["분할결제", "편의성", "경제성", "조건", "이자"],
+      "query_templates": [
+        "분할결제 가능",
+        "무이자 할부",
+        "{month}개월 분할"
+      ],
+      "excluded_terms": ["고이자", "부담", "위험"]
+    },
+
+    "아마존": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_플랫폼분석",
+      "importance": {
+        "amazon": 0.9,
+        "global": 0.8,
+        "marketplace": 0.8,
+        "prime": 0.7,
+        "delivery": 0.8
+      },
+      "boost_terms": ["아마존", "Amazon", "프라임", "글로벌", "직구"],
+      "important_attributes": ["아마존", "글로벌", "마켓플레이스", "프라임", "배송"],
+      "query_templates": [
+        "아마존 구매",
+        "Amazon 직구",
+        "아마존 프라임"
+      ],
+      "excluded_terms": ["가품", "사기", "불법"]
+    },
+
+    "이베이": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_플랫폼분석",
+      "importance": {
+        "ebay": 0.8,
+        "auction": 0.8,
+        "global": 0.7,
+        "vintage": 0.6,
+        "deals": 0.7
+      },
+      "boost_terms": ["이베이", "eBay", "경매", "글로벌", "빈티지"],
+      "important_attributes": ["이베이", "경매", "글로벌", "빈티지", "거래"],
+      "query_templates": [
+        "이베이 구매",
+        "eBay 경매",
+        "이베이 직구"
+      ],
+      "excluded_terms": ["가품", "사기", "불법"]
+    },
+
+    "알리익스프레스": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_플랫폼분석",
+      "importance": {
+        "aliexpress": 0.9,
+        "china": 0.8,
+        "cheap": 0.8,
+        "bulk": 0.7,
+        "shipping": 0.7
+      },
+      "boost_terms": ["알리익스프레스", "AliExpress", "중국", "저렴", "직구"],
+      "important_attributes": ["알리익스프레스", "중국", "저렴", "대량", "배송"],
+      "query_templates": [
+        "알리익스프레스 구매",
+        "AliExpress 직구",
+        "알리 쇼핑"
+      ],
+      "excluded_terms": ["가품", "사기", "불법"]
+    },
+
+    "타오바오": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_플랫폼분석",
+      "importance": {
+        "taobao": 0.8,
+        "china": 0.8,
+        "wholesale": 0.7,
+        "variety": 0.7,
+        "agent": 0.8
+      },
+      "boost_terms": ["타오바오", "Taobao", "중국", "도매", "대행"],
+      "important_attributes": ["타오바오", "중국", "도매", "다양성", "대행"],
+      "query_templates": [
+        "타오바오 구매",
+        "Taobao 직구",
+        "타오바오 대행"
+      ],
+      "excluded_terms": ["가품", "사기", "불법"]
+    },
+
+    "라쿠텐": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_플랫폼분석",
+      "importance": {
+        "rakuten": 0.7,
+        "japan": 0.8,
+        "quality": 0.8,
+        "points": 0.6,
+        "authentic": 0.8
+      },
+      "boost_terms": ["라쿠텐", "Rakuten", "일본", "품질", "포인트"],
+      "important_attributes": ["라쿠텐", "일본", "품질", "포인트", "정품"],
+      "query_templates": [
+        "라쿠텐 구매",
+        "Rakuten 직구",
+        "라쿠텐 쇼핑"
+      ],
+      "excluded_terms": ["가품", "사기", "불법"]
+    },
+
+    "직구사이트": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_플랫폼분석",
+      "importance": {
+        "direct_purchase": 0.9,
+        "comparison": 0.8,
+        "reliability": 0.8,
+        "service": 0.7,
+        "savings": 0.7
+      },
+      "boost_terms": ["직구", "해외쇼핑", "직접구매", "사이트", "비교"],
+      "important_attributes": ["직구", "비교", "신뢰성", "서비스", "절약"],
+      "query_templates": [
+        "직구사이트 추천",
+        "해외직구 사이트",
+        "직구 비교"
+      ],
+      "excluded_terms": ["사기", "불법", "위험"]
+    },
+
+    "해외쇼핑몰": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_플랫폼분석",
+      "importance": {
+        "international": 0.9,
+        "shopping": 0.8,
+        "brands": 0.8,
+        "shipping": 0.7,
+        "payment": 0.7
+      },
+      "boost_terms": ["해외쇼핑몰", "글로벌", "브랜드", "쇼핑", "직구"],
+      "important_attributes": ["해외쇼핑몰", "글로벌", "브랜드", "배송", "결제"],
+      "query_templates": [
+        "해외쇼핑몰 추천",
+        "글로벌 쇼핑",
+        "해외 브랜드"
+      ],
+      "excluded_terms": ["사기", "불법", "위험"]
+    },
+
+    "구매대행업체": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_서비스분석",
+      "importance": {
+        "proxy_buying": 0.9,
+        "service": 0.8,
+        "reliability": 0.8,
+        "fees": 0.7,
+        "speed": 0.7
+      },
+      "boost_terms": ["구매대행", "서비스", "업체", "신뢰", "전문"],
+      "important_attributes": ["구매대행", "서비스", "신뢰성", "수수료", "속도"],
+      "query_templates": [
+        "구매대행 업체",
+        "구매대행 서비스",
+        "신뢰할만한 대행"
+      ],
+      "excluded_terms": ["사기", "불법", "부실"]
+    },
+
+    "사이버먼데이": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_시즌분석",
+      "importance": {
+        "cyber_monday": 0.9,
+        "online": 0.8,
+        "deals": 0.9,
+        "digital": 0.7,
+        "savings": 0.8
+      },
+      "boost_terms": ["사이버먼데이", "온라인", "할인", "디지털", "세일"],
+      "important_attributes": ["사이버먼데이", "온라인", "거래", "디지털", "절약"],
+      "query_templates": [
+        "사이버먼데이 세일",
+        "Cyber Monday 할인",
+        "온라인 특가"
+      ],
+      "excluded_terms": ["가품", "사기", "과장"]
+    },
+
+    "크리스마스세일": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_시즌분석",
+      "importance": {
+        "christmas": 0.9,
+        "holiday": 0.8,
+        "gifts": 0.9,
+        "seasonal": 0.7,
+        "discounts": 0.8
+      },
+      "boost_terms": ["크리스마스", "홀리데이", "선물", "시즌", "할인"],
+      "important_attributes": ["크리스마스", "휴일", "선물", "계절", "할인"],
+      "query_templates": [
+        "크리스마스 세일",
+        "홀리데이 할인",
+        "크리스마스 선물"
+      ],
+      "excluded_terms": ["가품", "사기", "과장"]
+    },
+
+    "신학기용품": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_시즌분석",
+      "importance": {
+        "back_to_school": 0.9,
+        "supplies": 0.8,
+        "students": 0.8,
+        "seasonal": 0.7,
+        "deals": 0.7
+      },
+      "boost_terms": ["신학기", "개학", "학용품", "학생", "준비"],
+      "important_attributes": ["신학기", "용품", "학생", "계절", "거래"],
+      "query_templates": [
+        "신학기 용품",
+        "개학 준비",
+        "학용품 세일"
+      ],
+      "excluded_terms": ["저품질", "부실", "가짜"]
+    },
+
+    "여름휴가용품": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_시즌분석",
+      "importance": {
+        "summer": 0.9,
+        "vacation": 0.8,
+        "travel": 0.8,
+        "outdoor": 0.7,
+        "seasonal": 0.8
+      },
+      "boost_terms": ["여름", "휴가", "여행", "아웃도어", "바캉스"],
+      "important_attributes": ["여름", "휴가", "여행", "야외", "계절"],
+      "query_templates": [
+        "여름휴가 용품",
+        "바캉스 준비",
+        "여름 여행"
+      ],
+      "excluded_terms": ["겨울", "추위", "실내"]
+    },
+
+    "겨울용품": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_시즌분석",
+      "importance": {
+        "winter": 0.9,
+        "warm": 0.8,
+        "heating": 0.8,
+        "seasonal": 0.7,
+        "comfort": 0.7
+      },
+      "boost_terms": ["겨울", "따뜻", "난방", "보온", "방한"],
+      "important_attributes": ["겨울", "따뜻함", "난방", "계절", "편안함"],
+      "query_templates": [
+        "겨울용품 준비",
+        "방한용품",
+        "겨울 난방"
+      ],
+      "excluded_terms": ["여름", "더위", "시원"]
+    },
+
+    "관세": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_법규분석",
+      "importance": {
+        "customs": 0.9,
+        "duty": 0.8,
+        "import": 0.8,
+        "regulations": 0.8,
+        "calculation": 0.7
+      },
+      "boost_terms": ["관세", "세금", "수입", "통관", "규정"],
+      "important_attributes": ["관세", "의무", "수입", "규정", "계산"],
+      "query_templates": [
+        "관세 계산",
+        "수입 관세",
+        "통관 세금"
+      ],
+      "excluded_terms": ["탈세", "불법", "회피"]
+    },
+
+    "수입금지품목": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_법규분석",
+      "importance": {
+        "prohibited": 0.9,
+        "import": 0.8,
+        "restrictions": 0.8,
+        "regulations": 0.8,
+        "compliance": 0.7
+      },
+      "boost_terms": ["금지", "제한", "수입", "규제", "법규"],
+      "important_attributes": ["금지", "수입", "제한", "규정", "준수"],
+      "query_templates": [
+        "수입금지 품목",
+        "금지된 상품",
+        "수입 제한"
+      ],
+      "excluded_terms": ["불법", "밀수", "위반"]
+    },
+
+    "개인통관": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_법규분석",
+      "importance": {
+        "personal": 0.9,
+        "customs": 0.8,
+        "clearance": 0.8,
+        "process": 0.7,
+        "documentation": 0.7
+      },
+      "boost_terms": ["개인통관", "통관", "절차", "서류", "신고"],
+      "important_attributes": ["개인", "통관", "통관", "과정", "문서"],
+      "query_templates": [
+        "개인통관 절차",
+        "통관 방법",
+        "개인 수입"
+      ],
+      "excluded_terms": ["불법", "밀수", "위반"]
+    },
+
+    "식품안전": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_안전분석",
+      "importance": {
+        "food_safety": 0.9,
+        "health": 0.8,
+        "quality": 0.8,
+        "standards": 0.8,
+        "certification": 0.7
+      },
+      "boost_terms": ["식품안전", "건강", "품질", "기준", "인증"],
+      "important_attributes": ["식품안전", "건강", "품질", "기준", "인증"],
+      "query_templates": [
+        "식품안전 기준",
+        "안전한 식품",
+        "식품 품질"
+      ],
+      "excluded_terms": ["위험", "오염", "부패"]
+    },
+
+    "가격비교": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_고객니즈분석",
+      "importance": {
+        "price_comparison": 0.9,
+        "savings": 0.8,
+        "deals": 0.8,
+        "value": 0.7,
+        "research": 0.7
+      },
+      "boost_terms": ["가격비교", "최저가", "할인", "절약", "검색"],
+      "important_attributes": ["가격비교", "절약", "거래", "가치", "연구"],
+      "query_templates": [
+        "가격비교 사이트",
+        "최저가 검색",
+        "가격 비교"
+      ],
+      "excluded_terms": ["고가", "바가지", "사기"]
+    },
+
+    "리뷰확인": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_고객니즈분석",
+      "importance": {
+        "reviews": 0.9,
+        "ratings": 0.8,
+        "feedback": 0.8,
+        "quality": 0.7,
+        "trust": 0.8
+      },
+      "boost_terms": ["리뷰", "평점", "후기", "평가", "경험"],
+      "important_attributes": ["리뷰", "평점", "피드백", "품질", "신뢰"],
+      "query_templates": [
+        "제품 리뷰",
+        "구매 후기",
+        "평점 확인"
+      ],
+      "excluded_terms": ["가짜리뷰", "조작", "허위"]
+    },
+
+    "도매구매": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_B2B비즈니스",
+      "importance": {
+        "wholesale": 0.9,
+        "bulk": 0.8,
+        "business": 0.8,
+        "quantity": 0.7,
+        "pricing": 0.8
+      },
+      "boost_terms": ["도매", "대량", "비즈니스", "수량", "가격"],
+      "important_attributes": ["도매", "대량", "비즈니스", "수량", "가격"],
+      "query_templates": [
+        "도매 구매",
+        "대량 주문",
+        "도매 가격"
+      ],
+      "excluded_terms": ["소매", "개인", "소량"]
+    },
+
+    "OEM제조": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_B2B비즈니스",
+      "importance": {
+        "oem": 0.9,
+        "manufacturing": 0.8,
+        "customization": 0.8,
+        "production": 0.7,
+        "quality": 0.8
+      },
+      "boost_terms": ["OEM", "제조", "맞춤", "생산", "품질"],
+      "important_attributes": ["OEM", "제조", "맞춤화", "생산", "품질"],
+      "query_templates": [
+        "OEM 제조",
+        "위탁 제조",
+        "맞춤 생산"
+      ],
+      "excluded_terms": ["불법", "무허가", "저품질"]
+    },
+
+    "독점판매권": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_B2B비즈니스",
+      "importance": {
+        "exclusive": 0.9,
+        "distribution": 0.8,
+        "rights": 0.8,
+        "territory": 0.7,
+        "contract": 0.8
+      },
+      "boost_terms": ["독점", "판매권", "유통", "권리", "계약"],
+      "important_attributes": ["독점", "유통", "권리", "지역", "계약"],
+      "query_templates": [
+        "독점판매권 획득",
+        "유통권 계약",
+        "독점 계약"
+      ],
+      "excluded_terms": ["불법", "위반", "무단"]
+    },
+
+    "수입업체": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_B2B비즈니스",
+      "importance": {
+        "importer": 0.9,
+        "trade": 0.8,
+        "business": 0.8,
+        "supplier": 0.7,
+        "logistics": 0.7
+      },
+      "boost_terms": ["수입업체", "무역", "비즈니스", "공급업체", "물류"],
+      "important_attributes": ["수입업체", "무역", "비즈니스", "공급업체", "물류"],
+      "query_templates": [
+        "수입업체 찾기",
+        "무역 파트너",
+        "수입 비즈니스"
+      ],
+      "excluded_terms": ["불법", "무허가", "부실"]
+    },
+
+    "유통업체": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_B2B비즈니스",
+      "importance": {
+        "distributor": 0.9,
+        "wholesale": 0.8,
+        "retail": 0.8,
+        "supply_chain": 0.7,
+        "network": 0.7
+      },
+      "boost_terms": ["유통업체", "도매", "소매", "공급망", "네트워크"],
+      "important_attributes": ["유통업체", "도매", "소매", "공급망", "네트워크"],
+      "query_templates": [
+        "유통업체 파트너십",
+        "유통 네트워크",
+        "도매 유통"
+      ],
+      "excluded_terms": ["불법", "무허가", "부실"]
+    },
+
+    "무료배송": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_고객니즈분석",
+      "importance": {
+        "free_shipping": 0.9,
+        "savings": 0.8,
+        "value": 0.8,
+        "promotion": 0.7,
+        "threshold": 0.6
+      },
+      "boost_terms": ["무료배송", "공짜", "절약", "혜택", "프로모션"],
+      "important_attributes": ["무료배송", "절약", "가치", "프로모션", "기준"],
+      "query_templates": [
+        "무료배송 가능",
+        "배송비 무료",
+        "무료 배송"
+      ],
+      "excluded_terms": ["유료", "추가비용", "숨겨진"]
+    },
+
+    "국제배송": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_물류최적화",
+      "importance": {
+        "international_shipping": 0.9,
+        "global": 0.8,
+        "customs": 0.8,
+        "tracking": 0.7,
+        "insurance": 0.7
+      },
+      "boost_terms": ["국제배송", "글로벌", "통관", "추적", "보험"],
+      "important_attributes": ["국제배송", "글로벌", "통관", "추적", "보험"],
+      "query_templates": [
+        "국제배송 서비스",
+        "글로벌 배송",
+        "해외 배송"
+      ],
+      "excluded_terms": ["국내", "지역", "로컬"]
+    },
+
+    "택배비": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_비용분석",
+      "importance": {
+        "delivery_cost": 0.9,
+        "shipping_fee": 0.8,
+        "comparison": 0.8,
+        "savings": 0.7,
+        "calculation": 0.7
+      },
+      "boost_terms": ["택배비", "배송비", "운송료", "비용", "계산"],
+      "important_attributes": ["택배비", "배송비", "비교", "절약", "계산"],
+      "query_templates": [
+        "택배비 계산",
+        "배송비 비교",
+        "운송 비용"
+      ],
+      "excluded_terms": ["무료", "공짜", "할인"]
+    },
+
+    "배송추적": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_고객니즈분석",
+      "importance": {
+        "tracking": 0.9,
+        "monitoring": 0.8,
+        "status": 0.8,
+        "real_time": 0.7,
+        "transparency": 0.7
+      },
+      "boost_terms": ["배송추적", "모니터링", "상태", "실시간", "투명성"],
+      "important_attributes": ["추적", "모니터링", "상태", "실시간", "투명성"],
+      "query_templates": [
+        "배송추적 서비스",
+        "배송 상태",
+        "실시간 추적"
+      ],
+      "excluded_terms": ["미확인", "지연", "분실"]
+    },
+
+    "건강기능식품OEM": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_B2B비즈니스",
+      "importance": {
+        "health_supplement_oem": 0.9,
+        "manufacturing": 0.8,
+        "certification": 0.8,
+        "quality": 0.8,
+        "compliance": 0.8
+      },
+      "boost_terms": ["건기식OEM", "제조", "인증", "품질", "규정준수"],
+      "important_attributes": ["건기식OEM", "제조", "인증", "품질", "규정준수"],
+      "query_templates": [
+        "건기식 OEM 제조",
+        "건강식품 위탁제조",
+        "영양제 OEM"
+      ],
+      "excluded_terms": ["불법", "무허가", "저품질"]
+    },
+
+    "화장품위탁판매": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_B2B비즈니스",
+      "importance": {
+        "cosmetics_consignment": 0.9,
+        "sales": 0.8,
+        "partnership": 0.8,
+        "commission": 0.7,
+        "retail": 0.7
+      },
+      "boost_terms": ["화장품위탁판매", "판매", "파트너십", "수수료", "소매"],
+      "important_attributes": ["화장품위탁판매", "판매", "파트너십", "수수료", "소매"],
+      "query_templates": [
+        "화장품 위탁판매",
+        "뷰티 위탁",
+        "화장품 판매대행"
+      ],
+      "excluded_terms": ["불법", "무허가", "사기"]
+    },
+
+    "건강기능식품위탁판매": {
+      "_added_date": "2025-06-15",
+      "_category_type": "신규_B2B비즈니스",
+      "importance": {
+        "health_supplement_consignment": 0.9,
+        "sales": 0.8,
+        "partnership": 0.8,
+        "commission": 0.7,
+        "compliance": 0.8
+      },
+      "boost_terms": ["건기식위탁판매", "판매", "파트너십", "수수료", "규정준수"],
+      "important_attributes": ["건기식위탁판매", "판매", "파트너십", "수수료", "규정준수"],
+      "query_templates": [
+        "건기식 위탁판매",
+        "영양제 위탁",
+        "건강식품 판매대행"
+      ],
+      "excluded_terms": ["불법", "무허가", "사기"]
+    },
+
+    "// ===== 2025-06-19 새로운 11개 시사 카테고리 추가 =====": "구분선",
+
+    "경제": {
+      "_added_date": "2025-06-20",
+      "_category_type": "시사_경제분석",
+      "importance": {
+        "economy": 0.9,
+        "finance": 0.8,
+        "market": 0.8,
+        "policy": 0.8,
+        "growth": 0.7
+      },
+      "boost_terms": ["경제", "환율", "금리", "주식", "코스피", "물가", "경제동향", "경제성장"],
+      "important_attributes": ["경제", "금융", "시장", "정책", "성장"],
+      "query_templates": [
+        "경제 소식",
+        "환율 동향",
+        "금리 정책",
+        "경제 전망"
+      ],
+      "excluded_terms": ["정치편향", "가짜뉴스", "추측"]
+    },
+
+    "정책": {
+      "_added_date": "2025-06-20",
+      "_category_type": "시사_정책분석",
+      "importance": {
+        "policy": 0.9,
+        "government": 0.8,
+        "law": 0.8,
+        "regulation": 0.8,
+        "reform": 0.7
+      },
+      "boost_terms": ["정책", "정부정책", "법안", "규제", "제도", "정책변화", "규제완화"],
+      "important_attributes": ["정책", "정부", "법", "규제", "개혁"],
+      "query_templates": [
+        "정책 소식",
+        "정부정책 발표",
+        "법안 통과",
+        "규제 변화"
+      ],
+      "excluded_terms": ["정치편향", "가짜뉴스", "추측"]
+    },
+
+    "산업": {
+      "_added_date": "2025-06-20",
+      "_category_type": "시사_산업분석",
+      "importance": {
+        "industry": 0.9,
+        "employment": 0.9,
+        "manufacturing": 0.8,
+        "business": 0.8,
+        "economy": 0.7
+      },
+      "boost_terms": ["산업", "제조업", "일자리", "고용", "서비스업", "신산업", "업계"],
+      "important_attributes": ["산업", "고용", "제조", "사업", "경제"],
+      "query_templates": [
+        "산업 동향",
+        "제조업 현황",
+        "일자리 소식",
+        "고용 동향"
+      ],
+      "excluded_terms": ["정치편향", "가짜뉴스", "추측"]
+    },
+
+    "AI": {
+      "_added_date": "2025-06-20",
+      "_category_type": "시사_기술분석",
+      "importance": {
+        "technology": 0.9,
+        "innovation": 0.8,
+        "development": 0.8,
+        "ai": 0.9,
+        "future": 0.7
+      },
+      "boost_terms": ["AI", "인공지능", "ChatGPT", "로봇", "자동화", "챗봇", "AI기술"],
+      "important_attributes": ["기술", "혁신", "개발", "AI", "미래"],
+      "query_templates": [
+        "AI 동향",
+        "인공지능 발전", 
+        "ChatGPT 소식",
+        "AI 기술"
+      ],
+      "excluded_terms": ["정치편향", "가짜뉴스", "추측"]
+    },
+
+    "금융": {
+      "_added_date": "2025-06-20",
+      "_category_type": "시사_금융분석",
+      "importance": {
+        "finance": 0.9,
+        "banking": 0.9,
+        "loan": 0.9,
+        "investment": 0.8,
+        "interest": 0.8
+      },
+      "boost_terms": ["금융", "은행", "대출", "주식", "투자", "금융시장", "금융상품", "이자율"],
+      "important_attributes": ["금융", "은행", "대출", "투자", "이자"],
+      "query_templates": [
+        "금융 소식",
+        "은행 정보",
+        "대출 상품",
+        "주식 투자"
+      ],
+      "excluded_terms": ["정치편향", "가짜뉴스", "추측"]
+    },
+
+    "창업": {
+      "_added_date": "2025-06-20",
+      "_category_type": "시사_창업분석",
+      "importance": {
+        "startup": 0.9,
+        "business": 0.8,
+        "entrepreneur": 0.8,
+        "funding": 0.7,
+        "innovation": 0.7
+      },
+      "boost_terms": ["창업", "사업", "자영업", "소상공인", "창업자금", "스타트업", "프랜차이즈"],
+      "important_attributes": ["창업", "사업", "자금", "지원", "교육"],
+      "query_templates": [
+        "창업 정보",
+        "사업 아이템",
+        "창업 지원",
+        "소상공인 지원"
+      ],
+      "excluded_terms": ["정치편향", "가짜뉴스", "추측"]
+    },
+
+    "정부지원금": {
+      "_added_date": "2025-06-19",
+      "_category_type": "시사_지원정책",
+      "importance": {
+        "government": 0.9,
+        "support": 0.8,
+        "funding": 0.8,
+        "subsidy": 0.8,
+        "benefit": 0.7
+      },
+      "boost_terms": ["정부지원금", "지원사업", "보조금", "융자지원", "세제혜택"],
+      "important_attributes": ["정부", "지원", "자금", "보조금", "혜택"],
+      "query_templates": [
+        "정부지원금 정보",
+        "지원사업 신청",
+        "보조금 혜택"
+      ],
+      "excluded_terms": ["정치편향", "가짜뉴스", "추측"]
+    },
+
+    "자금": {
+      "_added_date": "2025-06-20",
+      "_category_type": "시사_금융정책",
+      "importance": {
+        "funding": 0.9,
+        "loan": 0.9,
+        "capital": 0.8,
+        "finance": 0.8,
+        "support": 0.8
+      },
+      "boost_terms": ["자금", "대출", "융자", "보증", "자금조달", "정책자금", "운영자금"],
+      "important_attributes": ["자금", "대출", "융자", "보증", "조달"],
+      "query_templates": [
+        "자금 조달",
+        "대출 상품",
+        "융자 지원",
+        "자금 대출"
+      ],
+      "excluded_terms": ["정치편향", "가짜뉴스", "추측"]
+    },
+
+    "복지정책": {
+      "_added_date": "2025-06-19",
+      "_category_type": "시사_복지분석",
+      "importance": {
+        "welfare": 0.9,
+        "policy": 0.8,
+        "social": 0.8,
+        "support": 0.8,
+        "benefit": 0.7
+      },
+      "boost_terms": ["복지정책", "복지제도", "지원정책", "사회보장", "국민연금"],
+      "important_attributes": ["복지", "정책", "사회", "지원", "혜택"],
+      "query_templates": [
+        "복지정책 소식",
+        "사회보장 제도",
+        "복지 혜택"
+      ],
+      "excluded_terms": ["정치편향", "가짜뉴스", "추측"]
+    },
+
+    "정치": {
+      "_added_date": "2025-06-20",
+      "_category_type": "시사_정치분석",
+      "importance": {
+        "politics": 0.9,
+        "president": 0.8,
+        "congress": 0.8,
+        "election": 0.7,
+        "party": 0.7
+      },
+      "boost_terms": ["정치", "대통령", "국회", "선거", "정당", "정치동향", "국정감사", "정치일정"],
+      "important_attributes": ["정치", "대통령", "국회", "선거", "정당"],
+      "query_templates": [
+        "정치 소식",
+        "대통령 발표",
+        "국회 소식",
+        "선거 정보"
+      ],
+      "excluded_terms": ["편향", "가짜뉴스", "선동"]
+    },
+
+    "시사": {
+      "_added_date": "2025-06-20",
+      "_category_type": "시사_종합분석",
+      "importance": {
+        "current": 0.9,
+        "news": 0.9,
+        "issue": 0.8,
+        "trend": 0.8,
+        "social": 0.7
+      },
+      "boost_terms": ["시사", "뉴스", "이슈", "화제", "사건", "종합뉴스", "사회이슈", "트렌드이슈"],
+      "important_attributes": ["시사", "뉴스", "이슈", "화제", "사회"],
+      "query_templates": [
+        "시사 소식",
+        "뉴스 정리",
+        "이슈 분석",
+        "화제 뉴스"
+      ],
+      "excluded_terms": ["편향", "가짜뉴스", "선동"]
+    }
+  },
+
+  "ingredient_modules": {
+    "enabled": true,
+    "expansion_categories": [
+      "탈모관리성분",
+      "검버섯관리성분", 
+      "화장품성분",
+      "건강기능식품성분",
+      "건강식품성분",
+      "미국화장품구매대행",
+      "미국화장품역구매대행",
+      "미국건강기능식품구매대행",
+      "미국건강기능식품역구매대행",
+      "유럽화장품구매대행",
+      "유럽화장품역구매대행",
+      "유럽건강기능식품구매대행",
+      "유럽건강기능식품역구매대행",
+      "일본화장품구매대행",
+      "일본화장품역구매대행",
+      "일본건강기능식품구매대행",
+      "일본건강기능식품역구매대행",
+      "중국화장품구매대행",
+      "중국화장품역구매대행",
+      "중국건강기능식품구매대행",
+      "중국건강기능식품역구매대행",
+      "동남아화장품구매대행",
+      "동남아화장품역구매대행",
+      "동남아건강기능식품구매대행",
+      "동남아건강기능식품역구매대행"
+    ],
+    "ingredient_boost_multiplier": 1.5,
+    "use_ingredient_specific_templates": true,
+    "ingredient_query_enhancement": true
+  },
+
+  "global_proxy_optimization": {
+    "enabled": true,
+    "regional_boost": {
+      "미국": {
+        "platforms": ["아마존", "이베이", "월마트"],
+        "certifications": ["FDA", "USDA"],
+        "boost_multiplier": 1.3
+      },
+      "유럽": {
+        "platforms": ["아마존유럽", "zalando"],
+        "certifications": ["CE", "EMA"],
+        "boost_multiplier": 1.2
+      },
+      "일본": {
+        "platforms": ["라쿠텐", "아마존재팬"],
+        "certifications": ["JIS", "PMDA"],
+        "boost_multiplier": 1.2
+      },
+      "중국": {
+        "platforms": ["타오바오", "알리바바", "tmall"],
+        "certifications": ["CCC", "NMPA"],
+        "boost_multiplier": 1.1
+      },
+      "동남아": {
+        "platforms": ["lazada", "shopee"],
+        "certifications": ["ASEAN"],
+        "boost_multiplier": 1.1
+      }
+    },
+    "direction_optimization": {
+      "구매대행": {
+        "focus": ["가격", "정품", "배송", "관세", "리뷰"],
+        "boost_terms": ["직구", "해외구매", "정품보장", "빠른배송"],
+        "weight": 1.0
+      },
+      "역구매대행": {
+        "focus": ["수출", "진출", "현지화", "마케팅", "규제"],
+        "boost_terms": ["글로벌진출", "해외진출", "수출확대", "현지마케팅"],
+        "weight": 0.9
+      }
+    }
+  }
+}

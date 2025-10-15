@@ -1,0 +1,279 @@
+{
+  "success": true,
+  "results": {
+    "탈모관리성분_그룹1": {
+      "avg_score": 3.5,
+      "min_value": 2.08642,
+      "max_value": 4.24037,
+      "data_points": 5,
+      "values": [
+        4.24037,
+        3.69345,
+        3.65293,
+        3.74746,
+        2.08642
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 2.08642,
+        "max_value": 4.24037,
+        "avg_value": 3.5,
+        "std_dev": 0.82,
+        "volatility": 0.234,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -20.3,
+        "trend_strength": "강함",
+        "trend_slope": -0.425
+      },
+      "priority_score": 31,
+      "rank": 3,
+      "expanded_from": "탈모관리성분",
+      "expansion_type": "ingredient",
+      "group_name": "탈모관리성분_그룹1",
+      "group_ingredients": [
+        "비오틴",
+        "판토텐산칼슘",
+        "나이아신",
+        "아연피리치온",
+        "케토코나졸"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "탈모관리성분_그룹2": {
+      "avg_score": 5.7,
+      "min_value": 2.47431,
+      "max_value": 7.92317,
+      "data_points": 5,
+      "values": [
+        7.92317,
+        6.56543,
+        6.00267,
+        5.72577,
+        2.47431
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 2.47431,
+        "max_value": 7.92317,
+        "avg_value": 5.7,
+        "std_dev": 2.01,
+        "volatility": 0.351,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -34.6,
+        "trend_strength": "강함",
+        "trend_slope": -1.174
+      },
+      "priority_score": 25,
+      "rank": 4,
+      "expanded_from": "탈모관리성분",
+      "expansion_type": "ingredient",
+      "group_name": "탈모관리성분_그룹2",
+      "group_ingredients": [
+        "미녹시딜",
+        "카페인",
+        "로즈마리오일",
+        "페퍼민트오일",
+        "라벤더오일"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "탈모관리성분_그룹3": {
+      "avg_score": 3.5,
+      "min_value": 1.62829,
+      "max_value": 4.53065,
+      "data_points": 5,
+      "values": [
+        3.50797,
+        3.68508,
+        4.53065,
+        4.13643,
+        1.62829
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 1.62829,
+        "max_value": 4.53065,
+        "avg_value": 3.5,
+        "std_dev": 1.12,
+        "volatility": 0.32,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -4.6,
+        "trend_strength": "약함",
+        "trend_slope": -0.331
+      },
+      "priority_score": 31,
+      "rank": 3,
+      "expanded_from": "탈모관리성분",
+      "expansion_type": "ingredient",
+      "group_name": "탈모관리성분_그룹3",
+      "group_ingredients": [
+        "아르간오일",
+        "피마자오일",
+        "검은콩추출물",
+        "맥주효모",
+        "케라틴"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "탈모관리성분_그룹4": {
+      "avg_score": 85.9,
+      "min_value": 45.43236,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        93.45737,
+        99.06969,
+        100,
+        91.68827,
+        45.43236
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 45.43236,
+        "max_value": 100,
+        "avg_value": 85.9,
+        "std_dev": 22.92,
+        "volatility": 0.267,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -17.9,
+        "trend_strength": "강함",
+        "trend_slope": -10.343
+      },
+      "priority_score": 71,
+      "rank": 1,
+      "expanded_from": "탈모관리성분",
+      "expansion_type": "ingredient",
+      "group_name": "탈모관리성분_그룹4",
+      "group_ingredients": [
+        "실크단백질",
+        "시스테인",
+        "메티오닌",
+        "황화합물",
+        "쏘팔메토"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "탈모관리성분_그룹5": {
+      "avg_score": 0.8,
+      "min_value": 0.49894,
+      "max_value": 1.05545,
+      "data_points": 5,
+      "values": [
+        0.94031,
+        0.51813,
+        1.05545,
+        0.49894,
+        0.9595
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.49894,
+        "max_value": 1.05545,
+        "avg_value": 0.8,
+        "std_dev": 0.26,
+        "volatility": 0.333,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 14.9,
+        "trend_strength": "보통",
+        "trend_slope": 0.002
+      },
+      "priority_score": 33,
+      "rank": 4,
+      "expanded_from": "탈모관리성분",
+      "expansion_type": "ingredient",
+      "group_name": "탈모관리성분_그룹5",
+      "group_ingredients": [
+        "호호바오일",
+        "티트리오일",
+        "생강추출물",
+        "고추추출물",
+        "어성초추출물"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    }
+  },
+  "total_groups": 5,
+  "successful_groups": 5,
+  "expansion_type": "ingredient",
+  "expansion_summary": {
+    "total_groups": 5,
+    "successful_groups": 5,
+    "expansion_type": "ingredient",
+    "group_distribution": "structured",
+    "has_data_field": true
+  },
+  "original_keyword": "탈모관리성분",
+  "metadata": {
+    "api_module": "naver_datalab",
+    "service_type": "datalab",
+    "collection_method": "ingredient_expansion",
+    "timestamp": 1754533747.6567955,
+    "group_count": 5,
+    "search_time": "2025-08-07T11:29:07.656809",
+    "query_type": "keyword",
+    "keyword": "탈모관리성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-07\\20250807_112907_naver_datalab_탈모관리성분.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

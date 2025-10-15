@@ -1,0 +1,40 @@
+{
+    "version": "1.0",
+    "last_updated": "2025-06-20",
+    "description": "복지 관련 시사 키워드 모음 - 복지정책(74.4점) 성공 사례 기반 최적화",
+    
+    "복지정책": [
+        {"keyword": "복지", "priority": 9.5, "search_volume": "매우높음", "note": "핵심 키워드"},
+        {"keyword": "복지정책", "priority": 9.0, "search_volume": "높음", "note": "기존 성공 키워드"},
+        {"keyword": "복지혜택", "priority": 8.5, "search_volume": "높음", "note": "실용적 검색어"},
+        {"keyword": "복지지원", "priority": 8.0, "search_volume": "높음", "note": "일반적 표현"}
+    ],
+    
+    "대상별복지": [
+        {"keyword": "아동복지", "priority": 8.0, "search_volume": "높음", "note": "육아 관심층"},
+        {"keyword": "노인복지", "priority": 8.5, "search_volume": "높음", "note": "고령화 사회"},
+        {"keyword": "장애인복지", "priority": 7.5, "search_volume": "중간", "note": "사회적 관심"},
+        {"keyword": "청년복지", "priority": 8.0, "search_volume": "높음", "note": "청년층 관심"}
+    ],
+    
+    "복지제도": [
+        {"keyword": "복지제도", "priority": 7.5, "search_volume": "중간", "note": "제도적 접근"},
+        {"keyword": "사회보장", "priority": 7.0, "search_volume": "중간", "note": "기존 키워드"},
+        {"keyword": "국민연금", "priority": 6.5, "search_volume": "중간", "note": "기존 키워드 유지"},
+        {"keyword": "기초연금", "priority": 8.0, "search_volume": "높음", "note": "실용적 관심"}
+    ],
+    
+    "복지급여": [
+        {"keyword": "수당", "priority": 8.5, "search_volume": "높음", "note": "일반적 용어"},
+        {"keyword": "급여", "priority": 7.0, "search_volume": "중간", "note": "포괄적 용어"},
+        {"keyword": "의료급여", "priority": 7.5, "search_volume": "중간", "note": "의료 관련"},
+        {"keyword": "생계급여", "priority": 7.5, "search_volume": "중간", "note": "기초생활보장"}
+    ],
+    
+    "복지실용": [
+        {"keyword": "복지신청", "priority": 8.0, "search_volume": "높음", "note": "실용적 검색"},
+        {"keyword": "복지자격", "priority": 7.5, "search_volume": "중간", "note": "자격 확인"},
+        {"keyword": "복지조건", "priority": 7.0, "search_volume": "중간", "note": "조건 확인"},
+        {"keyword": "복지안내", "priority": 6.5, "search_volume": "중간", "note": "안내 정보"}
+    ]
+}

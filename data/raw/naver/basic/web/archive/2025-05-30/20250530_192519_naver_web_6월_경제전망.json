@@ -1,0 +1,54 @@
+{
+  "keyword": "6월 경제전망",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "lastBuildDate": "Fri, 30 May 2025 19:25:19 +0900",
+      "total": 31346234,
+      "start": 1,
+      "display": 5,
+      "items": [
+        {
+          "title": "연방공개시장위원회(FOMC) <b>경제전망</b>",
+          "link": "https://kr.investing.com/economic-calendar/fomc-economic-projections-1061",
+          "description": "연방공개시장위원회 <b>경제전망</b> 같은 주요 <b>경제</b> 이벤트 및 글로벌 마켓에 미치는 그 영향력을 실시간으로 확인하세요."
+        },
+        {
+          "title": "KDI <b>경제</b>동향 2025. 5 - KDI 한국개발연구원 - 연구 - KDI <b>경제</b>동향",
+          "link": "https://www.kdi.re.kr/research/monTrends",
+          "description": "<b>경제</b>동향 ; 최근의 <b>경제</b>동향을 파악할 수 있는 국내외 거시<b>경제</b> 통계를 바탕으로 <b>경제</b>현황을 분석하고 <b>전망</b>을 제시하는 보고서로서 매월 발간됩니다."
+        },
+        {
+          "title": "2024년 <b>6월</b> 글로벌 및 주요국 <b>경제</b> 동향과 <b>전망</b> | 국내연구자료 | KDI <b>경제</b>정보센터",
+          "link": "https://eiec.kdi.re.kr/policy/domesticView.do?ac=0000186189",
+          "description": "대한무역투자진흥공사는 2024년 <b>6월</b> 글로벌 및 주요국 <b>경제</b> 동향과 <b>전망</b>을 분석한 보고서를 발표하였다. - 글로벌 <b>경제</b> 동향과 <b>전망</b> · WB, 올해 세계 <b>경제</b> 성장률 2.<b>6</b>%로 1월 <b>전망</b>치보다 0.2%p 상향, ＂세계 <b>경제</b>는 3년만에 첫 안정화 흐름＂(2024.<b>6</b>.11.) · ‘25~‘26년 <b>경제</b> 성장률은 2.7%로 안정적 성장을 이어갈 것으로 보았으..."
+        },
+        {
+          "title": "2024년 <b>6월</b> 최근 <b>경제</b>동향 | <b>경제</b>정책자료",
+          "link": "https://eiec.kdi.re.kr/policy/materialView.do?num=252684",
+          "description": "기획재정부는 <b>6</b>.14.(금) 2024년 <b>6월</b> 최근 <b>경제</b>동향을 발표하였다. - ’24.4월 산업활동동향 주요지표는 광공업·서비스업 생산 및 건설투자는 증가, 소매판매 및 설비투자는 감소함. - ’24.5월 고용은 일시적 요인 등으로 취업자 수 증가폭 축소, 물가는 상승폭 둔화됨. - ’24.5월 중 금융시장은 美 고용 호조에 따른 금리인하 기대약화 등으..."
+        },
+        {
+          "title": "토스뱅크 | <b>6월</b> FOMC 일정, 기준금리와 <b>전망</b> 미리보기",
+          "link": "https://www.tossbank.com/articles/fomc2",
+          "description": "FOMC는 미국의 기준금리를 결정하고, 결정된 기준금리는 <b>경제</b> 시장 변화의 중심 역할을 해요. <b>6월</b> FOMC 결과는 13일 새벽 3시쯤 점도표 및 <b>경제 전망</b> 보고서와 함께 발표되어요. 미국 고용 지표와 소비자 물가지수를 살펴본다면 대략 금리 <b>전망</b>을 예측할 수 있을 거예요."
+        }
+      ]
+    }
+  },
+  "timestamp": "2025-05-30T19:25:19.800456",
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-05-30T19:25:19.800489",
+    "query_type": "keyword",
+    "keyword": "6월 경제전망",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-05-30\\20250530_192519_naver_web_6월_경제전망.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

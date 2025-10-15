@@ -1,0 +1,6 @@
+2025/08/29-10:11:57.874 1c34 Reusing MANIFEST C:\Users\agrip\AppData\Roaming\Claude\Local Storage\leveldb/MANIFEST-000001
+2025/08/29-10:11:57.921 1c34 Recovering log #4561
+2025/08/29-10:11:57.922 1c34 Reusing old log C:\Users\agrip\AppData\Roaming\Claude\Local Storage\leveldb/004561.log 
+2025/08/29-10:16:59.069 1c34 Level-0 table #4566: started
+2025/08/29-10:16:59.072 1c34 Level-0 table #4566: 18290 bytes OK
+2025/08/29-10:16:59.074 1c34 Delete type=0 #4561

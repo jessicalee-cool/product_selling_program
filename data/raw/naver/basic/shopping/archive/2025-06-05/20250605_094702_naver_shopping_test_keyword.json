@@ -1,0 +1,21 @@
+{
+  "lastBuildDate": "Thu, 05 Jun 2025 09:47:03 +0900",
+  "total": 0,
+  "start": 1,
+  "display": 0,
+  "items": [],
+  "metadata": {
+    "mapping_confidence": 0.0,
+    "price_range": {},
+    "search_time": "2025-06-05T09:47:02.005309",
+    "query_type": "keyword",
+    "keyword": "test keyword",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping\\2025-06-05\\20250605_094702_naver_shopping_test_keyword.json",
+    "data_type": "shopping"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "shopping",
+  "service_type": "shop"
+}

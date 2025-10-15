@@ -1,0 +1,540 @@
+{
+  "sources": [
+    "blog",
+    "shopping",
+    "category",
+    "web"
+  ],
+  "by_source": {
+    "blog": {
+      "items": []
+    },
+    "shopping": {
+      "lastBuildDate": "Thu, 29 May 2025 09:35:44 +0900",
+      "total": 137990,
+      "start": 1,
+      "display": 10,
+      "items": [
+        {
+          "title": "TMR OG3 Intensive Cream 에뮤오일 영양크림 <b>미국</b> 직수입<b>화장품</b> 30%",
+          "link": "https://smartstore.naver.com/main/products/2106475577",
+          "image": "https://shopping-phinf.pstatic.net/main_1201389/12013894744.2.jpg",
+          "lprice": "73500",
+          "hprice": "",
+          "mallName": "Tmrcosmetics",
+          "productId": "12013894744",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "TMR OG3 Intensive Cream 30g/에뮤오일 영양크림 <b>미국</b> 직수입<b>화장품</b> 30%",
+          "link": "https://shopping.naver.com/outlink/itemdetail/8063550573",
+          "image": "https://shopping-phinf.pstatic.net/main_8560805/85608050896.jpg",
+          "lprice": "73500",
+          "hprice": "",
+          "mallName": "TMRcosmetics",
+          "productId": "85608050896",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "조쉬 로즈브룩 데이크림 50ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+          "link": "https://smartstore.naver.com/main/products/8634290438",
+          "image": "https://shopping-phinf.pstatic.net/main_8617879/86178790761.jpg",
+          "lprice": "174300",
+          "hprice": "",
+          "mallName": "STEU",
+          "productId": "86178790761",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "조쉬 로즈브룩 데이크림 30ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+          "link": "https://smartstore.naver.com/main/products/8634286860",
+          "image": "https://shopping-phinf.pstatic.net/main_8617878/86178787183.jpg",
+          "lprice": "128400",
+          "hprice": "",
+          "mallName": "STEU",
+          "productId": "86178787183",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "조쉬 로즈브룩 데이크림 100ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+          "link": "https://smartstore.naver.com/main/products/8634293728",
+          "image": "https://shopping-phinf.pstatic.net/main_8617879/86178794051.jpg",
+          "lprice": "284600",
+          "hprice": "",
+          "mallName": "STEU",
+          "productId": "86178794051",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "[<b>미국</b>] E70 Rosacea Solve 주사비 및 피부를 위한 진정 페이스 모이스처라이저 - 알로에 베라 아몬드 오일 감초 및 카모마일 추출 <b>성분</b>",
+          "link": "https://smartstore.naver.com/main/products/11719923856",
+          "image": "https://shopping-phinf.pstatic.net/main_8926443/89264434323.jpg",
+          "lprice": "44000",
+          "hprice": "",
+          "mallName": "아팡몰",
+          "productId": "89264434323",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "유세린 Eucerin 습진 완화 크림 226g, Eczema Relief",
+          "link": "https://smartstore.naver.com/main/products/11275424415",
+          "image": "https://shopping-phinf.pstatic.net/main_8881993/88819934746.jpg",
+          "lprice": "23600",
+          "hprice": "",
+          "mallName": "매일의행복",
+          "productId": "88819934746",
+          "productType": "2",
+          "brand": "유세린",
+          "maker": "유세린",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "로레알파리스 에이지 퍼펙트 콜라겐 엑스퍼트 나이트크림 70g",
+          "link": "https://smartstore.naver.com/main/products/11303943194",
+          "image": "https://shopping-phinf.pstatic.net/main_8884845/88848453525.jpg",
+          "lprice": "29800",
+          "hprice": "",
+          "mallName": "매일의행복",
+          "productId": "88848453525",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "뉴트로지나 래피드 링클 리페어 레티놀 나이트 페이스 모이스처라이저 29ml",
+          "link": "https://smartstore.naver.com/main/products/9839548199",
+          "image": "https://shopping-phinf.pstatic.net/main_8738405/87384050472.jpg",
+          "lprice": "34300",
+          "hprice": "",
+          "mallName": "매일의행복",
+          "productId": "87384050472",
+          "productType": "2",
+          "brand": "뉴트로지나",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "로레알파리스 콜라겐 데일리 페이스 모이스처라이저 페이스 크림 96g",
+          "link": "https://smartstore.naver.com/main/products/11304074134",
+          "image": "https://shopping-phinf.pstatic.net/main_8884858/88848584465.jpg",
+          "lprice": "39800",
+          "hprice": "",
+          "mallName": "매일의행복",
+          "productId": "88848584465",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        }
+      ]
+    },
+    "category": {
+      "items": []
+    },
+    "web": {
+      "items": [],
+      "total": 0,
+      "keyword": "미국인기 화장품 성분",
+      "error": "'str' object has no attribute 'get'"
+    }
+  },
+  "unified_items": [
+    {
+      "title": "TMR OG3 Intensive Cream 에뮤오일 영양크림 <b>미국</b> 직수입<b>화장품</b> 30%",
+      "link": "https://smartstore.naver.com/main/products/2106475577",
+      "description": "가격: 73500원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "TMR OG3 Intensive Cream 에뮤오일 영양크림 <b>미국</b> 직수입<b>화장품</b> 30%",
+        "link": "https://smartstore.naver.com/main/products/2106475577",
+        "image": "https://shopping-phinf.pstatic.net/main_1201389/12013894744.2.jpg",
+        "lprice": "73500",
+        "hprice": "",
+        "mallName": "Tmrcosmetics",
+        "productId": "12013894744",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "73500",
+      "_source": "shopping"
+    },
+    {
+      "title": "TMR OG3 Intensive Cream 30g/에뮤오일 영양크림 <b>미국</b> 직수입<b>화장품</b> 30%",
+      "link": "https://shopping.naver.com/outlink/itemdetail/8063550573",
+      "description": "가격: 73500원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "TMR OG3 Intensive Cream 30g/에뮤오일 영양크림 <b>미국</b> 직수입<b>화장품</b> 30%",
+        "link": "https://shopping.naver.com/outlink/itemdetail/8063550573",
+        "image": "https://shopping-phinf.pstatic.net/main_8560805/85608050896.jpg",
+        "lprice": "73500",
+        "hprice": "",
+        "mallName": "TMRcosmetics",
+        "productId": "85608050896",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "73500",
+      "_source": "shopping"
+    },
+    {
+      "title": "조쉬 로즈브룩 데이크림 50ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+      "link": "https://smartstore.naver.com/main/products/8634290438",
+      "description": "가격: 174300원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "조쉬 로즈브룩 데이크림 50ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+        "link": "https://smartstore.naver.com/main/products/8634290438",
+        "image": "https://shopping-phinf.pstatic.net/main_8617879/86178790761.jpg",
+        "lprice": "174300",
+        "hprice": "",
+        "mallName": "STEU",
+        "productId": "86178790761",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "174300",
+      "_source": "shopping"
+    },
+    {
+      "title": "조쉬 로즈브룩 데이크림 30ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+      "link": "https://smartstore.naver.com/main/products/8634286860",
+      "description": "가격: 128400원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "조쉬 로즈브룩 데이크림 30ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+        "link": "https://smartstore.naver.com/main/products/8634286860",
+        "image": "https://shopping-phinf.pstatic.net/main_8617878/86178787183.jpg",
+        "lprice": "128400",
+        "hprice": "",
+        "mallName": "STEU",
+        "productId": "86178787183",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "128400",
+      "_source": "shopping"
+    },
+    {
+      "title": "조쉬 로즈브룩 데이크림 100ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+      "link": "https://smartstore.naver.com/main/products/8634293728",
+      "description": "가격: 284600원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "조쉬 로즈브룩 데이크림 100ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+        "link": "https://smartstore.naver.com/main/products/8634293728",
+        "image": "https://shopping-phinf.pstatic.net/main_8617879/86178794051.jpg",
+        "lprice": "284600",
+        "hprice": "",
+        "mallName": "STEU",
+        "productId": "86178794051",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "284600",
+      "_source": "shopping"
+    },
+    {
+      "title": "[<b>미국</b>] E70 Rosacea Solve 주사비 및 피부를 위한 진정 페이스 모이스처라이저 - 알로에 베라 아몬드 오일 감초 및 카모마일 추출 <b>성분</b>",
+      "link": "https://smartstore.naver.com/main/products/11719923856",
+      "description": "가격: 44000원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "[<b>미국</b>] E70 Rosacea Solve 주사비 및 피부를 위한 진정 페이스 모이스처라이저 - 알로에 베라 아몬드 오일 감초 및 카모마일 추출 <b>성분</b>",
+        "link": "https://smartstore.naver.com/main/products/11719923856",
+        "image": "https://shopping-phinf.pstatic.net/main_8926443/89264434323.jpg",
+        "lprice": "44000",
+        "hprice": "",
+        "mallName": "아팡몰",
+        "productId": "89264434323",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "44000",
+      "_source": "shopping"
+    },
+    {
+      "title": "유세린 Eucerin 습진 완화 크림 226g, Eczema Relief",
+      "link": "https://smartstore.naver.com/main/products/11275424415",
+      "description": "가격: 23600원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "유세린 Eucerin 습진 완화 크림 226g, Eczema Relief",
+        "link": "https://smartstore.naver.com/main/products/11275424415",
+        "image": "https://shopping-phinf.pstatic.net/main_8881993/88819934746.jpg",
+        "lprice": "23600",
+        "hprice": "",
+        "mallName": "매일의행복",
+        "productId": "88819934746",
+        "productType": "2",
+        "brand": "유세린",
+        "maker": "유세린",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "23600",
+      "_source": "shopping"
+    },
+    {
+      "title": "로레알파리스 에이지 퍼펙트 콜라겐 엑스퍼트 나이트크림 70g",
+      "link": "https://smartstore.naver.com/main/products/11303943194",
+      "description": "가격: 29800원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "로레알파리스 에이지 퍼펙트 콜라겐 엑스퍼트 나이트크림 70g",
+        "link": "https://smartstore.naver.com/main/products/11303943194",
+        "image": "https://shopping-phinf.pstatic.net/main_8884845/88848453525.jpg",
+        "lprice": "29800",
+        "hprice": "",
+        "mallName": "매일의행복",
+        "productId": "88848453525",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "29800",
+      "_source": "shopping"
+    },
+    {
+      "title": "뉴트로지나 래피드 링클 리페어 레티놀 나이트 페이스 모이스처라이저 29ml",
+      "link": "https://smartstore.naver.com/main/products/9839548199",
+      "description": "가격: 34300원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "뉴트로지나 래피드 링클 리페어 레티놀 나이트 페이스 모이스처라이저 29ml",
+        "link": "https://smartstore.naver.com/main/products/9839548199",
+        "image": "https://shopping-phinf.pstatic.net/main_8738405/87384050472.jpg",
+        "lprice": "34300",
+        "hprice": "",
+        "mallName": "매일의행복",
+        "productId": "87384050472",
+        "productType": "2",
+        "brand": "뉴트로지나",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "34300",
+      "_source": "shopping"
+    },
+    {
+      "title": "로레알파리스 콜라겐 데일리 페이스 모이스처라이저 페이스 크림 96g",
+      "link": "https://smartstore.naver.com/main/products/11304074134",
+      "description": "가격: 39800원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "로레알파리스 콜라겐 데일리 페이스 모이스처라이저 페이스 크림 96g",
+        "link": "https://smartstore.naver.com/main/products/11304074134",
+        "image": "https://shopping-phinf.pstatic.net/main_8884858/88848584465.jpg",
+        "lprice": "39800",
+        "hprice": "",
+        "mallName": "매일의행복",
+        "productId": "88848584465",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "39800",
+      "_source": "shopping"
+    }
+  ],
+  "statistics": {
+    "total_sources": 4,
+    "total_items": 10,
+    "items_by_source": {
+      "blog": 0,
+      "shopping": 10,
+      "category": 0,
+      "web": 0
+    },
+    "source_contribution": {
+      "blog": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "shopping": {
+        "count": 10,
+        "percentage": 100.0
+      },
+      "category": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "web": {
+        "count": 0,
+        "percentage": 0.0
+      }
+    }
+  },
+  "insights": {
+    "dominant_sources": [
+      [
+        "shopping",
+        10
+      ]
+    ],
+    "content_diversity": "low",
+    "key_findings": []
+  },
+  "collection_metadata": {
+    "keyword": "미국인기 화장품 성분",
+    "timestamp": "2025-05-29T09:35:43.039265",
+    "target_sources": [
+      "blog",
+      "shopping",
+      "trend",
+      "shopping_insight",
+      "category",
+      "web"
+    ],
+    "successful_sources": [
+      "blog",
+      "shopping",
+      "category",
+      "web"
+    ],
+    "failed_sources": [
+      "trend",
+      "shopping_insight"
+    ],
+    "collection_stats": {
+      "blog": {
+        "items_count": 0,
+        "total_available": 0
+      },
+      "shopping": {
+        "items_count": 10,
+        "total_available": 137990
+      },
+      "category": {
+        "items_count": 0,
+        "total_available": 0
+      },
+      "web": {
+        "items_count": 0,
+        "total_available": 0
+      }
+    }
+  },
+  "integration_metadata": {
+    "deduplication_enabled": true,
+    "normalization_enabled": true,
+    "integration_timestamp": "2025-05-29T09:35:43.281357",
+    "total_sources": 6,
+    "successful_sources": 4,
+    "total_items": 10
+  },
+  "mapping_confidence": 1.0,
+  "metadata": {
+    "search_time": "2025-05-29T09:35:43.281478",
+    "query_type": "keyword",
+    "keyword": "미국인기 화장품 성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\integrated\\2025-05-29\\20250529_093543_naver_integrated_미국인기_화장품_성분.json",
+    "data_type": "integrated"
+  },
+  "api_module": "integrated",
+  "service_type": "integrated"
+}

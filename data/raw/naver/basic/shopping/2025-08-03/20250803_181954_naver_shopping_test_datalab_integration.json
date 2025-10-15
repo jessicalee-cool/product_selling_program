@@ -1,0 +1,21 @@
+{
+  "lastBuildDate": "Sun, 03 Aug 2025 18:19:56 +0900",
+  "total": 0,
+  "start": 1,
+  "display": 0,
+  "items": [],
+  "metadata": {
+    "mapping_confidence": 0.0,
+    "price_range": {},
+    "search_time": "2025-08-03T18:19:54.690719",
+    "query_type": "keyword",
+    "keyword": "test_datalab_integration",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping\\2025-08-03\\20250803_181954_naver_shopping_test_datalab_integration.json",
+    "data_type": "shopping"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "shopping",
+  "service_type": "shop"
+}

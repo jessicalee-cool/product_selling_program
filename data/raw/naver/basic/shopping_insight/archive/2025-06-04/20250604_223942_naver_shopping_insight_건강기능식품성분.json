@@ -1,0 +1,241 @@
+{
+  "success": true,
+  "data": [
+    {
+      "title": "건강기능식품성분",
+      "category": [
+        "50000006"
+      ],
+      "data": [
+        {
+          "period": "2025-05-05",
+          "ratio": 80.18926
+        },
+        {
+          "period": "2025-05-06",
+          "ratio": 93.86379
+        },
+        {
+          "period": "2025-05-07",
+          "ratio": 98.98257
+        },
+        {
+          "period": "2025-05-08",
+          "ratio": 93.91987
+        },
+        {
+          "period": "2025-05-09",
+          "ratio": 88.89543
+        },
+        {
+          "period": "2025-05-10",
+          "ratio": 83.98956
+        },
+        {
+          "period": "2025-05-11",
+          "ratio": 89.81481
+        },
+        {
+          "period": "2025-05-12",
+          "ratio": 100
+        },
+        {
+          "period": "2025-05-13",
+          "ratio": 96.89525
+        },
+        {
+          "period": "2025-05-14",
+          "ratio": 94.7621
+        },
+        {
+          "period": "2025-05-15",
+          "ratio": 93.89777
+        },
+        {
+          "period": "2025-05-16",
+          "ratio": 80.89054
+        },
+        {
+          "period": "2025-05-17",
+          "ratio": 73.57499
+        },
+        {
+          "period": "2025-05-18",
+          "ratio": 82.32023
+        },
+        {
+          "period": "2025-05-19",
+          "ratio": 92.21048
+        },
+        {
+          "period": "2025-05-20",
+          "ratio": 90.02042
+        },
+        {
+          "period": "2025-05-21",
+          "ratio": 87.9329
+        },
+        {
+          "period": "2025-05-22",
+          "ratio": 85.72124
+        },
+        {
+          "period": "2025-05-23",
+          "ratio": 77.55142
+        },
+        {
+          "period": "2025-05-24",
+          "ratio": 73.44878
+        },
+        {
+          "period": "2025-05-25",
+          "ratio": 79.64624
+        },
+        {
+          "period": "2025-05-26",
+          "ratio": 90.67584
+        },
+        {
+          "period": "2025-05-27",
+          "ratio": 88.07598
+        },
+        {
+          "period": "2025-05-28",
+          "ratio": 86.10969
+        },
+        {
+          "period": "2025-05-29",
+          "ratio": 83.66499
+        },
+        {
+          "period": "2025-05-30",
+          "ratio": 73.86297
+        },
+        {
+          "period": "2025-05-31",
+          "ratio": 68.07077
+        },
+        {
+          "period": "2025-06-01",
+          "ratio": 81.41382
+        },
+        {
+          "period": "2025-06-02",
+          "ratio": 85.982
+        },
+        {
+          "period": "2025-06-03",
+          "ratio": 81.21521
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "search_time": "2025-06-04T22:39:42.559529",
+    "query_type": "keyword",
+    "keyword": "건강기능식품성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-06-04\\20250604_223942_naver_shopping_insight_건강기능식품성분.json",
+    "data_type": "shopping_insight"
+  },
+  "trend_analysis": {
+    "data_points": 30,
+    "start_date": "2025-05-05",
+    "end_date": "2025-06-03",
+    "min_value": 68.07077,
+    "max_value": 100.0,
+    "avg_value": 85.919964,
+    "std_dev": 8.038065764736242,
+    "volatility": 0.09355294614341601,
+    "trend_direction": "하락",
+    "growth_rate": -11.01,
+    "trend_slope": -0.48045873192435945,
+    "trend_strength": "약함",
+    "recent_trend": {
+      "avg": 80.04563571428571,
+      "growth": -5.684006062500053,
+      "volatility": 0.08380094026955273
+    }
+  },
+  "pattern_analysis": {
+    "weekly_pattern": {
+      "월": {
+        "avg": 89.81,
+        "count": 5
+      },
+      "화": {
+        "avg": 90.01,
+        "count": 5
+      },
+      "수": {
+        "avg": 91.95,
+        "count": 4
+      },
+      "목": {
+        "avg": 89.3,
+        "count": 4
+      },
+      "금": {
+        "avg": 80.3,
+        "count": 4
+      },
+      "토": {
+        "avg": 74.77,
+        "count": 4
+      },
+      "일": {
+        "avg": 83.3,
+        "count": 4
+      }
+    },
+    "peak_days": [
+      "수"
+    ],
+    "low_days": [
+      "토"
+    ],
+    "cyclical_pattern": "안정적"
+  },
+  "predictions": {
+    "next_day": 79.57,
+    "next_week": 76.68,
+    "confidence": "높음",
+    "method": "단순이동평균",
+    "next_day_range": {
+      "min": 71.53,
+      "max": 87.61
+    },
+    "next_week_range": {
+      "min": 64.62,
+      "max": 88.74
+    }
+  },
+  "composite_metrics": {
+    "trend_score": 20,
+    "stability_score": 90,
+    "momentum_score": 30,
+    "overall_score": 44,
+    "market_phase": "조정기"
+  },
+  "trend_summary": {
+    "main_trend": "하락 트렌드 (-11.0% 감소)",
+    "key_insights": [
+      "매우 안정적인 검색량",
+      "주요 검색일: 수"
+    ],
+    "recommendations": [
+      "단기적으로 주의 필요"
+    ],
+    "risk_level": "높음"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 1.0,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

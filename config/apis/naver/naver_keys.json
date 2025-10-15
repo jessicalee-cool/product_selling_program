@@ -1,0 +1,70 @@
+{
+  "rotation_settings": {
+    "daily_limit_per_key": {
+      "search": 25000,
+      "datalab": 1000
+    },
+    "max_retries": 3,
+    "retry_delay": 2,
+    "exponential_backoff": true,
+    "error_threshold": 5,
+    "reset_time": "00:00:00",
+    "load_balancing": "round_robin",
+    "health_check_interval": 300
+  },
+  "keys": [
+    {
+      "id": "naver-key-1",
+      "client_id": "iYPzOWiVljL3rsShBN0Q",
+      "client_secret": "W6gf3NnO9U",
+      "daily_usage": 20,
+      "last_used": "2025-08-24T17:38:33.959645",
+      "is_active": false,
+      "error_count": 5,
+      "priority": 1,
+      "daily_usage_datalab": 0,
+      "daily_usage_search": 20,
+      "last_error": {
+        "type": "NaverAPIError",
+        "code": 404,
+        "time": "2025-08-24T17:38:34.012841"
+      }
+    },
+    {
+      "id": "naver-key-2",
+      "client_id": "Irbk9iuqaalapICghgky",
+      "client_secret": "TzSI4lYgrw",
+      "daily_usage": 0,
+      "last_used": null,
+      "is_active": true,
+      "error_count": 0,
+      "priority": 2,
+      "daily_usage_datalab": 0,
+      "daily_usage_search": 0
+    },
+    {
+      "id": "naver-key-3",
+      "client_id": "I8o3WA3y5hf2TtJ1daEA",
+      "client_secret": "h5MXLAsTgS",
+      "daily_usage": 0,
+      "last_used": null,
+      "is_active": true,
+      "error_count": 0,
+      "priority": 3,
+      "daily_usage_datalab": 0,
+      "daily_usage_search": 0
+    },
+    {
+      "id": "naver-key-4",
+      "client_id": "fnucy8Ga6IVxCBPwTslP",
+      "client_secret": "Na2li2gjiJ",
+      "daily_usage": 0,
+      "last_used": null,
+      "is_active": true,
+      "error_count": 0,
+      "priority": 4,
+      "daily_usage_datalab": 0,
+      "daily_usage_search": 0
+    }
+  ]
+}

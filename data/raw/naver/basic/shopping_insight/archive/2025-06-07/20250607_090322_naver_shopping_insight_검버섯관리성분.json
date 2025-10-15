@@ -1,0 +1,620 @@
+{
+  "success": true,
+  "data": [
+    {
+      "title": "검버섯관리성분",
+      "category": [
+        "50000000"
+      ],
+      "data": [
+        {
+          "period": "2025-05-08",
+          "ratio": 81.31613
+        },
+        {
+          "period": "2025-05-09",
+          "ratio": 79.99647
+        },
+        {
+          "period": "2025-05-10",
+          "ratio": 90.44509
+        },
+        {
+          "period": "2025-05-11",
+          "ratio": 100
+        },
+        {
+          "period": "2025-05-12",
+          "ratio": 88.93937
+        },
+        {
+          "period": "2025-05-13",
+          "ratio": 91.1595
+        },
+        {
+          "period": "2025-05-14",
+          "ratio": 90.99536
+        },
+        {
+          "period": "2025-05-15",
+          "ratio": 81.9942
+        },
+        {
+          "period": "2025-05-16",
+          "ratio": 78.07709
+        },
+        {
+          "period": "2025-05-17",
+          "ratio": 85.16987
+        },
+        {
+          "period": "2025-05-18",
+          "ratio": 96.40727
+        },
+        {
+          "period": "2025-05-19",
+          "ratio": 84.20727
+        },
+        {
+          "period": "2025-05-20",
+          "ratio": 88.47857
+        },
+        {
+          "period": "2025-05-21",
+          "ratio": 94.55887
+        },
+        {
+          "period": "2025-05-22",
+          "ratio": 87.65625
+        },
+        {
+          "period": "2025-05-23",
+          "ratio": 78.27621
+        },
+        {
+          "period": "2025-05-24",
+          "ratio": 84.8658
+        },
+        {
+          "period": "2025-05-25",
+          "ratio": 95.17489
+        },
+        {
+          "period": "2025-05-26",
+          "ratio": 85.18882
+        },
+        {
+          "period": "2025-05-27",
+          "ratio": 85.70181
+        },
+        {
+          "period": "2025-05-28",
+          "ratio": 83.30263
+        },
+        {
+          "period": "2025-05-29",
+          "ratio": 79.0547
+        },
+        {
+          "period": "2025-05-30",
+          "ratio": 73.23155
+        },
+        {
+          "period": "2025-05-31",
+          "ratio": 82.41827
+        },
+        {
+          "period": "2025-06-01",
+          "ratio": 98.5174
+        },
+        {
+          "period": "2025-06-02",
+          "ratio": 79.01488
+        },
+        {
+          "period": "2025-06-03",
+          "ratio": 96.77827
+        },
+        {
+          "period": "2025-06-04",
+          "ratio": 78.36338
+        },
+        {
+          "period": "2025-06-05",
+          "ratio": 73.09033
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source": "naver",
+    "type": "shopping_insight",
+    "category_id": "50000000",
+    "keyword": "검버섯관리성분",
+    "start_date": "2025-05-08",
+    "end_date": "2025-06-07",
+    "gender": "",
+    "ages": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60"
+    ],
+    "device": "",
+    "collected_at": "2025-06-07T09:03:22.777864",
+    "data_points": 29,
+    "category_info": {
+      "id": "50000000",
+      "name": "패션의류",
+      "type": "main",
+      "data": {
+        "id": "fashion_clothing",
+        "naver_id": "50000000",
+        "description": "의류 및 패션 아이템",
+        "enabled": true,
+        "priority": 1,
+        "subcategories": {
+          "여성의류": {
+            "id": "women_clothing",
+            "naver_id": "50000000_women_clothing",
+            "keywords": [
+              "여성",
+              "여성복",
+              "여성의류"
+            ],
+            "enabled": true
+          },
+          "남성의류": {
+            "id": "men_clothing",
+            "naver_id": "50000000_men_clothing",
+            "keywords": [
+              "남성",
+              "남성복",
+              "남성의류"
+            ],
+            "enabled": true
+          },
+          "아우터": {
+            "id": "outerwear",
+            "naver_id": "50000000_outerwear",
+            "keywords": [
+              "자켓",
+              "코트",
+              "패딩",
+              "점퍼"
+            ],
+            "enabled": true
+          },
+          "상의": {
+            "id": "tops",
+            "naver_id": "50000000_tops",
+            "keywords": [
+              "티셔츠",
+              "블라우스",
+              "셔츠",
+              "니트",
+              "맨투맨"
+            ],
+            "enabled": true
+          },
+          "하의": {
+            "id": "bottoms",
+            "naver_id": "50000000_bottoms",
+            "keywords": [
+              "바지",
+              "청바지",
+              "스커트",
+              "레깅스"
+            ],
+            "enabled": true
+          },
+          "원피스": {
+            "id": "dresses",
+            "naver_id": "50000000_dresses",
+            "keywords": [
+              "드레스",
+              "원피스"
+            ],
+            "enabled": true
+          },
+          "언더웨어": {
+            "id": "underwear",
+            "naver_id": "50000000_underwear",
+            "keywords": [
+              "속옷",
+              "브라",
+              "팬티",
+              "란제리"
+            ],
+            "enabled": true
+          }
+        }
+      },
+      "platform_mappings": {
+        "kakao": null
+      },
+      "search_config": {
+        "sort": "date",
+        "filter": "medium",
+        "item_count": 40,
+        "demographics": {
+          "gender": "a",
+          "age": [
+            "20",
+            "30"
+          ]
+        },
+        "api_parameters": {
+          "pageable": true,
+          "display": 40,
+          "start": 1,
+          "sort": "date",
+          "filter": ""
+        },
+        "advanced_options": {
+          "exclude_keywords": [
+            "가품",
+            "모조품",
+            "이월상품"
+          ],
+          "minimum_price": 5000,
+          "maximum_price": 1000000,
+          "include_shipping": true,
+          "include_reviews": true,
+          "popularity_threshold": 75
+        },
+        "category_id": "50000000",
+        "search_type": "패션"
+      },
+      "demographics": {
+        "주요연령대": [
+          "10대",
+          "20대",
+          "30대",
+          "40대"
+        ],
+        "주요성별": "공통",
+        "보조연령대": [],
+        "보조성별": "",
+        "age_codes": {
+          "10대": [
+            "1",
+            "2"
+          ],
+          "20대": [
+            "3",
+            "4"
+          ],
+          "30대": [
+            "5",
+            "6"
+          ],
+          "40대": [
+            "7",
+            "8"
+          ]
+        },
+        "advanced_metrics": {
+          "소득수준": "중상",
+          "교육수준": "고졸이상",
+          "관심사": [
+            "패션",
+            "트렌드",
+            "뷰티"
+          ],
+          "구매빈도": "월 2회",
+          "평균지출": 180000
+        },
+        "category_id": "50000000"
+      },
+      "price_ranges": {
+        "price_category": "중가",
+        "price_category_info": {
+          "range": "₩50,001~₩200,000",
+          "min": 50001,
+          "max": 200000,
+          "display_name": "5만원~20만원",
+          "api_parameter": "50001:200000"
+        },
+        "typical_range": {
+          "min": 50001,
+          "max": 200000,
+          "median": 100000
+        },
+        "sub_ranges": {
+          "보급형": {
+            "range": "₩50,001~₩80,000",
+            "min": 50001,
+            "max": 80000
+          },
+          "중급형": {
+            "range": "₩80,001~₩150,000",
+            "min": 80001,
+            "max": 150000
+          },
+          "프리미엄": {
+            "range": "₩150,001~₩200,000",
+            "min": 150001,
+            "max": 200000
+          }
+        },
+        "trending": "안정",
+        "category_id": "50000000",
+        "api_parameter": "50001:200000"
+      },
+      "hierarchy": {
+        "parent_id": null,
+        "children": [
+          "50000000_women_clothing",
+          "50000000_men_clothing",
+          "50000000_outerwear",
+          "50000000_tops",
+          "50000000_bottoms"
+        ],
+        "siblings": [],
+        "level": 0,
+        "path": [
+          "50000000"
+        ],
+        "is_root": true,
+        "is_leaf": false
+      },
+      "enhanced": {
+        "search_settings": {},
+        "attributes": {},
+        "collection_interval": {},
+        "keywords": []
+      }
+    },
+    "search_time": "2025-06-07T09:03:22.779043",
+    "query_type": "keyword",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-06-07\\20250607_090322_naver_shopping_insight_검버섯관리성분.json",
+    "data_type": "shopping_insight"
+  },
+  "expansion_type": "none",
+  "expansion_info": {
+    "type": "none",
+    "original_keyword": "검버섯관리성분",
+    "expanded_count": 0,
+    "group_count": 1,
+    "group_size": 0,
+    "expansion_method": "category_based"
+  },
+  "group_results": {
+    "검버섯관리성분_원본": {
+      "keywords": [
+        "검버섯관리성분"
+      ],
+      "data": [
+        {
+          "title": "검버섯관리성분",
+          "category": [
+            "50000000"
+          ],
+          "data": [
+            {
+              "period": "2025-05-08",
+              "ratio": 81.31613
+            },
+            {
+              "period": "2025-05-09",
+              "ratio": 79.99647
+            },
+            {
+              "period": "2025-05-10",
+              "ratio": 90.44509
+            },
+            {
+              "period": "2025-05-11",
+              "ratio": 100
+            },
+            {
+              "period": "2025-05-12",
+              "ratio": 88.93937
+            },
+            {
+              "period": "2025-05-13",
+              "ratio": 91.1595
+            },
+            {
+              "period": "2025-05-14",
+              "ratio": 90.99536
+            },
+            {
+              "period": "2025-05-15",
+              "ratio": 81.9942
+            },
+            {
+              "period": "2025-05-16",
+              "ratio": 78.07709
+            },
+            {
+              "period": "2025-05-17",
+              "ratio": 85.16987
+            },
+            {
+              "period": "2025-05-18",
+              "ratio": 96.40727
+            },
+            {
+              "period": "2025-05-19",
+              "ratio": 84.20727
+            },
+            {
+              "period": "2025-05-20",
+              "ratio": 88.47857
+            },
+            {
+              "period": "2025-05-21",
+              "ratio": 94.55887
+            },
+            {
+              "period": "2025-05-22",
+              "ratio": 87.65625
+            },
+            {
+              "period": "2025-05-23",
+              "ratio": 78.27621
+            },
+            {
+              "period": "2025-05-24",
+              "ratio": 84.8658
+            },
+            {
+              "period": "2025-05-25",
+              "ratio": 95.17489
+            },
+            {
+              "period": "2025-05-26",
+              "ratio": 85.18882
+            },
+            {
+              "period": "2025-05-27",
+              "ratio": 85.70181
+            },
+            {
+              "period": "2025-05-28",
+              "ratio": 83.30263
+            },
+            {
+              "period": "2025-05-29",
+              "ratio": 79.0547
+            },
+            {
+              "period": "2025-05-30",
+              "ratio": 73.23155
+            },
+            {
+              "period": "2025-05-31",
+              "ratio": 82.41827
+            },
+            {
+              "period": "2025-06-01",
+              "ratio": 98.5174
+            },
+            {
+              "period": "2025-06-02",
+              "ratio": 79.01488
+            },
+            {
+              "period": "2025-06-03",
+              "ratio": 96.77827
+            },
+            {
+              "period": "2025-06-04",
+              "ratio": 78.36338
+            },
+            {
+              "period": "2025-06-05",
+              "ratio": 73.09033
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "group_count": 1,
+  "trend_analysis": {
+    "data_points": 29,
+    "start_date": "2025-05-08",
+    "end_date": "2025-06-05",
+    "min_value": 73.09033,
+    "max_value": 100.0,
+    "avg_value": 85.94414655172413,
+    "std_dev": 7.394271647223794,
+    "volatility": 0.08603577956031791,
+    "trend_direction": "하락",
+    "growth_rate": -6.65,
+    "trend_slope": -0.21589826600985146,
+    "trend_strength": "약함",
+    "recent_trend": {
+      "avg": 83.05915428571429,
+      "growth": -0.19284038095602798,
+      "volatility": 0.1264587220486759
+    }
+  },
+  "pattern_analysis": {
+    "weekly_pattern": {
+      "월": {
+        "avg": 84.34,
+        "count": 4
+      },
+      "화": {
+        "avg": 90.53,
+        "count": 4
+      },
+      "수": {
+        "avg": 86.81,
+        "count": 4
+      },
+      "목": {
+        "avg": 80.62,
+        "count": 5
+      },
+      "금": {
+        "avg": 77.4,
+        "count": 4
+      },
+      "토": {
+        "avg": 85.72,
+        "count": 4
+      },
+      "일": {
+        "avg": 97.52,
+        "count": 4
+      }
+    },
+    "peak_days": [
+      "일"
+    ],
+    "low_days": [
+      "금"
+    ],
+    "cyclical_pattern": "안정적"
+  },
+  "predictions": {
+    "next_day": 82.84,
+    "next_week": 81.55,
+    "confidence": "높음",
+    "method": "단순이동평균",
+    "next_day_range": {
+      "min": 75.45,
+      "max": 90.23
+    },
+    "next_week_range": {
+      "min": 70.46,
+      "max": 92.64
+    }
+  },
+  "composite_metrics": {
+    "trend_score": 40,
+    "stability_score": 90,
+    "momentum_score": 50,
+    "overall_score": 58,
+    "market_phase": "조정기"
+  },
+  "trend_summary": {
+    "main_trend": "하락 트렌드 (-6.7% 감소)",
+    "key_insights": [
+      "매우 안정적인 검색량",
+      "주요 검색일: 일"
+    ],
+    "recommendations": [
+      "단기적으로 주의 필요"
+    ],
+    "risk_level": "높음"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

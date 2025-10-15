@@ -1,0 +1,128 @@
+{
+  "success": true,
+  "results": {
+    "육아용품": {
+      "avg_score": 87.7,
+      "min_value": 82.30519,
+      "max_value": 100,
+      "data_points": 6,
+      "values": [
+        83.76623,
+        82.30519,
+        87.98701,
+        85.87662,
+        100,
+        86.52597
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 82.30519,
+        "max_value": 100,
+        "avg_value": 87.7,
+        "std_dev": 6.33,
+        "volatility": 0.072,
+        "data_points": 6,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 7.2,
+        "trend_strength": "보통",
+        "trend_slope": 1.851,
+        "recent_trend": {
+          "growth": -13.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 83,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "육아용품": {
+      "avg_score": 87.7,
+      "min_value": 82.30519,
+      "max_value": 100,
+      "data_points": 6,
+      "values": [
+        83.76623,
+        82.30519,
+        87.98701,
+        85.87662,
+        100,
+        86.52597
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 82.30519,
+        "max_value": 100,
+        "avg_value": 87.7,
+        "std_dev": 6.33,
+        "volatility": 0.072,
+        "data_points": 6,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 7.2,
+        "trend_strength": "보통",
+        "trend_slope": 1.851,
+        "recent_trend": {
+          "growth": -13.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 83,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "육아용품",
+      "avg_score": 87.7,
+      "priority_score": 83,
+      "trend_direction": "상승",
+      "stability": "높음"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "육아용품"
+    ],
+    "period": "2025-06-23 ~ 2025-08-04",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-04T13:33:20.176387",
+    "search_time": "2025-08-04T13:33:20.176405",
+    "query_type": "keyword",
+    "keyword": "육아용품",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-04\\20250804_133320_naver_datalab_육아용품.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

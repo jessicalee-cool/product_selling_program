@@ -1,0 +1,41 @@
+{
+  "expansion_info": {
+    "type": "ingredient",
+    "original_keyword": "화장품성분",
+    "group_count": 40,
+    "expanded_count": 200,
+    "group_size": 5,
+    "expansion_method": "multi_call_ingredient",
+    "source": "recovery_from_save",
+    "data_type": "trend"
+  },
+  "startDate": "2025-07-21",
+  "endDate": "2025-08-20",
+  "timeUnit": "week",
+  "keywordGroups": [],
+  "results": [],
+  "multi_call_info": {
+    "total_calls": 8,
+    "total_groups": 40,
+    "total_results": 0,
+    "calls_per_group": 5
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.8,
+  "metadata": {
+    "search_time": "2025-08-20T21:21:32.329167",
+    "query_type": "keyword",
+    "keyword": "화장품성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-20\\20250820_212132_naver_trend_화장품성분.json",
+    "data_type": "trend"
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

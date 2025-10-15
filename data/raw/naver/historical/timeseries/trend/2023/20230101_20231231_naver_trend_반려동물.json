@@ -1,0 +1,272 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "반려동물",
+      "keywords": [
+        "반려동물"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 65.61056
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 74.36743
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 80.33003
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 71.26512
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 70.38503
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 83.60836
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 82.57425
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 79.58195
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 87.59075
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 73.48734
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 80.85808
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 85.0165
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 91.85918
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 84.81848
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 93.13531
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 93.77337
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 90.58305
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 95.75357
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 84.33443
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 100
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 91.81518
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 88.55885
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 90.45104
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 86.55665
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 83.0363
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 74.74147
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 72.21122
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 72.38723
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 74.10341
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 69.26292
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 66.0726
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 66.55665
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 80.83608
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 71.72717
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 73.0253
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 78.15181
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 78.34983
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 78.28382
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 75.90759
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 63.76237
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 65.65456
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 75.42354
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 81.18811
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 76.17161
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 77.0077
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 74.14741
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 70.47304
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 73.13531
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 71.48514
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 72.38723
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 69.76897
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 57.82178
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 54.63146
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:12:20.567456",
+    "query_type": "keyword",
+    "keyword": "반려동물",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_반려동물.json",
+    "api_module": "trend",
+    "safe_keyword": "반려동물",
+    "collected_at": "2025-07-29T22:12:20.568018",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

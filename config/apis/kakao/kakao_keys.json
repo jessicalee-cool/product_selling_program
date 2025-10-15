@@ -1,0 +1,53 @@
+{
+  "rotation_settings": {
+    "daily_limit_per_key": 30000,
+    "max_retries": 3,
+    "retry_delay": 1.5,
+    "exponential_backoff": true,
+    "error_threshold": 5,
+    "reset_time": "00:00:00"
+  },
+  "keys": [
+    {
+      "id": "kakao-key-1",
+      "api_key": "688b5fb418bba2ba12fbb479b1218950",
+      "rest_api_key": "688b5fb418bba2ba12fbb479b1218950",
+      "admin_key": "49bea25a2f012236632cac516b18b599",
+      "javascript_key": "263923ecb2108920d6c10973f48a422c",
+      "native_app_key": "8b8fd36053bacb64bf5022875305f4f",
+      "access_token": "x97cbCAPElLJ5wgcg0OqcxB0u7P25EhhAAAAAQoXFmIAAAGWkHSNCG1lzvpaqIEo",
+      "refresh_token": "6ZVKSAfVshAEmwAIodQCtj7NDr2idYVPAAAAAgoXFmIAAAGWkHSNBG1lzvpaqIEo",
+      "token_expires_at": "2025-05-03T01:04:58.884497",
+      "token_expires_in": 21599,
+      "refresh_token_expires_in": 5183999,
+      "last_refresh": "2025-05-02T19:04:59.000Z",
+      "daily_usage": 0,
+      "last_used": "2025-06-09T16:48:44.314828",
+      "is_active": true,
+      "error_count": 0,
+      "last_error": null,
+      "priority": 1,
+      "daily_usage_search": 0
+    },
+    {
+      "id": "kakao-key-2",
+      "api_key": "1dfd476033e203e89a98ee9ad055d2f2",
+      "rest_api_key": "1dfd476033e203e89a98ee9ad055d2f2",
+      "admin_key": "49bea25a2f012236632cac516b18b599",
+      "javascript_key": "263923ecb2108920d6c10973f48a422c",
+      "native_app_key": "8b8fd36053bacb64bf5022875305f4f",
+      "access_token": "fdO-ktyZL6Ix_j9E_dwfSjnbvSl9qeIYAAAAAQoXAc8AAAGWj9n6KW1lzvpaqIEo",
+      "refresh_token": "NUJ6Aslyj5c0JA3GI2okf2aiyuqkPjl5AAAAAgoXAc8AAAGWj9n6Im1lzvpaqIEo",
+      "token_expires_at": "2025-05-02T13:22:29.000Z",
+      "token_expires_in": 21599,
+      "refresh_token_expires_in": 5183999,
+      "last_refresh": "2025-05-02T07:22:29.000Z",
+      "daily_usage": 0,
+      "last_used": null,
+      "is_active": true,
+      "error_count": 0,
+      "last_error": null,
+      "priority": 2
+    }
+  ]
+}

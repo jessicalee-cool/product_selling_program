@@ -1,0 +1,145 @@
+{
+  "success": true,
+  "data": [
+    {
+      "title": "화장품 인기성분",
+      "category": [
+        "50000002"
+      ],
+      "data": [
+        {
+          "period": "2025-04-30",
+          "ratio": 83.18486
+        },
+        {
+          "period": "2025-05-01",
+          "ratio": 91.99805
+        },
+        {
+          "period": "2025-05-02",
+          "ratio": 81.26091
+        },
+        {
+          "period": "2025-05-03",
+          "ratio": 81.74104
+        },
+        {
+          "period": "2025-05-04",
+          "ratio": 80.79624
+        },
+        {
+          "period": "2025-05-05",
+          "ratio": 86.55401
+        },
+        {
+          "period": "2025-05-06",
+          "ratio": 98.79129
+        },
+        {
+          "period": "2025-05-07",
+          "ratio": 97.16442
+        },
+        {
+          "period": "2025-05-08",
+          "ratio": 95.53286
+        },
+        {
+          "period": "2025-05-09",
+          "ratio": 90.50271
+        },
+        {
+          "period": "2025-05-10",
+          "ratio": 89.84091
+        },
+        {
+          "period": "2025-05-11",
+          "ratio": 99.51346
+        },
+        {
+          "period": "2025-05-12",
+          "ratio": 100
+        },
+        {
+          "period": "2025-05-13",
+          "ratio": 96.20095
+        },
+        {
+          "period": "2025-05-14",
+          "ratio": 91.93746
+        },
+        {
+          "period": "2025-05-15",
+          "ratio": 86.18673
+        },
+        {
+          "period": "2025-05-16",
+          "ratio": 75.76321
+        },
+        {
+          "period": "2025-05-17",
+          "ratio": 72.45508
+        },
+        {
+          "period": "2025-05-18",
+          "ratio": 83.65603
+        },
+        {
+          "period": "2025-05-19",
+          "ratio": 85.94523
+        },
+        {
+          "period": "2025-05-20",
+          "ratio": 83.01077
+        },
+        {
+          "period": "2025-05-21",
+          "ratio": 80.62429
+        },
+        {
+          "period": "2025-05-22",
+          "ratio": 79.60396
+        },
+        {
+          "period": "2025-05-23",
+          "ratio": 71.68917
+        },
+        {
+          "period": "2025-05-24",
+          "ratio": 68.8952
+        },
+        {
+          "period": "2025-05-25",
+          "ratio": 76.96413
+        },
+        {
+          "period": "2025-05-26",
+          "ratio": 79.65004
+        },
+        {
+          "period": "2025-05-27",
+          "ratio": 77.12766
+        },
+        {
+          "period": "2025-05-28",
+          "ratio": 74.39055
+        },
+        {
+          "period": "2025-05-29",
+          "ratio": 71.59146
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "search_time": "2025-05-30T15:47:18.201486",
+    "query_type": "keyword",
+    "keyword": "화장품 인기성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-05-30\\20250530_154718_naver_shopping_insight_화장품_인기성분.json",
+    "data_type": "shopping_insight"
+  },
+  "mapping_confidence": 1.0,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

@@ -1,0 +1,129 @@
+[
+  {
+    "timestamp": "2025-05-02T18:02:47.244775",
+    "event_type": "validation",
+    "token_id": "kakao-key-1",
+    "details": {
+      "status": "expired",
+      "error": "토큰이 만료됨"
+    }
+  },
+  {
+    "timestamp": "2025-05-02T18:02:53.543369",
+    "event_type": "refresh",
+    "token_id": "kakao-key-1",
+    "details": {
+      "success": false,
+      "error": "최대 시도 횟수(3)를 초과하여 갱신 실패"
+    }
+  },
+  {
+    "timestamp": "2025-05-02T18:02:53.545481",
+    "event_type": "validation",
+    "token_id": "kakao-key-1",
+    "details": {
+      "status": "expired",
+      "error": "토큰이 만료됨"
+    }
+  },
+  {
+    "timestamp": "2025-05-02T18:02:59.769745",
+    "event_type": "refresh",
+    "token_id": "kakao-key-1",
+    "details": {
+      "success": false,
+      "error": "최대 시도 횟수(3)를 초과하여 갱신 실패"
+    }
+  },
+  {
+    "timestamp": "2025-05-02T18:03:06.050987",
+    "event_type": "refresh",
+    "token_id": "kakao-key-1",
+    "details": {
+      "success": false,
+      "error": "최대 시도 횟수(3)를 초과하여 갱신 실패"
+    }
+  },
+  {
+    "timestamp": "2025-05-02T18:03:15.827116",
+    "event_type": "validation",
+    "token_id": "kakao-key-1",
+    "details": {
+      "status": "expired",
+      "error": "토큰이 만료됨"
+    }
+  },
+  {
+    "timestamp": "2025-05-02T18:03:22.104805",
+    "event_type": "refresh",
+    "token_id": "kakao-key-1",
+    "details": {
+      "success": false,
+      "error": "최대 시도 횟수(3)를 초과하여 갱신 실패"
+    }
+  },
+  {
+    "timestamp": "2025-05-02T18:03:22.106503",
+    "event_type": "validation",
+    "token_id": "kakao-key-1",
+    "details": {
+      "status": "expired",
+      "error": "토큰이 만료됨"
+    }
+  },
+  {
+    "timestamp": "2025-05-02T18:03:28.350514",
+    "event_type": "refresh",
+    "token_id": "kakao-key-1",
+    "details": {
+      "success": false,
+      "error": "최대 시도 횟수(3)를 초과하여 갱신 실패"
+    }
+  },
+  {
+    "timestamp": "2025-05-02T18:03:34.575022",
+    "event_type": "refresh",
+    "token_id": "kakao-key-1",
+    "details": {
+      "success": false,
+      "error": "최대 시도 횟수(3)를 초과하여 갱신 실패"
+    }
+  },
+  {
+    "timestamp": "2025-05-02T19:05:16.152111",
+    "event_type": "validation",
+    "token_id": "kakao-key-1",
+    "details": {
+      "status": "valid",
+      "error": null
+    }
+  },
+  {
+    "timestamp": "2025-05-02T20:15:00.000000",
+    "event_type": "update",
+    "token_id": "kakao-key-2",
+    "details": {
+      "status": "activated",
+      "action": "수동 업데이트",
+      "note": "두 번째 API 키를 활성화하고 최신 토큰으로 업데이트함"
+    }
+  },
+  {
+    "timestamp": "2025-05-02T20:15:01.000000",
+    "event_type": "validation",
+    "token_id": "kakao-key-2",
+    "details": {
+      "status": "valid",
+      "error": null
+    }
+  },
+  {
+    "timestamp": "2025-05-02T19:25:01.489822",
+    "event_type": "validation",
+    "token_id": "kakao-key-1",
+    "details": {
+      "status": "valid",
+      "error": null
+    }
+  }
+]

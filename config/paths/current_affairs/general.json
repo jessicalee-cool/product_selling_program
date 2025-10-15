@@ -1,0 +1,40 @@
+{
+    "version": "1.0",
+    "last_updated": "2025-06-20",
+    "description": "시사 종합 관련 키워드 모음 - 시사종합을 시사로 단순화하여 개선",
+    
+    "시사핵심": [
+        {"keyword": "시사", "priority": 9.5, "search_volume": "매우높음", "note": "최고 우선순위"},
+        {"keyword": "뉴스", "priority": 9.0, "search_volume": "매우높음", "note": "일반인 최다 검색"},
+        {"keyword": "이슈", "priority": 8.5, "search_volume": "높음", "note": "현안 이슈"},
+        {"keyword": "화제", "priority": 8.0, "search_volume": "높음", "note": "화제성"}
+    ],
+    
+    "시사분야": [
+        {"keyword": "사회이슈", "priority": 7.5, "search_volume": "중간", "note": "사회 문제"},
+        {"keyword": "경제이슈", "priority": 7.0, "search_volume": "중간", "note": "경제 현안"},
+        {"keyword": "정치이슈", "priority": 7.0, "search_volume": "중간", "note": "정치 현안"},
+        {"keyword": "문화이슈", "priority": 6.5, "search_volume": "중간", "note": "문화 관련"}
+    ],
+    
+    "시사특성": [
+        {"keyword": "핫이슈", "priority": 8.0, "search_volume": "높음", "note": "인기 이슈"},
+        {"keyword": "실시간", "priority": 7.5, "search_volume": "중간", "note": "실시간 정보"},
+        {"keyword": "속보", "priority": 7.0, "search_volume": "중간", "note": "긴급 뉴스"},
+        {"keyword": "주요뉴스", "priority": 7.5, "search_volume": "중간", "note": "주요 소식"}
+    ],
+    
+    "시사관심": [
+        {"keyword": "화제성", "priority": 7.0, "search_volume": "중간", "note": "화제 거리"},
+        {"keyword": "관심사", "priority": 7.0, "search_volume": "중간", "note": "관심 분야"},
+        {"keyword": "토픽", "priority": 6.5, "search_volume": "중간", "note": "화제 주제"},
+        {"keyword": "현안", "priority": 6.5, "search_volume": "중간", "note": "현재 안건"}
+    ],
+    
+    "시사종합": [
+        {"keyword": "트렌드", "priority": 8.0, "search_volume": "높음", "note": "트렌드 이슈"},
+        {"keyword": "사건사고", "priority": 7.5, "search_volume": "중간", "note": "사건 관련"},
+        {"keyword": "종합뉴스", "priority": 6.5, "search_volume": "중간", "note": "종합 소식"},
+        {"keyword": "시사분석", "priority": 6.0, "search_volume": "중간", "note": "시사 분석"}
+    ]
+}

@@ -1,0 +1,553 @@
+{
+  "expansion_info": {
+    "type": "official_category_only",
+    "original_keyword": "미국건강기능식품구매대행",
+    "expanded_count": 0,
+    "group_count": 1,
+    "expansion_method": "shopping_insight_category_only",
+    "fallback_used": false
+  },
+  "success": true,
+  "data": [
+    {
+      "title": "미국건강기능식품구매대행",
+      "category": [
+        "50000006"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-08",
+          "ratio": 99.3256
+        },
+        {
+          "period": "2025-07-09",
+          "ratio": 97.90205
+        },
+        {
+          "period": "2025-07-10",
+          "ratio": 93.49928
+        },
+        {
+          "period": "2025-07-11",
+          "ratio": 84.35318
+        },
+        {
+          "period": "2025-07-12",
+          "ratio": 77.2017
+        },
+        {
+          "period": "2025-07-13",
+          "ratio": 88.82105
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 99.31006
+        },
+        {
+          "period": "2025-07-15",
+          "ratio": 97.64042
+        },
+        {
+          "period": "2025-07-16",
+          "ratio": 99.69027
+        },
+        {
+          "period": "2025-07-17",
+          "ratio": 93.37777
+        },
+        {
+          "period": "2025-07-18",
+          "ratio": 83.53975
+        },
+        {
+          "period": "2025-07-19",
+          "ratio": 79.67986
+        },
+        {
+          "period": "2025-07-20",
+          "ratio": 86.1288
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 93.79268
+        },
+        {
+          "period": "2025-07-22",
+          "ratio": 94.21804
+        },
+        {
+          "period": "2025-07-23",
+          "ratio": 90.71027
+        },
+        {
+          "period": "2025-07-24",
+          "ratio": 87.36505
+        },
+        {
+          "period": "2025-07-25",
+          "ratio": 76.21967
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 72.31457
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 81.01281
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 87.32752
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 86.43705
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 81.82008
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 79.52499
+        },
+        {
+          "period": "2025-08-01",
+          "ratio": 77.77594
+        },
+        {
+          "period": "2025-08-02",
+          "ratio": 73.73863
+        },
+        {
+          "period": "2025-08-03",
+          "ratio": 83.10421
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 95.07635
+        },
+        {
+          "period": "2025-08-05",
+          "ratio": 94.88695
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source": "naver",
+    "type": "shopping_insight",
+    "category_id": "50000006",
+    "keyword": "미국건강기능식품구매대행",
+    "start_date": "2025-07-07",
+    "end_date": "2025-08-06",
+    "gender": "",
+    "ages": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60"
+    ],
+    "device": "",
+    "collected_at": "2025-08-06T17:19:15.127030",
+    "data_points": 30,
+    "data_availability": "available",
+    "category_info": {
+      "id": "50000006",
+      "name": "농기계",
+      "type": "main",
+      "data": {
+        "id": "agricultural_machinery",
+        "naver_id": "50000006",
+        "description": "농업용 기계 및 장비",
+        "enabled": true,
+        "priority": 7,
+        "subcategories": {
+          "경작기계": {
+            "id": "cultivation_machinery",
+            "naver_id": "50000006_cultivation_machinery",
+            "keywords": [
+              "경운기",
+              "관리기",
+              "트랙터"
+            ],
+            "enabled": true
+          },
+          "수확기계": {
+            "id": "harvesting_machinery",
+            "naver_id": "50000006_harvesting_machinery",
+            "keywords": [
+              "콤바인",
+              "예취기",
+              "탈곡기"
+            ],
+            "enabled": true
+          },
+          "관리기계": {
+            "id": "maintenance_machinery",
+            "naver_id": "50000006_maintenance_machinery",
+            "keywords": [
+              "분무기",
+              "제초기",
+              "파종기"
+            ],
+            "enabled": true
+          },
+          "농업용장비": {
+            "id": "agricultural_equipment",
+            "naver_id": "50000006_agricultural_equipment",
+            "keywords": [
+              "농업용드론",
+              "급수장치",
+              "비닐하우스시설"
+            ],
+            "enabled": true
+          }
+        }
+      },
+      "platform_mappings": {
+        "kakao": null
+      },
+      "search_config": {
+        "category_id": "50000006",
+        "search_type": null
+      },
+      "demographics": {
+        "주요연령대": [
+          "20대",
+          "30대",
+          "40대"
+        ],
+        "주요성별": "공통",
+        "보조연령대": [],
+        "보조성별": "",
+        "age_codes": {
+          "20대": [
+            "3",
+            "4"
+          ],
+          "30대": [
+            "5",
+            "6"
+          ],
+          "40대": [
+            "7",
+            "8"
+          ]
+        },
+        "advanced_metrics": {
+          "소득수준": "중",
+          "교육수준": "대졸이상",
+          "관심사": [
+            "일반"
+          ],
+          "구매빈도": "분기당 1회",
+          "평균지출": 100000
+        },
+        "category_id": "50000006"
+      },
+      "price_ranges": {
+        "price_category": "중가",
+        "price_category_info": {
+          "range": "₩50,001~₩200,000",
+          "min": 50001,
+          "max": 200000,
+          "display_name": "5만원~20만원",
+          "api_parameter": "50001:200000"
+        },
+        "typical_range": {
+          "min": 50001,
+          "max": 200000,
+          "median": 100000
+        },
+        "sub_ranges": {
+          "보급형": {
+            "range": "₩50,001~₩80,000",
+            "min": 50001,
+            "max": 80000
+          },
+          "중급형": {
+            "range": "₩80,001~₩150,000",
+            "min": 80001,
+            "max": 150000
+          },
+          "프리미엄": {
+            "range": "₩150,001~₩200,000",
+            "min": 150001,
+            "max": 200000
+          }
+        },
+        "trending": "안정",
+        "category_id": "50000006",
+        "api_parameter": "50001:200000"
+      },
+      "hierarchy": {
+        "parent_id": null,
+        "children": [
+          "50000006_cultivation_machinery",
+          "50000006_harvesting_machinery"
+        ],
+        "siblings": [],
+        "level": 0,
+        "path": [
+          "50000006"
+        ],
+        "is_root": true,
+        "is_leaf": false
+      },
+      "enhanced": {
+        "search_settings": {},
+        "attributes": {},
+        "collection_interval": {},
+        "keywords": []
+      }
+    },
+    "search_time": "2025-08-06T17:19:15.128571",
+    "query_type": "keyword",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-08-06\\20250806_171915_naver_shopping_insight_미국건강기능식품구매대행.json",
+    "data_type": "shopping_insight"
+  },
+  "expansion_type": "none",
+  "group_results": {
+    "미국건강기능식품구매대행_카테고리데이터": {
+      "keywords": [
+        "미국건강기능식품구매대행"
+      ],
+      "data": [
+        {
+          "title": "미국건강기능식품구매대행",
+          "category": [
+            "50000006"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-08",
+              "ratio": 99.3256
+            },
+            {
+              "period": "2025-07-09",
+              "ratio": 97.90205
+            },
+            {
+              "period": "2025-07-10",
+              "ratio": 93.49928
+            },
+            {
+              "period": "2025-07-11",
+              "ratio": 84.35318
+            },
+            {
+              "period": "2025-07-12",
+              "ratio": 77.2017
+            },
+            {
+              "period": "2025-07-13",
+              "ratio": 88.82105
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 99.31006
+            },
+            {
+              "period": "2025-07-15",
+              "ratio": 97.64042
+            },
+            {
+              "period": "2025-07-16",
+              "ratio": 99.69027
+            },
+            {
+              "period": "2025-07-17",
+              "ratio": 93.37777
+            },
+            {
+              "period": "2025-07-18",
+              "ratio": 83.53975
+            },
+            {
+              "period": "2025-07-19",
+              "ratio": 79.67986
+            },
+            {
+              "period": "2025-07-20",
+              "ratio": 86.1288
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 93.79268
+            },
+            {
+              "period": "2025-07-22",
+              "ratio": 94.21804
+            },
+            {
+              "period": "2025-07-23",
+              "ratio": 90.71027
+            },
+            {
+              "period": "2025-07-24",
+              "ratio": 87.36505
+            },
+            {
+              "period": "2025-07-25",
+              "ratio": 76.21967
+            },
+            {
+              "period": "2025-07-26",
+              "ratio": 72.31457
+            },
+            {
+              "period": "2025-07-27",
+              "ratio": 81.01281
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 87.32752
+            },
+            {
+              "period": "2025-07-29",
+              "ratio": 86.43705
+            },
+            {
+              "period": "2025-07-30",
+              "ratio": 81.82008
+            },
+            {
+              "period": "2025-07-31",
+              "ratio": 79.52499
+            },
+            {
+              "period": "2025-08-01",
+              "ratio": 77.77594
+            },
+            {
+              "period": "2025-08-02",
+              "ratio": 73.73863
+            },
+            {
+              "period": "2025-08-03",
+              "ratio": 83.10421
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 95.07635
+            },
+            {
+              "period": "2025-08-05",
+              "ratio": 94.88695
+            }
+          ]
+        }
+      ],
+      "data_source": "naver_shopping_insight_api"
+    }
+  },
+  "group_count": 1,
+  "trend_analysis": {
+    "data_points": 30,
+    "start_date": "2025-07-07",
+    "end_date": "2025-08-05",
+    "min_value": 72.31457,
+    "max_value": 100.0,
+    "avg_value": 87.85982,
+    "std_dev": 8.4394568008725,
+    "volatility": 0.09605593092351544,
+    "trend_direction": "하락",
+    "growth_rate": -8.61,
+    "trend_slope": -0.4496715728587322,
+    "trend_strength": "약함",
+    "recent_trend": {
+      "avg": 83.70387857142858,
+      "growth": 15.970248379126486,
+      "volatility": 0.09878320173426723
+    }
+  },
+  "pattern_analysis": {
+    "weekly_pattern": {
+      "월": {
+        "avg": 95.1,
+        "count": 5
+      },
+      "화": {
+        "avg": 94.5,
+        "count": 5
+      },
+      "수": {
+        "avg": 92.53,
+        "count": 4
+      },
+      "목": {
+        "avg": 88.44,
+        "count": 4
+      },
+      "금": {
+        "avg": 80.47,
+        "count": 4
+      },
+      "토": {
+        "avg": 75.73,
+        "count": 4
+      },
+      "일": {
+        "avg": 84.77,
+        "count": 4
+      }
+    },
+    "peak_days": [
+      "월"
+    ],
+    "low_days": [
+      "토"
+    ],
+    "cyclical_pattern": null
+  },
+  "predictions": {
+    "next_day": 83.25,
+    "next_week": 80.56,
+    "confidence": "높음",
+    "method": "단순이동평균"
+  },
+  "composite_metrics": {
+    "trend_score": 40,
+    "stability_score": 90,
+    "momentum_score": 85,
+    "overall_score": 68,
+    "market_phase": "안정기"
+  },
+  "trend_summary": {
+    "main_trend": "하락 트렌드 (-8.6% 감소)",
+    "key_insights": [
+      "매우 안정적인 검색량"
+    ],
+    "recommendations": [],
+    "risk_level": "높음"
+  },
+  "enhancement_info": {
+    "phase": "2",
+    "fallback_used": false,
+    "data_source": "naver_shopping_insight_api_only",
+    "trend_analysis_applied": true,
+    "enhancement_timestamp": "2025-08-06T17:19:15.128557"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.8,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

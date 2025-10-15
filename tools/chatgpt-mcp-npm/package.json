@@ -1,0 +1,15 @@
+{
+  "name": "chatgpt-mcp-server",
+  "version": "1.0.0",
+  "description": "ChatGPT Desktop MCP Server",
+  "main": "index.js",
+  "bin": {
+    "chatgpt-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["mcp", "chatgpt"],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "gen-lang-client-0595657543",
+  "private_key_id": "1095fea9775b096cce97e6e7ec14a00d4fd81720",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCvOiZaNiBe43ug\nspMAdk9HZd1weX86hlttosIDRw+DbJj+DRoYysQyj8vKLNdSa1Yig/LFdubeilLu\nqqZWkhXtWXpJFPVDEpT6adHh2XWc1CWucDPgbr5hzApBQxBsbrrjt2wICG5CJ9cb\nYnFSpxVOK4z9Nwv0+0WGmhmf5D8IKKWNho5fvtt3e49pszMEHhHDtFvyx6Dcjk98\nRYNr5nR/ivuHULopjT+7gzPRIbQMK9QC7YPj54SzSWTAtQsMVU3cfOdQzT+pA9kj\niCJuhw+liK1kNSUz7fzKRSaqDbBn8CZLtC6Qu5ZsH3KhOr72VT7VjHtDuLEbccMI\naRp+S7yNAgMBAAECggEAAfWG3bCPHqXNrOBwdcDOpnAX8/yxifWxX+Gzy+8HZm3R\nO2kF+p2JTCFrjZacpQPd3pzPKRsFfhrn6pLcajtBj51kGVYTXz7hcIYudtIEUDmB\nbTwgsFqDukj24mMhZZlnHBE3FtM8apFEdpPcdmFFu9/WcWxO2oa4cKo0u7EviasS\nxsp6XRoSV/lkwcMGlSy6lOUnQz2Ah1RqzUme7L21k35hgv72LTq9W9sf+DGt7WlI\ninAkS7yyVUZkMrZneuzTvr7CifkTtv6P1S61XKgnVjJC1C2IKbJMLkjRoowc63X0\nQoUqUXWeRmApPS5IxVRFw0fI8t6S6xTxtsguCUt4oQKBgQDzyQeuOC5IS872EN2F\nJbssT2qeugj45b2tQ1OmyJsKuY4MvdZpvP1Gmt7izMQM9J7hX+WoDIg/WDnxtfxz\n30WUIoguguNtfZFJfanYRfUe7gBS+pff685+RguREaKpywswpflqgxupnKTXr5fP\nQOImfTN74Wj59Kt9MGb0vYpZ8QKBgQC4Ab4eM0C4p6kpC0UqvdfZiC3Po+SlEpIq\nLU5pqWuP3N4+VXkM6DvqenBRzGmlALpxRMn+oLJNYct8DPnHruyXihHG0JIjW1Aw\nH39C/Cd/WyUooKbgRPQd3UJd0ZJmqswYhFTcaHx6WeU5SeLZ8wDalUJh5QfWGFK8\nzpe/GgoQXQKBgHrwlFj9qAl5gYOB+dSdtIih/CjTtJagdUkdPOBNJjMAZGx0h96H\nGksy6tgBX5UQ/9a0X8Khn0wimAYXOprMq/AKghbClyKuQkiHgNG6ZeUVLUCrc0/P\nQTFY7ZhZBmkOJjSAXwmh2J9uiYrj2HECTYoPdZkxkZkMFDdr41/k/hJhAoGBALTp\nqbXhqGmlFnFvTkL2wmlzNa9oMV6HQsRLJURHuaSJgM0ClnC1SGuClDooY1pCvAyv\nmHZMIuJoG3vM+ix09NMNgeramERA/DdEUIhYiLDzuTYXtdrckLNoHl9FtM5ScTZN\nrW3DIVfeWLwZw/uLqzQ9+jVrzGeYJIjUCmhuvqRVAoGBAOJVc3vtS+ROsouL/nD2\nuSN0bsHEcZBgafYtqIHoS4llvJZsmBM5aaerKgv8PaBL8Iracfb+v3eOJHBTlYg2\ntQ6M4Pq07bvoLUTilOV/bpZmShb1ZO9JhXK+um7dlP859fPcjQD9/lLmUfYQdFX/\npYTt/FCVE2g6G9Zho9ymUvfE\n-----END PRIVATE KEY-----\n",
+  "client_email": "claude-vertex-ai@gen-lang-client-0595657543.iam.gserviceaccount.com",
+  "client_id": "114781780655221981128",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/claude-vertex-ai%40gen-lang-client-0595657543.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

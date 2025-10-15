@@ -1,0 +1,264 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "건강기능식품위탁판매",
+      "keywords": [
+        "건강기능식품위탁판매"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 34.92063
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 76.19047
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 73.01587
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 57.9365
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 49.20634
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 80.95238
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 100
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 37.30158
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 17.46031
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 29.36507
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 61.11111
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 37.30158
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 53.1746
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 34.92063
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 31.74603
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 35.71428
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 40.47619
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 29.36507
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 20.63492
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 28.57142
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 11.11111
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 8.73015
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 15.07936
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 23.80952
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 15.87301
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 25.39682
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 25.39682
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 30.15873
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 27.77777
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 26.19047
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 39.68253
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 23.01587
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 44.44444
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 36.50793
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 20.63492
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 44.44444
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 23.01587
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 25.39682
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 17.46031
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 7.9365
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 21.42857
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 16.66666
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 19.84126
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 4.7619
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 38.88888
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 33.33333
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 42.06349
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 26.19047
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 19.84126
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 19.84126
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 15.87301
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.8,
+  "metadata": {
+    "search_time": "2025-07-29T22:15:49.952932",
+    "query_type": "keyword",
+    "keyword": "건강기능식품위탁판매",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_건강기능식품위탁판매.json",
+    "api_module": "trend",
+    "safe_keyword": "건강기능식품위탁판매",
+    "collected_at": "2025-07-29T22:15:49.953582",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

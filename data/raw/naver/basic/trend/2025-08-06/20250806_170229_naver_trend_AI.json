@@ -1,0 +1,1411 @@
+{
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "AI",
+    "expanded_count": 20,
+    "total_keywords": 20,
+    "successful_keywords": 20,
+    "expansion_method": "config.paths.current_affairs_loader"
+  },
+  "success": true,
+  "results": [
+    {
+      "title": "AI",
+      "keywords": [
+        "AI"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 99.26962
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 92.39196
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 85.39257
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 52.03895
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "AI",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "AI개발",
+      "keywords": [
+        "AI개발"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 72.72727
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 90.90909
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 90.90909
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 45.45454
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "AI개발",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "AI검색",
+      "keywords": [
+        "AI검색"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 75
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 83.33333
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 91.66666
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 25
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "AI검색",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "AI교육",
+      "keywords": [
+        "AI교육"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 94.26751
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 78.34394
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 77.707
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 31.84713
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "AI교육",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "AI규제",
+      "keywords": [
+        "AI규제"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 22.22222
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 22.22222
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 11.11111
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 11.11111
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "AI규제",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "AI금융",
+      "keywords": [
+        "AI금융"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "AI금융",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "AI뉴스",
+      "keywords": [
+        "AI뉴스"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 69.56521
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 43.47826
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 69.56521
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 26.08695
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "AI뉴스",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "AI번역",
+      "keywords": [
+        "AI번역"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 80.76923
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 88.46153
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 38.46153
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "AI번역",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "AI음성",
+      "keywords": [
+        "AI음성"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 66.26506
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 85.54216
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 77.10843
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 24.09638
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "AI음성",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "AI의료",
+      "keywords": [
+        "AI의료"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 50
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 80
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 70
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 20
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "AI의료",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "AI일자리",
+      "keywords": [
+        "AI일자리"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 28.57142
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "AI일자리",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "AI활용",
+      "keywords": [
+        "AI활용"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 83.33333
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 58.33333
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 79.16666
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 33.33333
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "AI활용",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "ChatGPT",
+      "keywords": [
+        "ChatGPT"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 89.1184
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 94.25353
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 95.55984
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 39.31145
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "ChatGPT",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "딥러닝",
+      "keywords": [
+        "딥러닝"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 87.36842
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 78.94736
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 62.10526
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 24.21052
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "딥러닝",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "로봇",
+      "keywords": [
+        "로봇"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 63.09523
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 55.95238
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 43.45238
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 15.47619
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "로봇",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "머신러닝",
+      "keywords": [
+        "머신러닝"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 95.23809
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 63.49206
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 79.36507
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 19.04761
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "머신러닝",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "생성AI",
+      "keywords": [
+        "생성AI"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 27.27272
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 81.81818
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 9.0909
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 9.0909
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "생성AI",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "인공지능",
+      "keywords": [
+        "인공지능"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 90.17857
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 71.42857
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 61.60714
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 21.42857
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "인공지능",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "자동화",
+      "keywords": [
+        "자동화"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 68.42105
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 89.47368
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 73.68421
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 15.78947
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "자동화",
+      "original_keyword": "AI"
+    },
+    {
+      "title": "챗봇",
+      "keywords": [
+        "챗봇"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 93.71069
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 83.64779
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 79.87421
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 25.15723
+        }
+      ],
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "챗봇",
+      "original_keyword": "AI"
+    }
+  ],
+  "total": 20,
+  "keyword_results": {
+    "AI": {
+      "results": [
+        {
+          "title": "AI",
+          "keywords": [
+            "AI"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 99.26962
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 92.39196
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 85.39257
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 52.03895
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "AI",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "AI",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "AI개발": {
+      "results": [
+        {
+          "title": "AI개발",
+          "keywords": [
+            "AI개발"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 72.72727
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 90.90909
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 90.90909
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 45.45454
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "AI개발",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "AI개발",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "AI검색": {
+      "results": [
+        {
+          "title": "AI검색",
+          "keywords": [
+            "AI검색"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 75
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 83.33333
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 91.66666
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 25
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "AI검색",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "AI검색",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "AI교육": {
+      "results": [
+        {
+          "title": "AI교육",
+          "keywords": [
+            "AI교육"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 94.26751
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 78.34394
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 77.707
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 31.84713
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "AI교육",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "AI교육",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "AI규제": {
+      "results": [
+        {
+          "title": "AI규제",
+          "keywords": [
+            "AI규제"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 22.22222
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 22.22222
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 11.11111
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 11.11111
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "AI규제",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "AI규제",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "AI금융": {
+      "results": [
+        {
+          "title": "AI금융",
+          "keywords": [
+            "AI금융"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "AI금융",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "AI금융",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "AI뉴스": {
+      "results": [
+        {
+          "title": "AI뉴스",
+          "keywords": [
+            "AI뉴스"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 69.56521
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 43.47826
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 69.56521
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 100
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 26.08695
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "AI뉴스",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "AI뉴스",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "AI번역": {
+      "results": [
+        {
+          "title": "AI번역",
+          "keywords": [
+            "AI번역"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 80.76923
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 88.46153
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 100
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 38.46153
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "AI번역",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "AI번역",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "AI음성": {
+      "results": [
+        {
+          "title": "AI음성",
+          "keywords": [
+            "AI음성"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 66.26506
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 85.54216
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 77.10843
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 24.09638
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "AI음성",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "AI음성",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "AI의료": {
+      "results": [
+        {
+          "title": "AI의료",
+          "keywords": [
+            "AI의료"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 50
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 80
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 70
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 20
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "AI의료",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "AI의료",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "AI일자리": {
+      "results": [
+        {
+          "title": "AI일자리",
+          "keywords": [
+            "AI일자리"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 28.57142
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "AI일자리",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "AI일자리",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "AI활용": {
+      "results": [
+        {
+          "title": "AI활용",
+          "keywords": [
+            "AI활용"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 83.33333
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 58.33333
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 79.16666
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 33.33333
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "AI활용",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "AI활용",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "ChatGPT": {
+      "results": [
+        {
+          "title": "ChatGPT",
+          "keywords": [
+            "ChatGPT"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 89.1184
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 94.25353
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 95.55984
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 100
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 39.31145
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "ChatGPT",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "ChatGPT",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "딥러닝": {
+      "results": [
+        {
+          "title": "딥러닝",
+          "keywords": [
+            "딥러닝"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 87.36842
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 78.94736
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 62.10526
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 24.21052
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "딥러닝",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "딥러닝",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "로봇": {
+      "results": [
+        {
+          "title": "로봇",
+          "keywords": [
+            "로봇"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 63.09523
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 55.95238
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 43.45238
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 15.47619
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "로봇",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "로봇",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "머신러닝": {
+      "results": [
+        {
+          "title": "머신러닝",
+          "keywords": [
+            "머신러닝"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 95.23809
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 63.49206
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 79.36507
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 19.04761
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "머신러닝",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "머신러닝",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "생성AI": {
+      "results": [
+        {
+          "title": "생성AI",
+          "keywords": [
+            "생성AI"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 27.27272
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 81.81818
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 9.0909
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 9.0909
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "생성AI",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "생성AI",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "인공지능": {
+      "results": [
+        {
+          "title": "인공지능",
+          "keywords": [
+            "인공지능"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 90.17857
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 71.42857
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 61.60714
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 21.42857
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "인공지능",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "인공지능",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "자동화": {
+      "results": [
+        {
+          "title": "자동화",
+          "keywords": [
+            "자동화"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 68.42105
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 89.47368
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 73.68421
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 15.78947
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "자동화",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "자동화",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    },
+    "챗봇": {
+      "results": [
+        {
+          "title": "챗봇",
+          "keywords": [
+            "챗봇"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 93.71069
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 83.64779
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 79.87421
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 25.15723
+            }
+          ],
+          "expanded_from": "AI",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "챗봇",
+          "original_keyword": "AI"
+        }
+      ],
+      "keyword": "챗봇",
+      "collected_count": 1,
+      "original_keyword": "AI"
+    }
+  },
+  "expansion_type": "keyword_expansion",
+  "metadata": {
+    "source": "naver",
+    "type": "trend_search",
+    "timestamp": 1754467349.0869498,
+    "api_calls_made": 20,
+    "search_time": "2025-08-06T17:02:29.086980",
+    "query_type": "keyword",
+    "keyword": "AI",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-06\\20250806_170229_naver_trend_AI.json",
+    "data_type": "trend"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "trend",
+  "service_type": "trend"
+}

@@ -1,0 +1,60 @@
+{
+  "keyword": "탈모관리",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "lastBuildDate": "Sun, 01 Jun 2025 23:46:48 +0900",
+      "total": 4554207,
+      "start": 1,
+      "display": 5,
+      "items": [
+        {
+          "title": "<b>탈모</b>와 멀어지는 생활습관",
+          "link": "https://www.nhis.or.kr/magazin/151/html/sub7.html",
+          "description": "<b>탈모</b>는 중년 이후 남성에게 주로 일어나는 현상이라고 여겼지만, 최근에는 젊은 남성과 여성 등 누구에게나 일어날 수 있는 문제가 되었다. 우리나라 사람 5명 가운데 1명이 <b>탈모</b> 환자일 만큼 점점 늘고 있는 <b>탈모</b>. 내 머리카락을 어떻게 지킬 수 있을지 생활 속 습관을 통해 알아보자."
+        },
+        {
+          "title": "<b>탈모</b> - 나무위키",
+          "link": "https://namu.wiki/w/%ED%83%88%EB%AA%A8",
+          "description": "있는 <b>탈모</b>의 의미는 머리카락이 줄어드는 것 이다. <b>탈모</b>는 유전을 포함한 여러 요인으로 인하여... 대표적으로 속눈썹 <b>탈모</b> 와 두피 <b>탈모</b>가 있다. 일반적으로 사람들이 <b>탈모</b>라고 지칭한다면 두피<b>탈모</b>를 의미하며..."
+        },
+        {
+          "title": "<b>탈모</b>증 - 위키백과 한국어",
+          "link": "https://ko.wikipedia.org/wiki/%ED%83%88%EB%AA%A8%EC%A6%9D",
+          "description": "<b>탈모</b>증 (脫毛症, 중국어: 脫髮 , 영어: Baldness )이란 신체의 털, 그중에서도 특히 머리카락이 부족한 상태를 일컫는다. 신체 내분기계 이상에 의한 원형 <b>탈모</b>증과 유전적 기질에 의해서 발현되는 남성형 <b>탈모</b>증으로 구분된다. 모낭 세포가 완전히 파괴되어 더 이상 머리카락이 자라날 가능성이 없고, 이마선이 ..."
+        },
+        {
+          "title": "<b>탈모</b>증(Alopecia)",
+          "link": "https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=32465",
+          "description": "③ 모발 <b>관리</b> 심한 머리 손질, 펌, 염색과 탈색 등을 자주 하는지, 샴푸 후 충분히 헹구어 주는지 등을 확인합니다. ④ 가족력 남성형 <b>탈모</b>증의 경우, 부모님이나 가까운 친척 중에 대머리가 있는지..."
+        },
+        {
+          "title": "머리 자라게 하는 원형 <b>탈모</b>증 <b>관리</b>법 6가지",
+          "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=132",
+          "description": "◆ 머리 살리는 원형 <b>탈모</b>증 <b>관리</b>법 6가지 김해중앙병원 조현호 피부과 과장 원형 <b>탈모</b>의 34~50%는 대개 치료하지 않아도 1년 내에 저절로 좋아지며, <b>탈모</b>반의 면적이나 수가 적은 경우에는 80% 가까이 저절로..."
+        }
+      ]
+    }
+  },
+  "timestamp": "2025-06-01T23:46:48.381295",
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-06-01T23:46:48.381309",
+    "query_type": "keyword",
+    "keyword": "탈모관리",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-06-01\\20250601_234648_naver_web_탈모관리.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

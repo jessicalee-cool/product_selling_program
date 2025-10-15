@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "results": {
+    "test_datalab_integration": {
+      "avg_score": 0,
+      "rank": 1,
+      "error": "데이터 없음"
+    }
+  },
+  "search_volume_comparison": {
+    "test_datalab_integration": {
+      "avg_score": 0,
+      "rank": 1,
+      "error": "데이터 없음"
+    }
+  },
+  "ranking_summary": [],
+  "metadata": {
+    "keywords": [
+      "test_datalab_integration"
+    ],
+    "period": "2025-06-22 ~ 2025-08-03",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-03T18:19:56.133664",
+    "search_time": "2025-08-03T18:19:56.133678",
+    "query_type": "keyword",
+    "keyword": "test_datalab_integration",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-03\\20250803_181956_naver_datalab_test_datalab_integration.json",
+    "data_type": "datalab"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

@@ -1,0 +1,40 @@
+{
+    "version": "1.0",
+    "last_updated": "2025-06-20",
+    "description": "금융 관련 시사 키워드 모음 - 금융시장분석을 금융으로 단순화하여 개선",
+    
+    "금융기관": [
+        {"keyword": "금융", "priority": 9.5, "search_volume": "매우높음", "note": "최고 우선순위"},
+        {"keyword": "은행", "priority": 9.0, "search_volume": "매우높음", "note": "일반인 최다 이용"},
+        {"keyword": "증권", "priority": 7.5, "search_volume": "높음", "note": "투자 관련"},
+        {"keyword": "보험", "priority": 8.5, "search_volume": "높음", "note": "생활 필수"}
+    ],
+    
+    "금융상품": [
+        {"keyword": "대출", "priority": 9.0, "search_volume": "매우높음", "note": "실용적 관심"},
+        {"keyword": "적금", "priority": 8.0, "search_volume": "높음", "note": "저축 상품"},
+        {"keyword": "예금", "priority": 7.5, "search_volume": "높음", "note": "저축 기본"},
+        {"keyword": "펀드", "priority": 7.0, "search_volume": "중간", "note": "투자 상품"}
+    ],
+    
+    "투자관련": [
+        {"keyword": "투자", "priority": 8.5, "search_volume": "높음", "note": "투자 관심"},
+        {"keyword": "주식투자", "priority": 8.0, "search_volume": "높음", "note": "주식 투자"},
+        {"keyword": "부동산투자", "priority": 7.5, "search_volume": "중간", "note": "부동산 투자"},
+        {"keyword": "자산관리", "priority": 7.0, "search_volume": "중간", "note": "자산 관리"}
+    ],
+    
+    "금융서비스": [
+        {"keyword": "모바일뱅킹", "priority": 7.5, "search_volume": "중간", "note": "디지털 금융"},
+        {"keyword": "인터넷뱅킹", "priority": 7.0, "search_volume": "중간", "note": "온라인 뱅킹"},
+        {"keyword": "카드", "priority": 8.0, "search_volume": "높음", "note": "신용카드"},
+        {"keyword": "금융앱", "priority": 6.5, "search_volume": "중간", "note": "금융 앱"}
+    ],
+    
+    "금융정보": [
+        {"keyword": "금리", "priority": 8.5, "search_volume": "높음", "note": "금리 정보"},
+        {"keyword": "수익률", "priority": 7.0, "search_volume": "중간", "note": "투자 수익"},
+        {"keyword": "이자율", "priority": 7.0, "search_volume": "중간", "note": "이자 관련"},
+        {"keyword": "금융뉴스", "priority": 6.5, "search_volume": "중간", "note": "금융 소식"}
+    ]
+}

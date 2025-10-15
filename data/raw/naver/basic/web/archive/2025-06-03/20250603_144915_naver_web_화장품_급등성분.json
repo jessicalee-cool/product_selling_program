@@ -1,0 +1,54 @@
+{
+  "keyword": "화장품 급등성분",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "lastBuildDate": "Tue, 03 Jun 2025 14:49:16 +0900",
+      "total": 313733,
+      "start": 1,
+      "display": 5,
+      "items": [
+        {
+          "title": "소비자 10명 중 7명 &quot;우리 아이 <b>화장품</b>, ‘안전한 <b>성분</b>’이 우선&quot; By The Stock",
+          "link": "https://kr.investing.com/news/markets/article-1115315",
+          "description": "‘영유아 <b>화장품</b> 주요 <b>성분</b> 함유량 공개 필요성’에 ‘매우 그렇다’ 55.8%, ‘그렇다’ 23.1% 등 78.9%가... 2024년 밸류에이션이 <b>급등</b>하면서 많은 투자자가 주식에 더 많은 돈을 투자하는 것을 불안해하고..."
+        },
+        {
+          "title": "에이치엘사이언스 주가 <b>급등</b> '염모제 <b>성분</b> 5종 사용금지'",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=2659389",
+          "description": "에이치엘사이언스 주가가 <b>급등</b>했다.21일 에이치엘사이언스는 22.38%(4280원) 상승한 2만 3400원에 거래를 마쳤다.식품의약품안전처가 o-아미노페놀 등 염모제(염색약) <b>성분</b> 5종을 <b>화장품</b>에 사용할 수 없는 원료로 지정하면서 수혜를 입은 것으로 보인다.식약처는 '<b>화장품</b> 안전기준 등에 관한 규정'(고시) 개정안을 행정예고를 거쳐 21일 고시했다. 사..."
+        },
+        {
+          "title": "'원자재 폭등' 피부로 느낀다…<b>화장품</b>업계, 팜유 대란에 '초민감'",
+          "link": "https://www.joongang.co.kr/article/25067063",
+          "description": "우크라이나발 곡물·원자재 가격 <b>급등</b>세에 인도네시아 팜유 수출 중단까지…. 식품 및 생활용품... <b>화장품</b>에 주로 쓰이는 팜유 유래 <b>성분</b>인 세틸알코올의 경우 1년 새 1kg당 1232원이 뛰었다. 아모레퍼시픽은..."
+        },
+        {
+          "title": "이너큐어, 비타민K <b>화장품</b>으로 다크서클·멍 빠르게 제거 By Hankyung",
+          "link": "https://kr.investing.com/news/economy/article-645891",
+          "description": "<b>화장품</b> 주요 <b>성분</b>인 비타민K를 통해 혈관벽이 멍든 부위 혈액을 체내로 빠르게 흡수시켜 멍이나 눈 밑... 2024년 밸류에이션이 <b>급등</b>하면서 많은 투자자가 주식에 더 많은 돈을 투자하는 것을 불안해하고 있습니다...."
+        },
+        {
+          "title": "너도나도 <b>화장품</b>株?.. 옥석가리기 시급",
+          "link": "https://www.fnnews.com/news/201504141739235920",
+          "description": "왜 <b>화장품</b>株 택하나..<b>화장품</b> 연관성 보이면 주가 <b>급등</b> 사례 속출 대정화금 상한가 직행 묻지마 투자는 금물.. <b>화장품</b>株 '테마주' 양상 옥석가리기 돌입땐 폭락 실적 따져 선별 투자해야 화학물질 시험용 약품 및 완제의약품 주<b>성분</b>인 원료의약품을 제조.공급하는 대.."
+        }
+      ]
+    }
+  },
+  "timestamp": "2025-06-03T14:49:15.049971",
+  "mapping_confidence": 1.0,
+  "metadata": {
+    "search_time": "2025-06-03T14:49:15.049991",
+    "query_type": "keyword",
+    "keyword": "화장품 급등성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-06-03\\20250603_144915_naver_web_화장품_급등성분.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

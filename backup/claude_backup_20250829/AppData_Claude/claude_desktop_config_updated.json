@@ -1,0 +1,81 @@
+{
+  "mcpServers": {
+    "desktop-commander": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@wonderwhy-er/desktop-commander"
+      ]
+    },
+    "sequential-thinking": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ]
+    },
+    "sqlite": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-server-sqlite-npx",
+        "D:\\구매대행분석\\database\\purchase_analysis.db"
+      ]
+    },
+    "memory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ]
+    },
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp@latest"
+      ]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp"
+      ]
+    },
+    "zen": {
+      "command": "python",
+      "args": [
+        "-u",
+        "D:\\구매대행분석\\tools\\zen-mcp-server\\server.py"
+      ],
+      "env": {
+        "GEMINI_API_KEY": "AIzaSyBA89701isuAeCJefYuAPjrKR5MKNAP-XA",
+        "GEMINI_MODEL": "gemini-2.5-flash",
+        "DEFAULT_MODEL": "gemini-2.5-flash",
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+    "chatgpt": {
+      "command": "python",
+      "args": [
+        "-u",
+        "D:\\구매대행분석\\tools\\chatgpt-mcp\\simple_clean_mcp.py"
+      ]
+    },
+    "memory-keeper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-memory-keeper"
+      ]
+    },
+    "zen-integrated": {
+      "command": "node",
+      "args": [
+        "D:\\구매대행분석\\tools\\zen-integrated-mcp\\server.js"
+      ]
+    }
+  }
+}

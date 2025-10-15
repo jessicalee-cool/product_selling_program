@@ -1,0 +1,183 @@
+{
+  "success": true,
+  "results": {
+    "디지털": {
+      "avg_score": 86.7,
+      "min_value": 66.07081,
+      "max_value": 100,
+      "data_points": 13,
+      "values": [
+        66.07081,
+        85.7683,
+        90.13406,
+        98.89996,
+        87.04022,
+        94.91234,
+        90.06531,
+        100,
+        90.68408,
+        93.53729,
+        86.79958,
+        77.0024,
+        66.58645
+      ],
+      "dates": [
+        "2023-10-02",
+        "2023-10-09",
+        "2023-10-16",
+        "2023-10-23",
+        "2023-10-30",
+        "2023-11-06",
+        "2023-11-13",
+        "2023-11-20",
+        "2023-11-27",
+        "2023-12-04",
+        "2023-12-11",
+        "2023-12-18",
+        "2023-12-25"
+      ],
+      "basic_stats": {
+        "min_value": 66.07081,
+        "max_value": 100,
+        "avg_value": 86.7,
+        "std_dev": 10.82,
+        "volatility": 0.125,
+        "data_points": 13,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -0.9,
+        "trend_strength": "약함",
+        "trend_slope": -0.318,
+        "recent_trend": {
+          "growth": -28.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 79,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "디지털": {
+      "avg_score": 86.7,
+      "min_value": 66.07081,
+      "max_value": 100,
+      "data_points": 13,
+      "values": [
+        66.07081,
+        85.7683,
+        90.13406,
+        98.89996,
+        87.04022,
+        94.91234,
+        90.06531,
+        100,
+        90.68408,
+        93.53729,
+        86.79958,
+        77.0024,
+        66.58645
+      ],
+      "dates": [
+        "2023-10-02",
+        "2023-10-09",
+        "2023-10-16",
+        "2023-10-23",
+        "2023-10-30",
+        "2023-11-06",
+        "2023-11-13",
+        "2023-11-20",
+        "2023-11-27",
+        "2023-12-04",
+        "2023-12-11",
+        "2023-12-18",
+        "2023-12-25"
+      ],
+      "basic_stats": {
+        "min_value": 66.07081,
+        "max_value": 100,
+        "avg_value": 86.7,
+        "std_dev": 10.82,
+        "volatility": 0.125,
+        "data_points": 13,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -0.9,
+        "trend_strength": "약함",
+        "trend_slope": -0.318,
+        "recent_trend": {
+          "growth": -28.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 79,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "디지털",
+      "avg_score": 86.7,
+      "priority_score": 79,
+      "trend_direction": "보합",
+      "stability": "보통"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "디지털"
+    ],
+    "period": "2023-10-02 ~ 2023-12-31",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-07-29T22:11:38.940118",
+    "search_time": "2025-07-29T22:11:38.940152",
+    "query_type": "keyword",
+    "keyword": "디지털",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\datalab\\2023\\20230101_20231231_naver_datalab_디지털.json",
+    "api_module": "datalab",
+    "safe_keyword": "디지털",
+    "collected_at": "2025-07-29T22:11:38.940704",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.7,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

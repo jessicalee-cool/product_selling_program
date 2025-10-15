@@ -1,0 +1,25 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "message": "확산 타입 미감지"
+  },
+  "lastBuildDate": "Sun, 17 Aug 2025 18:12:29 +0900",
+  "total": 0,
+  "start": 1,
+  "display": 0,
+  "items": [],
+  "metadata": {
+    "mapping_confidence": 0.0,
+    "price_range": {},
+    "search_time": "2025-08-17T18:12:28.337752",
+    "query_type": "keyword",
+    "keyword": "usa_health_purchase",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping\\2025-08-17\\20250817_181228_naver_shopping_usa_health_purchase.json",
+    "data_type": "shopping"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "shopping",
+  "service_type": "shop"
+}

@@ -1,0 +1,52 @@
+{
+  "current_token": {
+    "access_token": "x97cbCAPElLJ5wgcg0OqcxB0u7P25EhhAAAAAQoXFmIAAAGWkHSNCG1lzvpaqIEo",
+    "refresh_token": "6ZVKSAfVshAEmwAIodQCtj7NDr2idYVPAAAAAgoXFmIAAAGWkHSNBG1lzvpaqIEo",
+    "token_type": "bearer",
+    "expires_in": 21599,
+    "refresh_token_expires_in": 5183999,
+    "scope": "profile_nickname",
+    "issued_at": "2025-05-02T19:04:59.000Z"
+  },
+  "secondary_token": {
+    "access_token": "fdO-ktyZL6Ix_j9E_dwfSjnbvSl9qeIYAAAAAQoXAc8AAAGWj9n6KW1lzvpaqIEo",
+    "refresh_token": "NUJ6Aslyj5c0JA3GI2okf2aiyuqkPjl5AAAAAgoXAc8AAAGWj9n6Im1lzvpaqIEo",
+    "token_type": "bearer",
+    "expires_in": 21599,
+    "refresh_token_expires_in": 5183999,
+    "scope": "profile_nickname",
+    "issued_at": "2025-05-02T07:22:29Z"
+  },
+  "old_token": {
+    "access_token": "K3HQ6xaWpdYcamcHTc20p-mlonGkHsW5AAAAAQoNDF4AAAGVvnpuu21lzvpaqIEo",
+    "refresh_token": "kPnjP2w-dCE5miTyuR3KViF6JPpVPBVpAAAAAgorDNQAAAGVp8gTHm1lzvpaqIEo",
+    "token_expires_at": "2025-03-23T06:30:48.254164",
+    "note": "이 토큰은 이미 만료되었습니다."
+  },
+  "api_info": {
+    "app_id": "3967129702",
+    "nickname": "Wellness to you",
+    "rest_api_keys": [
+      {
+        "id": "카카오 키 1",
+        "key": "688b5fb418bba2ba12fbb479b1218950"
+      },
+      {
+        "id": "카카오 키 2",
+        "key": "1dfd476033e203e89a98ee9ad055d2f2"
+      },
+      {
+        "id": "이전 API 키",
+        "key": "707ddb8a53fb1b02d25551e66431c387"
+      }
+    ]
+  },
+  "usage_info": {
+    "daily_limit": 30000,
+    "note": "활성화된 토큰은 약 6시간(21599초) 후에 만료되며, 리프레시 토큰은 약 60일(5183999초) 동안 유효합니다."
+  },
+  "commands": {
+    "refresh_token": "node D:\\구매대행분석\\kakao_token_app\\refresh_token.js",
+    "test_api": "node D:\\구매대행분석\\kakao_token_app\\test_api.js"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "startDate": "2025-07-07",
+  "endDate": "2025-08-07",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "트렌드테스트",
+      "keywords": [
+        "트렌드테스트"
+      ],
+      "data": [
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        }
+      ]
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-08-07T11:00:42.037940",
+    "query_type": "keyword",
+    "keyword": "트렌드테스트",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-07\\20250807_110042_naver_trend_트렌드테스트.json",
+    "data_type": "trend"
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

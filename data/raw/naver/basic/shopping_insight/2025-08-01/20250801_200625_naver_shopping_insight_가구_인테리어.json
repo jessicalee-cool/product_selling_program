@@ -1,0 +1,557 @@
+{
+  "success": true,
+  "data": [
+    {
+      "title": "가구/인테리어",
+      "category": [
+        "50000008"
+      ],
+      "data": [
+        {
+          "period": "2025-07-02",
+          "ratio": 97.00356
+        },
+        {
+          "period": "2025-07-03",
+          "ratio": 93.78288
+        },
+        {
+          "period": "2025-07-04",
+          "ratio": 86.18775
+        },
+        {
+          "period": "2025-07-05",
+          "ratio": 81.97359
+        },
+        {
+          "period": "2025-07-06",
+          "ratio": 90.60209
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-08",
+          "ratio": 97.03415
+        },
+        {
+          "period": "2025-07-09",
+          "ratio": 96.50947
+        },
+        {
+          "period": "2025-07-10",
+          "ratio": 91.81835
+        },
+        {
+          "period": "2025-07-11",
+          "ratio": 86.47317
+        },
+        {
+          "period": "2025-07-12",
+          "ratio": 80.55246
+        },
+        {
+          "period": "2025-07-13",
+          "ratio": 88.19982
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 97.16502
+        },
+        {
+          "period": "2025-07-15",
+          "ratio": 95.20378
+        },
+        {
+          "period": "2025-07-16",
+          "ratio": 96.40682
+        },
+        {
+          "period": "2025-07-17",
+          "ratio": 90.42685
+        },
+        {
+          "period": "2025-07-18",
+          "ratio": 83.10619
+        },
+        {
+          "period": "2025-07-19",
+          "ratio": 79.69356
+        },
+        {
+          "period": "2025-07-20",
+          "ratio": 85.45021
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 93.27046
+        },
+        {
+          "period": "2025-07-22",
+          "ratio": 91.56178
+        },
+        {
+          "period": "2025-07-23",
+          "ratio": 90.77545
+        },
+        {
+          "period": "2025-07-24",
+          "ratio": 86.66914
+        },
+        {
+          "period": "2025-07-25",
+          "ratio": 80.51305
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 75.47826
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 82.59237
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 89.37638
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 88.1002
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 85.33695
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 82.15263
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source": "naver",
+    "type": "shopping_insight",
+    "category_id": "50000008",
+    "keyword": "가구/인테리어",
+    "start_date": "2025-07-02",
+    "end_date": "2025-08-01",
+    "gender": "",
+    "ages": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60"
+    ],
+    "device": "",
+    "collected_at": "2025-08-01T20:06:25.065087",
+    "data_points": 30,
+    "data_availability": "available",
+    "category_info": {
+      "id": "50000008",
+      "name": "시즌상품",
+      "type": "main",
+      "data": {
+        "id": "seasonal_products",
+        "naver_id": "50000008",
+        "description": "계절별 특화 상품 및 행사용 제품",
+        "enabled": true,
+        "priority": 9,
+        "subcategories": {
+          "여름": {
+            "id": "summer",
+            "naver_id": "50000008_summer",
+            "keywords": [
+              "수영복",
+              "선풍기",
+              "에어컨",
+              "선크림"
+            ],
+            "enabled": true
+          },
+          "겨울": {
+            "id": "winter",
+            "naver_id": "50000008_winter",
+            "keywords": [
+              "전기히터",
+              "온열매트",
+              "겨울장갑",
+              "목도리"
+            ],
+            "enabled": true
+          },
+          "명절": {
+            "id": "holidays",
+            "naver_id": "50000008_holidays",
+            "keywords": [
+              "설선물세트",
+              "추석선물",
+              "명절음식",
+              "제수용품"
+            ],
+            "enabled": true
+          },
+          "기념일": {
+            "id": "special_days",
+            "naver_id": "50000008_special_days",
+            "keywords": [
+              "크리스마스트리",
+              "발렌타인데이",
+              "할로윈",
+              "생일파티용품"
+            ],
+            "enabled": true
+          }
+        }
+      },
+      "platform_mappings": {
+        "kakao": null
+      },
+      "search_config": {
+        "category_id": "50000008",
+        "search_type": null
+      },
+      "demographics": {
+        "주요연령대": [
+          "20대",
+          "30대",
+          "40대"
+        ],
+        "주요성별": "공통",
+        "보조연령대": [],
+        "보조성별": "",
+        "age_codes": {
+          "20대": [
+            "3",
+            "4"
+          ],
+          "30대": [
+            "5",
+            "6"
+          ],
+          "40대": [
+            "7",
+            "8"
+          ]
+        },
+        "advanced_metrics": {
+          "소득수준": "중",
+          "교육수준": "대졸이상",
+          "관심사": [
+            "일반"
+          ],
+          "구매빈도": "분기당 1회",
+          "평균지출": 100000
+        },
+        "category_id": "50000008"
+      },
+      "price_ranges": {
+        "price_category": "중가",
+        "price_category_info": {
+          "range": "₩50,001~₩200,000",
+          "min": 50001,
+          "max": 200000,
+          "display_name": "5만원~20만원",
+          "api_parameter": "50001:200000"
+        },
+        "typical_range": {
+          "min": 50001,
+          "max": 200000,
+          "median": 100000
+        },
+        "sub_ranges": {
+          "보급형": {
+            "range": "₩50,001~₩80,000",
+            "min": 50001,
+            "max": 80000
+          },
+          "중급형": {
+            "range": "₩80,001~₩150,000",
+            "min": 80001,
+            "max": 150000
+          },
+          "프리미엄": {
+            "range": "₩150,001~₩200,000",
+            "min": 150001,
+            "max": 200000
+          }
+        },
+        "trending": "안정",
+        "category_id": "50000008",
+        "api_parameter": "50001:200000"
+      },
+      "hierarchy": {
+        "parent_id": null,
+        "children": [
+          "50000008_summer",
+          "50000008_winter"
+        ],
+        "siblings": [],
+        "level": 0,
+        "path": [
+          "50000008"
+        ],
+        "is_root": true,
+        "is_leaf": false
+      },
+      "enhanced": {
+        "search_settings": {},
+        "attributes": {},
+        "collection_interval": {},
+        "keywords": []
+      }
+    },
+    "search_time": "2025-08-01T20:06:25.071658",
+    "query_type": "keyword",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-08-01\\20250801_200625_naver_shopping_insight_가구_인테리어.json",
+    "data_type": "shopping_insight"
+  },
+  "expansion_type": "none",
+  "expansion_info": {
+    "type": "official_category_only",
+    "original_keyword": "가구/인테리어",
+    "expanded_count": 0,
+    "group_count": 1,
+    "expansion_method": "shopping_insight_category_only",
+    "fallback_used": false
+  },
+  "group_results": {
+    "가구/인테리어_카테고리데이터": {
+      "keywords": [
+        "가구/인테리어"
+      ],
+      "data": [
+        {
+          "title": "가구/인테리어",
+          "category": [
+            "50000008"
+          ],
+          "data": [
+            {
+              "period": "2025-07-02",
+              "ratio": 97.00356
+            },
+            {
+              "period": "2025-07-03",
+              "ratio": 93.78288
+            },
+            {
+              "period": "2025-07-04",
+              "ratio": 86.18775
+            },
+            {
+              "period": "2025-07-05",
+              "ratio": 81.97359
+            },
+            {
+              "period": "2025-07-06",
+              "ratio": 90.60209
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-08",
+              "ratio": 97.03415
+            },
+            {
+              "period": "2025-07-09",
+              "ratio": 96.50947
+            },
+            {
+              "period": "2025-07-10",
+              "ratio": 91.81835
+            },
+            {
+              "period": "2025-07-11",
+              "ratio": 86.47317
+            },
+            {
+              "period": "2025-07-12",
+              "ratio": 80.55246
+            },
+            {
+              "period": "2025-07-13",
+              "ratio": 88.19982
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 97.16502
+            },
+            {
+              "period": "2025-07-15",
+              "ratio": 95.20378
+            },
+            {
+              "period": "2025-07-16",
+              "ratio": 96.40682
+            },
+            {
+              "period": "2025-07-17",
+              "ratio": 90.42685
+            },
+            {
+              "period": "2025-07-18",
+              "ratio": 83.10619
+            },
+            {
+              "period": "2025-07-19",
+              "ratio": 79.69356
+            },
+            {
+              "period": "2025-07-20",
+              "ratio": 85.45021
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 93.27046
+            },
+            {
+              "period": "2025-07-22",
+              "ratio": 91.56178
+            },
+            {
+              "period": "2025-07-23",
+              "ratio": 90.77545
+            },
+            {
+              "period": "2025-07-24",
+              "ratio": 86.66914
+            },
+            {
+              "period": "2025-07-25",
+              "ratio": 80.51305
+            },
+            {
+              "period": "2025-07-26",
+              "ratio": 75.47826
+            },
+            {
+              "period": "2025-07-27",
+              "ratio": 82.59237
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 89.37638
+            },
+            {
+              "period": "2025-07-29",
+              "ratio": 88.1002
+            },
+            {
+              "period": "2025-07-30",
+              "ratio": 85.33695
+            },
+            {
+              "period": "2025-07-31",
+              "ratio": 82.15263
+            }
+          ]
+        }
+      ],
+      "data_source": "naver_shopping_insight_api"
+    }
+  },
+  "group_count": 1,
+  "trend_analysis": {
+    "data_points": 30,
+    "start_date": "2025-07-02",
+    "end_date": "2025-07-31",
+    "min_value": 75.47826,
+    "max_value": 100.0,
+    "avg_value": 88.78054633333333,
+    "std_dev": 6.325007634673042,
+    "volatility": 0.0712431708960803,
+    "trend_direction": "하락",
+    "growth_rate": -9.75,
+    "trend_slope": -0.3326408876529503,
+    "trend_strength": "약함",
+    "recent_trend": {
+      "avg": 83.36426285714286,
+      "growth": 2.036415214676372,
+      "volatility": 0.056867938136309366
+    }
+  },
+  "pattern_analysis": {
+    "weekly_pattern": {
+      "월": {
+        "avg": 94.95,
+        "count": 4
+      },
+      "화": {
+        "avg": 92.97,
+        "count": 4
+      },
+      "수": {
+        "avg": 93.21,
+        "count": 5
+      },
+      "목": {
+        "avg": 88.97,
+        "count": 5
+      },
+      "금": {
+        "avg": 84.07,
+        "count": 4
+      },
+      "토": {
+        "avg": 79.42,
+        "count": 4
+      },
+      "일": {
+        "avg": 86.71,
+        "count": 4
+      }
+    },
+    "peak_days": [
+      "월"
+    ],
+    "low_days": [
+      "토"
+    ],
+    "cyclical_pattern": null
+  },
+  "predictions": {
+    "next_day": 83.03,
+    "next_week": 81.04,
+    "confidence": "높음",
+    "method": "단순이동평균"
+  },
+  "composite_metrics": {
+    "trend_score": 40,
+    "stability_score": 90,
+    "momentum_score": 50,
+    "overall_score": 58,
+    "market_phase": "조정기"
+  },
+  "trend_summary": {
+    "main_trend": "하락 트렌드 (-9.8% 감소)",
+    "key_insights": [
+      "매우 안정적인 검색량"
+    ],
+    "recommendations": [],
+    "risk_level": "높음"
+  },
+  "enhancement_info": {
+    "phase": "2",
+    "fallback_used": false,
+    "data_source": "naver_shopping_insight_api_only",
+    "trend_analysis_applied": true,
+    "enhancement_timestamp": "2025-08-01T20:06:25.071648"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.7,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

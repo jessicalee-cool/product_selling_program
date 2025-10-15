@@ -1,0 +1,57 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "original_keyword": "TEST",
+    "group_count": 1,
+    "expanded_count": 1,
+    "group_size": 1,
+    "expansion_method": "no_expansion",
+    "source": "recovery_from_save",
+    "data_type": "trend"
+  },
+  "startDate": "2025-07-14",
+  "endDate": "2025-08-14",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "TEST",
+      "keywords": [
+        "TEST"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 95.39524
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 87.72064
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 89.33231
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 33.69148
+        }
+      ]
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-08-14T00:11:08.839154",
+    "query_type": "keyword",
+    "keyword": "TEST",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-14\\20250814_001108_naver_trend_TEST.json",
+    "data_type": "trend"
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

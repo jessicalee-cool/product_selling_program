@@ -1,0 +1,272 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "아마존입점",
+      "keywords": [
+        "아마존입점"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 63.77708
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 72.75541
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 73.06501
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 76.16099
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 64.39628
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 81.11455
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 81.11455
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 88.54489
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 93.49845
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 70.58823
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 68.73065
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 65.63467
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 78.94736
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 82.66253
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 76.78018
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 88.85448
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 68.73065
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 65.94427
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 51.70278
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 78.94736
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 69.04024
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 82.66253
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 60.06191
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 60.68111
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 80.18575
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 72.13622
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 72.75541
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 76.47058
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 62.84829
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 63.77708
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 74.613
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 59.75232
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 63.46749
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 56.34674
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 78.32817
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 79.25696
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 77.39938
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 65.63467
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 71.51702
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 38.69969
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 53.56037
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 67.80185
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 67.80185
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 80.49535
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 68.73065
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 70.27863
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 77.08978
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 84.52012
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 64.70588
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 86.06811
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 100
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 86.9969
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 78.01857
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:12:46.597800",
+    "query_type": "keyword",
+    "keyword": "아마존입점",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_아마존입점.json",
+    "api_module": "trend",
+    "safe_keyword": "아마존입점",
+    "collected_at": "2025-07-29T22:12:46.599371",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

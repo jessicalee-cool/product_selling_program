@@ -1,0 +1,272 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "생활용품",
+      "keywords": [
+        "생활용품"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 71.01248
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 79.75034
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 80.53629
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 67.96116
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 70.59639
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 77.30004
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 79.70411
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 76.32917
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 79.65788
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 75.40453
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 78.687
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 74.61858
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 76.83772
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 74.0638
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 77.99352
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 82.80166
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 83.03282
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 79.42672
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 73.7864
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 77.76236
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 100
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 73.46278
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 72.6306
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 69.53305
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 73.7864
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 70.36523
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 62.32085
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 64.77115
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 62.18215
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 61.58113
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 60.47156
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 64.86361
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 59.87055
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 66.75913
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 72.95423
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 78.77947
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 83.5876
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 84.83587
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 75.17337
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 59.91678
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 62.13592
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 66.48173
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 70.82755
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 68.14609
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 67.54507
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 66.89782
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 63.10679
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 64.03143
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 59.45446
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 62.45954
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 64.63245
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 59.73185
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 51.27138
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.7,
+  "metadata": {
+    "search_time": "2025-07-29T22:11:57.764640",
+    "query_type": "keyword",
+    "keyword": "생활용품",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_생활용품.json",
+    "api_module": "trend",
+    "safe_keyword": "생활용품",
+    "collected_at": "2025-07-29T22:11:57.765403",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

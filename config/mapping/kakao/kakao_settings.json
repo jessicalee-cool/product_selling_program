@@ -1,0 +1,422 @@
+{
+  "version": "3.0_MEGA_EXPANSION",
+  "enabled": true,
+  "platform": "kakao",
+  "description": "카카오 메가 확장 검색 및 데이터 수집 설정 - 20개 카테고리, 5000+ 키워드 대응",
+  "changelog": [
+    {
+      "version": "3.0_MEGA",
+      "date": "2025-05-26",
+      "description": "메가 확장 - 성능 최적화, 대용량 데이터 처리, 20개 카테고리 대응"
+    },
+    {
+      "version": "1.0.0",
+      "date": "2025-05-07",
+      "description": "카카오 검색 및 데이터 수집을 위한 설정 최초 생성"
+    }
+  ],
+
+  "features": {
+    "subcategory_collection": true,
+    "category_mapping": true,
+    "search_optimization": true,
+    "trends_analysis": true,
+    "mega_expansion_support": true,
+    "multi_tier_keywords": true,
+    "dynamic_scaling": true,
+    "performance_monitoring": true
+  },
+
+  "api": {
+    "enabled": true,
+    "version": "v2",
+    "base_url": "https://dapi.kakao.com",
+    "endpoints": {
+      "search_web": "/v2/search/web",
+      "search_image": "/v2/search/image", 
+      "search_vclip": "/v2/search/vclip",
+      "search_blog": "/v2/search/blog",
+      "search_cafe": "/v2/search/cafe",
+      "local": "/v2/local/search/keyword"
+    },
+    "rate_limit": {
+      "requests_per_second": 8,
+      "requests_per_minute": 200,
+      "max_daily_requests": 100000,
+      "burst_allowance": 20,
+      "adaptive_throttling": true
+    },
+    "timeout": 45000,
+    "retry_settings": {
+      "max_retries": 5,
+      "backoff_factor": 2.0,
+      "circuit_breaker": true,
+      "fallback_strategies": ["tier_downgrade", "keyword_simplification"]
+    }
+  },
+
+  "mega_expansion_settings": {
+    "concurrent_processing": {
+      "max_concurrent_requests": 12,
+      "category_batch_size": 8,
+      "keyword_batch_size": 15,
+      "platform_parallelism": true,
+      "tier_based_prioritization": true
+    },
+    
+    "memory_management": {
+      "max_memory_usage_mb": 2048,
+      "data_streaming": true,
+      "incremental_processing": true,
+      "garbage_collection_interval": 300
+    },
+    
+    "scalability": {
+      "auto_scaling": true,
+      "load_balancing": true,
+      "resource_monitoring": true,
+      "performance_adaptation": true
+    }
+  },
+
+  "cache": {
+    "enabled": true,
+    "path": "D:\\구매대행분석\\src\\collectors\\base_collectors\\kakao\\utils\\cache\\data",
+    "ttl": 43200,
+    "max_size_mb": 1024,
+    "auto_cleanup": true,
+    "cleanup_interval": 300000,
+    "compression": true,
+    "tier_based_caching": {
+      "tier1_ttl": 21600,
+      "tier2_ttl": 43200,
+      "tier3_ttl": 86400
+    },
+    "category_based_caching": {
+      "high_frequency_categories": 14400,
+      "medium_frequency_categories": 28800,
+      "low_frequency_categories": 86400
+    }
+  },
+
+  "data_collection": {
+    "max_depth": 5,
+    "min_confidence": 0.65,
+    "max_items_per_category": 2000,
+    "max_items_per_request": 50,
+    "sort_options": ["accuracy", "recency", "sim"],
+    "default_sort": "accuracy",
+    "mega_collection_settings": {
+      "daily_target_volume": 3000,
+      "category_balance_ratio": 0.8,
+      "tier_distribution": {
+        "tier1": 0.4,
+        "tier2": 0.4, 
+        "tier3": 0.2
+      },
+      "quality_threshold": 0.7
+    },
+    "include_fields": [
+      "title",
+      "contents", 
+      "url",
+      "thumbnail",
+      "datetime",
+      "blogname",
+      "cafename",
+      "price",
+      "category",
+      "author",
+      "tags",
+      "engagement_metrics"
+    ],
+    "advanced_filtering": {
+      "content_quality_filter": true,
+      "spam_detection": true,
+      "duplicate_removal": true,
+      "relevance_scoring": true,
+      "freshness_weighting": true
+    }
+  },
+
+  "performance_optimization": {
+    "query_optimization": {
+      "query_preprocessing": true,
+      "keyword_enhancement": true,
+      "search_term_optimization": true,
+      "relevance_boosting": true
+    },
+    
+    "response_optimization": {
+      "response_caching": true,
+      "data_compression": true,
+      "incremental_loading": true,
+      "lazy_evaluation": true
+    },
+    
+    "resource_management": {
+      "connection_pooling": true,
+      "memory_optimization": true,
+      "cpu_optimization": true,
+      "disk_optimization": true
+    }
+  },
+
+  "logging": {
+    "level": "info",
+    "file": "D:\\구매대행분석\\logs\\kakao_mega.log",
+    "rotation": "daily",
+    "max_files": 60,
+    "encoding": "utf-8",
+    "structured_logging": true,
+    "performance_logging": true,
+    "error_tracking": true,
+    "mega_expansion_logging": {
+      "category_performance": true,
+      "tier_effectiveness": true,
+      "volume_tracking": true,
+      "quality_metrics": true
+    }
+  },
+
+  "error_handling": {
+    "retry_count": 5,
+    "retry_delay": 2000,
+    "exponential_backoff": true,
+    "circuit_breaker": {
+      "enabled": true,
+      "failure_threshold": 10,
+      "recovery_timeout": 60000,
+      "half_open_max_calls": 3
+    },
+    "fallback_strategies": {
+      "tier_downgrade": true,
+      "keyword_simplification": true,
+      "category_fallback": true,
+      "cache_fallback": true
+    },
+    "error_categorization": {
+      "api_errors": ["rate_limit", "quota_exceeded", "auth_failure"],
+      "network_errors": ["timeout", "connection_refused", "dns_failure"],
+      "data_errors": ["parsing_error", "validation_failure", "format_error"]
+    },
+    "report_threshold": 5,
+    "alert_mechanisms": {
+      "email_alerts": false,
+      "log_alerts": true,
+      "monitoring_integration": true
+    }
+  },
+
+  "backup": {
+    "enabled": true,
+    "path": "D:\\구매대행분석\\backups\\kakao_mega",
+    "interval": "daily",
+    "max_backups": 30,
+    "compression": true,
+    "backup_types": {
+      "incremental": true,
+      "full_weekly": true,
+      "configuration_backup": true,
+      "data_backup": true
+    },
+    "backup_validation": true,
+    "restoration_testing": "weekly"
+  },
+
+  "kakao_specific": {
+    "auth_type": "KakaoAK",
+    "result_format": "json",
+    "default_page_size": 50,
+    "max_page_size": 50,
+    "max_pagination": 50,
+    
+    "mega_expansion_support": {
+      "batch_processing": true,
+      "parallel_requests": true,
+      "intelligent_queuing": true,
+      "adaptive_throttling": true
+    },
+    
+    "document_fields": {
+      "common": ["title", "contents", "url", "datetime"],
+      "blog": ["blogname", "thumbnail", "author", "tags"],
+      "cafe": ["cafename", "thumbnail", "author", "comments"],
+      "web": ["name", "description"],
+      "image": ["collection", "thumbnail_url", "image_url", "width", "height"],
+      "vclip": ["play_time", "thumbnail", "author", "duration"]
+    },
+    
+    "meta_fields": {
+      "total_count": "검색된 문서 수",
+      "pageable_count": "노출 가능 문서 수", 
+      "is_end": "현재 페이지가 마지막 페이지 여부",
+      "response_time": "응답 시간",
+      "quality_score": "품질 점수"
+    },
+    
+    "platform_optimization": {
+      "blog": {
+        "content_preference": ["review", "guide", "experience", "analysis"],
+        "engagement_factors": ["comments", "shares", "likes"],
+        "quality_indicators": ["word_count", "image_count", "readability"],
+        "freshness_weight": 0.3
+      },
+      "cafe": {
+        "content_preference": ["question", "discussion", "recommendation", "information"],
+        "community_factors": ["replies", "votes", "expert_answers"],
+        "interaction_indicators": ["participation", "engagement", "authority"],
+        "relevance_weight": 0.4
+      }
+    }
+  },
+
+  "quality_assurance": {
+    "content_validation": {
+      "min_content_length": 100,
+      "max_ad_ratio": 0.15,
+      "relevance_threshold": 0.7,
+      "spam_detection": true,
+      "duplicate_detection": true
+    },
+    
+    "data_integrity": {
+      "field_validation": true,
+      "format_checking": true,
+      "encoding_validation": true,
+      "completeness_check": true
+    },
+    
+    "performance_validation": {
+      "response_time_monitoring": true,
+      "success_rate_tracking": true,
+      "error_rate_monitoring": true,
+      "resource_usage_tracking": true
+    }
+  },
+
+  "monitoring": {
+    "real_time_monitoring": {
+      "enabled": true,
+      "metrics_collection_interval": 60,
+      "alert_thresholds": {
+        "error_rate": 5,
+        "response_time": 30000,
+        "success_rate": 90,
+        "memory_usage": 80
+      }
+    },
+    
+    "performance_metrics": {
+      "request_metrics": ["count", "success_rate", "response_time", "error_rate"],
+      "data_metrics": ["volume", "quality", "diversity", "freshness"],
+      "resource_metrics": ["cpu_usage", "memory_usage", "disk_usage", "network_usage"],
+      "business_metrics": ["category_coverage", "tier_effectiveness", "daily_targets"]
+    },
+    
+    "reporting": {
+      "daily_reports": true,
+      "weekly_summaries": true,
+      "monthly_analytics": true,
+      "performance_dashboards": true
+    }
+  },
+
+  "development_tools": {
+    "debug_mode": false,
+    "verbose_logging": false,
+    "profiling": false,
+    "testing_endpoints": {
+      "enabled": false,
+      "sandbox_mode": false,
+      "mock_responses": false
+    },
+    "development_overrides": {
+      "rate_limit_bypass": false,
+      "cache_bypass": false,
+      "validation_bypass": false
+    }
+  },
+
+  "security": {
+    "api_key_rotation": {
+      "enabled": false,
+      "rotation_interval": 90
+    },
+    "request_signing": false,
+    "ssl_verification": true,
+    "ip_filtering": false,
+    "request_rate_monitoring": true,
+    "anomaly_detection": {
+      "enabled": true,
+      "threshold_deviation": 3.0,
+      "monitoring_window": 3600
+    }
+  },
+
+  "integration": {
+    "database_integration": {
+      "enabled": true,
+      "connection_pooling": true,
+      "transaction_management": true,
+      "batch_operations": true
+    },
+    
+    "external_services": {
+      "analytics_service": false,
+      "notification_service": false,
+      "monitoring_service": true
+    },
+    
+    "data_pipeline": {
+      "streaming_support": true,
+      "batch_processing": true,
+      "real_time_processing": false,
+      "data_transformation": true
+    }
+  },
+
+  "experimental_features": {
+    "ai_powered_optimization": false,
+    "predictive_caching": false,
+    "intelligent_retry": true,
+    "adaptive_quality_control": true,
+    "dynamic_tier_adjustment": false
+  },
+
+  "maintenance": {
+    "scheduled_maintenance": {
+      "enabled": true,
+      "maintenance_window": "02:00-04:00",
+      "maintenance_frequency": "weekly"
+    },
+    
+    "health_checks": {
+      "enabled": true,
+      "check_interval": 300,
+      "health_endpoints": ["api_connectivity", "cache_status", "database_status"],
+      "auto_recovery": true
+    },
+    
+    "cleanup_tasks": {
+      "log_cleanup": true,
+      "cache_cleanup": true,
+      "temporary_file_cleanup": true,
+      "backup_cleanup": true
+    }
+  },
+
+  "metadata": {
+    "platform": "kakao",
+    "version": "3.0_MEGA_EXPANSION",
+    "configuration_type": "production_optimized",
+    "supported_categories": 20,
+    "supported_subcategories": 150,
+    "max_concurrent_keywords": 5000,
+    "target_daily_volume": 3000,
+    "optimization_level": "maximum_performance",
+    "scalability_tier": "enterprise",
+    "last_optimization": "2025-05-26",
+    "next_review_date": "2025-06-26"
+  }
+}

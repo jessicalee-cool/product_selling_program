@@ -1,0 +1,22 @@
+{
+  "패션": {
+    "success": false,
+    "error": "'cp949' codec can't encode character '\\u20a9' in position 41949: illegal multibyte sequence"
+  },
+  "건강기능식품성분": {
+    "success": false,
+    "error": "'cp949' codec can't encode character '\\u26a0' in position 346483: illegal multibyte sequence"
+  },
+  "검버섯관리성분": {
+    "success": false,
+    "error": "'cp949' codec can't encode character '\\u30fc' in position 1296257: illegal multibyte sequence"
+  },
+  "미국건강기능식품구매대행": {
+    "success": false,
+    "error": "'cp949' codec can't encode character '\\xf6' in position 515383: illegal multibyte sequence"
+  },
+  "복지": {
+    "success": false,
+    "error": "'cp949' codec can't encode character '\\u2b07' in position 37807: illegal multibyte sequence"
+  }
+}

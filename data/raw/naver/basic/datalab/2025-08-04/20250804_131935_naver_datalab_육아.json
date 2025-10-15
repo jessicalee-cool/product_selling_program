@@ -1,0 +1,128 @@
+{
+  "success": true,
+  "results": {
+    "육아": {
+      "avg_score": 91.1,
+      "min_value": 83.71501,
+      "max_value": 100,
+      "data_points": 6,
+      "values": [
+        92.36641,
+        92.43002,
+        84.66921,
+        83.71501,
+        93.25699,
+        100
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 83.71501,
+        "max_value": 100,
+        "avg_value": 91.1,
+        "std_dev": 6.05,
+        "volatility": 0.066,
+        "data_points": 6,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 2.8,
+        "trend_strength": "약함",
+        "trend_slope": 1.134,
+        "recent_trend": {
+          "growth": 7.2,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 84,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "육아": {
+      "avg_score": 91.1,
+      "min_value": 83.71501,
+      "max_value": 100,
+      "data_points": 6,
+      "values": [
+        92.36641,
+        92.43002,
+        84.66921,
+        83.71501,
+        93.25699,
+        100
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 83.71501,
+        "max_value": 100,
+        "avg_value": 91.1,
+        "std_dev": 6.05,
+        "volatility": 0.066,
+        "data_points": 6,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 2.8,
+        "trend_strength": "약함",
+        "trend_slope": 1.134,
+        "recent_trend": {
+          "growth": 7.2,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 84,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "육아",
+      "avg_score": 91.1,
+      "priority_score": 84,
+      "trend_direction": "보합",
+      "stability": "높음"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "육아"
+    ],
+    "period": "2025-06-23 ~ 2025-08-04",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-04T13:19:35.512195",
+    "search_time": "2025-08-04T13:19:35.512223",
+    "query_type": "keyword",
+    "keyword": "육아",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-04\\20250804_131935_naver_datalab_육아.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

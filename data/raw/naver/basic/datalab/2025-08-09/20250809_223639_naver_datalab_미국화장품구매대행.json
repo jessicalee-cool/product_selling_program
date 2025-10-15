@@ -1,0 +1,3865 @@
+{
+  "expansion_info": {
+    "detected_type": "ingredient",
+    "category": "구매대행",
+    "sub_category": "미국 화장품 구매대행",
+    "total_groups": 40,
+    "agent_info": {
+      "region": "미국",
+      "product_type": "화장품",
+      "direction": "구매대행",
+      "is_reverse": false
+    },
+    "market_analysis": {
+      "popular_brands": [
+        "에스티로더",
+        "클리니크",
+        "MAC",
+        "Kiehl's",
+        "Tom Ford"
+      ],
+      "market_characteristics": "프리미엄 브랜드, FDA 인증 제품",
+      "price_trend": "현지가 + 수수료 + 배송비"
+    }
+  },
+  "success": true,
+  "results": {
+    "미국화장품구매대행_그룹1": {
+      "avg_score": 40.9,
+      "min_value": 33.86657,
+      "max_value": 46.18138,
+      "data_points": 7,
+      "values": [
+        42.87028,
+        40.74171,
+        46.18138,
+        42.14433,
+        40.29826,
+        40.33439,
+        33.86657
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 33.86657,
+        "max_value": 46.18138,
+        "avg_value": 40.9,
+        "std_dev": 3.73,
+        "volatility": 0.091,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -9.5,
+        "trend_strength": "보통",
+        "trend_slope": -1.204,
+        "recent_trend": {
+          "growth": -16.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 56,
+      "rank": 18
+    },
+    "미국화장품구매대행_그룹2": {
+      "avg_score": 75.4,
+      "min_value": 56.35121,
+      "max_value": 81.46043,
+      "data_points": 7,
+      "values": [
+        81.40787,
+        77.39381,
+        79.34172,
+        78.15918,
+        73.90533,
+        81.46043,
+        56.35121
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 56.35121,
+        "max_value": 81.46043,
+        "avg_value": 75.4,
+        "std_dev": 8.8,
+        "volatility": 0.117,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -8.7,
+        "trend_strength": "보통",
+        "trend_slope": -2.588,
+        "recent_trend": {
+          "growth": -30.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 72,
+      "rank": 8
+    },
+    "미국화장품구매대행_그룹3": {
+      "avg_score": 65.5,
+      "min_value": 49.42022,
+      "max_value": 72.65709,
+      "data_points": 7,
+      "values": [
+        72.65709,
+        64.49758,
+        67.3521,
+        71.3563,
+        63.10153,
+        69.9701,
+        49.42022
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 49.42022,
+        "max_value": 72.65709,
+        "avg_value": 65.5,
+        "std_dev": 7.9,
+        "volatility": 0.121,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -6.9,
+        "trend_strength": "보통",
+        "trend_slope": -2.251,
+        "recent_trend": {
+          "growth": -29.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 68,
+      "rank": 11
+    },
+    "미국화장품구매대행_그룹4": {
+      "avg_score": 93.8,
+      "min_value": 73.23194,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        98.52839,
+        97.18161,
+        100,
+        95.87097,
+        94.33367,
+        97.10606,
+        73.23194
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 73.23194,
+        "max_value": 100,
+        "avg_value": 93.8,
+        "std_dev": 9.23,
+        "volatility": 0.098,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -8.6,
+        "trend_strength": "보통",
+        "trend_slope": -2.918,
+        "recent_trend": {
+          "growth": -24.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 82,
+      "rank": 2
+    },
+    "미국화장품구매대행_그룹5": {
+      "avg_score": 36.2,
+      "min_value": 21.09516,
+      "max_value": 58.07903,
+      "data_points": 7,
+      "values": [
+        29.91492,
+        48.46762,
+        58.07903,
+        28.27579,
+        33.93883,
+        33.90927,
+        21.09516
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 21.09516,
+        "max_value": 58.07903,
+        "avg_value": 36.2,
+        "std_dev": 12.71,
+        "volatility": 0.351,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -35.6,
+        "trend_strength": "강함",
+        "trend_slope": -2.847,
+        "recent_trend": {
+          "growth": -37.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 40,
+      "rank": 20
+    },
+    "미국화장품구매대행_그룹6": {
+      "avg_score": 50.0,
+      "min_value": 37.32427,
+      "max_value": 53.92479,
+      "data_points": 7,
+      "values": [
+        53.92479,
+        52.4181,
+        52.49209,
+        51.6513,
+        51.34862,
+        50.52801,
+        37.32427
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 37.32427,
+        "max_value": 53.92479,
+        "avg_value": 50.0,
+        "std_dev": 5.67,
+        "volatility": 0.114,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -9.9,
+        "trend_strength": "보통",
+        "trend_slope": -1.954,
+        "recent_trend": {
+          "growth": -26.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 60,
+      "rank": 15
+    },
+    "미국화장품구매대행_그룹7": {
+      "avg_score": 52.0,
+      "min_value": 38.61572,
+      "max_value": 62.43357,
+      "data_points": 7,
+      "values": [
+        62.43357,
+        54.10641,
+        55.33732,
+        53.17145,
+        47.64915,
+        52.99656,
+        38.61572
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 38.61572,
+        "max_value": 62.43357,
+        "avg_value": 52.0,
+        "std_dev": 7.36,
+        "volatility": 0.141,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -16.0,
+        "trend_strength": "강함",
+        "trend_slope": -2.906,
+        "recent_trend": {
+          "growth": -27.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 59,
+      "rank": 14
+    },
+    "미국화장품구매대행_그룹8": {
+      "avg_score": 43.6,
+      "min_value": 31.22351,
+      "max_value": 47.44064,
+      "data_points": 7,
+      "values": [
+        46.53931,
+        46.33079,
+        47.44064,
+        46.57294,
+        44.44743,
+        42.79948,
+        31.22351
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 31.22351,
+        "max_value": 47.44064,
+        "avg_value": 43.6,
+        "std_dev": 5.69,
+        "volatility": 0.13,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -11.8,
+        "trend_strength": "보통",
+        "trend_slope": -2.0,
+        "recent_trend": {
+          "growth": -27.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 56,
+      "rank": 17
+    },
+    "미국화장품구매대행_그룹9": {
+      "avg_score": 46.0,
+      "min_value": 38.56864,
+      "max_value": 49.43162,
+      "data_points": 7,
+      "values": [
+        49.43162,
+        45.44965,
+        45.34203,
+        46.78146,
+        48.94733,
+        47.58861,
+        38.56864
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 38.56864,
+        "max_value": 49.43162,
+        "avg_value": 46.0,
+        "std_dev": 3.64,
+        "volatility": 0.079,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -2.7,
+        "trend_strength": "약함",
+        "trend_slope": -0.882,
+        "recent_trend": {
+          "growth": -19.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 60,
+      "rank": 16
+    },
+    "미국화장품구매대행_그룹10": {
+      "avg_score": 80.3,
+      "min_value": 62.14434,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        82.00712,
+        75.2001,
+        84.43532,
+        83.04298,
+        74.93105,
+        62.14434
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 62.14434,
+        "max_value": 100,
+        "avg_value": 80.3,
+        "std_dev": 11.55,
+        "volatility": 0.144,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -11.2,
+        "trend_strength": "보통",
+        "trend_slope": -4.281,
+        "recent_trend": {
+          "growth": -17.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 74,
+      "rank": 7
+    },
+    "미국화장품구매대행_그룹11": {
+      "avg_score": 82.6,
+      "min_value": 61.42897,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        99.92405,
+        84.72573,
+        78.66104,
+        72.24191,
+        80.93952,
+        100,
+        61.42897
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 61.42897,
+        "max_value": 100,
+        "avg_value": 82.6,
+        "std_dev": 14.03,
+        "volatility": 0.17,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -10.4,
+        "trend_strength": "보통",
+        "trend_slope": -2.952,
+        "recent_trend": {
+          "growth": -38.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 74,
+      "rank": 6
+    },
+    "미국화장품구매대행_그룹12": {
+      "avg_score": 0.0,
+      "min_value": 0.01406,
+      "max_value": 0.05625,
+      "data_points": 4,
+      "values": [
+        0.01406,
+        0.01687,
+        0.03094,
+        0.05625
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-21",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.01406,
+        "max_value": 0.05625,
+        "avg_value": 0.0,
+        "std_dev": 0.02,
+        "volatility": 0.653,
+        "data_points": 4,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 181.9,
+        "trend_strength": "강함",
+        "trend_slope": 0.014
+      },
+      "priority_score": 30,
+      "rank": 38
+    },
+    "미국화장품구매대행_그룹13": {
+      "avg_score": 1.0,
+      "min_value": 0.85794,
+      "max_value": 1.04641,
+      "data_points": 7,
+      "values": [
+        1.04641,
+        0.99296,
+        0.85794,
+        1.0239,
+        0.99578,
+        0.86357,
+        0.88326
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.85794,
+        "max_value": 1.04641,
+        "avg_value": 1.0,
+        "std_dev": 0.08,
+        "volatility": 0.085,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -2.5,
+        "trend_strength": "약함",
+        "trend_slope": -0.022,
+        "recent_trend": {
+          "growth": 2.3,
+          "direction": "보합"
+        }
+      },
+      "priority_score": 37,
+      "rank": 35
+    },
+    "미국화장품구매대행_그룹14": {
+      "avg_score": 0.1,
+      "min_value": 0.01406,
+      "max_value": 0.16877,
+      "data_points": 7,
+      "values": [
+        0.03656,
+        0.16033,
+        0.11814,
+        0.16877,
+        0.10407,
+        0.05344,
+        0.01406
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.01406,
+        "max_value": 0.16877,
+        "avg_value": 0.1,
+        "std_dev": 0.06,
+        "volatility": 0.647,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -19.0,
+        "trend_strength": "강함",
+        "trend_slope": -0.011,
+        "recent_trend": {
+          "growth": -73.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 17,
+      "rank": 37
+    },
+    "미국화장품구매대행_그룹15": {
+      "avg_score": 20.3,
+      "min_value": 14.38537,
+      "max_value": 24.08438,
+      "data_points": 7,
+      "values": [
+        20.09563,
+        20.64978,
+        20.1097,
+        21.31082,
+        21.36146,
+        24.08438,
+        14.38537
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 14.38537,
+        "max_value": 24.08438,
+        "avg_value": 20.3,
+        "std_dev": 2.93,
+        "volatility": 0.145,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 0.0,
+        "trend_strength": "약함",
+        "trend_slope": -0.322,
+        "recent_trend": {
+          "growth": -40.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 46,
+      "rank": 27
+    },
+    "미국화장품구매대행_그룹16": {
+      "avg_score": 30.3,
+      "min_value": 26.48738,
+      "max_value": 34.70839,
+      "data_points": 7,
+      "values": [
+        27.09024,
+        27.16701,
+        31.67603,
+        30.46128,
+        34.70839,
+        34.49615,
+        26.48738
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 26.48738,
+        "max_value": 34.70839,
+        "avg_value": 30.3,
+        "std_dev": 3.5,
+        "volatility": 0.116,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 10.1,
+        "trend_strength": "보통",
+        "trend_slope": 0.567,
+        "recent_trend": {
+          "growth": -23.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 54,
+      "rank": 22
+    },
+    "미국화장품구매대행_그룹17": {
+      "avg_score": 0.0,
+      "min_value": 0.01128,
+      "max_value": 0.0429,
+      "data_points": 6,
+      "values": [
+        0.04064,
+        0.0429,
+        0.01128,
+        0.01128,
+        0.01354,
+        0.02257
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.01128,
+        "max_value": 0.0429,
+        "avg_value": 0.0,
+        "std_dev": 0.01,
+        "volatility": 0.617,
+        "data_points": 6,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -50.0,
+        "trend_strength": "강함",
+        "trend_slope": -0.005,
+        "recent_trend": {
+          "growth": 66.7,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 11,
+      "rank": 39
+    },
+    "미국화장품구매대행_그룹18": {
+      "avg_score": 11.8,
+      "min_value": 9.27318,
+      "max_value": 14.05089,
+      "data_points": 7,
+      "values": [
+        11.81331,
+        14.05089,
+        13.1545,
+        12.54261,
+        11.58978,
+        10.39084,
+        9.27318
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 9.27318,
+        "max_value": 14.05089,
+        "avg_value": 11.8,
+        "std_dev": 1.63,
+        "volatility": 0.137,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -15.8,
+        "trend_strength": "강함",
+        "trend_slope": -0.589,
+        "recent_trend": {
+          "growth": -10.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 39,
+      "rank": 30
+    },
+    "미국화장품구매대행_그룹19": {
+      "avg_score": 21.4,
+      "min_value": 15.9272,
+      "max_value": 23.55438,
+      "data_points": 7,
+      "values": [
+        21.49292,
+        22.33511,
+        21.0594,
+        23.50244,
+        23.55438,
+        22.11384,
+        15.9272
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 15.9272,
+        "max_value": 23.55438,
+        "avg_value": 21.4,
+        "std_dev": 2.6,
+        "volatility": 0.121,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -1.6,
+        "trend_strength": "약함",
+        "trend_slope": -0.523,
+        "recent_trend": {
+          "growth": -28.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 47,
+      "rank": 26
+    },
+    "미국화장품구매대행_그룹20": {
+      "avg_score": 94.7,
+      "min_value": 77.39619,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        99.00878,
+        94.73684,
+        96.48219,
+        99.45358,
+        95.93804,
+        77.39619
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 77.39619,
+        "max_value": 100,
+        "avg_value": 94.7,
+        "std_dev": 7.89,
+        "volatility": 0.083,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -5.7,
+        "trend_strength": "보통",
+        "trend_slope": -2.473,
+        "recent_trend": {
+          "growth": -19.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 84,
+      "rank": 1
+    },
+    "미국화장품구매대행_그룹21": {
+      "avg_score": 67.7,
+      "min_value": 59.3908,
+      "max_value": 75.07322,
+      "data_points": 7,
+      "values": [
+        65.57324,
+        68.65647,
+        67.4104,
+        67.75121,
+        69.85462,
+        75.07322,
+        59.3908
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 59.3908,
+        "max_value": 75.07322,
+        "avg_value": 67.7,
+        "std_dev": 4.72,
+        "volatility": 0.07,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 1.2,
+        "trend_strength": "약함",
+        "trend_slope": -0.117,
+        "recent_trend": {
+          "growth": -20.9,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 72,
+      "rank": 10
+    },
+    "미국화장품구매대행_그룹22": {
+      "avg_score": 40.0,
+      "min_value": 27.95676,
+      "max_value": 46.64785,
+      "data_points": 7,
+      "values": [
+        46.64785,
+        45.81181,
+        45.15149,
+        39.48559,
+        37.59518,
+        37.56323,
+        27.95676
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 27.95676,
+        "max_value": 46.64785,
+        "avg_value": 40.0,
+        "std_dev": 6.6,
+        "volatility": 0.165,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -22.3,
+        "trend_strength": "강함",
+        "trend_slope": -2.862,
+        "recent_trend": {
+          "growth": -25.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 51,
+      "rank": 19
+    },
+    "미국화장품구매대행_그룹23": {
+      "avg_score": 71.2,
+      "min_value": 52.56403,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        60.84456,
+        52.56403,
+        55.1893,
+        100,
+        90.08466,
+        84.89802,
+        54.57159
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 52.56403,
+        "max_value": 100,
+        "avg_value": 71.2,
+        "std_dev": 19.84,
+        "volatility": 0.279,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 46.6,
+        "trend_strength": "강함",
+        "trend_slope": 2.884,
+        "recent_trend": {
+          "growth": -35.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 77,
+      "rank": 9
+    },
+    "미국화장품구매대행_그룹24": {
+      "avg_score": 60.2,
+      "min_value": 46.68512,
+      "max_value": 65.28569,
+      "data_points": 7,
+      "values": [
+        65.13658,
+        60.46647,
+        60.53037,
+        65.28569,
+        63.51243,
+        59.90734,
+        46.68512
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 46.68512,
+        "max_value": 65.28569,
+        "avg_value": 60.2,
+        "std_dev": 6.38,
+        "volatility": 0.106,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -5.2,
+        "trend_strength": "보통",
+        "trend_slope": -1.91,
+        "recent_trend": {
+          "growth": -22.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 66,
+      "rank": 12
+    },
+    "미국화장품구매대행_그룹25": {
+      "avg_score": 25.2,
+      "min_value": 22.50918,
+      "max_value": 28.28691,
+      "data_points": 7,
+      "values": [
+        22.50918,
+        28.28691,
+        24.56467,
+        25.09718,
+        24.27179,
+        27.50412,
+        24.46882
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 22.50918,
+        "max_value": 28.28691,
+        "avg_value": 25.2,
+        "std_dev": 1.99,
+        "volatility": 0.079,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 0.9,
+        "trend_strength": "약함",
+        "trend_slope": 0.144,
+        "recent_trend": {
+          "growth": -11.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 50,
+      "rank": 24
+    },
+    "미국화장품구매대행_그룹26": {
+      "avg_score": 89.3,
+      "min_value": 70.39351,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        97.23379,
+        89.46759,
+        93.51851,
+        100,
+        90.8912,
+        83.6574,
+        70.39351
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 70.39351,
+        "max_value": 100,
+        "avg_value": 89.3,
+        "std_dev": 9.89,
+        "volatility": 0.111,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -7.7,
+        "trend_strength": "보통",
+        "trend_slope": -3.385,
+        "recent_trend": {
+          "growth": -15.9,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 80,
+      "rank": 3
+    },
+    "미국화장품구매대행_그룹27": {
+      "avg_score": 33.2,
+      "min_value": 25.28935,
+      "max_value": 42.19907,
+      "data_points": 7,
+      "values": [
+        42.19907,
+        33.91203,
+        35.41666,
+        33.00925,
+        32.25694,
+        30.28935,
+        25.28935
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 25.28935,
+        "max_value": 42.19907,
+        "avg_value": 33.2,
+        "std_dev": 5.14,
+        "volatility": 0.155,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -18.7,
+        "trend_strength": "강함",
+        "trend_slope": -2.183,
+        "recent_trend": {
+          "growth": -16.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 48,
+      "rank": 21
+    },
+    "미국화장품구매대행_그룹28": {
+      "avg_score": 15.6,
+      "min_value": 11.8287,
+      "max_value": 17.15277,
+      "data_points": 7,
+      "values": [
+        16.88657,
+        15.87962,
+        16.93287,
+        17.15277,
+        15.72916,
+        14.6412,
+        11.8287
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 11.8287,
+        "max_value": 17.15277,
+        "avg_value": 15.6,
+        "std_dev": 1.87,
+        "volatility": 0.12,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -10.4,
+        "trend_strength": "보통",
+        "trend_slope": -0.673,
+        "recent_trend": {
+          "growth": -19.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 42,
+      "rank": 28
+    },
+    "미국화장품구매대행_그룹29": {
+      "avg_score": 0.2,
+      "min_value": 0.05787,
+      "max_value": 0.38194,
+      "data_points": 7,
+      "values": [
+        0.13888,
+        0.27777,
+        0.38194,
+        0.13888,
+        0.05787,
+        0.30092,
+        0.30092
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.05787,
+        "max_value": 0.38194,
+        "avg_value": 0.2,
+        "std_dev": 0.12,
+        "volatility": 0.511,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -25.0,
+        "trend_strength": "강함",
+        "trend_slope": 0.007,
+        "recent_trend": {
+          "growth": 0.0,
+          "direction": "보합"
+        }
+      },
+      "priority_score": 20,
+      "rank": 36
+    },
+    "미국화장품구매대행_그룹30": {
+      "avg_score": 5.9,
+      "min_value": 3.94675,
+      "max_value": 8.06712,
+      "data_points": 7,
+      "values": [
+        5.67129,
+        5.8912,
+        6.11111,
+        8.06712,
+        6.23842,
+        5.56712,
+        3.94675
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 3.94675,
+        "max_value": 8.06712,
+        "avg_value": 5.9,
+        "std_dev": 1.21,
+        "volatility": 0.205,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 1.1,
+        "trend_strength": "약함",
+        "trend_slope": -0.203,
+        "recent_trend": {
+          "growth": -29.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 37,
+      "rank": 33
+    },
+    "미국화장품구매대행_그룹31": {
+      "avg_score": 86.0,
+      "min_value": 70.74133,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        86.29068,
+        86.64538,
+        84.51715,
+        81.59971,
+        92.29404,
+        100,
+        70.74133
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 70.74133,
+        "max_value": 100,
+        "avg_value": 86.0,
+        "std_dev": 9.04,
+        "volatility": 0.105,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 0.4,
+        "trend_strength": "약함",
+        "trend_slope": -0.434,
+        "recent_trend": {
+          "growth": -29.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 80,
+      "rank": 4
+    },
+    "미국화장품구매대행_그룹32": {
+      "avg_score": 52.4,
+      "min_value": 41.87727,
+      "max_value": 59.67455,
+      "data_points": 7,
+      "values": [
+        54.7353,
+        49.81378,
+        59.67455,
+        58.00744,
+        47.73876,
+        55.04566,
+        41.87727
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 41.87727,
+        "max_value": 59.67455,
+        "avg_value": 52.4,
+        "std_dev": 6.27,
+        "volatility": 0.12,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -7.4,
+        "trend_strength": "보통",
+        "trend_slope": -1.43,
+        "recent_trend": {
+          "growth": -23.9,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 61,
+      "rank": 13
+    },
+    "미국화장품구매대행_그룹33": {
+      "avg_score": 12.9,
+      "min_value": 12.0422,
+      "max_value": 14.31675,
+      "data_points": 7,
+      "values": [
+        14.31675,
+        12.92897,
+        12.84916,
+        12.96,
+        13.21273,
+        12.13975,
+        12.0422
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 12.0422,
+        "max_value": 14.31675,
+        "avg_value": 12.9,
+        "std_dev": 0.76,
+        "volatility": 0.058,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -5.8,
+        "trend_strength": "보통",
+        "trend_slope": -0.287,
+        "recent_trend": {
+          "growth": -0.8,
+          "direction": "보합"
+        }
+      },
+      "priority_score": 44,
+      "rank": 29
+    },
+    "미국화장품구매대행_그룹34": {
+      "avg_score": 23.8,
+      "min_value": 16.74204,
+      "max_value": 31.51547,
+      "data_points": 7,
+      "values": [
+        31.51547,
+        26.45207,
+        20.91868,
+        27.27232,
+        21.71233,
+        21.93845,
+        16.74204
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 16.74204,
+        "max_value": 31.51547,
+        "avg_value": 23.8,
+        "std_dev": 4.91,
+        "volatility": 0.206,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -16.7,
+        "trend_strength": "강함",
+        "trend_slope": -1.877,
+        "recent_trend": {
+          "growth": -23.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 42,
+      "rank": 25
+    },
+    "미국화장품구매대행_그룹35": {
+      "avg_score": 8.5,
+      "min_value": 6.29156,
+      "max_value": 11.05347,
+      "data_points": 7,
+      "values": [
+        8.10942,
+        8.78779,
+        10.37066,
+        11.05347,
+        7.46652,
+        7.53746,
+        6.29156
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 6.29156,
+        "max_value": 11.05347,
+        "avg_value": 8.5,
+        "std_dev": 1.69,
+        "volatility": 0.198,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -11.0,
+        "trend_strength": "보통",
+        "trend_slope": -0.388,
+        "recent_trend": {
+          "growth": -16.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 36,
+      "rank": 32
+    },
+    "미국화장품구매대행_그룹36": {
+      "avg_score": 83.6,
+      "min_value": 64.87873,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        77.93843,
+        85.16791,
+        95.4291,
+        100,
+        84.375,
+        77.37873,
+        64.87873
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 64.87873,
+        "max_value": 100,
+        "avg_value": 83.6,
+        "std_dev": 11.78,
+        "volatility": 0.141,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -5.2,
+        "trend_strength": "보통",
+        "trend_slope": -2.35,
+        "recent_trend": {
+          "growth": -16.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 77,
+      "rank": 5
+    },
+    "미국화장품구매대행_그룹37": {
+      "avg_score": 4.2,
+      "min_value": 2.19216,
+      "max_value": 6.25,
+      "data_points": 7,
+      "values": [
+        4.75746,
+        2.89179,
+        5.08395,
+        6.25,
+        3.91791,
+        4.01119,
+        2.19216
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 2.19216,
+        "max_value": 6.25,
+        "avg_value": 4.2,
+        "std_dev": 1.36,
+        "volatility": 0.328,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -3.6,
+        "trend_strength": "약함",
+        "trend_slope": -0.237,
+        "recent_trend": {
+          "growth": -45.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 32,
+      "rank": 34
+    },
+    "미국화장품구매대행_그룹38": {
+      "avg_score": 8.9,
+      "min_value": 7.32276,
+      "max_value": 10.91417,
+      "data_points": 7,
+      "values": [
+        9.375,
+        8.16231,
+        10.91417,
+        8.02238,
+        7.32276,
+        10.16791,
+        8.25559
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 7.32276,
+        "max_value": 10.91417,
+        "avg_value": 8.9,
+        "std_dev": 1.3,
+        "volatility": 0.146,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -11.0,
+        "trend_strength": "보통",
+        "trend_slope": -0.105,
+        "recent_trend": {
+          "growth": -18.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 38,
+      "rank": 31
+    },
+    "미국화장품구매대행_그룹39": {
+      "avg_score": 29.2,
+      "min_value": 8.76865,
+      "max_value": 62.59328,
+      "data_points": 7,
+      "values": [
+        9.65485,
+        23.08768,
+        12.7332,
+        57.88246,
+        29.43097,
+        62.59328,
+        8.76865
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 8.76865,
+        "max_value": 62.59328,
+        "avg_value": 29.2,
+        "std_dev": 22.53,
+        "volatility": 0.773,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 161.7,
+        "trend_strength": "강함",
+        "trend_slope": 3.323,
+        "recent_trend": {
+          "growth": -86.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 41,
+      "rank": 23
+    },
+    "미국화장품구매대행_그룹40": {
+      "avg_score": 0,
+      "rank": 40,
+      "error": "데이터 없음"
+    }
+  },
+  "search_volume_comparison": {
+    "미국화장품구매대행_그룹1": {
+      "avg_score": 40.9,
+      "min_value": 33.86657,
+      "max_value": 46.18138,
+      "data_points": 7,
+      "values": [
+        42.87028,
+        40.74171,
+        46.18138,
+        42.14433,
+        40.29826,
+        40.33439,
+        33.86657
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 33.86657,
+        "max_value": 46.18138,
+        "avg_value": 40.9,
+        "std_dev": 3.73,
+        "volatility": 0.091,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -9.5,
+        "trend_strength": "보통",
+        "trend_slope": -1.204,
+        "recent_trend": {
+          "growth": -16.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 56,
+      "rank": 18
+    },
+    "미국화장품구매대행_그룹2": {
+      "avg_score": 75.4,
+      "min_value": 56.35121,
+      "max_value": 81.46043,
+      "data_points": 7,
+      "values": [
+        81.40787,
+        77.39381,
+        79.34172,
+        78.15918,
+        73.90533,
+        81.46043,
+        56.35121
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 56.35121,
+        "max_value": 81.46043,
+        "avg_value": 75.4,
+        "std_dev": 8.8,
+        "volatility": 0.117,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -8.7,
+        "trend_strength": "보통",
+        "trend_slope": -2.588,
+        "recent_trend": {
+          "growth": -30.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 72,
+      "rank": 8
+    },
+    "미국화장품구매대행_그룹3": {
+      "avg_score": 65.5,
+      "min_value": 49.42022,
+      "max_value": 72.65709,
+      "data_points": 7,
+      "values": [
+        72.65709,
+        64.49758,
+        67.3521,
+        71.3563,
+        63.10153,
+        69.9701,
+        49.42022
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 49.42022,
+        "max_value": 72.65709,
+        "avg_value": 65.5,
+        "std_dev": 7.9,
+        "volatility": 0.121,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -6.9,
+        "trend_strength": "보통",
+        "trend_slope": -2.251,
+        "recent_trend": {
+          "growth": -29.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 68,
+      "rank": 11
+    },
+    "미국화장품구매대행_그룹4": {
+      "avg_score": 93.8,
+      "min_value": 73.23194,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        98.52839,
+        97.18161,
+        100,
+        95.87097,
+        94.33367,
+        97.10606,
+        73.23194
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 73.23194,
+        "max_value": 100,
+        "avg_value": 93.8,
+        "std_dev": 9.23,
+        "volatility": 0.098,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -8.6,
+        "trend_strength": "보통",
+        "trend_slope": -2.918,
+        "recent_trend": {
+          "growth": -24.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 82,
+      "rank": 2
+    },
+    "미국화장품구매대행_그룹5": {
+      "avg_score": 36.2,
+      "min_value": 21.09516,
+      "max_value": 58.07903,
+      "data_points": 7,
+      "values": [
+        29.91492,
+        48.46762,
+        58.07903,
+        28.27579,
+        33.93883,
+        33.90927,
+        21.09516
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 21.09516,
+        "max_value": 58.07903,
+        "avg_value": 36.2,
+        "std_dev": 12.71,
+        "volatility": 0.351,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -35.6,
+        "trend_strength": "강함",
+        "trend_slope": -2.847,
+        "recent_trend": {
+          "growth": -37.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 40,
+      "rank": 20
+    },
+    "미국화장품구매대행_그룹6": {
+      "avg_score": 50.0,
+      "min_value": 37.32427,
+      "max_value": 53.92479,
+      "data_points": 7,
+      "values": [
+        53.92479,
+        52.4181,
+        52.49209,
+        51.6513,
+        51.34862,
+        50.52801,
+        37.32427
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 37.32427,
+        "max_value": 53.92479,
+        "avg_value": 50.0,
+        "std_dev": 5.67,
+        "volatility": 0.114,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -9.9,
+        "trend_strength": "보통",
+        "trend_slope": -1.954,
+        "recent_trend": {
+          "growth": -26.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 60,
+      "rank": 15
+    },
+    "미국화장품구매대행_그룹7": {
+      "avg_score": 52.0,
+      "min_value": 38.61572,
+      "max_value": 62.43357,
+      "data_points": 7,
+      "values": [
+        62.43357,
+        54.10641,
+        55.33732,
+        53.17145,
+        47.64915,
+        52.99656,
+        38.61572
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 38.61572,
+        "max_value": 62.43357,
+        "avg_value": 52.0,
+        "std_dev": 7.36,
+        "volatility": 0.141,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -16.0,
+        "trend_strength": "강함",
+        "trend_slope": -2.906,
+        "recent_trend": {
+          "growth": -27.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 59,
+      "rank": 14
+    },
+    "미국화장품구매대행_그룹8": {
+      "avg_score": 43.6,
+      "min_value": 31.22351,
+      "max_value": 47.44064,
+      "data_points": 7,
+      "values": [
+        46.53931,
+        46.33079,
+        47.44064,
+        46.57294,
+        44.44743,
+        42.79948,
+        31.22351
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 31.22351,
+        "max_value": 47.44064,
+        "avg_value": 43.6,
+        "std_dev": 5.69,
+        "volatility": 0.13,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -11.8,
+        "trend_strength": "보통",
+        "trend_slope": -2.0,
+        "recent_trend": {
+          "growth": -27.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 56,
+      "rank": 17
+    },
+    "미국화장품구매대행_그룹9": {
+      "avg_score": 46.0,
+      "min_value": 38.56864,
+      "max_value": 49.43162,
+      "data_points": 7,
+      "values": [
+        49.43162,
+        45.44965,
+        45.34203,
+        46.78146,
+        48.94733,
+        47.58861,
+        38.56864
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 38.56864,
+        "max_value": 49.43162,
+        "avg_value": 46.0,
+        "std_dev": 3.64,
+        "volatility": 0.079,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -2.7,
+        "trend_strength": "약함",
+        "trend_slope": -0.882,
+        "recent_trend": {
+          "growth": -19.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 60,
+      "rank": 16
+    },
+    "미국화장품구매대행_그룹10": {
+      "avg_score": 80.3,
+      "min_value": 62.14434,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        82.00712,
+        75.2001,
+        84.43532,
+        83.04298,
+        74.93105,
+        62.14434
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 62.14434,
+        "max_value": 100,
+        "avg_value": 80.3,
+        "std_dev": 11.55,
+        "volatility": 0.144,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -11.2,
+        "trend_strength": "보통",
+        "trend_slope": -4.281,
+        "recent_trend": {
+          "growth": -17.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 74,
+      "rank": 7
+    },
+    "미국화장품구매대행_그룹11": {
+      "avg_score": 82.6,
+      "min_value": 61.42897,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        99.92405,
+        84.72573,
+        78.66104,
+        72.24191,
+        80.93952,
+        100,
+        61.42897
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 61.42897,
+        "max_value": 100,
+        "avg_value": 82.6,
+        "std_dev": 14.03,
+        "volatility": 0.17,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -10.4,
+        "trend_strength": "보통",
+        "trend_slope": -2.952,
+        "recent_trend": {
+          "growth": -38.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 74,
+      "rank": 6
+    },
+    "미국화장품구매대행_그룹12": {
+      "avg_score": 0.0,
+      "min_value": 0.01406,
+      "max_value": 0.05625,
+      "data_points": 4,
+      "values": [
+        0.01406,
+        0.01687,
+        0.03094,
+        0.05625
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-21",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.01406,
+        "max_value": 0.05625,
+        "avg_value": 0.0,
+        "std_dev": 0.02,
+        "volatility": 0.653,
+        "data_points": 4,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 181.9,
+        "trend_strength": "강함",
+        "trend_slope": 0.014
+      },
+      "priority_score": 30,
+      "rank": 38
+    },
+    "미국화장품구매대행_그룹13": {
+      "avg_score": 1.0,
+      "min_value": 0.85794,
+      "max_value": 1.04641,
+      "data_points": 7,
+      "values": [
+        1.04641,
+        0.99296,
+        0.85794,
+        1.0239,
+        0.99578,
+        0.86357,
+        0.88326
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.85794,
+        "max_value": 1.04641,
+        "avg_value": 1.0,
+        "std_dev": 0.08,
+        "volatility": 0.085,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -2.5,
+        "trend_strength": "약함",
+        "trend_slope": -0.022,
+        "recent_trend": {
+          "growth": 2.3,
+          "direction": "보합"
+        }
+      },
+      "priority_score": 37,
+      "rank": 35
+    },
+    "미국화장품구매대행_그룹14": {
+      "avg_score": 0.1,
+      "min_value": 0.01406,
+      "max_value": 0.16877,
+      "data_points": 7,
+      "values": [
+        0.03656,
+        0.16033,
+        0.11814,
+        0.16877,
+        0.10407,
+        0.05344,
+        0.01406
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.01406,
+        "max_value": 0.16877,
+        "avg_value": 0.1,
+        "std_dev": 0.06,
+        "volatility": 0.647,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -19.0,
+        "trend_strength": "강함",
+        "trend_slope": -0.011,
+        "recent_trend": {
+          "growth": -73.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 17,
+      "rank": 37
+    },
+    "미국화장품구매대행_그룹15": {
+      "avg_score": 20.3,
+      "min_value": 14.38537,
+      "max_value": 24.08438,
+      "data_points": 7,
+      "values": [
+        20.09563,
+        20.64978,
+        20.1097,
+        21.31082,
+        21.36146,
+        24.08438,
+        14.38537
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 14.38537,
+        "max_value": 24.08438,
+        "avg_value": 20.3,
+        "std_dev": 2.93,
+        "volatility": 0.145,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 0.0,
+        "trend_strength": "약함",
+        "trend_slope": -0.322,
+        "recent_trend": {
+          "growth": -40.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 46,
+      "rank": 27
+    },
+    "미국화장품구매대행_그룹16": {
+      "avg_score": 30.3,
+      "min_value": 26.48738,
+      "max_value": 34.70839,
+      "data_points": 7,
+      "values": [
+        27.09024,
+        27.16701,
+        31.67603,
+        30.46128,
+        34.70839,
+        34.49615,
+        26.48738
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 26.48738,
+        "max_value": 34.70839,
+        "avg_value": 30.3,
+        "std_dev": 3.5,
+        "volatility": 0.116,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 10.1,
+        "trend_strength": "보통",
+        "trend_slope": 0.567,
+        "recent_trend": {
+          "growth": -23.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 54,
+      "rank": 22
+    },
+    "미국화장품구매대행_그룹17": {
+      "avg_score": 0.0,
+      "min_value": 0.01128,
+      "max_value": 0.0429,
+      "data_points": 6,
+      "values": [
+        0.04064,
+        0.0429,
+        0.01128,
+        0.01128,
+        0.01354,
+        0.02257
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.01128,
+        "max_value": 0.0429,
+        "avg_value": 0.0,
+        "std_dev": 0.01,
+        "volatility": 0.617,
+        "data_points": 6,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -50.0,
+        "trend_strength": "강함",
+        "trend_slope": -0.005,
+        "recent_trend": {
+          "growth": 66.7,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 11,
+      "rank": 39
+    },
+    "미국화장품구매대행_그룹18": {
+      "avg_score": 11.8,
+      "min_value": 9.27318,
+      "max_value": 14.05089,
+      "data_points": 7,
+      "values": [
+        11.81331,
+        14.05089,
+        13.1545,
+        12.54261,
+        11.58978,
+        10.39084,
+        9.27318
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 9.27318,
+        "max_value": 14.05089,
+        "avg_value": 11.8,
+        "std_dev": 1.63,
+        "volatility": 0.137,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -15.8,
+        "trend_strength": "강함",
+        "trend_slope": -0.589,
+        "recent_trend": {
+          "growth": -10.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 39,
+      "rank": 30
+    },
+    "미국화장품구매대행_그룹19": {
+      "avg_score": 21.4,
+      "min_value": 15.9272,
+      "max_value": 23.55438,
+      "data_points": 7,
+      "values": [
+        21.49292,
+        22.33511,
+        21.0594,
+        23.50244,
+        23.55438,
+        22.11384,
+        15.9272
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 15.9272,
+        "max_value": 23.55438,
+        "avg_value": 21.4,
+        "std_dev": 2.6,
+        "volatility": 0.121,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -1.6,
+        "trend_strength": "약함",
+        "trend_slope": -0.523,
+        "recent_trend": {
+          "growth": -28.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 47,
+      "rank": 26
+    },
+    "미국화장품구매대행_그룹20": {
+      "avg_score": 94.7,
+      "min_value": 77.39619,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        99.00878,
+        94.73684,
+        96.48219,
+        99.45358,
+        95.93804,
+        77.39619
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 77.39619,
+        "max_value": 100,
+        "avg_value": 94.7,
+        "std_dev": 7.89,
+        "volatility": 0.083,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -5.7,
+        "trend_strength": "보통",
+        "trend_slope": -2.473,
+        "recent_trend": {
+          "growth": -19.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 84,
+      "rank": 1
+    },
+    "미국화장품구매대행_그룹21": {
+      "avg_score": 67.7,
+      "min_value": 59.3908,
+      "max_value": 75.07322,
+      "data_points": 7,
+      "values": [
+        65.57324,
+        68.65647,
+        67.4104,
+        67.75121,
+        69.85462,
+        75.07322,
+        59.3908
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 59.3908,
+        "max_value": 75.07322,
+        "avg_value": 67.7,
+        "std_dev": 4.72,
+        "volatility": 0.07,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 1.2,
+        "trend_strength": "약함",
+        "trend_slope": -0.117,
+        "recent_trend": {
+          "growth": -20.9,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 72,
+      "rank": 10
+    },
+    "미국화장품구매대행_그룹22": {
+      "avg_score": 40.0,
+      "min_value": 27.95676,
+      "max_value": 46.64785,
+      "data_points": 7,
+      "values": [
+        46.64785,
+        45.81181,
+        45.15149,
+        39.48559,
+        37.59518,
+        37.56323,
+        27.95676
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 27.95676,
+        "max_value": 46.64785,
+        "avg_value": 40.0,
+        "std_dev": 6.6,
+        "volatility": 0.165,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -22.3,
+        "trend_strength": "강함",
+        "trend_slope": -2.862,
+        "recent_trend": {
+          "growth": -25.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 51,
+      "rank": 19
+    },
+    "미국화장품구매대행_그룹23": {
+      "avg_score": 71.2,
+      "min_value": 52.56403,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        60.84456,
+        52.56403,
+        55.1893,
+        100,
+        90.08466,
+        84.89802,
+        54.57159
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 52.56403,
+        "max_value": 100,
+        "avg_value": 71.2,
+        "std_dev": 19.84,
+        "volatility": 0.279,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 46.6,
+        "trend_strength": "강함",
+        "trend_slope": 2.884,
+        "recent_trend": {
+          "growth": -35.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 77,
+      "rank": 9
+    },
+    "미국화장품구매대행_그룹24": {
+      "avg_score": 60.2,
+      "min_value": 46.68512,
+      "max_value": 65.28569,
+      "data_points": 7,
+      "values": [
+        65.13658,
+        60.46647,
+        60.53037,
+        65.28569,
+        63.51243,
+        59.90734,
+        46.68512
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 46.68512,
+        "max_value": 65.28569,
+        "avg_value": 60.2,
+        "std_dev": 6.38,
+        "volatility": 0.106,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -5.2,
+        "trend_strength": "보통",
+        "trend_slope": -1.91,
+        "recent_trend": {
+          "growth": -22.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 66,
+      "rank": 12
+    },
+    "미국화장품구매대행_그룹25": {
+      "avg_score": 25.2,
+      "min_value": 22.50918,
+      "max_value": 28.28691,
+      "data_points": 7,
+      "values": [
+        22.50918,
+        28.28691,
+        24.56467,
+        25.09718,
+        24.27179,
+        27.50412,
+        24.46882
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 22.50918,
+        "max_value": 28.28691,
+        "avg_value": 25.2,
+        "std_dev": 1.99,
+        "volatility": 0.079,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 0.9,
+        "trend_strength": "약함",
+        "trend_slope": 0.144,
+        "recent_trend": {
+          "growth": -11.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 50,
+      "rank": 24
+    },
+    "미국화장품구매대행_그룹26": {
+      "avg_score": 89.3,
+      "min_value": 70.39351,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        97.23379,
+        89.46759,
+        93.51851,
+        100,
+        90.8912,
+        83.6574,
+        70.39351
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 70.39351,
+        "max_value": 100,
+        "avg_value": 89.3,
+        "std_dev": 9.89,
+        "volatility": 0.111,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -7.7,
+        "trend_strength": "보통",
+        "trend_slope": -3.385,
+        "recent_trend": {
+          "growth": -15.9,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 80,
+      "rank": 3
+    },
+    "미국화장품구매대행_그룹27": {
+      "avg_score": 33.2,
+      "min_value": 25.28935,
+      "max_value": 42.19907,
+      "data_points": 7,
+      "values": [
+        42.19907,
+        33.91203,
+        35.41666,
+        33.00925,
+        32.25694,
+        30.28935,
+        25.28935
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 25.28935,
+        "max_value": 42.19907,
+        "avg_value": 33.2,
+        "std_dev": 5.14,
+        "volatility": 0.155,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -18.7,
+        "trend_strength": "강함",
+        "trend_slope": -2.183,
+        "recent_trend": {
+          "growth": -16.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 48,
+      "rank": 21
+    },
+    "미국화장품구매대행_그룹28": {
+      "avg_score": 15.6,
+      "min_value": 11.8287,
+      "max_value": 17.15277,
+      "data_points": 7,
+      "values": [
+        16.88657,
+        15.87962,
+        16.93287,
+        17.15277,
+        15.72916,
+        14.6412,
+        11.8287
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 11.8287,
+        "max_value": 17.15277,
+        "avg_value": 15.6,
+        "std_dev": 1.87,
+        "volatility": 0.12,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -10.4,
+        "trend_strength": "보통",
+        "trend_slope": -0.673,
+        "recent_trend": {
+          "growth": -19.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 42,
+      "rank": 28
+    },
+    "미국화장품구매대행_그룹29": {
+      "avg_score": 0.2,
+      "min_value": 0.05787,
+      "max_value": 0.38194,
+      "data_points": 7,
+      "values": [
+        0.13888,
+        0.27777,
+        0.38194,
+        0.13888,
+        0.05787,
+        0.30092,
+        0.30092
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.05787,
+        "max_value": 0.38194,
+        "avg_value": 0.2,
+        "std_dev": 0.12,
+        "volatility": 0.511,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -25.0,
+        "trend_strength": "강함",
+        "trend_slope": 0.007,
+        "recent_trend": {
+          "growth": 0.0,
+          "direction": "보합"
+        }
+      },
+      "priority_score": 20,
+      "rank": 36
+    },
+    "미국화장품구매대행_그룹30": {
+      "avg_score": 5.9,
+      "min_value": 3.94675,
+      "max_value": 8.06712,
+      "data_points": 7,
+      "values": [
+        5.67129,
+        5.8912,
+        6.11111,
+        8.06712,
+        6.23842,
+        5.56712,
+        3.94675
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 3.94675,
+        "max_value": 8.06712,
+        "avg_value": 5.9,
+        "std_dev": 1.21,
+        "volatility": 0.205,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 1.1,
+        "trend_strength": "약함",
+        "trend_slope": -0.203,
+        "recent_trend": {
+          "growth": -29.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 37,
+      "rank": 33
+    },
+    "미국화장품구매대행_그룹31": {
+      "avg_score": 86.0,
+      "min_value": 70.74133,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        86.29068,
+        86.64538,
+        84.51715,
+        81.59971,
+        92.29404,
+        100,
+        70.74133
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 70.74133,
+        "max_value": 100,
+        "avg_value": 86.0,
+        "std_dev": 9.04,
+        "volatility": 0.105,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 0.4,
+        "trend_strength": "약함",
+        "trend_slope": -0.434,
+        "recent_trend": {
+          "growth": -29.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 80,
+      "rank": 4
+    },
+    "미국화장품구매대행_그룹32": {
+      "avg_score": 52.4,
+      "min_value": 41.87727,
+      "max_value": 59.67455,
+      "data_points": 7,
+      "values": [
+        54.7353,
+        49.81378,
+        59.67455,
+        58.00744,
+        47.73876,
+        55.04566,
+        41.87727
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 41.87727,
+        "max_value": 59.67455,
+        "avg_value": 52.4,
+        "std_dev": 6.27,
+        "volatility": 0.12,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -7.4,
+        "trend_strength": "보통",
+        "trend_slope": -1.43,
+        "recent_trend": {
+          "growth": -23.9,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 61,
+      "rank": 13
+    },
+    "미국화장품구매대행_그룹33": {
+      "avg_score": 12.9,
+      "min_value": 12.0422,
+      "max_value": 14.31675,
+      "data_points": 7,
+      "values": [
+        14.31675,
+        12.92897,
+        12.84916,
+        12.96,
+        13.21273,
+        12.13975,
+        12.0422
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 12.0422,
+        "max_value": 14.31675,
+        "avg_value": 12.9,
+        "std_dev": 0.76,
+        "volatility": 0.058,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -5.8,
+        "trend_strength": "보통",
+        "trend_slope": -0.287,
+        "recent_trend": {
+          "growth": -0.8,
+          "direction": "보합"
+        }
+      },
+      "priority_score": 44,
+      "rank": 29
+    },
+    "미국화장품구매대행_그룹34": {
+      "avg_score": 23.8,
+      "min_value": 16.74204,
+      "max_value": 31.51547,
+      "data_points": 7,
+      "values": [
+        31.51547,
+        26.45207,
+        20.91868,
+        27.27232,
+        21.71233,
+        21.93845,
+        16.74204
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 16.74204,
+        "max_value": 31.51547,
+        "avg_value": 23.8,
+        "std_dev": 4.91,
+        "volatility": 0.206,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -16.7,
+        "trend_strength": "강함",
+        "trend_slope": -1.877,
+        "recent_trend": {
+          "growth": -23.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 42,
+      "rank": 25
+    },
+    "미국화장품구매대행_그룹35": {
+      "avg_score": 8.5,
+      "min_value": 6.29156,
+      "max_value": 11.05347,
+      "data_points": 7,
+      "values": [
+        8.10942,
+        8.78779,
+        10.37066,
+        11.05347,
+        7.46652,
+        7.53746,
+        6.29156
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 6.29156,
+        "max_value": 11.05347,
+        "avg_value": 8.5,
+        "std_dev": 1.69,
+        "volatility": 0.198,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -11.0,
+        "trend_strength": "보통",
+        "trend_slope": -0.388,
+        "recent_trend": {
+          "growth": -16.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 36,
+      "rank": 32
+    },
+    "미국화장품구매대행_그룹36": {
+      "avg_score": 83.6,
+      "min_value": 64.87873,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        77.93843,
+        85.16791,
+        95.4291,
+        100,
+        84.375,
+        77.37873,
+        64.87873
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 64.87873,
+        "max_value": 100,
+        "avg_value": 83.6,
+        "std_dev": 11.78,
+        "volatility": 0.141,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -5.2,
+        "trend_strength": "보통",
+        "trend_slope": -2.35,
+        "recent_trend": {
+          "growth": -16.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 77,
+      "rank": 5
+    },
+    "미국화장품구매대행_그룹37": {
+      "avg_score": 4.2,
+      "min_value": 2.19216,
+      "max_value": 6.25,
+      "data_points": 7,
+      "values": [
+        4.75746,
+        2.89179,
+        5.08395,
+        6.25,
+        3.91791,
+        4.01119,
+        2.19216
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 2.19216,
+        "max_value": 6.25,
+        "avg_value": 4.2,
+        "std_dev": 1.36,
+        "volatility": 0.328,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -3.6,
+        "trend_strength": "약함",
+        "trend_slope": -0.237,
+        "recent_trend": {
+          "growth": -45.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 32,
+      "rank": 34
+    },
+    "미국화장품구매대행_그룹38": {
+      "avg_score": 8.9,
+      "min_value": 7.32276,
+      "max_value": 10.91417,
+      "data_points": 7,
+      "values": [
+        9.375,
+        8.16231,
+        10.91417,
+        8.02238,
+        7.32276,
+        10.16791,
+        8.25559
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 7.32276,
+        "max_value": 10.91417,
+        "avg_value": 8.9,
+        "std_dev": 1.3,
+        "volatility": 0.146,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -11.0,
+        "trend_strength": "보통",
+        "trend_slope": -0.105,
+        "recent_trend": {
+          "growth": -18.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 38,
+      "rank": 31
+    },
+    "미국화장품구매대행_그룹39": {
+      "avg_score": 29.2,
+      "min_value": 8.76865,
+      "max_value": 62.59328,
+      "data_points": 7,
+      "values": [
+        9.65485,
+        23.08768,
+        12.7332,
+        57.88246,
+        29.43097,
+        62.59328,
+        8.76865
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 8.76865,
+        "max_value": 62.59328,
+        "avg_value": 29.2,
+        "std_dev": 22.53,
+        "volatility": 0.773,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 161.7,
+        "trend_strength": "강함",
+        "trend_slope": 3.323,
+        "recent_trend": {
+          "growth": -86.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 41,
+      "rank": 23
+    },
+    "미국화장품구매대행_그룹40": {
+      "avg_score": 0,
+      "rank": 40,
+      "error": "데이터 없음"
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "미국화장품구매대행_그룹20",
+      "avg_score": 94.7,
+      "priority_score": 84,
+      "trend_direction": "하락",
+      "stability": "높음"
+    },
+    {
+      "rank": 2,
+      "keyword": "미국화장품구매대행_그룹4",
+      "avg_score": 93.8,
+      "priority_score": 82,
+      "trend_direction": "하락",
+      "stability": "높음"
+    },
+    {
+      "rank": 3,
+      "keyword": "미국화장품구매대행_그룹26",
+      "avg_score": 89.3,
+      "priority_score": 80,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 4,
+      "keyword": "미국화장품구매대행_그룹31",
+      "avg_score": 86.0,
+      "priority_score": 80,
+      "trend_direction": "보합",
+      "stability": "보통"
+    },
+    {
+      "rank": 5,
+      "keyword": "미국화장품구매대행_그룹36",
+      "avg_score": 83.6,
+      "priority_score": 77,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 6,
+      "keyword": "미국화장품구매대행_그룹11",
+      "avg_score": 82.6,
+      "priority_score": 74,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 7,
+      "keyword": "미국화장품구매대행_그룹10",
+      "avg_score": 80.3,
+      "priority_score": 74,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 8,
+      "keyword": "미국화장품구매대행_그룹2",
+      "avg_score": 75.4,
+      "priority_score": 72,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 9,
+      "keyword": "미국화장품구매대행_그룹23",
+      "avg_score": 71.2,
+      "priority_score": 77,
+      "trend_direction": "상승",
+      "stability": "낮음"
+    },
+    {
+      "rank": 10,
+      "keyword": "미국화장품구매대행_그룹21",
+      "avg_score": 67.7,
+      "priority_score": 72,
+      "trend_direction": "보합",
+      "stability": "높음"
+    },
+    {
+      "rank": 11,
+      "keyword": "미국화장품구매대행_그룹3",
+      "avg_score": 65.5,
+      "priority_score": 68,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 12,
+      "keyword": "미국화장품구매대행_그룹24",
+      "avg_score": 60.2,
+      "priority_score": 66,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 13,
+      "keyword": "미국화장품구매대행_그룹32",
+      "avg_score": 52.4,
+      "priority_score": 61,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 14,
+      "keyword": "미국화장품구매대행_그룹7",
+      "avg_score": 52.0,
+      "priority_score": 59,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 15,
+      "keyword": "미국화장품구매대행_그룹6",
+      "avg_score": 50.0,
+      "priority_score": 60,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 16,
+      "keyword": "미국화장품구매대행_그룹9",
+      "avg_score": 46.0,
+      "priority_score": 60,
+      "trend_direction": "보합",
+      "stability": "높음"
+    },
+    {
+      "rank": 17,
+      "keyword": "미국화장품구매대행_그룹8",
+      "avg_score": 43.6,
+      "priority_score": 56,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 18,
+      "keyword": "미국화장품구매대행_그룹1",
+      "avg_score": 40.9,
+      "priority_score": 56,
+      "trend_direction": "하락",
+      "stability": "높음"
+    },
+    {
+      "rank": 19,
+      "keyword": "미국화장품구매대행_그룹22",
+      "avg_score": 40.0,
+      "priority_score": 51,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 20,
+      "keyword": "미국화장품구매대행_그룹5",
+      "avg_score": 36.2,
+      "priority_score": 40,
+      "trend_direction": "하락",
+      "stability": "낮음"
+    },
+    {
+      "rank": 21,
+      "keyword": "미국화장품구매대행_그룹27",
+      "avg_score": 33.2,
+      "priority_score": 48,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 22,
+      "keyword": "미국화장품구매대행_그룹16",
+      "avg_score": 30.3,
+      "priority_score": 54,
+      "trend_direction": "상승",
+      "stability": "보통"
+    },
+    {
+      "rank": 23,
+      "keyword": "미국화장품구매대행_그룹39",
+      "avg_score": 29.2,
+      "priority_score": 41,
+      "trend_direction": "상승",
+      "stability": "낮음"
+    },
+    {
+      "rank": 24,
+      "keyword": "미국화장품구매대행_그룹25",
+      "avg_score": 25.2,
+      "priority_score": 50,
+      "trend_direction": "보합",
+      "stability": "높음"
+    },
+    {
+      "rank": 25,
+      "keyword": "미국화장품구매대행_그룹34",
+      "avg_score": 23.8,
+      "priority_score": 42,
+      "trend_direction": "하락",
+      "stability": "낮음"
+    },
+    {
+      "rank": 26,
+      "keyword": "미국화장품구매대행_그룹19",
+      "avg_score": 21.4,
+      "priority_score": 47,
+      "trend_direction": "보합",
+      "stability": "보통"
+    },
+    {
+      "rank": 27,
+      "keyword": "미국화장품구매대행_그룹15",
+      "avg_score": 20.3,
+      "priority_score": 46,
+      "trend_direction": "보합",
+      "stability": "보통"
+    },
+    {
+      "rank": 28,
+      "keyword": "미국화장품구매대행_그룹28",
+      "avg_score": 15.6,
+      "priority_score": 42,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 29,
+      "keyword": "미국화장품구매대행_그룹33",
+      "avg_score": 12.9,
+      "priority_score": 44,
+      "trend_direction": "하락",
+      "stability": "높음"
+    },
+    {
+      "rank": 30,
+      "keyword": "미국화장품구매대행_그룹18",
+      "avg_score": 11.8,
+      "priority_score": 39,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 31,
+      "keyword": "미국화장품구매대행_그룹38",
+      "avg_score": 8.9,
+      "priority_score": 38,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 32,
+      "keyword": "미국화장품구매대행_그룹35",
+      "avg_score": 8.5,
+      "priority_score": 36,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 33,
+      "keyword": "미국화장품구매대행_그룹30",
+      "avg_score": 5.9,
+      "priority_score": 37,
+      "trend_direction": "보합",
+      "stability": "낮음"
+    },
+    {
+      "rank": 34,
+      "keyword": "미국화장품구매대행_그룹37",
+      "avg_score": 4.2,
+      "priority_score": 32,
+      "trend_direction": "보합",
+      "stability": "낮음"
+    },
+    {
+      "rank": 35,
+      "keyword": "미국화장품구매대행_그룹13",
+      "avg_score": 1.0,
+      "priority_score": 37,
+      "trend_direction": "보합",
+      "stability": "높음"
+    },
+    {
+      "rank": 36,
+      "keyword": "미국화장품구매대행_그룹29",
+      "avg_score": 0.2,
+      "priority_score": 20,
+      "trend_direction": "하락",
+      "stability": "낮음"
+    },
+    {
+      "rank": 37,
+      "keyword": "미국화장품구매대행_그룹14",
+      "avg_score": 0.1,
+      "priority_score": 17,
+      "trend_direction": "하락",
+      "stability": "낮음"
+    },
+    {
+      "rank": 38,
+      "keyword": "미국화장품구매대행_그룹12",
+      "avg_score": 0.0,
+      "priority_score": 30,
+      "trend_direction": "상승",
+      "stability": "낮음"
+    },
+    {
+      "rank": 39,
+      "keyword": "미국화장품구매대행_그룹17",
+      "avg_score": 0.0,
+      "priority_score": 11,
+      "trend_direction": "하락",
+      "stability": "낮음"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "미국화장품구매대행"
+    ],
+    "period": "2025-06-28 ~ 2025-08-09",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-09T22:36:39.647598",
+    "search_time": "2025-08-09T22:36:39.648778",
+    "query_type": "keyword",
+    "keyword": "미국화장품구매대행",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-09\\20250809_223639_naver_datalab_미국화장품구매대행.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.8,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

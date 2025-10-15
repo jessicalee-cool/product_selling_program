@@ -1,0 +1,39 @@
+{
+  "daily_limits": {
+    "search": {
+      "web": 25000,
+      "blog": 25000,
+      "news": 25000,
+      "shop": 25000
+    },
+    "trend": {
+      "datalab": 1000
+    }
+  },
+  "per_second_limits": {
+    "search": {
+      "web": 10,
+      "blog": 10,
+      "news": 10,
+      "shop": 10
+    },
+    "trend": {
+      "datalab": 10
+    }
+  },
+  "rate_limiting": {
+    "trend": {
+      "min_interval_ms": 2000,
+      "burst_protection": true,
+      "consecutive_limit": 20
+    }
+  },
+  "warning_thresholds": {
+    "daily": 0.8,
+    "per_second": 0.9
+  },
+  "usage_tracking": {
+    "enabled": true,
+    "reset_time": "00:00:00"
+  }
+}

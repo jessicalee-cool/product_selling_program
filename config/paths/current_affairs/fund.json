@@ -1,0 +1,40 @@
+{
+    "version": "1.0",
+    "last_updated": "2025-06-20",
+    "description": "자금 관련 시사 키워드 모음 - 정책자금을 자금으로 단순화하여 개선",
+    
+    "자금핵심": [
+        {"keyword": "자금", "priority": 9.5, "search_volume": "매우높음", "note": "최고 우선순위"},
+        {"keyword": "대출", "priority": 9.0, "search_volume": "매우높음", "note": "일반인 최대 관심"},
+        {"keyword": "융자", "priority": 8.0, "search_volume": "높음", "note": "융자 관련"},
+        {"keyword": "보증", "priority": 7.5, "search_volume": "중간", "note": "신용보증"}
+    ],
+    
+    "자금용도": [
+        {"keyword": "운영자금", "priority": 7.5, "search_volume": "중간", "note": "사업 운영"},
+        {"keyword": "설비자금", "priority": 7.0, "search_volume": "중간", "note": "설비 투자"},
+        {"keyword": "시설자금", "priority": 6.5, "search_volume": "중간", "note": "시설 투자"},
+        {"keyword": "사업자금", "priority": 8.0, "search_volume": "높음", "note": "사업 관련"}
+    ],
+    
+    "자금기관": [
+        {"keyword": "은행대출", "priority": 8.5, "search_volume": "높음", "note": "은행 대출"},
+        {"keyword": "정책금융", "priority": 6.5, "search_volume": "중간", "note": "정책 금융"},
+        {"keyword": "중진공", "priority": 6.0, "search_volume": "중간", "note": "중소벤처기업진흥공단"},
+        {"keyword": "신보", "priority": 6.0, "search_volume": "중간", "note": "신용보증기금"}
+    ],
+    
+    "자금실용": [
+        {"keyword": "자금신청", "priority": 8.0, "search_volume": "높음", "note": "실용적 검색"},
+        {"keyword": "대출조건", "priority": 8.5, "search_volume": "높음", "note": "대출 조건"},
+        {"keyword": "금융지원", "priority": 7.0, "search_volume": "중간", "note": "금융 지원"},
+        {"keyword": "저금리대출", "priority": 7.5, "search_volume": "중간", "note": "저금리 상품"}
+    ],
+    
+    "자금관련": [
+        {"keyword": "자금조달", "priority": 7.0, "search_volume": "중간", "note": "자금 조달"},
+        {"keyword": "자금계획", "priority": 6.5, "search_volume": "중간", "note": "자금 계획"},
+        {"keyword": "자금부족", "priority": 7.0, "search_volume": "중간", "note": "자금 부족"},
+        {"keyword": "자금관리", "priority": 6.5, "search_volume": "중간", "note": "자금 관리"}
+    ]
+}

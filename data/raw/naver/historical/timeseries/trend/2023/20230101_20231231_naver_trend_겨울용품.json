@@ -1,0 +1,240 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "겨울용품",
+      "keywords": [
+        "겨울용품"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 39.19288
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 20.58823
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 13.61149
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 8.00273
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 12.85909
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 5.54035
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 2.18878
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 1.29958
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 0.68399
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 0.34199
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 0.82079
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 0.61559
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 0.54719
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 0.75239
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 0.88919
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 0.54719
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 2.53077
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 1.50478
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 1.23119
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 2.32558
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 2.39398
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 2.46238
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 3.07797
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 5.67715
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 7.52393
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 5.88235
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 8.20793
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 11.4227
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 11.21751
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 10.60191
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 16.62106
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 13.54309
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 31.53214
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 37.2093
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 48.56361
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 44.80164
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 39.19288
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 77.97537
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 93.98084
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 74.3502
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 100
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 98.15321
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 71.34062
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 80.09575
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 32.21614
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.8,
+  "metadata": {
+    "search_time": "2025-07-29T22:14:42.622308",
+    "query_type": "keyword",
+    "keyword": "겨울용품",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_겨울용품.json",
+    "api_module": "trend",
+    "safe_keyword": "겨울용품",
+    "collected_at": "2025-07-29T22:14:42.622715",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

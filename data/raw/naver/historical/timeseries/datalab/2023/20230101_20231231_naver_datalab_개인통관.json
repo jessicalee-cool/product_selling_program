@@ -1,0 +1,183 @@
+{
+  "success": true,
+  "results": {
+    "개인통관": {
+      "avg_score": 71.7,
+      "min_value": 55.43037,
+      "max_value": 100,
+      "data_points": 13,
+      "values": [
+        55.43037,
+        60.92834,
+        61.33393,
+        59.0356,
+        60.11716,
+        79.17981,
+        80.93735,
+        100,
+        98.60297,
+        78.95448,
+        75.21406,
+        66.9671,
+        55.5205
+      ],
+      "dates": [
+        "2023-10-02",
+        "2023-10-09",
+        "2023-10-16",
+        "2023-10-23",
+        "2023-10-30",
+        "2023-11-06",
+        "2023-11-13",
+        "2023-11-20",
+        "2023-11-27",
+        "2023-12-04",
+        "2023-12-11",
+        "2023-12-18",
+        "2023-12-25"
+      ],
+      "basic_stats": {
+        "min_value": 55.43037,
+        "max_value": 100,
+        "avg_value": 71.7,
+        "std_dev": 15.27,
+        "volatility": 0.213,
+        "data_points": 13,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 26.8,
+        "trend_strength": "강함",
+        "trend_slope": 1.34,
+        "recent_trend": {
+          "growth": -29.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 75,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "개인통관": {
+      "avg_score": 71.7,
+      "min_value": 55.43037,
+      "max_value": 100,
+      "data_points": 13,
+      "values": [
+        55.43037,
+        60.92834,
+        61.33393,
+        59.0356,
+        60.11716,
+        79.17981,
+        80.93735,
+        100,
+        98.60297,
+        78.95448,
+        75.21406,
+        66.9671,
+        55.5205
+      ],
+      "dates": [
+        "2023-10-02",
+        "2023-10-09",
+        "2023-10-16",
+        "2023-10-23",
+        "2023-10-30",
+        "2023-11-06",
+        "2023-11-13",
+        "2023-11-20",
+        "2023-11-27",
+        "2023-12-04",
+        "2023-12-11",
+        "2023-12-18",
+        "2023-12-25"
+      ],
+      "basic_stats": {
+        "min_value": 55.43037,
+        "max_value": 100,
+        "avg_value": 71.7,
+        "std_dev": 15.27,
+        "volatility": 0.213,
+        "data_points": 13,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 26.8,
+        "trend_strength": "강함",
+        "trend_slope": 1.34,
+        "recent_trend": {
+          "growth": -29.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 75,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "개인통관",
+      "avg_score": 71.7,
+      "priority_score": 75,
+      "trend_direction": "상승",
+      "stability": "낮음"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "개인통관"
+    ],
+    "period": "2023-10-02 ~ 2023-12-31",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-07-29T22:14:53.966579",
+    "search_time": "2025-07-29T22:14:53.966617",
+    "query_type": "keyword",
+    "keyword": "개인통관",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\datalab\\2023\\20230101_20231231_naver_datalab_개인통관.json",
+    "api_module": "datalab",
+    "safe_keyword": "개인통관",
+    "collected_at": "2025-07-29T22:14:53.967390",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

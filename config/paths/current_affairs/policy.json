@@ -1,0 +1,40 @@
+{
+    "version": "1.0",
+    "last_updated": "2025-06-20",
+    "description": "정책 관련 시사 키워드 모음 - 정책변화모니터링을 정책으로 단순화하여 개선",
+    
+    "정책핵심": [
+        {"keyword": "정책", "priority": 9.5, "search_volume": "매우높음", "note": "최고 우선순위"},
+        {"keyword": "정부정책", "priority": 8.5, "search_volume": "높음", "note": "정부 정책"},
+        {"keyword": "국정과제", "priority": 7.0, "search_volume": "중간", "note": "국정 목표"},
+        {"keyword": "정책발표", "priority": 7.5, "search_volume": "중간", "note": "정책 공표"}
+    ],
+    
+    "정책분야": [
+        {"keyword": "경제정책", "priority": 8.0, "search_volume": "높음", "note": "경제 관련"},
+        {"keyword": "사회정책", "priority": 7.5, "search_volume": "중간", "note": "사회 관련"},
+        {"keyword": "교육정책", "priority": 7.5, "search_volume": "중간", "note": "교육 관련"},
+        {"keyword": "보건정책", "priority": 7.0, "search_volume": "중간", "note": "보건 관련"}
+    ],
+    
+    "정책변화": [
+        {"keyword": "정책변화", "priority": 7.0, "search_volume": "중간", "note": "정책 변화"},
+        {"keyword": "제도개선", "priority": 6.5, "search_volume": "중간", "note": "제도 개선"},
+        {"keyword": "법안", "priority": 8.0, "search_volume": "높음", "note": "입법 관련"},
+        {"keyword": "개정", "priority": 7.5, "search_volume": "중간", "note": "법률 개정"}
+    ],
+    
+    "정책실행": [
+        {"keyword": "정책시행", "priority": 6.5, "search_volume": "중간", "note": "정책 실행"},
+        {"keyword": "정책효과", "priority": 6.0, "search_volume": "중간", "note": "정책 결과"},
+        {"keyword": "정책평가", "priority": 5.5, "search_volume": "낮음", "note": "정책 평가"},
+        {"keyword": "규제완화", "priority": 7.0, "search_volume": "중간", "note": "규제 개선"}
+    ],
+    
+    "정책이슈": [
+        {"keyword": "정책논쟁", "priority": 6.0, "search_volume": "중간", "note": "정책 논란"},
+        {"keyword": "정책토론", "priority": 5.5, "search_volume": "낮음", "note": "정책 토의"},
+        {"keyword": "정책개혁", "priority": 6.5, "search_volume": "중간", "note": "정책 개혁"},
+        {"keyword": "정책방향", "priority": 6.0, "search_volume": "중간", "note": "정책 방향"}
+    ]
+}

@@ -1,0 +1,183 @@
+{
+  "success": true,
+  "results": {
+    "이베이": {
+      "avg_score": 85.1,
+      "min_value": 75.84511,
+      "max_value": 100,
+      "data_points": 13,
+      "values": [
+        75.84511,
+        83.07345,
+        82.54965,
+        80.19259,
+        85.58362,
+        86.88907,
+        88.31943,
+        100,
+        88.29122,
+        87.20738,
+        89.20987,
+        80.43837,
+        78.14577
+      ],
+      "dates": [
+        "2023-10-02",
+        "2023-10-09",
+        "2023-10-16",
+        "2023-10-23",
+        "2023-10-30",
+        "2023-11-06",
+        "2023-11-13",
+        "2023-11-20",
+        "2023-11-27",
+        "2023-12-04",
+        "2023-12-11",
+        "2023-12-18",
+        "2023-12-25"
+      ],
+      "basic_stats": {
+        "min_value": 75.84511,
+        "max_value": 100,
+        "avg_value": 85.1,
+        "std_dev": 6.18,
+        "volatility": 0.073,
+        "data_points": 13,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 6.1,
+        "trend_strength": "보통",
+        "trend_slope": 0.367,
+        "recent_trend": {
+          "growth": -10.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 82,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "이베이": {
+      "avg_score": 85.1,
+      "min_value": 75.84511,
+      "max_value": 100,
+      "data_points": 13,
+      "values": [
+        75.84511,
+        83.07345,
+        82.54965,
+        80.19259,
+        85.58362,
+        86.88907,
+        88.31943,
+        100,
+        88.29122,
+        87.20738,
+        89.20987,
+        80.43837,
+        78.14577
+      ],
+      "dates": [
+        "2023-10-02",
+        "2023-10-09",
+        "2023-10-16",
+        "2023-10-23",
+        "2023-10-30",
+        "2023-11-06",
+        "2023-11-13",
+        "2023-11-20",
+        "2023-11-27",
+        "2023-12-04",
+        "2023-12-11",
+        "2023-12-18",
+        "2023-12-25"
+      ],
+      "basic_stats": {
+        "min_value": 75.84511,
+        "max_value": 100,
+        "avg_value": 85.1,
+        "std_dev": 6.18,
+        "volatility": 0.073,
+        "data_points": 13,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 6.1,
+        "trend_strength": "보통",
+        "trend_slope": 0.367,
+        "recent_trend": {
+          "growth": -10.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 82,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "이베이",
+      "avg_score": 85.1,
+      "priority_score": 82,
+      "trend_direction": "상승",
+      "stability": "높음"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "이베이"
+    ],
+    "period": "2023-10-02 ~ 2023-12-31",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-07-29T22:14:05.659585",
+    "search_time": "2025-07-29T22:14:05.659656",
+    "query_type": "keyword",
+    "keyword": "이베이",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\datalab\\2023\\20230101_20231231_naver_datalab_이베이.json",
+    "api_module": "datalab",
+    "safe_keyword": "이베이",
+    "collected_at": "2025-07-29T22:14:05.661132",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

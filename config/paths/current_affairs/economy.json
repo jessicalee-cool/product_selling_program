@@ -1,0 +1,40 @@
+{
+    "version": "1.0",
+    "last_updated": "2025-06-20",
+    "description": "경제 관련 시사 키워드 모음 - 경제동향분석을 경제로 단순화하여 대폭 개선",
+    
+    "경제핵심": [
+        {"keyword": "경제", "priority": 9.5, "search_volume": "매우높음", "note": "최고 우선순위"},
+        {"keyword": "환율", "priority": 9.0, "search_volume": "매우높음", "note": "일반인 최다 관심"},
+        {"keyword": "금리", "priority": 9.0, "search_volume": "매우높음", "note": "금융 핵심"},
+        {"keyword": "주식", "priority": 8.5, "search_volume": "매우높음", "note": "투자 관심"}
+    ],
+    
+    "시장지표": [
+        {"keyword": "코스피", "priority": 8.0, "search_volume": "높음", "note": "주식 지수"},
+        {"keyword": "나스닥", "priority": 7.5, "search_volume": "높음", "note": "해외 지수"},
+        {"keyword": "달러", "priority": 8.5, "search_volume": "높음", "note": "환율 관심"},
+        {"keyword": "원화", "priority": 7.0, "search_volume": "중간", "note": "원달러 환율"}
+    ],
+    
+    "경제정책": [
+        {"keyword": "기준금리", "priority": 8.0, "search_volume": "높음", "note": "정책 금리"},
+        {"keyword": "경제정책", "priority": 7.5, "search_volume": "중간", "note": "정부 정책"},
+        {"keyword": "부동산", "priority": 8.5, "search_volume": "높음", "note": "부동산 시장"},
+        {"keyword": "집값", "priority": 8.0, "search_volume": "높음", "note": "주거 관심"}
+    ],
+    
+    "경제지표": [
+        {"keyword": "물가", "priority": 8.0, "search_volume": "높음", "note": "생활 밀착"},
+        {"keyword": "인플레이션", "priority": 7.0, "search_volume": "중간", "note": "경제 지표"},
+        {"keyword": "GDP", "priority": 6.5, "search_volume": "중간", "note": "경제 성장"},
+        {"keyword": "경제성장", "priority": 7.0, "search_volume": "중간", "note": "성장률"}
+    ],
+    
+    "경제활동": [
+        {"keyword": "투자", "priority": 8.0, "search_volume": "높음", "note": "투자 관심"},
+        {"keyword": "자산", "priority": 7.5, "search_volume": "중간", "note": "자산 관리"},
+        {"keyword": "수출", "priority": 7.0, "search_volume": "중간", "note": "무역 관련"},
+        {"keyword": "경제전망", "priority": 7.0, "search_volume": "중간", "note": "미래 전망"}
+    ]
+}

@@ -1,0 +1,272 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "페이팔",
+      "keywords": [
+        "페이팔"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 61.68286
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 70.9842
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 76.11178
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 65.48602
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 69.21628
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 76.86512
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 77.94046
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 73.36573
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 70.29161
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 71.40947
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 69.2588
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 73.75455
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 71.16038
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 76.33049
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 84.39854
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 72.4119
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 77.22357
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 83.68772
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 69.92709
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 100
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 73.65127
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 70.42527
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 70.23693
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 69.87241
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 74.16767
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 69.51397
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 67.93438
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 68.16524
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 72.08991
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 67.66707
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 62.63061
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 71.82867
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 81.12393
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 75.52247
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 66.48845
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 66.11786
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 63.2503
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 66.86512
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 61.5249
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 51.71931
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 58.34143
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 64.76306
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 60.68043
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 62.94653
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 64.73876
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 57.18712
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 60.89914
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 70.68043
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 64.50789
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 64.43499
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 65.38274
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 55.59538
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 60.38274
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:13:50.598933",
+    "query_type": "keyword",
+    "keyword": "페이팔",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_페이팔.json",
+    "api_module": "trend",
+    "safe_keyword": "페이팔",
+    "collected_at": "2025-07-29T22:13:50.600482",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

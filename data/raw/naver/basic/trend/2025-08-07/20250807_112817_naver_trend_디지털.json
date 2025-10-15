@@ -1,0 +1,62 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "original_keyword": "디지털",
+    "group_count": 1,
+    "expanded_count": 1,
+    "group_size": 1,
+    "expansion_method": "no_expansion",
+    "source": "recovery_from_save"
+  },
+  "startDate": "2025-07-07",
+  "endDate": "2025-08-07",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "디지털",
+      "keywords": [
+        "디지털"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 98.71323
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 90.1348
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 91.78921
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 38.90931
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.7,
+  "metadata": {
+    "search_time": "2025-08-07T11:28:17.915088",
+    "query_type": "keyword",
+    "keyword": "디지털",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-07\\20250807_112817_naver_trend_디지털.json",
+    "data_type": "trend"
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

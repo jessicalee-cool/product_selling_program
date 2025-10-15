@@ -1,0 +1,800 @@
+{
+  "sources": [
+    "blog",
+    "shopping",
+    "category",
+    "web"
+  ],
+  "by_source": {
+    "blog": {
+      "lastBuildDate": "Thu, 29 May 2025 09:38:27 +0900",
+      "total": 2067,
+      "start": 1,
+      "display": 10,
+      "items": [
+        {
+          "title": "<b>미국</b>·일본·태국에서 <b>인기</b> 있는 <b>화장품           성분</b> TOP 5",
+          "link": "https://blog.naver.com/wellsco9899/223838209340",
+          "description": "<b>성분</b>별 피부 효능, 왜 <b>인기</b>인지, 추천 제품군까지 자세히 알려드릴게요! <b>미국</b>.일본.태국에서 <b>인기</b>있는 <b>화장품성분</b>  1. 나이아신아마이드 (Niacinamide) ｜피부 톤 개선, 피지 조절, 모공 축소, 항염까지 가능한... ",
+          "bloggername": "www.manomani.co.kr",
+          "bloggerlink": "blog.naver.com/wellsco9899",
+          "postdate": "20250418"
+        },
+        {
+          "title": "해외 <b>화장품 성분</b>, 왜 한국에서는 못 쓰는 걸까?",
+          "link": "https://blog.naver.com/irpbmy76/223847127908",
+          "description": "&quot;요즘 <b>미국</b>에서 핫하다는 <b>성분</b>, 한국 <b>화장품</b>에는 왜 안 들어 있을까?&quot; &quot;해외 직구 <b>화장품</b>에는 있는데... SNS와 유튜브, 인스타그램에서 '해외 <b>화장품 성분</b>'에 대한 관심이 점점 높아지고 있는데요. 특히 글로벌... ",
+          "bloggername": "김약사의 성분 읽어주는 여자",
+          "bloggerlink": "blog.naver.com/irpbmy76",
+          "postdate": "20250426"
+        },
+        {
+          "title": "[임산부 필독!] 임신 중 피부관리, 임산부가 피해야 할 <b>화장품 성분</b>",
+          "link": "https://blog.naver.com/all-happiness/223780593744",
+          "description": "대체 <b>성분</b>: 프탈레이트가 없는 자연 유래 향료   참고 자료: <b>미국</b> 질병통제예방센터(CDC) 연구 6. 파라벤 (Parabens) ❌  효능: 보존제 역할, <b>화장품</b>의 유통기한 연장  피해야 하는 이유: 일부 연구에서 파라벤이... ",
+          "bloggername": "별빛로그",
+          "bloggerlink": "blog.naver.com/all-happiness",
+          "postdate": "20250302"
+        },
+        {
+          "title": "<b>화장품 성분</b> 특허 트렌드: 뷰티 기술 IP 확보 전략 혁신 가이드",
+          "link": "https://blog.naver.com/nrjeik8997/223792007619",
+          "description": "혁신적인 <b>화장품 성분</b> 개발 사례 <b>화장품</b> 산업에서는 혁신적인 <b>성분</b> 개발이 기업 경쟁력의 핵심으로... 유래 <b>성분</b>을 활용한 제품들은 피부 친화적이고 효과적인 기능으로 인해 소비자들에게 <b>인기</b>를 끌고... ",
+          "bloggername": "먹고뜯고맛보고즐기고",
+          "bloggerlink": "blog.naver.com/nrjeik8997",
+          "postdate": "20250311"
+        },
+        {
+          "title": "비건인증? 비건 <b>화장품</b>이 좋은 건가요? (feat. <b>화장품 성분</b>)",
+          "link": "https://blog.naver.com/hee__sosik_/223096603159",
+          "description": "올바른 비건 인증 <b>화장품</b> 구매 방법은 제품 구매 전에 <b>성분</b> 리스트를 확인하고, 인증 기관의 인증 여부를 확인하는 것이 좋습니다. © herrond, 출처 Unsplash 반면 <b>화장품 성분</b> 중 꼭 피해야 하는 것들은 어떤... ",
+          "bloggername": "뷰티라이프 희소식",
+          "bloggerlink": "blog.naver.com/hee__sosik_",
+          "postdate": "20230508"
+        },
+        {
+          "title": "TUPS <b>화장품 성분</b>사전 코코베타인 효능 및 부작용",
+          "link": "https://blog.naver.com/4ourskin/223098400523",
+          "description": "코코베타인(Coco-Betaine) TUPS <b>화장품 성분</b>사전 우리 생활 속에서 거의 매일 사용하는 세안제, 샴푸... @freepik ※코카미도프로필베타인 및 관련 아미도프로필베타인 <b>성분</b>의 안전성은 <b>미국</b> <b>화장품</b>원료검토... ",
+          "bloggername": "텁스 공식 블로그",
+          "bloggerlink": "blog.naver.com/4ourskin",
+          "postdate": "20230510"
+        },
+        {
+          "title": "[일본 내 <b>화장품</b> 선호 동향] 2024년 주목받는 <b>화장품 성분</b>... ",
+          "link": "https://blog.naver.com/jang3406/223552863869",
+          "description": "K뷰티 <b>화장품</b> 일본 수출을 함께합니다. 현재 일본뿐 아니라 <b>미국</b>, 유럽 등에서도 한국 K 뷰티의 <b>인기</b>는 뜨겁기만 합니다. 특히 한국의 음악, 드라마 등 문화 컨텐츠의 <b>인기</b>와 함께... ",
+          "bloggername": "유경패션 코스룩 갑옷,무대의상,CF의상,코스프레의상",
+          "bloggerlink": "blog.naver.com/jang3406",
+          "postdate": "20240819"
+        },
+        {
+          "title": "[두피 <b>화장품 성분</b> 사전] 멘톨",
+          "link": "https://blog.naver.com/thrixx_official/223185823537",
+          "description": "두피 <b>화장품</b>에서 자주 볼 수 있는 시원한 느낌을 줄 수 있는 원료이며 여전히 많은 <b>인기</b>를 누리는... 오늘은 두피 <b>화장품 성분</b> 중, 멘톨(Menthol)에 대해서 알아보았습니다. 다음에 더 유익한 정보로... ",
+          "bloggername": "LACTICOLAB",
+          "bloggerlink": "blog.naver.com/thrixx_official",
+          "postdate": "20230817"
+        },
+        {
+          "title": "<b>화장품 성분</b>을 알려주는 똑똑한 스마트폰 어플이 있다 ?",
+          "link": "https://blog.naver.com/madongeee/220163171225",
+          "description": "<b>화장품</b> 멘토는 <b>화장품성분</b> / 각 <b>화장품</b> 라인별 <b>인기</b>제품 / 피부타입 진단 및 맞춤 정보 제공 과 같이 개인별 궁금증에 관하여 폭넓게 지원하는 것이 특징인 어플입니다. 각 <b>성분</b>별로 EWG, CIR, 국내, <b>미국</b>, 유럽의... ",
+          "bloggername": "마동이의 화장품탐구생활",
+          "bloggerlink": "blog.naver.com/madongeee",
+          "postdate": "20141027"
+        },
+        {
+          "title": "성수동 팝업 폴라초이스 <b>화장품 성분</b>스캐너 런칭! 본품 선물... ",
+          "link": "https://blog.naver.com/romyday/223122138354",
+          "description": "일정 : 2023년 6월 1일부터 6월 7일 폴라초이스 제품을 지금도 사용하고 있고 <b>화장품 성분</b> 스캐너를... 자사 제품 뿐만 아니라 타사 제품까지도 정확한 <b>화장품</b>의 <b>성분</b>을 제대로 확인 할 수 있도록 만들었다고... ",
+          "bloggername": "로미데이 HAPPY ROMYDAY",
+          "bloggerlink": "blog.naver.com/romyday",
+          "postdate": "20230607"
+        }
+      ],
+      "metadata": {
+        "source": "naver",
+        "type": "blog_search",
+        "keyword": "미국인기 화장품 성분",
+        "collection_time": 1748479106.2935703,
+        "request_params": {
+          "sort": "sim",
+          "display": 10,
+          "start": 1
+        }
+      }
+    },
+    "shopping": {
+      "lastBuildDate": "Thu, 29 May 2025 09:38:27 +0900",
+      "total": 138010,
+      "start": 1,
+      "display": 10,
+      "items": [
+        {
+          "title": "TMR OG3 Intensive Cream 에뮤오일 영양크림 <b>미국</b> 직수입<b>화장품</b> 30%",
+          "link": "https://smartstore.naver.com/main/products/2106475577",
+          "image": "https://shopping-phinf.pstatic.net/main_1201389/12013894744.2.jpg",
+          "lprice": "73500",
+          "hprice": "",
+          "mallName": "Tmrcosmetics",
+          "productId": "12013894744",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "TMR OG3 Intensive Cream 30g/에뮤오일 영양크림 <b>미국</b> 직수입<b>화장품</b> 30%",
+          "link": "https://shopping.naver.com/outlink/itemdetail/8063550573",
+          "image": "https://shopping-phinf.pstatic.net/main_8560805/85608050896.jpg",
+          "lprice": "73500",
+          "hprice": "",
+          "mallName": "TMRcosmetics",
+          "productId": "85608050896",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "조쉬 로즈브룩 데이크림 30ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+          "link": "https://smartstore.naver.com/main/products/8634286860",
+          "image": "https://shopping-phinf.pstatic.net/main_8617878/86178787183.jpg",
+          "lprice": "128400",
+          "hprice": "",
+          "mallName": "STEU",
+          "productId": "86178787183",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "조쉬 로즈브룩 데이크림 50ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+          "link": "https://smartstore.naver.com/main/products/8634290438",
+          "image": "https://shopping-phinf.pstatic.net/main_8617879/86178790761.jpg",
+          "lprice": "174300",
+          "hprice": "",
+          "mallName": "STEU",
+          "productId": "86178790761",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "조쉬 로즈브룩 데이크림 100ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+          "link": "https://smartstore.naver.com/main/products/8634293728",
+          "image": "https://shopping-phinf.pstatic.net/main_8617879/86178794051.jpg",
+          "lprice": "284600",
+          "hprice": "",
+          "mallName": "STEU",
+          "productId": "86178794051",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "[<b>미국</b>] E70 Rosacea Solve 주사비 및 피부를 위한 진정 페이스 모이스처라이저 - 알로에 베라 아몬드 오일 감초 및 카모마일 추출 <b>성분</b>",
+          "link": "https://smartstore.naver.com/main/products/11719923856",
+          "image": "https://shopping-phinf.pstatic.net/main_8926443/89264434323.jpg",
+          "lprice": "44000",
+          "hprice": "",
+          "mallName": "아팡몰",
+          "productId": "89264434323",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "유세린 Eucerin 습진 완화 크림 226g, Eczema Relief",
+          "link": "https://smartstore.naver.com/main/products/11275424415",
+          "image": "https://shopping-phinf.pstatic.net/main_8881993/88819934746.jpg",
+          "lprice": "23600",
+          "hprice": "",
+          "mallName": "매일의행복",
+          "productId": "88819934746",
+          "productType": "2",
+          "brand": "유세린",
+          "maker": "유세린",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "로레알파리스 에이지 퍼펙트 콜라겐 엑스퍼트 나이트크림 70g",
+          "link": "https://smartstore.naver.com/main/products/11303943194",
+          "image": "https://shopping-phinf.pstatic.net/main_8884845/88848453525.jpg",
+          "lprice": "29800",
+          "hprice": "",
+          "mallName": "매일의행복",
+          "productId": "88848453525",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "뉴트로지나 래피드 링클 리페어 레티놀 나이트 페이스 모이스처라이저 29ml",
+          "link": "https://smartstore.naver.com/main/products/9839548199",
+          "image": "https://shopping-phinf.pstatic.net/main_8738405/87384050472.jpg",
+          "lprice": "34300",
+          "hprice": "",
+          "mallName": "매일의행복",
+          "productId": "87384050472",
+          "productType": "2",
+          "brand": "뉴트로지나",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "로레알파리스 콜라겐 데일리 페이스 모이스처라이저 페이스 크림 96g",
+          "link": "https://smartstore.naver.com/main/products/11304074134",
+          "image": "https://shopping-phinf.pstatic.net/main_8884858/88848584465.jpg",
+          "lprice": "39800",
+          "hprice": "",
+          "mallName": "매일의행복",
+          "productId": "88848584465",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        }
+      ]
+    },
+    "category": {
+      "items": []
+    },
+    "web": {
+      "items": [],
+      "total": 0,
+      "keyword": "미국인기 화장품 성분",
+      "error": "'str' object has no attribute 'get'"
+    }
+  },
+  "unified_items": [
+    {
+      "title": "<b>미국</b>·일본·태국에서 <b>인기</b> 있는 <b>화장품           성분</b> TOP 5",
+      "link": "https://blog.naver.com/wellsco9899/223838209340",
+      "description": "<b>성분</b>별 피부 효능, 왜 <b>인기</b>인지, 추천 제품군까지 자세히 알려드릴게요! <b>미국</b>.일본.태국에서 <b>인기</b>있는 <b>화장품성분</b>  1. 나이아신아마이드 (Niacinamide) ｜피부 톤 개선, 피지 조절, 모공 축소, 항염까지 가능한... ",
+      "published_date": "",
+      "source_type": "blog",
+      "original_data": {
+        "title": "<b>미국</b>·일본·태국에서 <b>인기</b> 있는 <b>화장품           성분</b> TOP 5",
+        "link": "https://blog.naver.com/wellsco9899/223838209340",
+        "description": "<b>성분</b>별 피부 효능, 왜 <b>인기</b>인지, 추천 제품군까지 자세히 알려드릴게요! <b>미국</b>.일본.태국에서 <b>인기</b>있는 <b>화장품성분</b>  1. 나이아신아마이드 (Niacinamide) ｜피부 톤 개선, 피지 조절, 모공 축소, 항염까지 가능한... ",
+        "bloggername": "www.manomani.co.kr",
+        "bloggerlink": "blog.naver.com/wellsco9899",
+        "postdate": "20250418"
+      },
+      "_source": "blog"
+    },
+    {
+      "title": "해외 <b>화장품 성분</b>, 왜 한국에서는 못 쓰는 걸까?",
+      "link": "https://blog.naver.com/irpbmy76/223847127908",
+      "description": "&quot;요즘 <b>미국</b>에서 핫하다는 <b>성분</b>, 한국 <b>화장품</b>에는 왜 안 들어 있을까?&quot; &quot;해외 직구 <b>화장품</b>에는 있는데... SNS와 유튜브, 인스타그램에서 '해외 <b>화장품 성분</b>'에 대한 관심이 점점 높아지고 있는데요. 특히 글로벌... ",
+      "published_date": "",
+      "source_type": "blog",
+      "original_data": {
+        "title": "해외 <b>화장품 성분</b>, 왜 한국에서는 못 쓰는 걸까?",
+        "link": "https://blog.naver.com/irpbmy76/223847127908",
+        "description": "&quot;요즘 <b>미국</b>에서 핫하다는 <b>성분</b>, 한국 <b>화장품</b>에는 왜 안 들어 있을까?&quot; &quot;해외 직구 <b>화장품</b>에는 있는데... SNS와 유튜브, 인스타그램에서 '해외 <b>화장품 성분</b>'에 대한 관심이 점점 높아지고 있는데요. 특히 글로벌... ",
+        "bloggername": "김약사의 성분 읽어주는 여자",
+        "bloggerlink": "blog.naver.com/irpbmy76",
+        "postdate": "20250426"
+      },
+      "_source": "blog"
+    },
+    {
+      "title": "[임산부 필독!] 임신 중 피부관리, 임산부가 피해야 할 <b>화장품 성분</b>",
+      "link": "https://blog.naver.com/all-happiness/223780593744",
+      "description": "대체 <b>성분</b>: 프탈레이트가 없는 자연 유래 향료   참고 자료: <b>미국</b> 질병통제예방센터(CDC) 연구 6. 파라벤 (Parabens) ❌  효능: 보존제 역할, <b>화장품</b>의 유통기한 연장  피해야 하는 이유: 일부 연구에서 파라벤이... ",
+      "published_date": "",
+      "source_type": "blog",
+      "original_data": {
+        "title": "[임산부 필독!] 임신 중 피부관리, 임산부가 피해야 할 <b>화장품 성분</b>",
+        "link": "https://blog.naver.com/all-happiness/223780593744",
+        "description": "대체 <b>성분</b>: 프탈레이트가 없는 자연 유래 향료   참고 자료: <b>미국</b> 질병통제예방센터(CDC) 연구 6. 파라벤 (Parabens) ❌  효능: 보존제 역할, <b>화장품</b>의 유통기한 연장  피해야 하는 이유: 일부 연구에서 파라벤이... ",
+        "bloggername": "별빛로그",
+        "bloggerlink": "blog.naver.com/all-happiness",
+        "postdate": "20250302"
+      },
+      "_source": "blog"
+    },
+    {
+      "title": "<b>화장품 성분</b> 특허 트렌드: 뷰티 기술 IP 확보 전략 혁신 가이드",
+      "link": "https://blog.naver.com/nrjeik8997/223792007619",
+      "description": "혁신적인 <b>화장품 성분</b> 개발 사례 <b>화장품</b> 산업에서는 혁신적인 <b>성분</b> 개발이 기업 경쟁력의 핵심으로... 유래 <b>성분</b>을 활용한 제품들은 피부 친화적이고 효과적인 기능으로 인해 소비자들에게 <b>인기</b>를 끌고... ",
+      "published_date": "",
+      "source_type": "blog",
+      "original_data": {
+        "title": "<b>화장품 성분</b> 특허 트렌드: 뷰티 기술 IP 확보 전략 혁신 가이드",
+        "link": "https://blog.naver.com/nrjeik8997/223792007619",
+        "description": "혁신적인 <b>화장품 성분</b> 개발 사례 <b>화장품</b> 산업에서는 혁신적인 <b>성분</b> 개발이 기업 경쟁력의 핵심으로... 유래 <b>성분</b>을 활용한 제품들은 피부 친화적이고 효과적인 기능으로 인해 소비자들에게 <b>인기</b>를 끌고... ",
+        "bloggername": "먹고뜯고맛보고즐기고",
+        "bloggerlink": "blog.naver.com/nrjeik8997",
+        "postdate": "20250311"
+      },
+      "_source": "blog"
+    },
+    {
+      "title": "비건인증? 비건 <b>화장품</b>이 좋은 건가요? (feat. <b>화장품 성분</b>)",
+      "link": "https://blog.naver.com/hee__sosik_/223096603159",
+      "description": "올바른 비건 인증 <b>화장품</b> 구매 방법은 제품 구매 전에 <b>성분</b> 리스트를 확인하고, 인증 기관의 인증 여부를 확인하는 것이 좋습니다. © herrond, 출처 Unsplash 반면 <b>화장품 성분</b> 중 꼭 피해야 하는 것들은 어떤... ",
+      "published_date": "",
+      "source_type": "blog",
+      "original_data": {
+        "title": "비건인증? 비건 <b>화장품</b>이 좋은 건가요? (feat. <b>화장품 성분</b>)",
+        "link": "https://blog.naver.com/hee__sosik_/223096603159",
+        "description": "올바른 비건 인증 <b>화장품</b> 구매 방법은 제품 구매 전에 <b>성분</b> 리스트를 확인하고, 인증 기관의 인증 여부를 확인하는 것이 좋습니다. © herrond, 출처 Unsplash 반면 <b>화장품 성분</b> 중 꼭 피해야 하는 것들은 어떤... ",
+        "bloggername": "뷰티라이프 희소식",
+        "bloggerlink": "blog.naver.com/hee__sosik_",
+        "postdate": "20230508"
+      },
+      "_source": "blog"
+    },
+    {
+      "title": "TUPS <b>화장품 성분</b>사전 코코베타인 효능 및 부작용",
+      "link": "https://blog.naver.com/4ourskin/223098400523",
+      "description": "코코베타인(Coco-Betaine) TUPS <b>화장품 성분</b>사전 우리 생활 속에서 거의 매일 사용하는 세안제, 샴푸... @freepik ※코카미도프로필베타인 및 관련 아미도프로필베타인 <b>성분</b>의 안전성은 <b>미국</b> <b>화장품</b>원료검토... ",
+      "published_date": "",
+      "source_type": "blog",
+      "original_data": {
+        "title": "TUPS <b>화장품 성분</b>사전 코코베타인 효능 및 부작용",
+        "link": "https://blog.naver.com/4ourskin/223098400523",
+        "description": "코코베타인(Coco-Betaine) TUPS <b>화장품 성분</b>사전 우리 생활 속에서 거의 매일 사용하는 세안제, 샴푸... @freepik ※코카미도프로필베타인 및 관련 아미도프로필베타인 <b>성분</b>의 안전성은 <b>미국</b> <b>화장품</b>원료검토... ",
+        "bloggername": "텁스 공식 블로그",
+        "bloggerlink": "blog.naver.com/4ourskin",
+        "postdate": "20230510"
+      },
+      "_source": "blog"
+    },
+    {
+      "title": "[일본 내 <b>화장품</b> 선호 동향] 2024년 주목받는 <b>화장품 성분</b>... ",
+      "link": "https://blog.naver.com/jang3406/223552863869",
+      "description": "K뷰티 <b>화장품</b> 일본 수출을 함께합니다. 현재 일본뿐 아니라 <b>미국</b>, 유럽 등에서도 한국 K 뷰티의 <b>인기</b>는 뜨겁기만 합니다. 특히 한국의 음악, 드라마 등 문화 컨텐츠의 <b>인기</b>와 함께... ",
+      "published_date": "",
+      "source_type": "blog",
+      "original_data": {
+        "title": "[일본 내 <b>화장품</b> 선호 동향] 2024년 주목받는 <b>화장품 성분</b>... ",
+        "link": "https://blog.naver.com/jang3406/223552863869",
+        "description": "K뷰티 <b>화장품</b> 일본 수출을 함께합니다. 현재 일본뿐 아니라 <b>미국</b>, 유럽 등에서도 한국 K 뷰티의 <b>인기</b>는 뜨겁기만 합니다. 특히 한국의 음악, 드라마 등 문화 컨텐츠의 <b>인기</b>와 함께... ",
+        "bloggername": "유경패션 코스룩 갑옷,무대의상,CF의상,코스프레의상",
+        "bloggerlink": "blog.naver.com/jang3406",
+        "postdate": "20240819"
+      },
+      "_source": "blog"
+    },
+    {
+      "title": "[두피 <b>화장품 성분</b> 사전] 멘톨",
+      "link": "https://blog.naver.com/thrixx_official/223185823537",
+      "description": "두피 <b>화장품</b>에서 자주 볼 수 있는 시원한 느낌을 줄 수 있는 원료이며 여전히 많은 <b>인기</b>를 누리는... 오늘은 두피 <b>화장품 성분</b> 중, 멘톨(Menthol)에 대해서 알아보았습니다. 다음에 더 유익한 정보로... ",
+      "published_date": "",
+      "source_type": "blog",
+      "original_data": {
+        "title": "[두피 <b>화장품 성분</b> 사전] 멘톨",
+        "link": "https://blog.naver.com/thrixx_official/223185823537",
+        "description": "두피 <b>화장품</b>에서 자주 볼 수 있는 시원한 느낌을 줄 수 있는 원료이며 여전히 많은 <b>인기</b>를 누리는... 오늘은 두피 <b>화장품 성분</b> 중, 멘톨(Menthol)에 대해서 알아보았습니다. 다음에 더 유익한 정보로... ",
+        "bloggername": "LACTICOLAB",
+        "bloggerlink": "blog.naver.com/thrixx_official",
+        "postdate": "20230817"
+      },
+      "_source": "blog"
+    },
+    {
+      "title": "<b>화장품 성분</b>을 알려주는 똑똑한 스마트폰 어플이 있다 ?",
+      "link": "https://blog.naver.com/madongeee/220163171225",
+      "description": "<b>화장품</b> 멘토는 <b>화장품성분</b> / 각 <b>화장품</b> 라인별 <b>인기</b>제품 / 피부타입 진단 및 맞춤 정보 제공 과 같이 개인별 궁금증에 관하여 폭넓게 지원하는 것이 특징인 어플입니다. 각 <b>성분</b>별로 EWG, CIR, 국내, <b>미국</b>, 유럽의... ",
+      "published_date": "",
+      "source_type": "blog",
+      "original_data": {
+        "title": "<b>화장품 성분</b>을 알려주는 똑똑한 스마트폰 어플이 있다 ?",
+        "link": "https://blog.naver.com/madongeee/220163171225",
+        "description": "<b>화장품</b> 멘토는 <b>화장품성분</b> / 각 <b>화장품</b> 라인별 <b>인기</b>제품 / 피부타입 진단 및 맞춤 정보 제공 과 같이 개인별 궁금증에 관하여 폭넓게 지원하는 것이 특징인 어플입니다. 각 <b>성분</b>별로 EWG, CIR, 국내, <b>미국</b>, 유럽의... ",
+        "bloggername": "마동이의 화장품탐구생활",
+        "bloggerlink": "blog.naver.com/madongeee",
+        "postdate": "20141027"
+      },
+      "_source": "blog"
+    },
+    {
+      "title": "성수동 팝업 폴라초이스 <b>화장품 성분</b>스캐너 런칭! 본품 선물... ",
+      "link": "https://blog.naver.com/romyday/223122138354",
+      "description": "일정 : 2023년 6월 1일부터 6월 7일 폴라초이스 제품을 지금도 사용하고 있고 <b>화장품 성분</b> 스캐너를... 자사 제품 뿐만 아니라 타사 제품까지도 정확한 <b>화장품</b>의 <b>성분</b>을 제대로 확인 할 수 있도록 만들었다고... ",
+      "published_date": "",
+      "source_type": "blog",
+      "original_data": {
+        "title": "성수동 팝업 폴라초이스 <b>화장품 성분</b>스캐너 런칭! 본품 선물... ",
+        "link": "https://blog.naver.com/romyday/223122138354",
+        "description": "일정 : 2023년 6월 1일부터 6월 7일 폴라초이스 제품을 지금도 사용하고 있고 <b>화장품 성분</b> 스캐너를... 자사 제품 뿐만 아니라 타사 제품까지도 정확한 <b>화장품</b>의 <b>성분</b>을 제대로 확인 할 수 있도록 만들었다고... ",
+        "bloggername": "로미데이 HAPPY ROMYDAY",
+        "bloggerlink": "blog.naver.com/romyday",
+        "postdate": "20230607"
+      },
+      "_source": "blog"
+    },
+    {
+      "title": "TMR OG3 Intensive Cream 에뮤오일 영양크림 <b>미국</b> 직수입<b>화장품</b> 30%",
+      "link": "https://smartstore.naver.com/main/products/2106475577",
+      "description": "가격: 73500원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "TMR OG3 Intensive Cream 에뮤오일 영양크림 <b>미국</b> 직수입<b>화장품</b> 30%",
+        "link": "https://smartstore.naver.com/main/products/2106475577",
+        "image": "https://shopping-phinf.pstatic.net/main_1201389/12013894744.2.jpg",
+        "lprice": "73500",
+        "hprice": "",
+        "mallName": "Tmrcosmetics",
+        "productId": "12013894744",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "73500",
+      "_source": "shopping"
+    },
+    {
+      "title": "TMR OG3 Intensive Cream 30g/에뮤오일 영양크림 <b>미국</b> 직수입<b>화장품</b> 30%",
+      "link": "https://shopping.naver.com/outlink/itemdetail/8063550573",
+      "description": "가격: 73500원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "TMR OG3 Intensive Cream 30g/에뮤오일 영양크림 <b>미국</b> 직수입<b>화장품</b> 30%",
+        "link": "https://shopping.naver.com/outlink/itemdetail/8063550573",
+        "image": "https://shopping-phinf.pstatic.net/main_8560805/85608050896.jpg",
+        "lprice": "73500",
+        "hprice": "",
+        "mallName": "TMRcosmetics",
+        "productId": "85608050896",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "73500",
+      "_source": "shopping"
+    },
+    {
+      "title": "조쉬 로즈브룩 데이크림 30ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+      "link": "https://smartstore.naver.com/main/products/8634286860",
+      "description": "가격: 128400원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "조쉬 로즈브룩 데이크림 30ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+        "link": "https://smartstore.naver.com/main/products/8634286860",
+        "image": "https://shopping-phinf.pstatic.net/main_8617878/86178787183.jpg",
+        "lprice": "128400",
+        "hprice": "",
+        "mallName": "STEU",
+        "productId": "86178787183",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "128400",
+      "_source": "shopping"
+    },
+    {
+      "title": "조쉬 로즈브룩 데이크림 50ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+      "link": "https://smartstore.naver.com/main/products/8634290438",
+      "description": "가격: 174300원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "조쉬 로즈브룩 데이크림 50ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+        "link": "https://smartstore.naver.com/main/products/8634290438",
+        "image": "https://shopping-phinf.pstatic.net/main_8617879/86178790761.jpg",
+        "lprice": "174300",
+        "hprice": "",
+        "mallName": "STEU",
+        "productId": "86178790761",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "174300",
+      "_source": "shopping"
+    },
+    {
+      "title": "조쉬 로즈브룩 데이크림 100ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+      "link": "https://smartstore.naver.com/main/products/8634293728",
+      "description": "가격: 284600원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "조쉬 로즈브룩 데이크림 100ml <b>미국</b> 백탁없는 착한 <b>성분</b> 식물 비건 클린 뷰티 수분 촉촉 민감성 저자극",
+        "link": "https://smartstore.naver.com/main/products/8634293728",
+        "image": "https://shopping-phinf.pstatic.net/main_8617879/86178794051.jpg",
+        "lprice": "284600",
+        "hprice": "",
+        "mallName": "STEU",
+        "productId": "86178794051",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "284600",
+      "_source": "shopping"
+    },
+    {
+      "title": "[<b>미국</b>] E70 Rosacea Solve 주사비 및 피부를 위한 진정 페이스 모이스처라이저 - 알로에 베라 아몬드 오일 감초 및 카모마일 추출 <b>성분</b>",
+      "link": "https://smartstore.naver.com/main/products/11719923856",
+      "description": "가격: 44000원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "[<b>미국</b>] E70 Rosacea Solve 주사비 및 피부를 위한 진정 페이스 모이스처라이저 - 알로에 베라 아몬드 오일 감초 및 카모마일 추출 <b>성분</b>",
+        "link": "https://smartstore.naver.com/main/products/11719923856",
+        "image": "https://shopping-phinf.pstatic.net/main_8926443/89264434323.jpg",
+        "lprice": "44000",
+        "hprice": "",
+        "mallName": "아팡몰",
+        "productId": "89264434323",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "44000",
+      "_source": "shopping"
+    },
+    {
+      "title": "유세린 Eucerin 습진 완화 크림 226g, Eczema Relief",
+      "link": "https://smartstore.naver.com/main/products/11275424415",
+      "description": "가격: 23600원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "유세린 Eucerin 습진 완화 크림 226g, Eczema Relief",
+        "link": "https://smartstore.naver.com/main/products/11275424415",
+        "image": "https://shopping-phinf.pstatic.net/main_8881993/88819934746.jpg",
+        "lprice": "23600",
+        "hprice": "",
+        "mallName": "매일의행복",
+        "productId": "88819934746",
+        "productType": "2",
+        "brand": "유세린",
+        "maker": "유세린",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "23600",
+      "_source": "shopping"
+    },
+    {
+      "title": "로레알파리스 에이지 퍼펙트 콜라겐 엑스퍼트 나이트크림 70g",
+      "link": "https://smartstore.naver.com/main/products/11303943194",
+      "description": "가격: 29800원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "로레알파리스 에이지 퍼펙트 콜라겐 엑스퍼트 나이트크림 70g",
+        "link": "https://smartstore.naver.com/main/products/11303943194",
+        "image": "https://shopping-phinf.pstatic.net/main_8884845/88848453525.jpg",
+        "lprice": "29800",
+        "hprice": "",
+        "mallName": "매일의행복",
+        "productId": "88848453525",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "29800",
+      "_source": "shopping"
+    },
+    {
+      "title": "뉴트로지나 래피드 링클 리페어 레티놀 나이트 페이스 모이스처라이저 29ml",
+      "link": "https://smartstore.naver.com/main/products/9839548199",
+      "description": "가격: 34300원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "뉴트로지나 래피드 링클 리페어 레티놀 나이트 페이스 모이스처라이저 29ml",
+        "link": "https://smartstore.naver.com/main/products/9839548199",
+        "image": "https://shopping-phinf.pstatic.net/main_8738405/87384050472.jpg",
+        "lprice": "34300",
+        "hprice": "",
+        "mallName": "매일의행복",
+        "productId": "87384050472",
+        "productType": "2",
+        "brand": "뉴트로지나",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "34300",
+      "_source": "shopping"
+    },
+    {
+      "title": "로레알파리스 콜라겐 데일리 페이스 모이스처라이저 페이스 크림 96g",
+      "link": "https://smartstore.naver.com/main/products/11304074134",
+      "description": "가격: 39800원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "로레알파리스 콜라겐 데일리 페이스 모이스처라이저 페이스 크림 96g",
+        "link": "https://smartstore.naver.com/main/products/11304074134",
+        "image": "https://shopping-phinf.pstatic.net/main_8884858/88848584465.jpg",
+        "lprice": "39800",
+        "hprice": "",
+        "mallName": "매일의행복",
+        "productId": "88848584465",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "39800",
+      "_source": "shopping"
+    }
+  ],
+  "statistics": {
+    "total_sources": 4,
+    "total_items": 20,
+    "items_by_source": {
+      "blog": 10,
+      "shopping": 10,
+      "category": 0,
+      "web": 0
+    },
+    "source_contribution": {
+      "blog": {
+        "count": 10,
+        "percentage": 50.0
+      },
+      "shopping": {
+        "count": 10,
+        "percentage": 50.0
+      },
+      "category": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "web": {
+        "count": 0,
+        "percentage": 0.0
+      }
+    }
+  },
+  "insights": {
+    "dominant_sources": [
+      [
+        "blog",
+        10
+      ],
+      [
+        "shopping",
+        10
+      ]
+    ],
+    "content_diversity": "medium",
+    "key_findings": []
+  },
+  "collection_metadata": {
+    "keyword": "미국인기 화장품 성분",
+    "timestamp": "2025-05-29T09:38:26.178662",
+    "target_sources": [
+      "blog",
+      "shopping",
+      "trend",
+      "shopping_insight",
+      "category",
+      "web"
+    ],
+    "successful_sources": [
+      "blog",
+      "shopping",
+      "category",
+      "web"
+    ],
+    "failed_sources": [
+      "trend",
+      "shopping_insight"
+    ],
+    "collection_stats": {
+      "blog": {
+        "items_count": 10,
+        "total_available": 2067
+      },
+      "shopping": {
+        "items_count": 10,
+        "total_available": 138010
+      },
+      "category": {
+        "items_count": 0,
+        "total_available": 0
+      },
+      "web": {
+        "items_count": 0,
+        "total_available": 0
+      }
+    }
+  },
+  "integration_metadata": {
+    "deduplication_enabled": true,
+    "normalization_enabled": true,
+    "integration_timestamp": "2025-05-29T09:38:26.496321",
+    "total_sources": 6,
+    "successful_sources": 4,
+    "total_items": 20
+  },
+  "mapping_confidence": 1.0,
+  "metadata": {
+    "search_time": "2025-05-29T09:38:26.496410",
+    "query_type": "keyword",
+    "keyword": "미국인기 화장품 성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\integrated\\2025-05-29\\20250529_093826_naver_integrated_미국인기_화장품_성분.json",
+    "data_type": "integrated"
+  },
+  "api_module": "integrated",
+  "service_type": "integrated"
+}

@@ -1,0 +1,1293 @@
+{
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "복지",
+    "expanded_count": 20,
+    "total_keywords": 20,
+    "successful_keywords": 20,
+    "expansion_method": "config.paths.current_affairs_loader"
+  },
+  "success": true,
+  "results": [
+    {
+      "title": "국민연금",
+      "keywords": [
+        "국민연금"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 70.63094
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 79.52114
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 79.77627
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 53.78274
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "국민연금",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "급여",
+      "keywords": [
+        "급여"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 84.84848
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 90.15151
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 91.66666
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 90.90909
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "급여",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "기초연금",
+      "keywords": [
+        "기초연금"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 61.99616
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 70.24952
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 56.04606
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 70.05758
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "기초연금",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "노인복지",
+      "keywords": [
+        "노인복지"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 98.4375
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 60.9375
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 82.8125
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 46.875
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "노인복지",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "복지",
+      "keywords": [
+        "복지"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 90.51094
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 69.34306
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 70.07299
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 62.77372
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "복지",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "복지신청",
+      "keywords": [
+        "복지신청"
+      ],
+      "data": [
+        {
+          "period": "2025-07-21",
+          "ratio": 28.57142
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 100
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "복지신청",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "복지안내",
+      "keywords": [
+        "복지안내"
+      ],
+      "data": [],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "복지안내",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "복지자격",
+      "keywords": [
+        "복지자격"
+      ],
+      "data": [],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "복지자격",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "복지정책",
+      "keywords": [
+        "복지정책"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 60
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 30
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 55
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 55
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "복지정책",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "복지제도",
+      "keywords": [
+        "복지제도"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 33.33333
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 55.55555
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 55.55555
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 77.77777
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "복지제도",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "복지조건",
+      "keywords": [
+        "복지조건"
+      ],
+      "data": [],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "복지조건",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "복지지원",
+      "keywords": [
+        "복지지원"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 50
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 50
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "복지지원",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "복지혜택",
+      "keywords": [
+        "복지혜택"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 60
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 40
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 40
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 50
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 100
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "복지혜택",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "사회보장",
+      "keywords": [
+        "사회보장"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 33.33333
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 66.66666
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 66.66666
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 33.33333
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "사회보장",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "생계급여",
+      "keywords": [
+        "생계급여"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 85.18518
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 92.59259
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 91.66666
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 75.92592
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "생계급여",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "수당",
+      "keywords": [
+        "수당"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 88.46153
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 67.30769
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 73.07692
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 46.15384
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "수당",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "아동복지",
+      "keywords": [
+        "아동복지"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 42.85714
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 85.71428
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 57.14285
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 33.33333
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "아동복지",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "의료급여",
+      "keywords": [
+        "의료급여"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 84.7826
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 70.65217
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 92.3913
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 72.82608
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "의료급여",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "장애인복지",
+      "keywords": [
+        "장애인복지"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 66.66666
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 47.22222
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 50
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 52.77777
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "장애인복지",
+      "original_keyword": "복지"
+    },
+    {
+      "title": "청년복지",
+      "keywords": [
+        "청년복지"
+      ],
+      "data": [
+        {
+          "period": "2025-07-14",
+          "ratio": 57.42574
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 47.52475
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 72.27722
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 100
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 57.42574
+        }
+      ],
+      "expanded_from": "복지",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "청년복지",
+      "original_keyword": "복지"
+    }
+  ],
+  "total": 20,
+  "keyword_results": {
+    "국민연금": {
+      "results": [
+        {
+          "title": "국민연금",
+          "keywords": [
+            "국민연금"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 70.63094
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 79.52114
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 79.77627
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 53.78274
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "국민연금",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "국민연금",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "급여": {
+      "results": [
+        {
+          "title": "급여",
+          "keywords": [
+            "급여"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 84.84848
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 90.15151
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 100
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 91.66666
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 90.90909
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "급여",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "급여",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "기초연금": {
+      "results": [
+        {
+          "title": "기초연금",
+          "keywords": [
+            "기초연금"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 61.99616
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 70.24952
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 56.04606
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 100
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 70.05758
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "기초연금",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "기초연금",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "노인복지": {
+      "results": [
+        {
+          "title": "노인복지",
+          "keywords": [
+            "노인복지"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 98.4375
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 60.9375
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 82.8125
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 46.875
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "노인복지",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "노인복지",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "복지": {
+      "results": [
+        {
+          "title": "복지",
+          "keywords": [
+            "복지"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 90.51094
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 69.34306
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 70.07299
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 62.77372
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "복지",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "복지",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "복지신청": {
+      "results": [
+        {
+          "title": "복지신청",
+          "keywords": [
+            "복지신청"
+          ],
+          "data": [
+            {
+              "period": "2025-07-21",
+              "ratio": 28.57142
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 100
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "복지신청",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "복지신청",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "복지안내": {
+      "results": [
+        {
+          "title": "복지안내",
+          "keywords": [
+            "복지안내"
+          ],
+          "data": [],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "복지안내",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "복지안내",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "복지자격": {
+      "results": [
+        {
+          "title": "복지자격",
+          "keywords": [
+            "복지자격"
+          ],
+          "data": [],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "복지자격",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "복지자격",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "복지정책": {
+      "results": [
+        {
+          "title": "복지정책",
+          "keywords": [
+            "복지정책"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 60
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 30
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 55
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 100
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 55
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "복지정책",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "복지정책",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "복지제도": {
+      "results": [
+        {
+          "title": "복지제도",
+          "keywords": [
+            "복지제도"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 33.33333
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 55.55555
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 55.55555
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 77.77777
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "복지제도",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "복지제도",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "복지조건": {
+      "results": [
+        {
+          "title": "복지조건",
+          "keywords": [
+            "복지조건"
+          ],
+          "data": [],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "복지조건",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "복지조건",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "복지지원": {
+      "results": [
+        {
+          "title": "복지지원",
+          "keywords": [
+            "복지지원"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 50
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 50
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "복지지원",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "복지지원",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "복지혜택": {
+      "results": [
+        {
+          "title": "복지혜택",
+          "keywords": [
+            "복지혜택"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 60
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 40
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 40
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 50
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 100
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "복지혜택",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "복지혜택",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "사회보장": {
+      "results": [
+        {
+          "title": "사회보장",
+          "keywords": [
+            "사회보장"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 33.33333
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 66.66666
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 66.66666
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 100
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 33.33333
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "사회보장",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "사회보장",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "생계급여": {
+      "results": [
+        {
+          "title": "생계급여",
+          "keywords": [
+            "생계급여"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 85.18518
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 92.59259
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 100
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 91.66666
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 75.92592
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "생계급여",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "생계급여",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "수당": {
+      "results": [
+        {
+          "title": "수당",
+          "keywords": [
+            "수당"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 88.46153
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 67.30769
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 73.07692
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 46.15384
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "수당",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "수당",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "아동복지": {
+      "results": [
+        {
+          "title": "아동복지",
+          "keywords": [
+            "아동복지"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 42.85714
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 85.71428
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 100
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 57.14285
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 33.33333
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "아동복지",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "아동복지",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "의료급여": {
+      "results": [
+        {
+          "title": "의료급여",
+          "keywords": [
+            "의료급여"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 84.7826
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 70.65217
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 92.3913
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 72.82608
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "의료급여",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "의료급여",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "장애인복지": {
+      "results": [
+        {
+          "title": "장애인복지",
+          "keywords": [
+            "장애인복지"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 66.66666
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 47.22222
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 50
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 52.77777
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "장애인복지",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "장애인복지",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    },
+    "청년복지": {
+      "results": [
+        {
+          "title": "청년복지",
+          "keywords": [
+            "청년복지"
+          ],
+          "data": [
+            {
+              "period": "2025-07-14",
+              "ratio": 57.42574
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 47.52475
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 72.27722
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 100
+            },
+            {
+              "period": "2025-08-11",
+              "ratio": 57.42574
+            }
+          ],
+          "expanded_from": "복지",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "청년복지",
+          "original_keyword": "복지"
+        }
+      ],
+      "keyword": "청년복지",
+      "collected_count": 1,
+      "original_keyword": "복지"
+    }
+  },
+  "expansion_type": "keyword_expansion",
+  "metadata": {
+    "source": "naver",
+    "type": "trend_search",
+    "timestamp": 1755526817.1383913,
+    "api_calls_made": 20,
+    "search_time": "2025-08-18T23:20:17.138406",
+    "query_type": "keyword",
+    "keyword": "복지",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-18\\20250818_232017_naver_trend_복지.json",
+    "data_type": "trend"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "trend",
+  "service_type": "trend"
+}

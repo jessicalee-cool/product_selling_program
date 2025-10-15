@@ -1,0 +1,821 @@
+{
+  "lastBuildDate": "Tue, 05 Aug 2025 12:57:16 +0900",
+  "total": 42194,
+  "start": 1,
+  "display": 100,
+  "items": [
+    {
+      "title": "<b>통합</b> <b>테스트</b>(Integration Test) 뜻과 개념? 종합적인... ",
+      "link": "https://blog.naver.com/ktpbestlife/223927891563",
+      "description": "<b>통합</b> <b>테스트</b> 개념은 먼저 아래 첨부한 콘텐츠를 통해서 내용을 자세히 <b>확인</b>해주세요. 아래 첨부한... 마지막으로, <b>테스트</b> 결과를 분석하고, 발견된 문제를 <b>수정</b>합니다. <b>통합</b> <b>테스트</b>의 종류에는 여러 가지가... ",
+      "bloggername": "박케이티님의블로그",
+      "bloggerlink": "blog.naver.com/ktpbestlife",
+      "postdate": "20250725"
+    },
+    {
+      "title": "[자격증] 정보처리기사 실기 이론 - 애플리케이션 <b>통합</b> <b>테스트</b>",
+      "link": "https://blog.naver.com/holollololo/223815637994",
+      "description": "(하향식 <b>통합</b>) <b>테스트</b> 슈트 대상 컴포넌트, 모듈, 시스템에 사용되는 <b>테스트</b> 케이스의 집합 <b>테스트</b> 케이스 사용자가 요구사항 준수 <b>확인</b>을 위한 항목 명세서 <b>테스트</b> 시나리오 <b>테스트</b> 케이스 동작 순서에... ",
+      "bloggername": "반짝반짝 빛나는",
+      "bloggerlink": "blog.naver.com/holollololo",
+      "postdate": "20250331"
+    },
+    {
+      "title": "[정처산기] <b>통합</b> <b>테스트</b>",
+      "link": "https://blog.naver.com/gjghwns1990/223669647248",
+      "description": "5) 회귀 테스팅 회귀 <b>테스트</b>는 이미 <b>테스트</b>된 프로그램의 테스팅을 반복하는 것으로 <b>통합</b> <b>테스트</b>로 인해 변경된 모듈이나 컴포넌트에 새로운 오류가 있는지 <b>확인</b>하는 <b>테스트</b> · <b>수정</b>한 모듈이나 컴포넌트가 다른... ",
+      "bloggername": "허수의 기록유산",
+      "bloggerlink": "blog.naver.com/gjghwns1990",
+      "postdate": "20241122"
+    },
+    {
+      "title": "몽키<b>테스트</b>/회귀<b>테스트</b>/<b>통합</b><b>테스트</b>",
+      "link": "https://blog.naver.com/365blackstar/223295548175",
+      "description": "몽키 <b>테스트</b>(Monkey Test)와 회귀 <b>테스트</b>(Regression Test) 비교 설명 나. <b>통합</b> <b>테스트</b> 계획서에 포함되어야 할... 소프트웨어 <b>수정</b>이 새로운 오류를 발생시키지 않았는지 <b>확인</b>을 위한 <b>테스트</b> 유형 소프트웨어의... ",
+      "bloggername": "IT신비",
+      "bloggerlink": "blog.naver.com/365blackstar",
+      "postdate": "20231224"
+    },
+    {
+      "title": "[FE] 사고를 줄이기 위한 <b>통합</b><b>테스트</b> 작성하기",
+      "link": "https://blog.naver.com/dlaxodud2388/223884235910",
+      "description": "있고, <b>통합</b><b>테스트</b>의 필요성을 느끼고 <b>통합</b><b>테스트</b>를 짤 때도 있다. <b>테스트</b> 종류도 참 많다. e2e, 유닛... 같고, <b>수정</b>했는데 생뚱맞은 다른 기능에서 버그나 사이드 이펙트가 생기는 상황이 발생할수도 있다.... ",
+      "bloggername": "개발 공부 블로그",
+      "bloggerlink": "blog.naver.com/dlaxodud2388",
+      "postdate": "20250531"
+    },
+    {
+      "title": "개발 단계별 <b>테스트</b>(단위, 시스템, <b>통합</b>, 인수 <b>테스트</b>)",
+      "link": "https://blog.naver.com/jjk003/223372349311",
+      "description": "단위<b>테스트 통합</b><b>테스트</b> 시스템<b>테스트</b> 인수<b>테스트</b> 대상 누가 환경 어떻게 대상 문서(산출물) 단위... 실행하여 <b>수정</b>전의 기능들이 정상적으로 동작하는지 <b>확인</b>한다. * 스크립트 <b>테스트</b> - <b>테스트</b> 계획 및... ",
+      "bloggername": "전산 개발자를 위한 자료 집합소 (코드클럽)",
+      "bloggerlink": "blog.naver.com/jjk003",
+      "postdate": "20240304"
+    },
+    {
+      "title": "2024년 하반기 K<b>테스트</b>베드 <b>통합</b>공모",
+      "link": "https://blog.naver.com/thinkcontest/223751077612",
+      "description": "2024년 하반기 K-<b>테스트</b>베드 <b>통합</b>공모 https://thinkcontest.com/thinkgood/user/contest/view.do?querystr... 후 <b>수정</b>이 불가하므로 제출 전 내용<b>확인</b> 필수 ● 문의 사항 - K-<b>테스트</b>베드 제도 관련 문의 : 박용상 대리 042... ",
+      "bloggername": "공모전·대외활동 대표기업 '씽굿' 공식 블로그",
+      "bloggerlink": "blog.naver.com/thinkcontest",
+      "postdate": "20241005"
+    },
+    {
+      "title": "&quot;애플리케이션 <b>테스트</b> 정리: V모델부터 회귀·단위·<b>통합</b> <b>테스트</b>... ",
+      "link": "https://blog.naver.com/7henry/223891389207",
+      "description": "결과를 <b>확인</b> 예: 단위 <b>테스트</b>, <b>통합</b> <b>테스트</b>, UI <b>테스트</b> 등 → 정적 <b>테스트</b>는 개발 초기에, 동적... <b>테스트</b> 목적에 따른 분류 <b>테스트</b> 종류 설명 회귀 <b>테스트</b> (Regression Test) 기존 기능이 <b>수정</b> 후에도 정상... ",
+      "bloggername": "행복하게 살아요",
+      "bloggerlink": "blog.naver.com/7henry",
+      "postdate": "20250607"
+    },
+    {
+      "title": "[#TC샘플]단위<b>테스트</b>, 연동<b>테스트</b>, <b>통합</b><b>테스트</b>, QA 차이점 및... ",
+      "link": "https://blog.naver.com/reesestudylog/223504113566",
+      "description": "이를 통해 개별 모듈이 <b>통합</b>되어 전체 시스템으로 작동 할 때 발생할 수 있는 문제를 사전에 발견하고 <b>수정</b>할 수 있습니다. 연동<b>테스트</b> 주요 목적 모듈 간 상호작용 <b>확인</b>: 모듈들이 <b>통합</b>되어 데이터와 제어를... ",
+      "bloggername": "리즈의 스터디로그",
+      "bloggerlink": "blog.naver.com/reesestudylog",
+      "postdate": "20240707"
+    },
+    {
+      "title": "[IT] 프로젝트 <b>테스트</b>(단위/<b>통합</b>,시스템 <b>테스트</b>)",
+      "link": "https://blog.naver.com/terrasa/223433113484",
+      "description": "<b>테스트</b>를 수행하며 발생한 오류를 <b>수정</b>하고 프로그램의 각 기능들이 정상적으로 동작하는지 <b>확인</b>하는 <b>테스트</b>임 단위 <b>테스트</b>가 끝나면 <b>통합</b><b>테스트</b>를 수행함 <b>통합</b> <b>테스트</b>는 뭔가요? <b>통합</b> <b>테스트</b>는 각각 나뉜 업무... ",
+      "bloggername": "IT 전문가가 되고 싶은 Terrasa",
+      "bloggerlink": "blog.naver.com/terrasa",
+      "postdate": "20240502"
+    },
+    {
+      "title": "2024년 12월 19일(#1 단위 <b>테스트</b>와 <b>통합</b> <b>테스트</b>)",
+      "link": "https://blog.naver.com/ewoo2821/223699240957",
+      "description": "동작하는지를 <b>확인</b> 목적: 개별적인 컴포넌트나 모듈이 스펙에 맞게 정확하게 동작하는지 <b>확인</b> 실행... 식별하고 <b>수정</b> 가능 2. <b>통합</b> <b>테스트</b> 범위: 여러 단위들이 결합되어 상호작용하는 것을 <b>테스트</b> 여러... ",
+      "bloggername": "ewoo님의블로그",
+      "bloggerlink": "blog.naver.com/ewoo2821",
+      "postdate": "20241219"
+    },
+    {
+      "title": "[기고] API <b>테스트</b>는 FE에 <b>통합</b>하기 전체 수행해야 합니다",
+      "link": "https://blog.naver.com/genycho/223279924240",
+      "description": "역시나 &quot;API <b>테스트</b>는 FE에 <b>통합</b>하기 전체 수행해야 합니다&quot; 안 그러면, 1) <b>수정</b>공수가 너무 커요... 말로는 개발완료라고 해놓고, 제대로 동작하는지 <b>확인</b>을 FE개발자 분이 해 주는 것 같다. - BE... ",
+      "bloggername": "길에서찾는인생",
+      "bloggerlink": "blog.naver.com/genycho",
+      "postdate": "20231201"
+    },
+    {
+      "title": "2025년 상반기 국가 K-<b>테스트</b>베드 <b>통합</b> 공모",
+      "link": "https://blog.naver.com/wmncompany/223802383334",
+      "description": "후 <b>수정</b>이 불가하므로 제출 전 내용<b>확인</b> 필수❗ 문의처 제도 관련 문의 김경곤 과장 042-629-2532 시스템 관련 문의 조민경 대리 042-629-2533 첨부파일 [공고문] 25년 상반기 K-<b>테스트</b>베드 <b>통합</b>공모 공고문.hwp 이번... ",
+      "bloggername": "공공조달컨설팅 전문기업 더블유엠조달인증",
+      "bloggerlink": "blog.naver.com/wmncompany",
+      "postdate": "20250319"
+    },
+    {
+      "title": "통신사 <b>통합</b> POC 구축 프로젝트 – 제3자 <b>테스트</b> 수행 사례",
+      "link": "https://blog.naver.com/wisestone2007/223698651524",
+      "description": "오늘의 포스팅 주제는 통신사 서비스의 분산된(온-오프-모바일) 마케팅 채널의 연계/<b>통합</b>을 위한... 최종 <b>수정 확인</b> <b>테스트</b>를 통하여 최종 반영하였으며 프로젝트 기간 내에 조치가 불가한 이슈는 고객과... ",
+      "bloggername": "와이즈스톤 공식블로그",
+      "bloggerlink": "blog.naver.com/wisestone2007",
+      "postdate": "20241219"
+    },
+    {
+      "title": "2025년 상반기 국가 K-<b>테스트</b>베드 <b>통합</b> 공모",
+      "link": "https://blog.naver.com/jejubiz_info/223801991003",
+      "description": "한국수자원공사에서 「2025년 상반기 K-<b>테스트</b>베드 <b>통합</b>공모」를 진행합니다. 본 사업은 공공 및... 과제는 <b>수정</b>이 불가하므로 제출 전 내용 <b>확인</b> 필수 문의처 구분 담당자 연락처 K-<b>테스트</b>베드 제도 관련... ",
+      "bloggername": "jejubiz_info님의 블로그",
+      "bloggerlink": "blog.naver.com/jejubiz_info",
+      "postdate": "20250319"
+    },
+    {
+      "title": "애플리케이션 <b>통합</b> <b>테스트</b>",
+      "link": "https://blog.naver.com/honjagongbu/223766259130",
+      "description": "동작하는지 <b>확인</b>) 진행  4. 상향식(Bottom Up) <b>통합</b> <b>테스트</b>  하위 모듈부터 상위 모듈로 하나씩... 모듈이 <b>테스트</b>할 때 상위 모듈을 대신함  5. 회귀 <b>테스트</b> (Regression Test)  소프트웨어 <b>수정</b> 후 기존 기능이... ",
+      "bloggername": "reading room 01",
+      "bloggerlink": "blog.naver.com/honjagongbu",
+      "postdate": "20250219"
+    },
+    {
+      "title": "테스팅 유닛 <b>테스트</b>와 <b>통합</b> <b>테스트</b>",
+      "link": "https://blog.naver.com/kner1982/223535708275",
+      "description": "유닛 <b>테스트</b>는 개발 초기 단계에서 빠르게 버그를 발견하고 <b>수정</b>할 수 있게 해주며, <b>통합</b> <b>테스트</b>는 시스템 전체의 안정성과 성능을 <b>확인</b>할 수 있게 해줍니다. 이 두 가지 <b>테스트</b>를 적절히 활용하여 소프트웨어... ",
+      "bloggername": "“Daily”",
+      "bloggerlink": "blog.naver.com/kner1982",
+      "postdate": "20240804"
+    },
+    {
+      "title": "<b>통합</b> <b>테스트</b>를 선택하여 효율적인 소프트웨어 개발 보장하기",
+      "link": "https://blog.naver.com/falldevil93/223242476333",
+      "description": "작동하는지 <b>확인</b>합니다 <b>통합</b> <b>테스트</b>는 일반적으로 여러 가지 <b>테스트</b> 케이스를 사용하여 수행됩니다 이... 또한, <b>통합</b> <b>테스트</b>는 버그나 결함을 식별하고 <b>수정</b>하기 위한 중요한 단계이기도 합니다 이를 통해... ",
+      "bloggername": "셔먼",
+      "bloggerlink": "blog.naver.com/falldevil93",
+      "postdate": "20231021"
+    },
+    {
+      "title": "<b>통합</b> <b>테스트</b>",
+      "link": "https://blog.naver.com/ricardus/223766299177",
+      "description": "단위 <b>테스트</b>를 위한 도구이다. <b>테스트</b> 케이스 작성, 실행, 결과 <b>확인</b> 등을 지원한다. NUnit .NET... 점진적 <b>통합</b> 방식(상향식/하향식) 단계적으로 <b>통합</b>하며 <b>테스트</b>한다. 오류 <b>수정</b>이 쉽다. 인터페이스 관련... ",
+      "bloggername": "Honey 블로그",
+      "bloggerlink": "blog.naver.com/ricardus",
+      "postdate": "20250219"
+    },
+    {
+      "title": "9.3 스프링 DB 접근 기술 - 스프링 <b>통합</b> <b>테스트</b>",
+      "link": "https://blog.naver.com/six1xxx9/223201517948",
+      "description": "스프링 컨테이너와 DB까지 연결한 <b>통합</b> <b>테스트</b> 진행해보기 이전까지는 순수한 자바... DB까지 연결한 <b>테스트</b> 만들기 1. 코드 작성 command + c command + v 코드 <b>수정</b> @SpringBootTest... ",
+      "bloggername": "life",
+      "bloggerlink": "blog.naver.com/six1xxx9",
+      "postdate": "20230904"
+    },
+    {
+      "title": "[8] Section 2. 애플리케이션 <b>통합</b> <b>테스트</b>",
+      "link": "https://blog.naver.com/keepkeepke23/223536147233",
+      "description": "동작하는지도 <b>확인</b>하는 작업이 포함 비점증식 방식(빅뱅), 점증적 방식(상향식, 하향식)이 있다. https://velog.io/@m_mb/08-애플리케이션-<b>테스트</b>-관리 (2) <b>통합</b> <b>테스트</b> 수행 방법의 분류 1) 하향식 <b>통합</b> <b>테스트</b>... ",
+      "bloggername": "광부",
+      "bloggerlink": "blog.naver.com/keepkeepke23",
+      "postdate": "20240804"
+    },
+    {
+      "title": "블로그 누락 원인 <b>확인</b> (셀프모아) - 키워드 반복 <b>수정</b> <b>테스트</b>... ",
+      "link": "https://blog.naver.com/ziglar/222930040467",
+      "description": "php 사이트 접속 후, [블로그 누락 <b>확인</b>] 페이지로 들어가서 풀 주소가 아닌 본인 네이버 ID만 쓰면 포스팅 상태가 쭈악~ 나온다. 노출 누락 여부를 정상으로 되돌릴 순 없을까?! <b>수정</b> <b>테스트</b> 1일차 포스팅에... ",
+      "bloggername": "JYG real-estate.",
+      "bloggerlink": "blog.naver.com/ziglar",
+      "postdate": "20221116"
+    },
+    {
+      "title": "<b>통합</b><b>테스트</b>(Integration Test)",
+      "link": "https://blog.naver.com/365blackstar/223295526358",
+      "description": "단계적으로 <b>통합</b>하며 <b>테스트</b> 하는 방법 오류 <b>수정</b> 용이, 인터페이스와 연관된 오류를 완전히 <b>테스트</b>... 출력을 <b>확인</b>하기 위한 더미 모듈인 드라이버(Driver)를 작성 ③ 각 <b>통합</b>된 클러스트 단위인 <b>테스트</b>를... ",
+      "bloggername": "IT신비",
+      "bloggerlink": "blog.naver.com/365blackstar",
+      "postdate": "20231223"
+    },
+    {
+      "title": "애플리케이션 <b>통합</b> <b>테스트</b>",
+      "link": "https://blog.naver.com/leolog24/223745406768",
+      "description": "<b>통합</b> <b>테스트</b>로 인해 변경된 모듈이나 컴포넌트에 새로운 오류가 있는지 <b>확인</b>하는 <b>테스트</b>입니다.... 이미 <b>테스트</b>된 프로그램의 테스팅을 반복하는 것이고요. 회귀 <b>테스트</b>는 <b>수정</b>한 모듈이나 컴포넌트가... ",
+      "bloggername": "다들 이렇게 사나보다",
+      "bloggerlink": "blog.naver.com/leolog24",
+      "postdate": "20250215"
+    },
+    {
+      "title": "[Test]유닛(단위)<b>테스트</b>, <b>통합</b><b>테스트</b>, E2E <b>테스트</b> 비교",
+      "link": "https://blog.naver.com/bkmij/223167093162",
+      "description": "코드 일부분에 문제가 있을 경우 그 부분을 아무리 <b>수정</b>하려 해도 <b>수정</b>한 부분의 코드가 또... 내 앱이 DB와 잘 연동되는지)를 <b>확인</b>하는 작업이다. <b>통합</b> <b>테스트</b>는 유닛 <b>테스트</b>만으로 충분하지... ",
+      "bloggername": "성장 욕심 많은 Junior Developer♡",
+      "bloggerlink": "blog.naver.com/bkmij",
+      "postdate": "20230726"
+    },
+    {
+      "title": "57. <b>통합</b> <b>테스트</b>",
+      "link": "https://blog.naver.com/neetjun/223022348117",
+      "description": "회귀 테스팅(Regression Testing) 이미 <b>테스트</b>된 프로그램의 테스팅을 반복하는 것 <b>통합</b> <b>테스트</b>로 인해 변경된 모듈이나 컴포넌트에 새로운 오류가 있는지 <b>확인</b>하는 <b>테스트</b> <b>수정</b>한 모듈이나 컴포넌트가 다른... ",
+      "bloggername": "공부방",
+      "bloggerlink": "blog.naver.com/neetjun",
+      "postdate": "20230220"
+    },
+    {
+      "title": "단위 <b>테스트</b> vs <b>통합</b> <b>테스트</b>",
+      "link": "https://blog.naver.com/zvcv8318/223418615733",
+      "description": "단위 모듈에서 실행되어야 할 입력, <b>수정</b>, 삭제 등의 단위 기능들을 시험한다. <b>통합</b> <b>테스트 통합</b>... 업무 흐름에 따라 정상 혹은 오류 처리되는지, 업무 간 연계되는 데이터 처리가 되는지 등을 <b>확인</b>한다.",
+      "bloggername": "code-",
+      "bloggerlink": "blog.naver.com/zvcv8318",
+      "postdate": "20240417"
+    },
+    {
+      "title": "(기고) 단위 / <b>통합</b><b>테스트</b>로 접근하기",
+      "link": "https://blog.naver.com/genycho/222743028733",
+      "description": "개발 뒷단계로 갈 수록 <b>수정</b> 비용도 커진다. = 이미 잘못된 상태로 <b>통합</b>된 코드는 고치기도 어렵고... 검증에, <b>통합</b> <b>테스트</b>는 연동 관점에서 전체 동작 <b>확인</b>을 - 해야 하는구나를 배울 수 있었다. 각각의 레벨에... ",
+      "bloggername": "길에서찾는인생",
+      "bloggerlink": "blog.naver.com/genycho",
+      "postdate": "20220523"
+    },
+    {
+      "title": "소프트웨어 패키징&amp;애플리케이션 <b>테스트</b> 케이스 및 <b>통합</b><b>테스트</b>)",
+      "link": "https://blog.naver.com/suckyoung77/223687843753",
+      "description": "찾아 <b>수정</b>할 수 있는 기능), Deployment(소프트웨어를 최종 사용자에게 전달하기 위한 기능) 이 있다.... 및 <b>통합</b><b>테스트</b> 먼저 소프트웨어 <b>테스트</b>란 소프트웨어가 예상대로 작동하는지 <b>확인</b>하기 위해 오류를... ",
+      "bloggername": "Crown",
+      "bloggerlink": "blog.naver.com/suckyoung77",
+      "postdate": "20241209"
+    },
+    {
+      "title": "ASP에서의 자동화 <b>테스트</b>와 지속적인 <b>통합</b>",
+      "link": "https://blog.naver.com/samtlecompany/223156231940",
+      "description": "결과를 <b>확인</b>할 수 있습니다. 자동화 <b>테스트</b>와 지속적인 <b>통합</b>의 장점 자동화 <b>테스트</b>와 지속적인... 먼저, <b>테스트</b> 코드를 작성하고 자동으로 실행함으로써 개발자들은 신속하게 버그를 찾아내고 <b>수정</b>할 수... ",
+      "bloggername": "셈틀컴퍼니의 유지보수 일상",
+      "bloggerlink": "blog.naver.com/samtlecompany",
+      "postdate": "20230811"
+    },
+    {
+      "title": "소프트웨어 <b>테스트</b>의 종류(단위 <b>테스트</b>, <b>통합</b> <b>테스트</b>, 시스템... ",
+      "link": "https://blog.naver.com/freekhs/223543888703",
+      "description": "인터페이스를 <b>테스트</b>합니다. **목표**: - 모듈 간의 상호작용과 데이터 흐름이 올바르게 처리되는지 <b>확인</b>합니다. - <b>통합</b>된 시스템에서의 문제를 발견하고 <b>수정</b>합니다. **적용 방법**: - 모듈을 <b>통합</b>한 후, <b>통합</b>... ",
+      "bloggername": "freekhs님의 블로그",
+      "bloggerlink": "blog.naver.com/freekhs",
+      "postdate": "20240811"
+    },
+    {
+      "title": "TodoDAO 등록/목록/조회/<b>수정</b>/삭제 기능 구현 및 <b>테스트</b> 코드",
+      "link": "https://blog.naver.com/le_voyage_03/223796096682",
+      "description": "다행히 에러 메시지를 보고 테이블 명이 잘못되었음을 <b>확인</b>하여 금새 <b>수정</b>할 수 있었지만, 추후 모든 기능 구현을 완료한 이후나 유지보수 하다가 한번에 <b>테스트</b> 할 경우에 매우... ",
+      "bloggername": "지윤님의블로그",
+      "bloggerlink": "blog.naver.com/le_voyage_03",
+      "postdate": "20250314"
+    },
+    {
+      "title": "[애플리케이션 <b>테스트</b>] <b>통합</b> <b>테스트</b>",
+      "link": "https://blog.naver.com/sr_it_/222900580300",
+      "description": "<b>테스트</b> 방법 이라고도 한다 회귀 테스팅(Regression Testing) <b>통합</b> <b>테스트</b>로 인해 변경된 모듈이나 컴포넌트에 새로운 오류가 있는지 <b>확인</b>하는 <b>테스트</b> 이미 <b>테스트</b>된 프로그램의 테스팅을 반복하는 것 <b>수정</b>한... ",
+      "bloggername": "IT 블로그",
+      "bloggerlink": "blog.naver.com/sr_it_",
+      "postdate": "20221015"
+    },
+    {
+      "title": "서비스 :: [정보처리기사 올인원] 2-4-2.애플리케이션 <b>통합</b> <b>테스트</b>",
+      "link": "https://yun119.tistory.com/2550",
+      "description": "회귀 <b>테스트</b>와 <b>테스트</b> 자동화 도구의 필요성 - <b>통합</b> <b>테스트</b> 완료 후, 오류가 있는지 <b>확인</b>을 위한 회귀... 변경에 의해서 영향도가 가장 높을 수 있는 기능의 <b>테스트</b> 케이스를 작성한다라고 되어 있고 실제 <b>수정</b>이... ",
+      "bloggername": "컴퓨터 원격 서비스 :: 컴퓨터 원격 서비스",
+      "bloggerlink": "https://yun119.tistory.com/",
+      "postdate": "20250626"
+    },
+    {
+      "title": "30. AOP_고립된<b>테스트</b>_STUB_MOCK_단위_<b>통합</b><b>테스트</b>",
+      "link": "https://blog.naver.com/masin84/222352358383",
+      "description": "<b>테스트</b>를 돌려볼 수 있고, UserService <b>수정</b>하면서 다른 기능에 영향을 주지 않는지 <b>확인</b>해보... 고립시켜서 <b>테스트</b> 하는 것. * <b>통합</b><b>테스트</b> &gt; 외부의 DB나 파일, 서비스 등의 리소스가... ",
+      "bloggername": "아파트유리창청소업체",
+      "bloggerlink": "blog.naver.com/masin84",
+      "postdate": "20210515"
+    },
+    {
+      "title": "스마트 팩토리 데이터 <b>통합</b>을 위한 케이블 하네스 <b>테스트</b>... ",
+      "link": "https://blog.naver.com/h058/223112277734",
+      "description": "아래의 사례는 케이블을 납품하는 협력업체에 당사의 케이블 <b>테스트</b> 솔루션을 제공하고 해당 장비로... 쉽게 <b>확인</b> 할 수 있도록 표시합니다. 작업자는 결함을 <b>수정</b>한 후 재 시험할 수 있습니다. 케이블아이... ",
+      "bloggername": "인코어테크놀로지(주)",
+      "bloggerlink": "blog.naver.com/h058",
+      "postdate": "20230526"
+    },
+    {
+      "title": "PC/모바일 <b>통합</b>검색 영역 확장매칭 <b>테스트</b> 일정 안내",
+      "link": "https://blog.naver.com/adpd_inc/222900238422",
+      "description": "이력을 <b>확인</b>할 수 있습니다. 참여 상태 값 <b>수정</b>의 경우 실제 반영까지 최대 1일이 소요될 수 있습니다. 지금까지 애드피디와 함께 네이버 사이트검색광고 PC/모바일 <b>통합</b>검색 영역 확장매칭 <b>테스트</b> 일정 및... ",
+      "bloggername": "애드피디 공식 블로그",
+      "bloggerlink": "blog.naver.com/adpd_inc",
+      "postdate": "20221014"
+    },
+    {
+      "title": "전체찾기,한개찾기,삭제,<b>수정</b> 단위<b>테스트</b>, <b>통합</b><b>테스트</b>... ",
+      "link": "https://blog.naver.com/rlawjdgus051/222237052870",
+      "description": "- findById_<b>통합</b><b>테스트</b> 114: 실제로 데이터를 집어넣고 <b>테스트</b> 하는 것 125: id가 6인 데이터를 찾아서 <b>확인</b>해본다. title value가 &quot;리엑트 따라하기&quot; 가 맞는지 등등 - update_<b>통합</b><b>테스트</b> 141-142... ",
+      "bloggername": "낌자바",
+      "bloggerlink": "blog.naver.com/rlawjdgus051",
+      "postdate": "20210208"
+    },
+    {
+      "title": "#1 Test - Junit5 <b>통합</b><b>테스트</b>",
+      "link": "https://blog.naver.com/bokraehwang/222729860268",
+      "description": "<b>통합</b><b>테스트</b>: 전체를 <b>테스트</b>할 때, (메모리에 전체를 다 띄우고한다 ) = <b>통합</b><b>테스트</b> = <b>테스트</b>를... 단위<b>테스트</b>를 한다. 컨트롤러에 코드를 <b>수정</b>안해도 된다. 가짜 인터페이스(추상적인것)을... ",
+      "bloggername": "복래야 효도해라",
+      "bloggerlink": "blog.naver.com/bokraehwang",
+      "postdate": "20220512"
+    },
+    {
+      "title": "(스크랩) <b>테스트</b>에 위험 관리 전략을 <b>통합</b>하는 방법은 무엇입니까?",
+      "link": "https://blog.naver.com/genycho/223354511825",
+      "description": "기반으로 <b>테스트</b> 범위/대상을 정하면서 특정 영역에 대한 별도 <b>테스트</b> 추가, 또는 포기(상위 <b>통합</b>테스... d) <b>테스트</b> 후 결함에 대해서도, 마찬가지로 개발팀의 <b>수정</b> 공수 여력과, 조치<b>확인</b>할 QA 리소스 파악하여... ",
+      "bloggername": "길에서찾는인생",
+      "bloggerlink": "blog.naver.com/genycho",
+      "postdate": "20240215"
+    },
+    {
+      "title": "2Week 인턴일지_스나이퍼팩토리 <b>통합</b>디자인 인턴형 프로그램",
+      "link": "https://blog.naver.com/raaang_k/223958105704",
+      "description": "글자 크기도 체크하고, 팀장님께 직접 설명드리고 <b>수정</b> 사항을 <b>확인</b>받았다. 오늘의 업무는 여기까지!... 우선 출력<b>테스트</b>를 해보고 부착 전에 시범 <b>테스트</b>로 2개분을 출력해서 먼저 제작했다. 최대한 저예산으로... ",
+      "bloggername": "rang",
+      "bloggerlink": "blog.naver.com/raaang_k",
+      "postdate": "20250804"
+    },
+    {
+      "title": "★메이플스토리 테섭 <b>테스트</b>... 146기 / 캐시보관함 전직업 <b>통합</b>)",
+      "link": "https://blog.naver.com/1s2you/223891609172",
+      "description": "안녕하세요 용사님 메이플스토리 <b>테스트</b>월드 업데이트가 6월 7일(토) 진행되었습니다. 목차 ■ 신규... 스킬 <b>수정</b> 사항 ■ 개선 사항 - 보스 - 퀘스트 - 검은 마법사 입장 - 아이템 - 맵 - UI - 캐시샵 - 전문기술... ",
+      "bloggername": "대체 불가능한, 이요쩡❤️",
+      "bloggerlink": "blog.naver.com/1s2you",
+      "postdate": "20250607"
+    },
+    {
+      "title": "[Springboot] <b>테스트</b> 코드 작성 (2) - <b>통합</b> <b>테스트</b>... ",
+      "link": "https://victorydntmd.tistory.com/354",
+      "description": "방명록 <b>수정</b> var updatedEntry = GuestbookDto.builder() .name(&quot;홍길동&quot;) .message... 리스트는 개수를 <b>확인</b>하는 방식으로 진행하였습니다. 이상으로 <b>통합</b> <b>테스트</b> 코드를... ",
+      "bloggername": "Victolee :: Victolee",
+      "bloggerlink": "https://victorydntmd.tistory.com/",
+      "postdate": "20241208"
+    },
+    {
+      "title": "[Test] 유닛 <b>테스트</b>(Unit Test), <b>통합</b> <b>테스트</b>(Integration... ",
+      "link": "https://blog.naver.com/baekhannah/223119134133",
+      "description": "작동하는지 <b>확인</b> 변경 부분에 영향 받을 수 있는 기존 기능 재 점검을 통한 버그 발견 및 <b>수정</b>... 동작 <b>확인</b> Cypress, Selenium - E2E <b>테스트</b> 지원 Jest - JS, TS를 위한 프레임워크로, 유닛<b>테스트</b>, <b>통합</b><b>테스트</b>를... ",
+      "bloggername": "_",
+      "bloggerlink": "blog.naver.com/baekhannah",
+      "postdate": "20230603"
+    },
+    {
+      "title": "[Test] <b>통합</b> <b>테스트</b> VS 단위 <b>테스트</b>",
+      "link": "https://myeongju00.tistory.com/120",
+      "description": "의존성을 <b>테스트</b>하여 데이터의 일관성과 정확성을 <b>확인</b> 종단 간 시나리오 <b>테스트</b>: 사용자... 발견하여 <b>수정</b> 가능 2.3. <b>통합</b> <b>테스트</b>의 단점 느린 실행 속도: 여러 모듈을 포함하여 <b>테스트</b>하므로 단위... ",
+      "bloggername": "Peony의 기록 창고 🌼",
+      "bloggerlink": "https://myeongju00.tistory.com/",
+      "postdate": "20240702"
+    },
+    {
+      "title": "<b>통합</b> <b>테스트</b>",
+      "link": "https://blog.naver.com/teezeei/222758425110",
+      "description": "이미 <b>테스트</b>된 프로그램의 테스팅을 반복하는 것으로, <b>통합</b> <b>테스트</b>로 인해 변경된 모듈이나 컴포넌트에 새로운 오류가 있는지 <b>확인</b>하는 <b>테스트</b>입니다. · 회귀 <b>테스트</b>는 <b>수정</b>한 모듈이나 컴포넌트가 다른... ",
+      "bloggername": "Repetitio Est Mater Memoriae",
+      "bloggerlink": "blog.naver.com/teezeei",
+      "postdate": "20220603"
+    },
+    {
+      "title": "Unit Testing 8장 : <b>통합</b> <b>테스트</b>를 하는 이유",
+      "link": "https://ojt90902.tistory.com/1360",
+      "description": "단위 <b>테스트</b> : 가능한 많은 비즈니스 시나리오의 예외 상황을 <b>확인</b>한다. <b>통합</b> <b>테스트</b> : 주요... 이미 운영 환경으로 넘어온 버그는 개발 중에 발견된 버그보다 <b>수정</b> 비용이 훨씬 더 크다.... ",
+      "bloggername": "만년 꼴지 공대생 세상 이야기",
+      "bloggerlink": "https://ojt90902.tistory.com/",
+      "postdate": "20230319"
+    },
+    {
+      "title": "(스크랩) 당신은 <b>테스트</b>하지 않을 시간이 없습니다!",
+      "link": "https://blog.naver.com/genycho/223846137608",
+      "description": "아니며, <b>통합</b> <b>테스트</b>는 존재하지 않고, 풀 리퀘스트는 존재하는 몇 가지 <b>테스트</b>를 통과하지 않고도... 만약 다른 승무원이 화난 바위 괴물 모형에 선반을 <b>테스트</b>해서 제대로 작동하는지 <b>확인</b>해야 한다고... ",
+      "bloggername": "길에서찾는인생",
+      "bloggerlink": "blog.naver.com/genycho",
+      "postdate": "20250425"
+    },
+    {
+      "title": "면접용 <b>테스트</b> 정리(<b>수정</b> 중)",
+      "link": "https://blog.naver.com/ache159/223806683083",
+      "description": "문서 <b>확인</b> 결함의 종류 <b>테스트</b> 케이스 결함 : 케이스 자체의 결함 <b>테스트</b> 정황 결함 : <b>테스트</b> 데이터... 모듈부터 <b>통합</b>해 가면서 <b>테스트</b> 하향식 : 가장 상부의 모듈부터 <b>통합</b>해 가면서 <b>테스트</b> 시스템 테스팅 : 개발... ",
+      "bloggername": "PROFROG",
+      "bloggerlink": "blog.naver.com/ache159",
+      "postdate": "20250323"
+    },
+    {
+      "title": "[요약] CSTS (FL) Part 1. <b>테스트</b> 개요",
+      "link": "https://blog.naver.com/victoriassec/223182563200",
+      "description": "결함 <b>수정</b> 후 결함이 제거되었는지 <b>확인</b> (* 리그레션 <b>테스트</b>와 차이점) 1.4 <b>테스트</b>와 품질 - 품질 8... 용어 - <b>테스트</b> 대상 : 결함을 검출하려는 대상 소프트웨어 - <b>테스트</b> 레벨 : 컴포넌트 <b>테스트</b> / <b>통합</b>... ",
+      "bloggername": "XD",
+      "bloggerlink": "blog.naver.com/victoriassec",
+      "postdate": "20230813"
+    },
+    {
+      "title": "쇼핑몰<b>통합</b>관리 솔루션 찾는 스마트스토어 셀러라면 셀러테이블",
+      "link": "https://blog.naver.com/meyou27/223812314738",
+      "description": "그 이유는 상품등록이나 <b>수정</b>을 각 쇼핑몰 관리 사이트에 들어가서 일일이 했기 때문이다. 생산적으로... 현재 베타 <b>테스트</b> 기간으로 25년 5월 31일까지 쇼핑몰<b>통합</b>관리 기능을 전부 비용 부담 없이 이용할 수... ",
+      "bloggername": "재테크와 함께 성장하는 이야기",
+      "bloggerlink": "blog.naver.com/meyou27",
+      "postdate": "20250328"
+    },
+    {
+      "title": "JUnit <b>테스트</b>, 왜 그렇게 중요할까요",
+      "link": "https://blog.naver.com/rookie359/223935196004",
+      "description": "걸로 <b>테스트</b> 코드를 만들어야 하지? 그냥 프로그램 실행해서 눈으로 <b>확인</b>하면 안 되나?&quot;라는... 결론: JUnit <b>테스트</b>는 코드 <b>수정</b>이나 리팩토링(코드 개선 작업)을 할 때 안전망 역할을 해줍니다.... ",
+      "bloggername": "never give up",
+      "bloggerlink": "blog.naver.com/rookie359",
+      "postdate": "20250716"
+    },
+    {
+      "title": "위한 <b>테스트</b> 자동화 전략 지속적인 <b>통합</b> 및 지속적인 배포... ",
+      "link": "https://blog.naver.com/lrugnkwoy748/223591702384",
+      "description": "검증하는 <b>테스트</b>로, 시스템 전체의 <b>통합</b>성을 <b>확인</b>하는 데 중요합니다.기능 <b>테스트</b>는 실제 사용자... 빠르게 <b>수정</b>할 수 있도록 지원해야 합니다. 2.1. <b>테스트</b> 결과 분석 및 시각화 문제점 파악 및 개선 <b>테스트</b>... ",
+      "bloggername": "김영일",
+      "bloggerlink": "blog.naver.com/lrugnkwoy748",
+      "postdate": "20240922"
+    },
+    {
+      "title": "장애<b>통합</b> 교사 자격증 과목 <b>확인</b> 후 빠르게 취득했어요",
+      "link": "https://blog.naver.com/faraoway/223857825980",
+      "description": "안녕하세요 저는 학점은행제를 이용 해서 장애<b>통합</b> 교사 자격증 과목 <b>확인</b>후 현재는 관련 라이센스... 오픈북<b>테스트</b>로 진행 되어서 단어검색 하면서 보는 시험이다 보니 어렵지 않게 시험 응시가 가능했어요... ",
+      "bloggername": "에듀다미",
+      "bloggerlink": "blog.naver.com/faraoway",
+      "postdate": "20250507"
+    },
+    {
+      "title": "(스크랩) 소프트웨어 제품 <b>테스트</b> 수행 방법: 예제를 들어... ",
+      "link": "https://blog.naver.com/genycho/223834720188",
+      "description": "<b>테스트</b> - <b>통합</b> <b>테스트</b> : 다른 시스템과의 연동 여부를 <b>확인</b>합니다. 간단한 <b>통합</b> 사례로, 결함 추적... - 즉각적인 피드백과 <b>수정</b>을 위해 페어링 <b>테스트</b>를 도입하세요. 가능하면 제품 담당자도... ",
+      "bloggername": "길에서찾는인생",
+      "bloggerlink": "blog.naver.com/genycho",
+      "postdate": "20250416"
+    },
+    {
+      "title": "ZK 롤업 Succinct와 아이겐레이어 DA <b>통합</b>... ",
+      "link": "https://blog.naver.com/no1daehee/223856363122",
+      "description": "(Sepolia) <b>테스트</b> 환경에서 ‘OP Succinct’라 불리는 새로운 Layer 2 구조를 적용하기 시작했습니다. 이 구조는 OP 스택과 자연스럽게 <b>통합</b>되어, 개발자들이 기존 스마트 컨트랙트를 대규모로 <b>수정</b>하지... ",
+      "bloggername": "Deng Plus",
+      "bloggerlink": "blog.naver.com/no1daehee",
+      "postdate": "20250507"
+    },
+    {
+      "title": "20250607 메이플스토리 <b>테스트</b>... 개선사항 및 오류 <b>수정</b>",
+      "link": "https://blog.naver.com/nrzzzzzz/223891609881",
+      "description": "안녕하세요 용사님 메이플스토리 <b>테스트</b>월드 업데이트가 6월 7일(토) 진행되었습니다. 목차 ■ 필드... 스킬 <b>수정</b> 사항 ■ 개선 사항 - 보스 - 퀘스트 - 검은 마법사 입장 - 아이템 - 맵 - UI - 캐시샵 - 전문기술... ",
+      "bloggername": "혜교다이어리",
+      "bloggerlink": "blog.naver.com/nrzzzzzz",
+      "postdate": "20250607"
+    },
+    {
+      "title": "내가 보려고 정리한 &lt;웹 개발 기본 용어&gt; : 6편 배포/운영/<b>테스트</b>... ",
+      "link": "https://blog.naver.com/hyns_blog/223941398600",
+      "description": "* 간단히 말해, '자동화된 생산 라인'처럼 코드가 <b>수정</b>되면 자동으로 <b>테스트</b>하고 배포까지 이어지는... - 만든 프로그램이 제대로 작동하는지 다양한 방법으로 <b>확인</b>하는 것입니다. * 단위 <b>테스트</b>, <b>통합</b>... ",
+      "bloggername": "스크랩404",
+      "bloggerlink": "blog.naver.com/hyns_blog",
+      "postdate": "20250721"
+    },
+    {
+      "title": "분석·버그 <b>수정</b>·<b>테스트</b>·개선 제안! 검증된 결과로 개발... ",
+      "link": "https://blog.naver.com/jackro485/223868902424",
+      "description": "그리고 작성한 <b>테스트</b> 코드를 실행하여 모든 <b>테스트</b>가 성공적으로 통과하는지까지 꼼꼼하게 <b>확인</b>합니다. 스타일 검사 및 최종 제출 준비: 마지막으로, 코드 스타일 검사기(린터)를 실행하여 <b>수정</b>된 코드가... ",
+      "bloggername": "머니 인사이트 랩",
+      "bloggerlink": "blog.naver.com/jackro485",
+      "postdate": "20250517"
+    },
+    {
+      "title": "앱 <b>테스트</b> 버그를 잡고 품질을 높이는 방법",
+      "link": "https://blog.naver.com/nnmostaimv8718/223952703825",
+      "description": "둘째, <b>통합</b> <b>테스트</b>(Integration Testing)는 여러 모듈이 서로 잘 연동되는지 <b>확인</b>하는 단계입니다 이... 업데이트나 <b>수정</b>으로 인해 영향을 받지 않았는지 <b>확인</b>하는 <b>테스트</b>입니다 업데이트 후에 기존 기능이... ",
+      "bloggername": "nnmostaimv8718님의 블로그",
+      "bloggerlink": "blog.naver.com/nnmostaimv8718",
+      "postdate": "20250802"
+    },
+    {
+      "title": "<b>통합</b> <b>테스트</b> 작성 가이드 보완내용",
+      "link": "https://blog.naver.com/genycho/60149691339",
+      "description": "[ <b>통합</b> <b>테스트</b> 시나리오 작성 팁/ 체크리스트 ] &lt;= 별도 참조할 산출물 없이 작성한 경우의 가이드... 2) 데이터 상태에 대한 <b>테스트</b> 스탭: 결재 상신 중, 결재 완료 중인 건에 대해 <b>수정</b>을 시도한다. 예상결과... ",
+      "bloggername": "길에서찾는인생",
+      "bloggerlink": "blog.naver.com/genycho",
+      "postdate": "20111212"
+    },
+    {
+      "title": "<b>테스트</b>웨어 소프트웨어 품질을 위한 필수 도구",
+      "link": "https://blog.naver.com/oortor27a/223938796202",
+      "description": "발견하고 <b>수정</b>합니다. <b>통합</b> <b>테스트</b>:여러 모듈을 <b>통합</b>하여 시스템 전체의 기능을 검증하고 상호 작용... 회귀 <b>테스트</b>:소프트웨어 변경 후 기존 기능이 유지되는지 <b>확인</b>하여 오류 발생을 방지합니다. 성능 <b>테스트</b>... ",
+      "bloggername": "oortor27a님의블로그",
+      "bloggerlink": "blog.naver.com/oortor27a",
+      "postdate": "20250721"
+    },
+    {
+      "title": "[알파의 보고서] LLM <b>통합</b> 분석 보고서: 코딩 자동화 및 실무... ",
+      "link": "https://blog.naver.com/fstory97/223829162926",
+      "description": "이 경험을 바탕으로 한 SW 프로젝트 전체를 읽고 <b>수정</b>해야 하는 대량의 토큰 사용을 요구하는... 단위/<b>통합</b> <b>테스트</b> 생성 Claude 3.7 GPT-4o 엣지 케이스 발견 탁월. 비용 고려하여 필요한 부분에 집중.... ",
+      "bloggername": "루크와 알파의 AI카페 (Café Luα)",
+      "bloggerlink": "blog.naver.com/fstory97",
+      "postdate": "20250411"
+    },
+    {
+      "title": "(스크랩) 접근성 <b>테스트</b>를 DevOps에 <b>통합</b>하기 위한 품질... ",
+      "link": "https://blog.naver.com/genycho/222937874587",
+      "description": "접근성 <b>테스트</b> 전략을 만드는 데 어려움을 겪고 있습니다. <b>통합</b>된 접근성 문제 및 추세 보고를 통해 문제를 더 빠르게 <b>수정</b>하고 전체적 접근성 솔루션을 위해 규정 준수 전문가와 협력할 수 있습니다.... ",
+      "bloggername": "길에서찾는인생",
+      "bloggerlink": "blog.naver.com/genycho",
+      "postdate": "20221125"
+    },
+    {
+      "title": "<b>테스트</b> 크기에 따라 <b>테스트</b> 커버리지 선정하기",
+      "link": "https://blog.naver.com/ruth2460/223648162147",
+      "description": "작동되는지 <b>확인</b>하는 <b>테스트</b>. 운영중인 소프트웨어의 유지보수 - 이슈 <b>수정</b> 패치 (간단한 버그 <b>수정</b>)... 등) <b>확인</b> <b>통합</b> <b>테스트</b> 모듈간, OS/하드웨어/외부 시스템과 상호 작용 동작 <b>확인</b> 시스템 <b>테스트</b> 사용자가... ",
+      "bloggername": "☆Twinkle Twinkle pretty star☆",
+      "bloggerlink": "blog.naver.com/ruth2460",
+      "postdate": "20241105"
+    },
+    {
+      "title": "&quot;단위<b>테스트</b> 이전에 <b>통합</b><b>테스트</b>를 수행하라&quot; 워커 로이스... ",
+      "link": "https://blog.naver.com/genycho/60140095246",
+      "description": "그냥 읽기에는 이런 기본기능 <b>확인</b>도 없이 <b>통합</b><b>테스트</b>를 시도한다는 것처럼 들립니다. Line2: 이 과정에서 버그를 찾아 <b>수정</b>한다. 이후 <b>통합</b><b>테스트</b>에서 다시 한 번 대대적 <b>수정</b> 작업에 나서는 게 업계 관례다.... ",
+      "bloggername": "길에서찾는인생",
+      "bloggerlink": "blog.naver.com/genycho",
+      "postdate": "20110908"
+    },
+    {
+      "title": "ASPICE와 DevOps(데브옵스)의 <b>통합</b> 전략: 자동차 산업의... ",
+      "link": "https://blog.naver.com/hermessol/223772778833",
+      "description": "이는 프로젝트 후반부에 발생할 수 있는 대규모 <b>수정</b>이나 리콜과 같은 고비용 리스크를... 유닛 <b>테스트</b>에는 GoogleTest 프레임워크를 활용했으며, <b>통합</b> <b>테스트</b>에는 자체 개발한 하드웨어 에뮬레이터와... ",
+      "bloggername": "Hermes Solution",
+      "bloggerlink": "blog.naver.com/hermessol",
+      "postdate": "20250225"
+    },
+    {
+      "title": "[K-바이브 코딩 툴 캐럿] 네이버 HyperCLOVA X <b>테스트</b> 후기... ",
+      "link": "https://blog.naver.com/fstory97/223903520238",
+      "description": "X <b>테스트</b> 보고서]에서 <b>확인</b>하실 수 있답니다! ) 요약 (Summary) 본 보고서는 네이버의 오픈소스 소형 언어 모델(sLLM)인 HyperCLOVAX-SEED-Vision-Instruct-3B를 AI 기반 코딩 보조 도구인 Caret에 <b>통합</b>하여 활용할... ",
+      "bloggername": "루크와 알파의 AI카페 (Café Luα)",
+      "bloggerlink": "blog.naver.com/fstory97",
+      "postdate": "20250618"
+    },
+    {
+      "title": "2025_CSTS_FL | 제3장 소프트웨어 개발 단계와 <b>테스트</b>",
+      "link": "https://blog.naver.com/jcn03385/223848215992",
+      "description": "결함이 <b>수정</b>되었는지 <b>확인</b>합니다. 주로 유지보수 단계에서 수행되며, 초기 개발 단계에서 수행하는 것은 단위 <b>테스트</b>나 <b>통합</b> <b>테스트</b>입니다. ✅ 정답: ④ 필요하신 사항이나 궁금하신 점은 댓글로... ",
+      "bloggername": "ISFJ_일상을 담는 곳",
+      "bloggerlink": "blog.naver.com/jcn03385",
+      "postdate": "20250428"
+    },
+    {
+      "title": "[PART 3] UI/UX 설계부터 프로그래밍 언어, <b>테스트</b>와... ",
+      "link": "https://blog.naver.com/hsj22kk_/223857176840",
+      "description": "<b>테스트 통합</b> <b>테스트</b>(Integration Test): 모듈 간 연동 <b>확인</b> 시스템 <b>테스트</b>: 전체 시스템 <b>테스트</b> 인수... Smell): <b>수정</b>이 필요하다는 신호 (예: 중복 코드, 너무 긴 함수 등)  마무리 Tip! 이 파트는 실무에서도... ",
+      "bloggername": "ai만수르 소행성",
+      "bloggerlink": "blog.naver.com/hsj22kk_",
+      "postdate": "20250506"
+    },
+    {
+      "title": "(토론) <b>테스트</b> 자동화 어디부터 어떻게 시작해야 할까?",
+      "link": "https://blog.naver.com/genycho/223745942701",
+      "description": "동작을 <b>확인</b>하는 일을 자동화하는 접근을 적용할 수 있다. (사례 2) 개인적으로는 개발 초기에... 전체 <b>통합</b> <b>테스트</b>를 적용한 예.(별도의 Fake 제품 개발) (참고 5. 더미서버를 이용한 <b>테스트</b> 커버리지 향상... ",
+      "bloggername": "길에서찾는인생",
+      "bloggerlink": "blog.naver.com/genycho",
+      "postdate": "20250203"
+    },
+    {
+      "title": "사용후기 및 배터리 실제 사용시간 <b>테스트</b> (체험단 협찬)",
+      "link": "https://blog.naver.com/arter80/223949981551",
+      "description": "ELEMNT 앱에서처럼 앱 설정에서 센서 인식 및 추가, 센서 이름 <b>수정</b> 등이 가능해지면 좋겠습니다. 와후앱으로 <b>통합</b> 후에는 기기에 연결된 센서는 앱 상태에서 <b>확인</b>하는 것이 가능하지만, 신규센서 추가",
+      "bloggername": "팀판타시아 이종근 ☆ 용평오피스 & 향수자전거여행",
+      "bloggerlink": "blog.naver.com/arter80",
+      "postdate": "20250728"
+    },
+    {
+      "title": "플라스틱 생산 설비의 전기 엔지니어링 자동화 및 제조 <b>통합</b>",
+      "link": "https://blog.naver.com/koomax/223794386445",
+      "description": "직접 <b>확인</b>하고 <b>수정</b> 가능 이러한 <b>통합</b>을 통해 최종적으로 완전한 차단기 시스템을 구축하며, 출하 전 체크리스트 및 데이터 값 자동 제공을 통해 광범위한 <b>테스트</b>를 수행합니다. 결론: WSCAD 도입 효과... ",
+      "bloggername": "WSCAD-AI 전기CAD",
+      "bloggerlink": "blog.naver.com/koomax",
+      "postdate": "20250313"
+    },
+    {
+      "title": "연계 모듈 <b>테스트</b> 케이스(Testcase) 작성과 수행 및 검증... ",
+      "link": "https://blog.naver.com/boss8564/223641163555",
+      "description": "대해서 <b>수정</b>이나 변경이 발생했거나 또는 참조하는 테이블에 데이터가 없는 경우에 데이터를 등록하는... 로그를 <b>확인</b>하는 방법 <b>통합</b> <b>테스트</b>에서는 송신 시스템에서 데이터를 생성하는 응용 애플리케이션의... ",
+      "bloggername": "한국정보교육원 공식블로그",
+      "bloggerlink": "blog.naver.com/boss8564",
+      "postdate": "20241110"
+    },
+    {
+      "title": "<b>테스트</b>코드 맛보기",
+      "link": "https://blog.naver.com/bold-9/223486387456",
+      "description": "특히 <b>통합</b> <b>테스트</b>코드로 무엇을 <b>확인</b>할 수 있는지 코드 예제와 함께 설명드리고자 합니다. Why?... 개발 단계에서는, 특정 기능의 추가 또는 <b>수정</b> 작업을 할 때 기존의 비즈니스 의도대로 작성되었던... ",
+      "bloggername": "볼드나인(BOLD9) 공식 블로그",
+      "bloggerlink": "blog.naver.com/bold-9",
+      "postdate": "20240621"
+    },
+    {
+      "title": "후 코드 품질 향상을 위한 Jenkins 및 SonarQube <b>통합</b> 사례",
+      "link": "https://blog.naver.com/vizensoft/223872720725",
+      "description": "Jenkins는 빌드와 <b>테스트</b>를 자동화하여 지속적 <b>통합</b>(CI)을 실현하는 도구이고, SonarQube는 코드 정적... 덕분에 개발자들은 Jenkins 화면에서 바로 이번 커밋의 품질 상태(품질 게이트 통과 여부)를 <b>확인</b>하... ",
+      "bloggername": "비젠소프트 홈페이지제작 웹에이전시 BLOG",
+      "bloggerlink": "blog.naver.com/vizensoft",
+      "postdate": "20250521"
+    },
+    {
+      "title": "확장 가능한 애플리케이션 보안 <b>테스트</b> 플랫폼... ",
+      "link": "https://blog.naver.com/softwidesec/223555542127",
+      "description": "식별하여 <b>수정</b> 노력을 극대화합니다. HCL AppScan Enterprise의 철저한 REST API 제품군은 자동화된 보안 <b>테스트</b>와 강력한 DevSecOps 솔루션을 위한 DevOps 파이프라인에 원활하게 <b>통합</b>됩니다.... ",
+      "bloggername": "소프트와이드시큐리티",
+      "bloggerlink": "blog.naver.com/softwidesec",
+      "postdate": "20240822"
+    },
+    {
+      "title": "소프트웨어 개발 필수 과정 <b>테스트</b> 종류와 중요성",
+      "link": "https://blog.naver.com/llbeezer/223945854161",
+      "description": "이는 개발 초기 단계에서 오류를 신속하게 발견하고 <b>수정</b>하는 데 효과적입니다. 다음으로, '<b>통합</b> <b>테스트</b>(Integration Test)'는 여러 개의 단위 모듈이 결합되었을 때 상호작용이 제대로 이루어지는지를 <b>확인</b>합니... ",
+      "bloggername": "우잉",
+      "bloggerlink": "blog.naver.com/llbeezer",
+      "postdate": "20250724"
+    },
+    {
+      "title": "️♻️️소프트웨어 개발- <b>통합</b> 구현",
+      "link": "https://blog.naver.com/jeenu123/223953937627",
+      "description": "수행하는지 <b>확인</b>하는 <b>테스트</b>입니다. 이는 <b>통합</b> 전에 각 부품의 불량을 미리 걸러내는 과정과... 유지보수성(Maintainability): 소프트웨어를 얼마나 쉽게 <b>수정</b>하고 개선할 수 있는지. 코딩 표준(Coding... ",
+      "bloggername": "Humus",
+      "bloggerlink": "blog.naver.com/jeenu123",
+      "postdate": "20250804"
+    },
+    {
+      "title": "[활용사례] HP 3D프린팅 기술로 완성된 차세대 해양 드론... ",
+      "link": "https://blog.naver.com/nplussolutions/223936829176",
+      "description": "완전 <b>통합</b>된 AI 소프트웨어를 활용하여 고품질의 소나 데이터를 제공합니다. Klein Marine Systems의... 빠른 설계 반복 빠른 프로토타이핑을 통해 다양한 설계 버전을 신속하게 <b>테스트</b>하고 <b>수정</b>할 수... ",
+      "bloggername": "엔플러스솔루션스 - 산업용 3D프린팅 솔루션",
+      "bloggerlink": "blog.naver.com/nplussolutions",
+      "postdate": "20250717"
+    },
+    {
+      "title": "바이비트 선물거래 실수 줄이는 팁",
+      "link": "https://blog.naver.com/yejac4747/223940895200",
+      "description": "수수료무료 ▼PC,모바일 <b>통합</b>가입링크▼ 바이비트 선물거래 기초 이해하기 바이비트 선물거래는... 자신에게 맞는 전략을 개발하고 이를 지속적으로 <b>테스트</b> 및 <b>수정</b>하는 과정은 성공적인 거래를 위한 필수적인... ",
+      "bloggername": "카리스마",
+      "bloggerlink": "blog.naver.com/yejac4747",
+      "postdate": "20250721"
+    },
+    {
+      "title": "[알파의 보고서] AI 기반 TypeScript IDE 파일 <b>수정</b> 명령... ",
+      "link": "https://blog.naver.com/fstory97/223842047760",
+      "description": "단위, <b>통합</b>, E2E <b>테스트</b> 프레임워크 구축을 제안한다. 제안된 아키텍처는 기존 방식의 문제점(P1-P6)을 효과적으로 해결하고, AI 기반 파일 <b>수정</b>의 정확성, 안정성, 효율성을 크게 향상시킬 것으로... ",
+      "bloggername": "루크와 알파의 AI카페 (Café Luα)",
+      "bloggerlink": "blog.naver.com/fstory97",
+      "postdate": "20250422"
+    },
+    {
+      "title": "<b>테스트</b>서버 [25.2.13] 업데이트 내용 / (발드릭스 , 월드<b>통합</b>보스... ",
+      "link": "https://blog.naver.com/1s2you/223759529219",
+      "description": "안녕하세요 용사님 메이플스토리 <b>테스트</b>월드 업데이트가 2월 13일(목) 진행되었습니다. 목차... 사도의 전장 ■ 월드 <b>통합</b> 보스컨텐츠 ■ 보스 리워드 분배 시스템 ■ 링크 스킬 개편 ■ 훈장 UI 개편... ",
+      "bloggername": "대체 불가능한, 이요쩡❤️",
+      "bloggerlink": "blog.naver.com/1s2you",
+      "postdate": "20250213"
+    },
+    {
+      "title": "<b>테스트</b> 프레임워크 소프트웨어 품질을 향상시키는 든든한 기반",
+      "link": "https://blog.naver.com/showpianu3/223938727468",
+      "description": "주요 기능: <b>테스트</b> 케이스 관리: <b>테스트</b> 케이스 생성, 저장, <b>수정</b>, 실행, 결과 <b>확인</b> 등의 기능을... 다양한 <b>테스트</b> 환경을 쉽게 구축할 수 있는 장점을 제공합니다. DevOps와의 <b>통합</b>: <b>테스트</b> 프레임워크는 DevOps... ",
+      "bloggername": "소프라노",
+      "bloggerlink": "blog.naver.com/showpianu3",
+      "postdate": "20250723"
+    },
+    {
+      "title": "네일샵 네이버 지도 올리는방법",
+      "link": "https://blog.naver.com/skyzkf13/223958641436",
+      "description": "블로그, 지도, <b>통합</b>검색 결과 등과 연동되기 때문에 노출 범위가 넓고 시선 집중 효과도 커요. 무엇보다... <b>테스트</b>하면서 <b>수정</b>하고, 결과를 분석해가면서 점점 익숙해지면 되거든요. 그리고 가장 중요한 건... ",
+      "bloggername": "카이랜드",
+      "bloggerlink": "blog.naver.com/skyzkf13",
+      "postdate": "20250805"
+    },
+    {
+      "title": "Agile 및 DevOps의 효율성 향상을 위한 Shift Left <b>테스트</b>",
+      "link": "https://blog.naver.com/genycho/223359324051",
+      "description": "전에 <b>확인</b>하면 결합된 코드가 더 깨끗해지고 버그가 발생할 가능성이 줄어듭니다. 각 코드 단위는 더 작고 탐색하기 쉽기 때문에 <b>테스트</b>하기가 더 간단합니다. 2. 초기 개발 단계에서 <b>테스트 통합</b>... ",
+      "bloggername": "길에서찾는인생",
+      "bloggerlink": "blog.naver.com/genycho",
+      "postdate": "20240220"
+    },
+    {
+      "title": "[소프트웨어공학] <b>테스트</b> 방법",
+      "link": "https://blog.naver.com/ol1612ol/223913573468",
+      "description": "<b>테스트</b>의 이해와 분류 <b>확인</b> 링크 . . . 1. 정적 <b>테스트</b> 방법 1) 정적 <b>테스트</b> 개념 및 방법 정적 <b>테스트</b>... 및 <b>수정</b> ⑥ 완료 작업 또는 후속 처리 <b>확인</b> 3) 개별 검토(Self Review) 체크리스트를 가지고 본인이... ",
+      "bloggername": "예리니의 흘러가는 인생",
+      "bloggerlink": "blog.naver.com/ol1612ol",
+      "postdate": "20250627"
+    },
+    {
+      "title": "회사홈페이지제작, LG 글로벌 웹사이트 리뉴얼 업체",
+      "link": "https://blog.naver.com/ekrqnfl32/223904425467",
+      "description": "정보를 <b>확인</b> 할 수 있습니다. 4. 자주 <b>수정</b>되는 정보 = <b>통합</b> 관리 어드민 구축 또한 해당 정보는... *턴키 방식* 소프트웨어 개발 프로젝트에서, 계약 업체가 시스템 구축, 설치, 설정, <b>통합</b>, <b>테스트</b> 등 모든... ",
+      "bloggername": "주식회사 긱다이브 공식 블로그",
+      "bloggerlink": "blog.naver.com/ekrqnfl32",
+      "postdate": "20250619"
+    },
+    {
+      "title": "(기고) 팀내 세미나 - 사례와 함께 보는 <b>테스트</b> 원칙 몇가지",
+      "link": "https://blog.naver.com/genycho/223097080976",
+      "description": "API <b>테스트</b>를 먼저 하기 - 모델 <b>통합</b> vs 그 외 모델 <b>통합</b> zzz - AI 모델이 던지는 에러 (GPU 메모리 풀)에 대한 에러 응답 처리 <b>확인</b>을 Mocking을 통해 손쉽게 재현하고 <b>수정</b>, <b>확인</b>하기 -이전 회사 사례 [ 더... ",
+      "bloggername": "길에서찾는인생",
+      "bloggerlink": "blog.naver.com/genycho",
+      "postdate": "20230509"
+    },
+    {
+      "title": "지속적 <b>통합</b> CTS 적용 사례",
+      "link": "https://blog.naver.com/suresofttech/222576545291",
+      "description": "동작하는지를 <b>확인</b>합니다. CTS를 하는 이유는 개발자가 표준 SDK의 개발 가이드에 따라서 만든... 코드 <b>수정</b>이 자주 이루어진다면 <b>통합</b>된 환경에서 코드를 <b>테스트</b>하는 것은 프로젝트 관리... ",
+      "bloggername": "소프트웨어로 안전한 세상을 꿈꾸다",
+      "bloggerlink": "blog.naver.com/suresofttech",
+      "postdate": "20211124"
+    },
+    {
+      "title": "Spring 어노테이션 기반 <b>통합</b><b>테스트</b>-transaction 사용하기",
+      "link": "https://blog.naver.com/genycho/60065160391",
+      "description": "** Spring 기반 소프트웨어의 <b>통합</b> <b>테스트</b>에서 고려할 점은... The Spring integration... 추가로 <b>테스트</b>의 assert를 어떻게 <b>확인</b>할 것인지도 생각해 봐야겠다. C) Dao 테스팅... ",
+      "bloggername": "길에서찾는인생",
+      "bloggerlink": "blog.naver.com/genycho",
+      "postdate": "20090331"
+    },
+    {
+      "title": "57. <b>통합</b> <b>테스트</b>",
+      "link": "https://blog.naver.com/1231233331/222633241727",
+      "description": "및 <b>수정</b>이 어려움 점진적 <b>통합</b>방식 ·모듈 단위로 단계적으로 <b>통합</b>하면서 <b>테스트</b>하는 방법 ·하향식... 있는지 <b>확인</b>하는 <b>테스트</b> 3) 상향식 <b>통합</b> <b>테스트</b> (Bottom Up Intagration Teat) 하위 모듈에서 상위 모듈로 <b>통합</b>... ",
+      "bloggername": "나의 미래를 위하여",
+      "bloggerlink": "blog.naver.com/1231233331",
+      "postdate": "20220127"
+    },
+    {
+      "title": "[데이터시트] GSS4150 GNSS + GBAS 기능 <b>테스트 통합</b> 솔루션",
+      "link": "https://blog.naver.com/nubicom0707/222037007824",
+      "description": "더 자세한 내용은 다음 데이터시트에서 <b>확인</b>하실 수 있습니다. 첨부파일 1.spirent_GNSS_GSS4150_kor.pdf #누비콤 #nubicom #스파이런트 #spirent #GNSS4150 #GNSS #GBAS #기능<b>테스트통합</b>솔루션 [스파이런트... ",
+      "bloggername": "Nubicom (누비콤) Spirent 계측기 전문 블로그",
+      "bloggerlink": "blog.naver.com/nubicom0707",
+      "postdate": "20200724"
+    },
+    {
+      "title": "[정처기_이론] <b>통합</b> <b>테스트</b>",
+      "link": "https://blog.naver.com/vic9309/222303341077",
+      "description": "단계적으로 <b>통합</b>하면서 <b>테스트</b>하는 방법으로, 하향식, 상향식, 혼합식 <b>통합</b> 방식이 있음 - 오류 <b>수정</b>... 것으로, <b>통합</b> <b>테스트</b>로 인해 변경된 모듈이나 컴포넌트에 오류가 있는지 <b>확인</b>하는 <b>테스트</b> - 회귀... ",
+      "bloggername": "7uuckssoo",
+      "bloggerlink": "blog.naver.com/vic9309",
+      "postdate": "20210408"
+    },
+    {
+      "title": "<b>통합</b> <b>테스트</b>로 BDD 연습 -- 단위 <b>테스트</b>도 필요합니까?",
+      "link": "https://blog.naver.com/crestboot8600/222939662844",
+      "description": "나는 리팩토링하여 프로세스가 끝날 때 <b>테스트</b>가 계속 통과하는지 <b>확인</b>합니다. 다음 <b>통합</b> <b>테스트</b>를... (단위 <b>테스트</b>가 아직 없음)입니까? 이 코드에서 버그를 찾았습니까? (그렇다면 <b>수정</b>하기 전에 단위... ",
+      "bloggername": "crestboot8600님의블로그",
+      "bloggerlink": "blog.naver.com/crestboot8600",
+      "postdate": "20221127"
+    },
+    {
+      "title": "[2. 소프트웨어 개발] <b>통합</b> <b>테스트</b> - (3)",
+      "link": "https://blog.naver.com/financial_planner/223307630148",
+      "description": "독립적으로 <b>테스트</b> 각 모듈 개발 완료 후 개발자가 명세서의 내용대로 개발됐는지 <b>확인</b> 위해 <b>테스트</b>... 점진적 <b>통합</b> 방식 (상향식 / 하향식) 단계적으로 <b>통합</b>하며 <b>테스트</b> 오류 <b>수정</b>이 쉽다. 인터페이스... ",
+      "bloggername": "압도적인 프로그래머",
+      "bloggerlink": "blog.naver.com/financial_planner",
+      "postdate": "20231230"
+    },
+    {
+      "title": "[정처기] 각종<b>테스트</b>- 단위/<b>통합</b>/시스템/인수/회귀 <b>테스트</b>",
+      "link": "https://blog.naver.com/doredome/223103287828",
+      "description": "이미 <b>테스트</b>된 프로그램의 &quot;테스팅을 반복&quot;하는 것으로, <b>통합</b> <b>테스트</b>로 인해 변경된 모듈이나 컴포넌트에 새로운 오류가 있는지 <b>확인</b>하는 <b>테스트</b>. - 회귀<b>테스트</b>는 <b>수정</b>한 모듈이나 컴포넌트가 다른부분에... ",
+      "bloggername": "Doredome Studio",
+      "bloggerlink": "blog.naver.com/doredome",
+      "postdate": "20230516"
+    },
+    {
+      "title": "[정보처리기사 053] - <b>통합</b> <b>테스트</b> ★",
+      "link": "https://blog.naver.com/handuelly/221958806476",
+      "description": "# 회귀 테스팅(Regression Testing) 이미 <b>테스트</b>된 프로그램의 테스팅을 반복하는 것 <b>통합</b> <b>테스트</b>로 인해 변경된 모듈이나 컴포넌트에 새로운 오류가 있는지 <b>확인</b>하는 <b>테스트</b> <b>수정</b>한 모듈/컴포넌트가 다른 부분에... ",
+      "bloggername": "답을 찾아가는 과정",
+      "bloggerlink": "blog.naver.com/handuelly",
+      "postdate": "20200512"
+    },
+    {
+      "title": "애플리케이션 <b>테스트</b> 관리(2) /<b>통합</b><b>테스트</b>/<b>테스트</b>자동화... ",
+      "link": "https://aapslie94.tistory.com/25",
+      "description": "출력을 <b>확인</b>하기 위해 더미 모듈인 드라이버(Driver) 작성 - 회귀<b>테스트</b> : <b>통합</b><b>테스트</b>가 완료된 후에... 추가적인 <b>테스트</b> 케이스 도출 실제 <b>수정</b>이 발생한 모듈 또는 컴포넌트에서부터 시행하는 케이스 도출... ",
+      "bloggername": "Make your root ♔",
+      "bloggerlink": "https://aapslie94.tistory.com/",
+      "postdate": "20210424"
+    },
+    {
+      "title": "[실무] <b>통합</b><b>테스트</b> 프로세스 정리",
+      "link": "https://blog.naver.com/brm0630/222215119679",
+      "description": "(권한별 사용자 정보) &lt;<b>통합</b><b>테스트</b> 절차&gt; 1단계 단위 <b>테스트</b>가 확실히 끝나는지 <b>확인</b>! <b>통합</b> <b>테스트</b> 진행... 그리고 문제 발생시 신속하게 오류 사항을 <b>수정</b>하고 <b>통합</b><b>테스트</b> 서버에 반영이 될 수 있도록 자동화된... ",
+      "bloggername": "데이지프로젝트☘️",
+      "bloggerlink": "blog.naver.com/brm0630",
+      "postdate": "20210121"
+    }
+  ],
+  "metadata": {
+    "mapping_confidence": 0.0,
+    "search_time": "2025-08-05T12:57:15.594283",
+    "query_type": "keyword",
+    "keyword": "테스트통합수정확인",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\blog\\2025-08-05\\20250805_125715_naver_blog_테스트통합수정확인.json",
+    "data_type": "blog"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "blog",
+  "service_type": "blog"
+}

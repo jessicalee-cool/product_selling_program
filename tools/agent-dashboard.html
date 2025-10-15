@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>슈퍼에이전트 대시보드</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', sans-serif; 
+            background: #1a1a2e; 
+            color: #eee;
+        }
+        .container { display: flex; height: 100vh; }
+        
+        /* 왼쪽 패널 - AI 대화 */
+        .chat-panel {
+            flex: 1;
+            background: #16213e;
+            padding: 20px;
+            overflow-y: auto;
+        }
+        
+        .message {
+            margin: 15px 0;
+            padding: 15px;
+            border-radius: 10px;
+            animation: slideIn 0.3s ease;
+        }
+        
+        .message.claude {
+            background: #0f3460;
+            border-left: 4px solid #e94560;
+        }
+        
+        .message.gpt {
+            background: #533483;
+            border-left: 4px solid #c060a1;
+        }
+        
+        .message.gemini {
+            background: #1b5f8a;
+            border-left: 4px solid #4fc3f7;
+        }
+        
+        .ai-name {
+            font-weight: bold;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        
+        .message-content {
+            line-height: 1.6;
+        }
+        
+        /* 오른쪽 패널 - 상태 */
+        .status-panel {
+            width: 300px;
+            background: #0f1419;
+            padding: 20px;
+            border-left: 1px solid #333;
+        }
+        
+        .status-item {
+            margin: 20px 0;
+            padding: 15px;
+            background: #1a1f2e;
+            border-radius: 8px;
+        }
+        
+        .status-item.active {
+            border: 2px solid #4caf50;
+        }
+        
+        @keyframes slideIn {
+            from { 
+                opacity: 0; 
+                transform: translateY(20px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            }
+        }
+        
+        .typing-indicator {
+            display: inline-block;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+        
+        #connection-status {
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .connected { background: #4caf50; }
+        .disconnected { background: #f44336; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="chat-panel">
+            <h2 style="margin-bottom: 20px; color: #4fc3f7;">🚀 슈퍼에이전트 실시간 협업</h2>
+            <div id="messages"></div>
+        </div>
+        
+        <div class="status-panel">
+            <h3 style="margin-bottom: 20px;">상태 모니터</h3>
+            
+            <div id="connection-status" class="disconnected">
+                연결 대기 중...
+            </div>
+            
+            <div class="status-item" id="claude-status">
+                <div class="ai-name">🎯 Claude</div>
+                <div>오케스트레이터</div>
+                <small>대기 중</small>
+            </div>
+            
+            <div class="status-item" id="gpt-status">
+                <div class="ai-name">💬 ChatGPT</div>
+                <div>분석 엔진</div>
+                <small>대기 중</small>
+            </div>
+            
+            <div class="status-item" id="gemini-status">
+                <div class="ai-name">🤖 Gemini</div>
+                <div>기술 자문</div>
+                <small>대기 중</small>
+            </div>
+            
+            <div style="margin-top: 40px;">
+                <h4>통계</h4>
+                <div style="margin-top: 10px;">
+                    <div>총 메시지: <span id="msg-count">0</span></div>
+                    <div>세션 시간: <span id="session-time">00:00</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        let messageCount = 0;
+        let startTime = Date.now();
+        let ws;
+        
+        function connectWebSocket() {
+            ws = new WebSocket('ws://localhost:8765');
+            
+            ws.onopen = () => {
+                document.getElementById('connection-status').className = 'connected';
+                document.getElementById('connection-status').textContent = '✓ 연결됨';
+                addMessage('system', '슈퍼에이전트 대시보드 연결 성공!');
+            };
+            
+            ws.onmessage = (event) => {
+                const data = JSON.parse(event.data);
+                addMessage(data.ai, data.message);
+                updateStatus(data.ai, 'active');
+                setTimeout

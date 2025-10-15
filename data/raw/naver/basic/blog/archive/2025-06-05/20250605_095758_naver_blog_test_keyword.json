@@ -1,0 +1,821 @@
+{
+  "lastBuildDate": "Thu, 05 Jun 2025 09:57:59 +0900",
+  "total": 7757,
+  "start": 1,
+  "display": 100,
+  "items": [
+    {
+      "title": "byte_<b>test keyword</b>",
+      "link": "https://blog.naver.com/suricata-master/221355358351",
+      "description": "alert tcp any 80 -&gt; any any (msg:&quot;byte_<b>test keyword</b> Detection&quot;; content:&quot;MTrk&quot;; byte_test:4,&gt;,0x44701,0,relative; sid:1000013; rev:1;) 2.2 탐지 테스트 실행 (Suricata 기준) - Suricata 바로가기... ",
+      "bloggername": "snort & suricata",
+      "bloggerlink": "blog.naver.com/suricata-master",
+      "postdate": "20180909"
+    },
+    {
+      "title": "Twitter has launched a Search <b>Keyword</b> Ads beta <b>test</b> to... ",
+      "link": "https://searchengineland.com/twitter-has-launched-a-search-keyword-ads-beta-test-to-all-advertisers-392243",
+      "description": "Twitter has launched a Search <b>Keyword</b> Ads beta <b>test</b> to all advertisers Search <b>Keyword</b> Ads are a new Conversion campaign objective in the Twitter Ads interface. Nicole Farley on January... ",
+      "bloggername": "Search Engine Land - News, Search Engine Optimization (SEO), Pay-Per-Click (PPC)",
+      "bloggerlink": "https://searchengineland.com/",
+      "postdate": "20230127"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/bjn1393/80163643805",
+      "description": "H|3<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "Don't say worry",
+      "bloggerlink": "blog.naver.com/bjn1393",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/2344rtyu/90146719719",
+      "description": "?3Jtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "2344rtyu님의 블로그",
+      "bloggerlink": "blog.naver.com/2344rtyu",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/dlwntlr74/140162708085",
+      "description": "rD?<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "dlwntlr74님의 블로그",
+      "bloggerlink": "blog.naver.com/dlwntlr74",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/lara4442/140162708191",
+      "description": "o#jtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "lara4442님의 블로그",
+      "bloggerlink": "blog.naver.com/lara4442",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/tntjrcjswo12/120163227640",
+      "description": "xU-<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "tntjrcjswo12님의블로그",
+      "bloggerlink": "blog.naver.com/tntjrcjswo12",
+      "postdate": "20120704"
+    },
+    {
+      "title": "content won’t boost your Google Maps <b>keyword</b> rankings",
+      "link": "https://searchengineland.com/website-content-google-maps-keyword-rankings-453143",
+      "description": "Testing the theory: A <b>keyword</b> experiment To <b>test</b> this idea, I conducted an experiment over the past year. I created a page optimized for a completely fabricated <b>keyword</b> phrase... ",
+      "bloggername": "Search Engine Land - News, Search Engine Optimization (SEO), Pay-Per-Click (PPC)",
+      "bloggerlink": "https://searchengineland.com/",
+      "postdate": "20250313"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/2344rtyu/90146719720",
+      "description": "AB{<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "2344rtyu님의 블로그",
+      "bloggerlink": "blog.naver.com/2344rtyu",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/jcyu21c/140162708159",
+      "description": "qo'<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "jcyu21c님의 블로그",
+      "bloggerlink": "blog.naver.com/jcyu21c",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/ju8435/120163227691",
+      "description": "2x0<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "ju8435님의 블로그",
+      "bloggerlink": "blog.naver.com/ju8435",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/tpgud0000/120163227395",
+      "description": "!2&amp;<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": ".",
+      "bloggerlink": "blog.naver.com/tpgud0000",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/aksen3001/40162632324",
+      "description": "t.&lt;<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "최가네F&D",
+      "bloggerlink": "blog.naver.com/aksen3001",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/dmsgk198/100161639786",
+      "description": "r4Jtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "dmsgk198님의 블로그",
+      "bloggerlink": "blog.naver.com/dmsgk198",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/doosan2005/90146714693",
+      "description": "(F\\<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "티바라",
+      "bloggerlink": "blog.naver.com/doosan2005",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/ssj7373/60165937358",
+      "description": "Fd*<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "ssj7373님의 블로그",
+      "bloggerlink": "blog.naver.com/ssj7373",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/ohj2129/100161639988",
+      "description": "LO*<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "ohj2129님의블로그",
+      "bloggerlink": "blog.naver.com/ohj2129",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/zkssk303/30141723569",
+      "description": "-#7<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "zkssk303님의 블로그",
+      "bloggerlink": "blog.naver.com/zkssk303",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/kylove123456/60165937246",
+      "description": "Vr}<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "kylove123456님의블로그",
+      "bloggerlink": "blog.naver.com/kylove123456",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/yoosuntae/50144791407",
+      "description": "fJ$<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "생활의 지혜",
+      "bloggerlink": "blog.naver.com/yoosuntae",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/ujk369/140162708179",
+      "description": "6S3<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "ujk369님의 블로그",
+      "bloggerlink": "blog.naver.com/ujk369",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/wls1944/70141608299",
+      "description": "Bm(<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "wls1944님의 블로그",
+      "bloggerlink": "blog.naver.com/wls1944",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/zktiflqls2/60165937335",
+      "description": "HC*<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "zktiflqls2님의블로그",
+      "bloggerlink": "blog.naver.com/zktiflqls2",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/bw42165/140162708356",
+      "description": "^f;<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "bw42165님의블로그",
+      "bloggerlink": "blog.naver.com/bw42165",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>keyword</b>",
+      "link": "https://blog.naver.com/vingo08/174901838",
+      "description": "t*}11Please <b>test</b> this 111111",
+      "bloggername": "vingo08님의 블로그",
+      "bloggerlink": "blog.naver.com/vingo08",
+      "postdate": "20130104"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/s890314/40162632307",
+      "description": "PJYtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "s890314님의 블로그",
+      "bloggerlink": "blog.naver.com/s890314",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/him3823/150142024111",
+      "description": "(.htest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "ㅎㅎ",
+      "bloggerlink": "blog.naver.com/him3823",
+      "postdate": "20120704"
+    },
+    {
+      "title": "Free <b>Keyword</b> Generator Tool: Find inspiring <b>keyword</b> ideas",
+      "link": "https://searchengineland.com/tools/keyword-generator",
+      "description": "<b>Keyword</b> Generator Tool Find inspiration &amp; high-impact keywords with our <b>Keyword</b> Generator... You can even manually <b>test</b> some of these ideas or expand upon the long-tail themes to... ",
+      "bloggername": "Search Engine Land - News, Search Engine Optimization (SEO), Pay-Per-Click (PPC)",
+      "bloggerlink": "https://searchengineland.com/",
+      "postdate": "20250516"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/wmfrufk15/20161319772",
+      "description": "90Ttest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "wmfrufk15님의블로그",
+      "bloggerlink": "blog.naver.com/wmfrufk15",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/ggod21/161206927",
+      "description": "|*Ztest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "당신의 벗",
+      "bloggerlink": "blog.naver.com/ggod21",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/yoosuntae/50144669043",
+      "description": "849<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "생활의 지혜",
+      "bloggerlink": "blog.naver.com/yoosuntae",
+      "postdate": "20120702"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/hyn2203/100161639911",
+      "description": "u5Wtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "hyn2203님의 블로그",
+      "bloggerlink": "blog.naver.com/hyn2203",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/playing33/120163227630",
+      "description": "pVKtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "희야의블로그",
+      "bloggerlink": "blog.naver.com/playing33",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/l9961106/140162708137",
+      "description": "y^Gtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "짐니",
+      "bloggerlink": "blog.naver.com/l9961106",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/2344rtyu/90146719728",
+      "description": "0Y_<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "2344rtyu님의 블로그",
+      "bloggerlink": "blog.naver.com/2344rtyu",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/minkuop44/110141975176",
+      "description": "P8Ctest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "minkuop44님의블로그",
+      "bloggerlink": "blog.naver.com/minkuop44",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/coffee8877/150142024135",
+      "description": "KyVtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "coffee8877님의블로그",
+      "bloggerlink": "blog.naver.com/coffee8877",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/leeheena55/100161639902",
+      "description": "{kRtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "leeheena55님의블로그",
+      "bloggerlink": "blog.naver.com/leeheena55",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/2344rtyu/90146720639",
+      "description": "&lt;vc&gt;<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266 &lt;/vc&gt;",
+      "bloggername": "2344rtyu님의 블로그",
+      "bloggerlink": "blog.naver.com/2344rtyu",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/2344rtyu/90146719721",
+      "description": "Wh!<b>test</b>_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "2344rtyu님의 블로그",
+      "bloggerlink": "blog.naver.com/2344rtyu",
+      "postdate": "20120704"
+    },
+    {
+      "title": "치질당일수술 후기 및 치질수술 퇴원 후 통증 관리",
+      "link": "https://blog.naver.com/tinker_bell4/223886672054",
+      "description": "지리수술 퇴원하고 집에 와서 상태 작성해 봤어요 좌욕기도 도움 받았는데, 아래 링크로 남겨드리도록 할께요~ https://brand.naver.com/healmedic/products/8731332522?nt_source=naver.blog&amp;nt_medium=SBLOG&amp;nt_detail=<b>test</b>&amp;nt_<b>keyword</b>=2025060101",
+      "bloggername": "같잖은 블로그",
+      "bloggerlink": "blog.naver.com/tinker_bell4",
+      "postdate": "20250602"
+    },
+    {
+      "title": "치질당일수술 후기 및 치질수술 퇴원 후 통증 관리",
+      "link": "https://blog.naver.com/tinker_bell4/223886672054",
+      "description": "지리수술 퇴원하고 집에 와서 상태 작성해 봤어요 좌욕기도 도움 받았는데, 아래 링크로 남겨드리도록 할께요~ https://brand.naver.com/healmedic/products/8731332522?nt_source=naver.blog&amp;nt_medium=SBLOG&amp;nt_detail=<b>test</b>&amp;nt_<b>keyword</b>=2025060101",
+      "bloggername": "같잖은 블로그",
+      "bloggerlink": "blog.naver.com/tinker_bell4",
+      "postdate": "20250602"
+    },
+    {
+      "title": "치질수술좌욕기 올바르게 고르는 방법",
+      "link": "https://blog.naver.com/ranssem/223886498136",
+      "description": "달아둘 테니 말이 치질수술좌욕기이지 수술 전에 제가 못 해봤던 자연치료도 꼭 한 번 도전해 보시길 바랍니다! https://brand.naver.com/healmedic/products/8731332522?nt_source=naver.blog&amp;nt_medium=SBLOG&amp;nt_detail=<b>test</b>&amp;nt_<b>keyword</b>=2025060106",
+      "bloggername": "작은 발자국, 큰성장",
+      "bloggerlink": "blog.naver.com/ranssem",
+      "postdate": "20250602"
+    },
+    {
+      "title": "치핵 초기부터 4기 증상 수술없이 자가관리 (출혈, 연고, 완화... ",
+      "link": "https://blog.naver.com/tinker_bell4/223887677797",
+      "description": "제가 쓰는 힐메딕 좌욕기도 아래에 남겨두었으니 많은 분들이 도움을 받았으면 좋겠습니다 https://brand.naver.com/healmedic/products/8731332522?nt_source=naver.blog&amp;nt_medium=SBLOG&amp;nt_detail=<b>test</b>&amp;nt_<b>keyword</b>=2025060102",
+      "bloggername": "같잖은 블로그",
+      "bloggerlink": "blog.naver.com/tinker_bell4",
+      "postdate": "20250603"
+    },
+    {
+      "title": "How to do PPC <b>keyword</b> gap analysis",
+      "link": "https://searchengineland.com/ppc-keyword-gap-analysis-453016",
+      "description": "How to do PPC <b>keyword</b> gap analysis Expand your PPC reach, uncover missing keywords and... You can then <b>test</b> relevant terms as new keywords in both. If you’re running a Performance Max... ",
+      "bloggername": "Search Engine Land - News, Search Engine Optimization (SEO), Pay-Per-Click (PPC)",
+      "bloggerlink": "https://searchengineland.com/",
+      "postdate": "20250306"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/2344rtyu/90146721355",
+      "description": "0JYtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "2344rtyu님의 블로그",
+      "bloggerlink": "blog.naver.com/2344rtyu",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/2344rtyu/90146719724",
+      "description": "SoZtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "2344rtyu님의 블로그",
+      "bloggerlink": "blog.naver.com/2344rtyu",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/2344rtyu/90146719722",
+      "description": "YMVtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "2344rtyu님의 블로그",
+      "bloggerlink": "blog.naver.com/2344rtyu",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/wjdwn7412012/120163227440",
+      "description": "BVbtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "wjdwn7412012님의블로그",
+      "bloggerlink": "blog.naver.com/wjdwn7412012",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/ehdrms719/120163227539",
+      "description": "Degtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "ehdrms719님의블로그",
+      "bloggerlink": "blog.naver.com/ehdrms719",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/gideon67/10142273632",
+      "description": "UOKtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "사랑해~",
+      "bloggerlink": "blog.naver.com/gideon67",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/lgs4020/130141765611",
+      "description": "2#itest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "lgs4020님의 블로그",
+      "bloggerlink": "blog.naver.com/lgs4020",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/khg000607/70141608134",
+      "description": "K{Ftest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "khg000607님의블로그",
+      "bloggerlink": "blog.naver.com/khg000607",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/www3546com/30141723395",
+      "description": "-JWtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "www3546com님의블로그",
+      "bloggerlink": "blog.naver.com/www3546com",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/ljt0917/70141608251",
+      "description": "ljQtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "ljt0917님의 블로그",
+      "bloggerlink": "blog.naver.com/ljt0917",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/p2469985/20161319765",
+      "description": "=lctest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "서방양치기",
+      "bloggerlink": "blog.naver.com/p2469985",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/dorxm1/10142273664",
+      "description": "7XAtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "dorxm1님의 블로그",
+      "bloggerlink": "blog.naver.com/dorxm1",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/ldw0517/70141608249",
+      "description": "V@vtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "ldw0517님의 블로그",
+      "bloggerlink": "blog.naver.com/ldw0517",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/dltnsk4867/161207000",
+      "description": "Q3Xtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "dltnsk4867님의 블로그",
+      "bloggerlink": "blog.naver.com/dltnsk4867",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/work1230/90146714627",
+      "description": "Tmktest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "work1230님의 블로그",
+      "bloggerlink": "blog.naver.com/work1230",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/vingo08/161206815",
+      "description": "%bJtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "vingo08님의 블로그",
+      "bloggerlink": "blog.naver.com/vingo08",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/kindcom1/20161319685",
+      "description": "otjtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "kindcom1님의블로그",
+      "bloggerlink": "blog.naver.com/kindcom1",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/tkdqls444/161206825",
+      "description": "t-itest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "tkdqls444님의 블로그",
+      "bloggerlink": "blog.naver.com/tkdqls444",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/kjsa0761/140162708312",
+      "description": "TMMtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "kjsa0761님의 블로그",
+      "bloggerlink": "blog.naver.com/kjsa0761",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/jiduk0318/50144791606",
+      "description": "bVxtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "jiduk0318님의 블로그",
+      "bloggerlink": "blog.naver.com/jiduk0318",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/lsh1730/50144791662",
+      "description": "qhNtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "lsh1730님의 블로그",
+      "bloggerlink": "blog.naver.com/lsh1730",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/toymax09/10142273462",
+      "description": "*TJtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "toymax09님의블로그",
+      "bloggerlink": "blog.naver.com/toymax09",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/hyunuk7777/110141975344",
+      "description": "%2atest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "hyunuk7777님의블로그",
+      "bloggerlink": "blog.naver.com/hyunuk7777",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/dbckd04/161206778",
+      "description": "{bttest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "dbckd04님의블로그",
+      "bloggerlink": "blog.naver.com/dbckd04",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/kalnamga/10142273672",
+      "description": "UvHtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "kalnamga님의 블로그",
+      "bloggerlink": "blog.naver.com/kalnamga",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/ihb03900/80163643666",
+      "description": "_1wtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "ihb03900님의 블로그",
+      "bloggerlink": "blog.naver.com/ihb03900",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/tmdduq26/140162708148",
+      "description": "#ybtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "tmdduq26님의 블로그",
+      "bloggerlink": "blog.naver.com/tmdduq26",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/aaarr26666/150142024007",
+      "description": ";#ftest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "aaarr26666님의 블로그",
+      "bloggerlink": "blog.naver.com/aaarr26666",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/hwanwoong2/70141608074",
+      "description": "3tCtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "hwanwoong2님의 블로그",
+      "bloggerlink": "blog.naver.com/hwanwoong2",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/kzkz200/60165937413",
+      "description": "tEmtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "kzkz200님의블로그",
+      "bloggerlink": "blog.naver.com/kzkz200",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/sjmjjh12/50144791620",
+      "description": "%LRtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "아기들을 사랑하는  한 남자^^",
+      "bloggerlink": "blog.naver.com/sjmjjh12",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/ejx1wiw1/50144791577",
+      "description": "$mXtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "ejx1wiw1님의블로그",
+      "bloggerlink": "blog.naver.com/ejx1wiw1",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/ghkdyd000/161207051",
+      "description": "dqvtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "사스케",
+      "bloggerlink": "blog.naver.com/ghkdyd000",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/teaj3107/150142024035",
+      "description": "AKntest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "teaj3107님의 블로그",
+      "bloggerlink": "blog.naver.com/teaj3107",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/jinboun3/50144791452",
+      "description": "bDLtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "jinboun3님의블로그",
+      "bloggerlink": "blog.naver.com/jinboun3",
+      "postdate": "20120704"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/toymax09/10142150416",
+      "description": "3cYtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "toymax09님의블로그",
+      "bloggerlink": "blog.naver.com/toymax09",
+      "postdate": "20120702"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/showzozi/60165814024",
+      "description": "JQftest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "블로그",
+      "bloggerlink": "blog.naver.com/showzozi",
+      "postdate": "20120702"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/showzozi/60165937240",
+      "description": "*TJtest_Content a3aea237cbc71b6d9392762da4df6266",
+      "bloggername": "블로그",
+      "bloggerlink": "blog.naver.com/showzozi",
+      "postdate": "20120704"
+    },
+    {
+      "title": "마트 가는 사람 다 들어와. 나에게 맞는 기계식 키보드 찾기 <b>TEST</b>!",
+      "link": "https://blog.naver.com/youngdisplay/222595407593",
+      "description": "그래서 준비한 사진 네 장으로 알아보는 내게 딱 맞는 키보드 찾기 <b>TEST</b>! 청축 키보드 <b>KEYWORD</b> #게이밍키보드, #딸깍딸깍, #저렴템 갈축 키보드 <b>KEYWORD</b> #사무용키보드, #타닥타닥, #소음에_예민해 적축 키보드 <b>KEYWORD</b>... ",
+      "bloggername": "LG디스플레이 대학생 인플루언서_디플",
+      "bloggerlink": "blog.naver.com/youngdisplay",
+      "postdate": "20211214"
+    },
+    {
+      "title": "<b>test</b>_<b>keyword</b>",
+      "link": "https://blog.naver.com/ssj7373/60175980480",
+      "description": "6}Xtestcontent",
+      "bloggername": "ssj7373님의 블로그",
+      "bloggerlink": "blog.naver.com/ssj7373",
+      "postdate": "20121118"
+    },
+    {
+      "title": "<b>test</b>_<b>KeyWord</b>",
+      "link": "https://blog.naver.com/qndnjsvlf/110141975257",
+      "description": "ㅈㅈㅇ",
+      "bloggername": "qndnjsvlf님의블로그",
+      "bloggerlink": "blog.naver.com/qndnjsvlf",
+      "postdate": "20120704"
+    },
+    {
+      "title": "[<b>keyword</b>(11)] if (feat. conditionals)",
+      "link": "https://blog.naver.com/sunyijoo/223786344462",
+      "description": "p if 주어 + 과거 완료 시제 · If I had worked harder, I would have passed the <b>test</b>. · If you'd booked, we migth've got a table. · If the jacket had been a bit cheaper, I might have bought it. · I... ",
+      "bloggername": "Sunny English Garden",
+      "bloggerlink": "blog.naver.com/sunyijoo",
+      "postdate": "20250306"
+    },
+    {
+      "title": "[Swift] where <b>keyword</b>. 언제 사용할 수 있는지 탐구하기!!",
+      "link": "https://dev-with-precious-dreams.tistory.com/191",
+      "description": "Copy func <b>test</b>&lt;T where: StringLiteralConvertible&gt;(string:T) { print(string) } <b>test</b>(&quot;where <b>keyword</b> 뿌수기!!&quot;) 제너릭 또한 마찬가지로 특정 type의 조건을 where로 정할 수 있습니다. 틀린... ",
+      "bloggername": "더 가치있는 나를 위해. Almost there \"dev\"",
+      "bloggerlink": "https://dev-with-precious-dreams.tistory.com/",
+      "postdate": "20230216"
+    },
+    {
+      "title": "PPC <b>keyword</b> research: What you need to know",
+      "link": "https://searchengineland.com/ppc-keyword-research-448061",
+      "description": "PPC <b>keyword</b> research: What you need to know Here's how to select the right keywords, use... Dynamic landing pages: What works, what fails, and how to <b>test</b> Google Ads Performance Max... ",
+      "bloggername": "Search Engine Land - News, Search Engine Optimization (SEO), Pay-Per-Click (PPC)",
+      "bloggerlink": "https://searchengineland.com/",
+      "postdate": "20241107"
+    },
+    {
+      "title": "심한치질 4기 치료 연고 좌약 먹는 치질약 효과",
+      "link": "https://blog.naver.com/tinker_bell4/223717299672",
+      "description": "부끄러운 마음갖지말고 반드시 관리나 치료를 해서 하루 빨리 일상생활로 돌아가시길요! https://brand.naver.com/healmedic/products/8731332522?nt_source=naver.blog&amp;nt_medium=SBLOG&amp;nt_detail=<b>test</b>&amp;nt_<b>keyword</b>=2024120501",
+      "bloggername": "같잖은 블로그",
+      "bloggerlink": "blog.naver.com/tinker_bell4",
+      "postdate": "20250107"
+    },
+    {
+      "title": "Why single <b>keyword</b> ad groups still matter in 2024",
+      "link": "https://searchengineland.com/why-single-keyword-ad-groups-still-matter-in-2024-444260",
+      "description": "Why single <b>keyword</b> ad groups still matter in 2024 Delve into the debate over SKAGs vs.... I’d bet that number makes you think it’s at least worth a <b>test</b>. Contributing authors are... ",
+      "bloggername": "Search Engine Land - News, Search Engine Optimization (SEO), Pay-Per-Click (PPC)",
+      "bloggerlink": "https://searchengineland.com/",
+      "postdate": "20240719"
+    },
+    {
+      "title": "치질자연치료 후 심한치질 수술 안한 후기",
+      "link": "https://blog.naver.com/tinker_bell4/223717308660",
+      "description": "치질수술 후기 관련하여 작성해 보았는데 혹시 궁금한 사항 있으시면 댓글 남겨주세요 늘 건강하시길 바래요 https://brand.naver.com/healmedic/products/8731332522?nt_source=naver.blog&amp;nt_medium=SBLOG&amp;nt_detail=<b>test</b>&amp;nt_<b>keyword</b>=2024120501/",
+      "bloggername": "같잖은 블로그",
+      "bloggerlink": "blog.naver.com/tinker_bell4",
+      "postdate": "20250107"
+    },
+    {
+      "title": "19 <b>keyword</b> mining tools and strategies for PPC campaign... ",
+      "link": "https://searchengineland.com/19-keyword-mining-tools-and-strategies-for-ppc-campaign-growth-447115",
+      "description": "Dig deeper: Broad match keywords: When to <b>test</b> and when to avoid 12. <b>Keyword</b> research tools Don’t limit yourself to one <b>keyword</b> research tool. Consider using a combination of tools... ",
+      "bloggername": "Search Engine Land - News, Search Engine Optimization (SEO), Pay-Per-Click (PPC)",
+      "bloggerlink": "https://searchengineland.com/",
+      "postdate": "20241002"
+    },
+    {
+      "title": "원적외선 좌욕기 내돈내산 한달 후기",
+      "link": "https://blog.naver.com/tinker_bell4/223711160392",
+      "description": "치질 치핵 관리 치질 수술 후 회복 출산 후 좌욕 등 좌욕이 필요하신 분들께 원적외선 좌욕기 추천드리고 싶어요 https://brand.naver.com/healmedic/products/8731332522?nt_source=naver.blog&amp;nt_medium=SBLOG&amp;nt_detail=<b>test</b>&amp;nt_<b>keyword</b>=2024120501",
+      "bloggername": "같잖은 블로그",
+      "bloggerlink": "blog.naver.com/tinker_bell4",
+      "postdate": "20250101"
+    },
+    {
+      "title": "Is optimizing for one specific <b>keyword</b> an outdated SEO... ",
+      "link": "https://searchengineland.com/optimizing-specific-keyword-seo-439875",
+      "description": "Is optimizing for one specific <b>keyword</b> an outdated SEO practice? Explore when a narrow... to <b>test</b>, move fast and support a broader strategy overall. When you know your market If you’... ",
+      "bloggername": "Search Engine Land - News, Search Engine Optimization (SEO), Pay-Per-Click (PPC)",
+      "bloggerlink": "https://searchengineland.com/",
+      "postdate": "20240425"
+    },
+    {
+      "title": "다이소 좌욕기 치질 완화 및 구입 후기",
+      "link": "https://blog.naver.com/tinker_bell4/223694723230",
+      "description": "제가 사용한 UV광선 좌욕기 구매처는 하단에 링크 남겨놓을게요 도움이 되시길 바래요 https://brand.naver.com/healmedic/products/8731332522?nt_source=naver.blog&amp;nt_medium=SBLOG&amp;nt_detail=<b>test</b>&amp;nt_<b>keyword</b>=2024121309",
+      "bloggername": "같잖은 블로그",
+      "bloggerlink": "blog.naver.com/tinker_bell4",
+      "postdate": "20241216"
+    },
+    {
+      "title": "치루 치핵 차이점 그리고 수술 찐후기",
+      "link": "https://blog.naver.com/besisi1004/223694941538",
+      "description": "굉장한 중요한 부분임을 꼭 기억해 보세요 https://brand.naver.com/healmedic/products/8731332522?nt_source=naver.blog&amp;nt_medium=SBLOG&amp;nt_detail=<b>test</b>&amp;nt_<b>keyword</b>=2024121303 지급 포본스팅은 업체로부터 소정의 원고료를받아 작성되었습니다.",
+      "bloggername": "리뷰를 쓰고 있어요.",
+      "bloggerlink": "blog.naver.com/besisi1004",
+      "postdate": "20241216"
+    },
+    {
+      "title": "<b>Keyword</b> research for SEO: The ultimate guide",
+      "link": "https://searchengineland.com/keyword-research-seo-guide-447027",
+      "description": "<b>Keyword</b> research for SEO: The ultimate guide <b>Keyword</b> research should focus on revenue... Your 17-year-old daughter has just passed her driving <b>test</b> and wants a car. You might start your... ",
+      "bloggername": "Search Engine Land - News, Search Engine Optimization (SEO), Pay-Per-Click (PPC)",
+      "bloggerlink": "https://searchengineland.com/",
+      "postdate": "20240930"
+    },
+    {
+      "title": "The by-no-means-definitive <b>keyword</b> size showdown: GSC... ",
+      "link": "https://searchengineland.com/keyword-size-gsc-ahrefs-semrush-moz-387980",
+      "description": "Our SEO team recently put our opinions to the <b>test</b> and biases to the side to compare the <b>keyword</b> size of Google Search Console (GSC), Ahrefs, Semrush and Moz for the clients we manage.... ",
+      "bloggername": "Search Engine Land - News, Search Engine Optimization (SEO), Pay-Per-Click (PPC)",
+      "bloggerlink": "https://searchengineland.com/",
+      "postdate": "20220919"
+    },
+    {
+      "title": "&lt;최태성 한국사&gt; 최태성 <b>Keyword</b> 365 한국사 / 하룻밤에 읽고... ",
+      "link": "https://blog.naver.com/daisy8011/220418291786",
+      "description": "오늘 제가 소개해드릴 책은최태성 <b>Keyword</b> 365 한국사입니다. 최태성 <b>Keyword</b> 365 한국사 작가 최태성 출판... 각 파트 끝에는 망각방지<b>TEST</b>가 있습니다.이것만 잘 알고만 있어도대한민국 역사에 대해서 기본은 알고... ",
+      "bloggername": "룰루랄라 일상기♪",
+      "bloggerlink": "blog.naver.com/daisy8011",
+      "postdate": "20150713"
+    }
+  ],
+  "metadata": {
+    "mapping_confidence": 0.0,
+    "search_time": "2025-06-05T09:57:58.167965",
+    "query_type": "keyword",
+    "keyword": "test keyword",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\blog\\2025-06-05\\20250605_095758_naver_blog_test_keyword.json",
+    "data_type": "blog"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "blog",
+  "service_type": "blog"
+}

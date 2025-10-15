@@ -1,0 +1,272 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "해외결제",
+      "keywords": [
+        "해외결제"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 84.2
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 86.2
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 88.6
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 80.4
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 87.8
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 94.2
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 91.8
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 100
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 97.8
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 85
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 85
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 86.4
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 86
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 81.39999
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 76.2
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 79.6
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 81.39999
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 79.4
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 72.8
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 80.2
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 80.6
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 63.4
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 77.2
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 85.2
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 90.2
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 81.2
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 83
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 88.4
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 81.2
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 86.4
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 85.2
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 85.6
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 79.8
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 66.8
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 80.2
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 75.2
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 82.4
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 84.2
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 74.4
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 65
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 68.4
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 71.2
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 65.4
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 66.8
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 72.2
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 74.6
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 68.2
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 75.2
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 85.6
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 83.6
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 80
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 74
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 75
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:13:43.236100",
+    "query_type": "keyword",
+    "keyword": "해외결제",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_해외결제.json",
+    "api_module": "trend",
+    "safe_keyword": "해외결제",
+    "collected_at": "2025-07-29T22:13:43.236537",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

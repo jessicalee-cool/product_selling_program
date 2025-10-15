@@ -1,0 +1,1583 @@
+{
+  "expansion_info": {
+    "type": "ingredient",
+    "original_keyword": "건강기능식품성분",
+    "group_count": 40,
+    "expanded_count": 200,
+    "group_size": 5,
+    "expansion_method": "multi_call_ingredient",
+    "source": "recovery_from_save",
+    "data_type": "datalab"
+  },
+  "success": true,
+  "results": {
+    "건강기능식품성분_그룹1": {
+      "avg_score": 8.3,
+      "min_value": 4.0279,
+      "max_value": 9.99099,
+      "data_points": 5,
+      "values": [
+        9.33843,
+        9.99099,
+        9.0009,
+        9.0459,
+        4.0279
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 4.0279,
+        "max_value": 9.99099,
+        "avg_value": 8.3,
+        "std_dev": 2.41,
+        "volatility": 0.291,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -23.9,
+        "trend_strength": "강함",
+        "trend_slope": -1.157
+      },
+      "priority_score": 31,
+      "rank": 5,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹1",
+      "group_ingredients": [
+        "비타민A",
+        "비타민B1",
+        "비타민B2",
+        "비타민B3",
+        "비타민B5"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "비타민A"
+    },
+    "건강기능식품성분_그룹2": {
+      "avg_score": 82.6,
+      "min_value": 31.77754,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        91.00944,
+        97.16264,
+        100,
+        92.9108,
+        31.77754
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 31.77754,
+        "max_value": 100,
+        "avg_value": 82.6,
+        "std_dev": 28.61,
+        "volatility": 0.347,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -20.4,
+        "trend_strength": "강함",
+        "trend_slope": -12.272
+      },
+      "priority_score": 67,
+      "rank": 1,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹2",
+      "group_ingredients": [
+        "비타민B6",
+        "비타민B7",
+        "비타민B9",
+        "비타민B12",
+        "비타민C"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "비타민B6"
+    },
+    "건강기능식품성분_그룹3": {
+      "avg_score": 3.4,
+      "min_value": 1.16055,
+      "max_value": 4.15146,
+      "data_points": 5,
+      "values": [
+        4.15146,
+        3.82982,
+        3.91604,
+        3.9293,
+        1.16055
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 1.16055,
+        "max_value": 4.15146,
+        "avg_value": 3.4,
+        "std_dev": 1.26,
+        "volatility": 0.37,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -24.8,
+        "trend_strength": "강함",
+        "trend_slope": -0.588
+      },
+      "priority_score": 26,
+      "rank": 5,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹3",
+      "group_ingredients": [
+        "비타민D",
+        "비타민E",
+        "비타민K",
+        "비타민K2",
+        "콜린"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "비타민D"
+    },
+    "건강기능식품성분_그룹4": {
+      "avg_score": 4.1,
+      "min_value": 1.52982,
+      "max_value": 5.07364,
+      "data_points": 5,
+      "values": [
+        4.47147,
+        4.54064,
+        5.07364,
+        4.82138,
+        1.52982
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 1.52982,
+        "max_value": 5.07364,
+        "avg_value": 4.1,
+        "std_dev": 1.45,
+        "volatility": 0.355,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -15.5,
+        "trend_strength": "강함",
+        "trend_slope": -0.56
+      },
+      "priority_score": 28,
+      "rank": 2,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹4",
+      "group_ingredients": [
+        "이노시톨",
+        "파라아미노벤조산",
+        "비타민P",
+        "비타민U",
+        "카르니틴"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "이노시톨"
+    },
+    "건강기능식품성분_그룹5": {
+      "avg_score": 15.4,
+      "min_value": 5.60725,
+      "max_value": 19.20131,
+      "data_points": 5,
+      "values": [
+        17.64636,
+        17.46573,
+        19.20131,
+        17.02988,
+        5.60725
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 5.60725,
+        "max_value": 19.20131,
+        "avg_value": 15.4,
+        "std_dev": 5.53,
+        "volatility": 0.359,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -20.6,
+        "trend_strength": "강함",
+        "trend_slope": -2.451
+      },
+      "priority_score": 33,
+      "rank": 3,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹5",
+      "group_ingredients": [
+        "칼슘",
+        "마그네슘",
+        "철분원소",
+        "아연",
+        "셀레늄"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "칼슘"
+    },
+    "건강기능식품성분_그룹6": {
+      "avg_score": 2.4,
+      "min_value": 0.87923,
+      "max_value": 2.9149,
+      "data_points": 5,
+      "values": [
+        2.76306,
+        2.75776,
+        2.81603,
+        2.9149,
+        0.87923
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 0.87923,
+        "max_value": 2.9149,
+        "avg_value": 2.4,
+        "std_dev": 0.87,
+        "volatility": 0.357,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -20.2,
+        "trend_strength": "강함",
+        "trend_slope": -0.361
+      },
+      "priority_score": 26,
+      "rank": 2,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹6",
+      "group_ingredients": [
+        "구리원소",
+        "망간",
+        "크롬",
+        "몰리브덴",
+        "요오드"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "구리원소"
+    },
+    "건강기능식품성분_그룹7": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹7",
+      "group_ingredients": [
+        "칼륨",
+        "인",
+        "나트륨",
+        "염소",
+        "황원소"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "칼륨"
+    },
+    "건강기능식품성분_그룹8": {
+      "avg_score": 72.1,
+      "min_value": 26.60989,
+      "max_value": 88.66418,
+      "data_points": 5,
+      "values": [
+        88.66418,
+        80.49494,
+        81.95848,
+        82.73017,
+        26.60989
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 26.60989,
+        "max_value": 88.66418,
+        "avg_value": 72.1,
+        "std_dev": 25.61,
+        "volatility": 0.355,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -24.6,
+        "trend_strength": "강함",
+        "trend_slope": -12.187
+      },
+      "priority_score": 60,
+      "rank": 1,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹8",
+      "group_ingredients": [
+        "붕소",
+        "규소",
+        "바나듐",
+        "니켈",
+        "주석"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "붕소"
+    },
+    "건강기능식품성분_그룹9": {
+      "avg_score": 11.0,
+      "min_value": 3.43567,
+      "max_value": 14.80263,
+      "data_points": 5,
+      "values": [
+        14.80263,
+        13.08479,
+        12.4269,
+        11.36695,
+        3.43567
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 3.43567,
+        "max_value": 14.80263,
+        "avg_value": 11.0,
+        "std_dev": 4.42,
+        "volatility": 0.401,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -34.9,
+        "trend_strength": "강함",
+        "trend_slope": -2.445
+      },
+      "priority_score": 26,
+      "rank": 2,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹9",
+      "group_ingredients": [
+        "에이코사펜타엔산",
+        "도코사헥사엔산",
+        "알파리놀렌산",
+        "감마리놀렌산",
+        "공액리놀레산"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "에이코사펜타엔산"
+    },
+    "건강기능식품성분_그룹10": {
+      "avg_score": 69.8,
+      "min_value": 18.02721,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        100,
+        59.35374,
+        98.97959,
+        72.78911,
+        18.02721
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 18.02721,
+        "max_value": 100,
+        "avg_value": 69.8,
+        "std_dev": 33.77,
+        "volatility": 0.484,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -20.6,
+        "trend_strength": "강함",
+        "trend_slope": -15.051
+      },
+      "priority_score": 56,
+      "rank": 1,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹10",
+      "group_ingredients": [
+        "오메가7",
+        "오메가9",
+        "도코사펜타엔산",
+        "스테아리돈산",
+        "아라키돈산"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "오메가7"
+    },
+    "건강기능식품성분_그룹11": {
+      "avg_score": 4.1,
+      "min_value": 1.66026,
+      "max_value": 4.83352,
+      "data_points": 5,
+      "values": [
+        4.57913,
+        4.83352,
+        4.70856,
+        4.67285,
+        1.66026
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 1.66026,
+        "max_value": 4.83352,
+        "avg_value": 4.1,
+        "std_dev": 1.36,
+        "volatility": 0.333,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -21.8,
+        "trend_strength": "강함",
+        "trend_slope": -0.6
+      },
+      "priority_score": 28,
+      "rank": 3,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹11",
+      "group_ingredients": [
+        "리놀레산",
+        "포스파티딜세린",
+        "포스파티딜콜린",
+        "레시틴",
+        "크릴오일"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "리놀레산"
+    },
+    "건강기능식품성분_그룹12": {
+      "avg_score": 78.6,
+      "min_value": 26.51782,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        96.33764,
+        100,
+        87.60282,
+        82.62828,
+        26.51782
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 26.51782,
+        "max_value": 100,
+        "avg_value": 78.6,
+        "std_dev": 29.93,
+        "volatility": 0.381,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -33.2,
+        "trend_strength": "강함",
+        "trend_slope": -15.701
+      },
+      "priority_score": 61,
+      "rank": 1,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹12",
+      "group_ingredients": [
+        "아마씨오일",
+        "어간유",
+        "보라지오일",
+        "달맞이꽃오일",
+        "MCT오일"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "아마씨오일"
+    },
+    "건강기능식품성분_그룹13": {
+      "avg_score": 3.1,
+      "min_value": 1.06761,
+      "max_value": 4.46457,
+      "data_points": 5,
+      "values": [
+        2.97638,
+        3.52636,
+        4.46457,
+        3.68812,
+        1.06761
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 1.06761,
+        "max_value": 4.46457,
+        "avg_value": 3.1,
+        "std_dev": 1.28,
+        "volatility": 0.406,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -5.5,
+        "trend_strength": "보통",
+        "trend_slope": -0.366
+      },
+      "priority_score": 28,
+      "rank": 3,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹13",
+      "group_ingredients": [
+        "락토바실러스",
+        "비피더스균",
+        "락토코커스",
+        "스트렙토코커스",
+        "사카로미세스"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "락토바실러스"
+    },
+    "건강기능식품성분_그룹14": {
+      "avg_score": 79.1,
+      "min_value": 25.35211,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        88.73239,
+        100,
+        81.22065,
+        100,
+        25.35211
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 25.35211,
+        "max_value": 100,
+        "avg_value": 79.1,
+        "std_dev": 31.06,
+        "volatility": 0.393,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -27.0,
+        "trend_strength": "강함",
+        "trend_slope": -12.676
+      },
+      "priority_score": 62,
+      "rank": 1,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹14",
+      "group_ingredients": [
+        "엔테로코커스",
+        "바실러스",
+        "페디오코커스",
+        "류코노스톡",
+        "락토바실러스람노서스"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "엔테로코커스"
+    },
+    "건강기능식품성분_그룹15": {
+      "avg_score": 6.7,
+      "min_value": 1.24069,
+      "max_value": 8.933,
+      "data_points": 5,
+      "values": [
+        8.933,
+        7.19602,
+        7.44416,
+        8.43672,
+        1.24069
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 1.24069,
+        "max_value": 8.933,
+        "avg_value": 6.7,
+        "std_dev": 3.11,
+        "volatility": 0.467,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -29.2,
+        "trend_strength": "강함",
+        "trend_slope": -1.414
+      },
+      "priority_score": 24,
+      "rank": 3,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹15",
+      "group_ingredients": [
+        "락토바실러스카제이",
+        "락토바실러스플란타룸",
+        "비피도박테리움롱검",
+        "비피도박테리움브레베",
+        "비피도박테리움락티스"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "락토바실러스카제이"
+    },
+    "건강기능식품성분_그룹16": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹16",
+      "group_ingredients": [
+        "락토바실러스애시도필러스",
+        "락토바실러스불가리쿠스",
+        "스트렙토코커스써모필러스",
+        "비피도박테리움인판티스",
+        "락토바실러스퍼멘텀"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "락토바실러스애시도필러스"
+    },
+    "건강기능식품성분_그룹17": {
+      "avg_score": 33.2,
+      "min_value": 9.22693,
+      "max_value": 48.12967,
+      "data_points": 5,
+      "values": [
+        35.16209,
+        34.41396,
+        48.12967,
+        38.90274,
+        9.22693
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 9.22693,
+        "max_value": 48.12967,
+        "avg_value": 33.2,
+        "std_dev": 14.45,
+        "volatility": 0.436,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -7.8,
+        "trend_strength": "보통",
+        "trend_slope": -4.738
+      },
+      "priority_score": 42,
+      "rank": 3,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹17",
+      "group_ingredients": [
+        "비오틴고함량",
+        "판토텐산칼슘",
+        "MSM황",
+        "L시스테인",
+        "메티오닌"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "비오틴고함량"
+    },
+    "건강기능식품성분_그룹18": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹18",
+      "group_ingredients": [
+        "해양콜라겐",
+        "케라틴",
+        "실리카",
+        "아연피콜리네이트",
+        "철분비스글리시네이트"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "해양콜라겐"
+    },
+    "건강기능식품성분_그룹19": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹19",
+      "group_ingredients": [
+        "구리펩타이드",
+        "맥주효모",
+        "검은콩추출물",
+        "하수오추출물",
+        "쏘팔메토추출물"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "구리펩타이드"
+    },
+    "건강기능식품성분_그룹20": {
+      "avg_score": 1.3,
+      "min_value": 0.82539,
+      "max_value": 2.12698,
+      "data_points": 5,
+      "values": [
+        1.74603,
+        0.82539,
+        2.12698,
+        0.95238,
+        0.98412
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 0.82539,
+        "max_value": 2.12698,
+        "avg_value": 1.3,
+        "std_dev": 0.58,
+        "volatility": 0.434,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 5.3,
+        "trend_strength": "보통",
+        "trend_slope": -0.14
+      },
+      "priority_score": 29,
+      "rank": 4,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹20",
+      "group_ingredients": [
+        "호박씨추출물",
+        "은행잎추출물",
+        "인삼추출물",
+        "로즈마리추출물",
+        "어성초추출물"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "호박씨추출물"
+    },
+    "건강기능식품성분_그룹21": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹21",
+      "group_ingredients": [
+        "멜라토닌",
+        "L테아닌",
+        "감마아미노부티르산",
+        "트립토판",
+        "히드록시트립토판"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "멜라토닌"
+    },
+    "건강기능식품성분_그룹22": {
+      "avg_score": 48.7,
+      "min_value": 26.31578,
+      "max_value": 100,
+      "data_points": 4,
+      "values": [
+        26.31578,
+        26.31578,
+        42.10526,
+        100
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 26.31578,
+        "max_value": 100,
+        "avg_value": 48.7,
+        "std_dev": 35.01,
+        "volatility": 0.719,
+        "data_points": 4,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 170.0,
+        "trend_strength": "강함",
+        "trend_slope": 23.684
+      },
+      "priority_score": 53,
+      "rank": 1,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹22",
+      "group_ingredients": [
+        "발레리안추출물",
+        "카모마일추출물",
+        "패션플라워추출물",
+        "홉추출물",
+        "레몬밤추출물"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "발레리안추출물"
+    },
+    "건강기능식품성분_그룹23": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹23",
+      "group_ingredients": [
+        "아쉬와간다추출물",
+        "로디올라추출물",
+        "홍경천추출물",
+        "글리신",
+        "라벤더추출물"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "아쉬와간다추출물"
+    },
+    "건강기능식품성분_그룹24": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹24",
+      "group_ingredients": [
+        "목련껍질추출물",
+        "대추추출물",
+        "산조인추출물",
+        "감태추출물",
+        "테아닌복합체"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "목련껍질추출물"
+    },
+    "건강기능식품성분_그룹25": {
+      "avg_score": 16.2,
+      "min_value": 5.0505,
+      "max_value": 22.51082,
+      "data_points": 5,
+      "values": [
+        16.59451,
+        22.51082,
+        20.63492,
+        16.01731,
+        5.0505
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 5.0505,
+        "max_value": 22.51082,
+        "avg_value": 16.2,
+        "std_dev": 6.78,
+        "volatility": 0.42,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -28.9,
+        "trend_strength": "강함",
+        "trend_slope": -2.958
+      },
+      "priority_score": 30,
+      "rank": 2,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹25",
+      "group_ingredients": [
+        "오메가3DHA",
+        "은행잎표준화추출물",
+        "바코파추출물",
+        "라이온스메인",
+        "알파GPC"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "오메가3DHA"
+    },
+    "건강기능식품성분_그룹26": {
+      "avg_score": 69.5,
+      "min_value": 26.63316,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        65.82914,
+        81.40703,
+        100,
+        73.86934,
+        26.63316
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 26.63316,
+        "max_value": 100,
+        "avg_value": 69.5,
+        "std_dev": 27.12,
+        "volatility": 0.39,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -9.2,
+        "trend_strength": "보통",
+        "trend_slope": -8.593
+      },
+      "priority_score": 61,
+      "rank": 1,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹26",
+      "group_ingredients": [
+        "시티콜린",
+        "아세틸L카르니틴",
+        "L티로신",
+        "디메틸아미노에탄올",
+        "카페인무수물"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "시티콜린"
+    },
+    "건강기능식품성분_그룹27": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹27",
+      "group_ingredients": [
+        "테아크린",
+        "루테인",
+        "제아잔틴",
+        "빌베리추출물",
+        "페퍼민트추출물"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "테아크린"
+    },
+    "건강기능식품성분_그룹28": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹28",
+      "group_ingredients": [
+        "인지질복합체",
+        "피롤로퀴놀린퀴논",
+        "CDP콜린",
+        "브레인펙터",
+        "포스파티딜에탄올아민"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "인지질복합체"
+    },
+    "건강기능식품성분_그룹29": {
+      "avg_score": 27.2,
+      "min_value": 12.36715,
+      "max_value": 36.60732,
+      "data_points": 5,
+      "values": [
+        28.58593,
+        28.87023,
+        29.3373,
+        36.60732,
+        12.36715
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 12.36715,
+        "max_value": 36.60732,
+        "avg_value": 27.2,
+        "std_dev": 8.91,
+        "volatility": 0.328,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -9.1,
+        "trend_strength": "보통",
+        "trend_slope": -2.47
+      },
+      "priority_score": 42,
+      "rank": 2,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹29",
+      "group_ingredients": [
+        "코엔자임Q10",
+        "환원글루타티온",
+        "알파리포산",
+        "레스베라트롤",
+        "아스타잔틴"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "코엔자임Q10"
+    },
+    "건강기능식품성분_그룹30": {
+      "avg_score": 0.4,
+      "min_value": 0.2767,
+      "max_value": 0.5534,
+      "data_points": 4,
+      "values": [
+        0.5534,
+        0.2767,
+        0.5534,
+        0.2767
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.2767,
+        "max_value": 0.5534,
+        "avg_value": 0.4,
+        "std_dev": 0.16,
+        "volatility": 0.385,
+        "data_points": 4,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 0.0,
+        "trend_strength": "약함",
+        "trend_slope": -0.055
+      },
+      "priority_score": 29,
+      "rank": 4,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹30",
+      "group_ingredients": [
+        "리코펜",
+        "베타카로틴",
+        "NAD플러스",
+        "니코틴아마이드모노뉴클레오타이드",
+        "니코틴아마이드리보사이드"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "리코펜"
+    },
+    "건강기능식품성분_그룹31": {
+      "avg_score": 80.3,
+      "min_value": 33.16878,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        90.17693,
+        78.75644,
+        100,
+        99.32331,
+        33.16878
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 33.16878,
+        "max_value": 100,
+        "avg_value": 80.3,
+        "std_dev": 27.71,
+        "volatility": 0.345,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -8.3,
+        "trend_strength": "보통",
+        "trend_slope": -9.345
+      },
+      "priority_score": 68,
+      "rank": 1,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹31",
+      "group_ingredients": [
+        "스페르미딘",
+        "피세틴",
+        "쿼세틴",
+        "에피갈로카테킨갈레이트",
+        "커큐민"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "스페르미딘"
+    },
+    "건강기능식품성분_그룹32": {
+      "avg_score": 9.2,
+      "min_value": 3.70698,
+      "max_value": 11.9469,
+      "data_points": 5,
+      "values": [
+        9.64601,
+        9.80334,
+        11.9469,
+        11.11111,
+        3.70698
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 3.70698,
+        "max_value": 11.9469,
+        "avg_value": 9.2,
+        "std_dev": 3.24,
+        "volatility": 0.35,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -8.3,
+        "trend_strength": "보통",
+        "trend_slope": -1.057
+      },
+      "priority_score": 32,
+      "rank": 3,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹32",
+      "group_ingredients": [
+        "피크노제놀",
+        "포도씨추출물",
+        "석류추출물",
+        "아사이베리",
+        "엘더베리"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "피크노제놀"
+    },
+    "건강기능식품성분_그룹33": {
+      "avg_score": 4.2,
+      "min_value": 1.73646,
+      "max_value": 5.15368,
+      "data_points": 5,
+      "values": [
+        4.1508,
+        5.10725,
+        4.96796,
+        5.15368,
+        1.73646
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 1.73646,
+        "max_value": 5.15368,
+        "avg_value": 4.2,
+        "std_dev": 1.45,
+        "volatility": 0.343,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -14.6,
+        "trend_strength": "보통",
+        "trend_slope": -0.478
+      },
+      "priority_score": 29,
+      "rank": 4,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹33",
+      "group_ingredients": [
+        "콜라겐펩타이드",
+        "히알루론산",
+        "세라마이드",
+        "엘라스틴",
+        "피쉬콜라겐"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "콜라겐펩타이드"
+    },
+    "건강기능식품성분_그룹34": {
+      "avg_score": 80.7,
+      "min_value": 29.27191,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        100,
+        92.12481,
+        97.02823,
+        85.14115,
+        29.27191
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 29.27191,
+        "max_value": 100,
+        "avg_value": 80.7,
+        "std_dev": 29.3,
+        "volatility": 0.363,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -26.6,
+        "trend_strength": "강함",
+        "trend_slope": -14.844
+      },
+      "priority_score": 64,
+      "rank": 1,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹34",
+      "group_ingredients": [
+        "폴리포디움추출물",
+        "토마토추출물",
+        "로즈힙추출물",
+        "알로에베라추출물",
+        "병풀추출물"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "폴리포디움추출물"
+    },
+    "건강기능식품성분_그룹35": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹35",
+      "group_ingredients": [
+        "콜라겐부스터",
+        "엘라스틴펩타이드",
+        "비타민C에스터",
+        "선스크린팩터",
+        "스킨화이트닝"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "콜라겐부스터"
+    },
+    "건강기능식품성분_그룹36": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹36",
+      "group_ingredients": [
+        "피부재생인자",
+        "콜라겐트리펩타이드",
+        "피부보습인자",
+        "안티에이징복합체",
+        "피부광채인자"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "피부재생인자"
+    },
+    "건강기능식품성분_그룹37": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹37",
+      "group_ingredients": [
+        "밀크씨슬추출물",
+        "가르시니아추출물",
+        "크레아틴모노하이드레이트",
+        "베타알라닌",
+        "분지쇄아미노산"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "밀크씨슬추출물"
+    },
+    "건강기능식품성분_그룹38": {
+      "avg_score": 73.8,
+      "min_value": 29.74061,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        77.86775,
+        75.38648,
+        85.92647,
+        100,
+        29.74061
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 29.74061,
+        "max_value": 100,
+        "avg_value": 73.8,
+        "std_dev": 26.43,
+        "volatility": 0.358,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -6.2,
+        "trend_strength": "보통",
+        "trend_slope": -7.164
+      },
+      "priority_score": 65,
+      "rank": 1,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹38",
+      "group_ingredients": [
+        "베타히드록시베타메틸부티레이트",
+        "L아르기닌",
+        "L시트룰린",
+        "카르노신",
+        "베르베린"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "베타히드록시베타메틸부티레이트"
+    },
+    "건강기능식품성분_그룹39": {
+      "avg_score": 0.3,
+      "min_value": 0.28105,
+      "max_value": 0.28105,
+      "data_points": 2,
+      "values": [
+        0.28105,
+        0.28105
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 0.28105,
+        "max_value": 0.28105,
+        "avg_value": 0.3,
+        "std_dev": 0.0,
+        "volatility": 0.0,
+        "data_points": 2,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 0.0,
+        "trend_strength": "약함",
+        "trend_slope": 0.0
+      },
+      "priority_score": 40,
+      "rank": 4,
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹39",
+      "group_ingredients": [
+        "크롬피콜리네이트",
+        "바나바잎추출물",
+        "시나몬추출물",
+        "아티초크추출물",
+        "민들레추출물"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "크롬피콜리네이트"
+    },
+    "건강기능식품성분_그룹40": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강기능식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강기능식품성분_그룹40",
+      "group_ingredients": [
+        "크랜베리추출물",
+        "D만노스",
+        "베타시토스테롤",
+        "관절건강복합체",
+        "면역강화복합체"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "크랜베리추출물"
+    }
+  },
+  "total_groups": 40,
+  "successful_groups": 40,
+  "expansion_type": "ingredient",
+  "expansion_summary": {
+    "total_groups": 40,
+    "successful_groups": 40,
+    "expansion_type": "ingredient",
+    "group_distribution": "structured",
+    "has_data_field": true
+  },
+  "original_keyword": "건강기능식품성분",
+  "metadata": {
+    "api_module": "naver_datalab",
+    "service_type": "datalab",
+    "collection_method": "ingredient_expansion",
+    "timestamp": 1755663261.1651099,
+    "group_count": 40,
+    "search_time": "2025-08-20T13:14:21.165134",
+    "query_type": "keyword",
+    "keyword": "건강기능식품성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-20\\20250820_131421_naver_datalab_건강기능식품성분.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 1.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

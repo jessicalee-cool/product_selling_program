@@ -1,0 +1,126 @@
+{
+  "keyword": "화장품 위탁판매 성공",
+  "categories": [],
+  "mapping": {
+    "category_id": "50000002_skincare",
+    "confidence": 1.0,
+    "demographics": {
+      "주요연령대": [
+        "20대",
+        "30대",
+        "40대"
+      ],
+      "주요성별": "공통",
+      "보조연령대": [],
+      "보조성별": "",
+      "age_codes": {
+        "20대": [
+          "3",
+          "4"
+        ],
+        "30대": [
+          "5",
+          "6"
+        ],
+        "40대": [
+          "7",
+          "8"
+        ]
+      },
+      "advanced_metrics": {
+        "소득수준": "중",
+        "교육수준": "대졸이상",
+        "관심사": [
+          "일반"
+        ],
+        "구매빈도": "분기당 1회",
+        "평균지출": 100000
+      },
+      "category_id": "50000002_skincare"
+    },
+    "price_range": {
+      "price_category": "중가",
+      "typical_range": {
+        "min": 10000,
+        "max": 100000,
+        "median": 40000
+      },
+      "sub_ranges": {
+        "보급형": {
+          "range": "₩10,000~₩30,000",
+          "min": 10000,
+          "max": 30000
+        },
+        "중급형": {
+          "range": "₩30,001~₩70,000",
+          "min": 30001,
+          "max": 70000
+        },
+        "프리미엄": {
+          "range": "₩70,001~",
+          "min": 70001,
+          "max": null
+        }
+      },
+      "trending": "상승",
+      "price_category_info": {
+        "range": "₩50,001~₩200,000",
+        "min": 50001,
+        "max": 200000,
+        "display_name": "5만원~20만원",
+        "api_parameter": "50001:200000"
+      },
+      "category_id": "50000002_skincare",
+      "api_parameter": "50001:200000"
+    },
+    "search_config": {
+      "sort": "date",
+      "filter": "medium",
+      "item_count": 50,
+      "demographics": {
+        "gender": "f",
+        "age": [
+          "20",
+          "30",
+          "40",
+          "50"
+        ]
+      },
+      "api_parameters": {
+        "pageable": true,
+        "display": 50,
+        "start": 1,
+        "sort": "date",
+        "filter": ""
+      },
+      "advanced_options": {
+        "exclude_keywords": [
+          "가품",
+          "모조품",
+          "샘플"
+        ],
+        "minimum_price": 5000,
+        "maximum_price": 500000,
+        "include_shipping": true,
+        "include_reviews": true,
+        "popularity_threshold": 70
+      },
+      "category_id": "50000002_skincare",
+      "search_type": "화장품(여성용)"
+    }
+  },
+  "collection_time": "2025-05-29T10:41:01.665580",
+  "total_categories": 0,
+  "mapping_confidence": 1.0,
+  "metadata": {
+    "search_time": "2025-05-29T10:41:01.665654",
+    "query_type": "keyword",
+    "keyword": "화장품 위탁판매 성공",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\category\\2025-05-29\\20250529_104101_naver_category_화장품_위탁판매_성공.json",
+    "data_type": "category"
+  },
+  "api_module": "category",
+  "service_type": "category"
+}

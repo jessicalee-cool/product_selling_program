@@ -1,0 +1,34 @@
+{
+  "default_collector": {
+    "max_results": 100,
+    "search_types": ["web", "blog", "cafe"],
+    "sort": "accuracy",
+    "display_count": 50,
+    "cache_ttl_hours": 24
+  },
+  "enhanced_collector": {
+    "max_results": 500,
+    "search_types": ["web", "blog", "cafe", "image", "vclip", "doc"],
+    "sort": "recency",
+    "display_count": 50,
+    "cache_ttl_hours": 24,
+    "content_extraction": {
+      "enabled": true,
+      "max_depth": 2,
+      "exclude_domains": ["example.com"]
+    },
+    "keyword_analysis": {
+      "enabled": true,
+      "min_frequency": 3,
+      "max_keywords": 50
+    },
+    "metadata_extraction": {
+      "enabled": true
+    },
+    "local_search": {
+      "enabled": true,
+      "radius": 5000,
+      "category_group_code": ""
+    }
+  }
+}

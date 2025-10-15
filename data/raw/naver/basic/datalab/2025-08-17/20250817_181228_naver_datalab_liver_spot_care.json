@@ -1,0 +1,41 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "message": "확산 타입 미감지"
+  },
+  "success": true,
+  "results": {
+    "liver_spot_care": {
+      "avg_score": 0,
+      "rank": 1,
+      "error": "데이터 없음"
+    }
+  },
+  "search_volume_comparison": {
+    "liver_spot_care": {
+      "avg_score": 0,
+      "rank": 1,
+      "error": "데이터 없음"
+    }
+  },
+  "ranking_summary": [],
+  "metadata": {
+    "keywords": [
+      "liver_spot_care"
+    ],
+    "period": "2025-07-06 ~ 2025-08-17",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-17T18:12:28.150325",
+    "search_time": "2025-08-17T18:12:28.150479",
+    "query_type": "keyword",
+    "keyword": "liver_spot_care",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-17\\20250817_181228_naver_datalab_liver_spot_care.json",
+    "data_type": "datalab"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

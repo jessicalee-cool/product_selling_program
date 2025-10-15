@@ -1,0 +1,276 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "환율",
+      "keywords": [
+        "환율"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 77.96791
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 80.76587
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 87.43689
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 74.66244
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 56.93245
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 75.93634
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 84.29173
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 93.86414
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 94.88567
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 90.22308
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 92.81123
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 99.27136
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 94.29235
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 80.41733
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 82.04586
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 83.06983
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 81.92991
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 85.34151
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 68.0889
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 74.42184
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 73.83879
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 78.3212
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 67.83413
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 72.38127
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 100
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 88.78751
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 83.94022
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 81.41924
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 89.60955
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 85.12617
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 79.38431
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 83.03022
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 84.1121
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 85.44248
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 84.85879
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 73.46747
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 72.60966
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 69.09169
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 71.41827
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 60.61679
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 69.28295
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 70.15335
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 72.59235
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 64.26011
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 72.62818
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 90.5171
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 81.47029
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 75.18562
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 69.47201
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 72.11401
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 73.69141
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 65.1685
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 54.95475
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    },
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:13:39.559057",
+    "query_type": "keyword",
+    "keyword": "환율",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_환율.json",
+    "api_module": "trend",
+    "safe_keyword": "환율",
+    "collected_at": "2025-07-29T22:13:39.559470",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

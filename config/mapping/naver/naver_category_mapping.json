@@ -1,0 +1,322 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-05-07",
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2025-05-07",
+      "description": "네이버 카테고리 매핑 파일 최초 생성 - 플랫폼별 분리 마스터 플랜 적용"
+    }
+  ],
+  "naver_to_kakao": {
+    "패션의류": {
+      "id": "fashion_clothing",
+      "kakao_id": "fashion_clothes",
+      "confidence": 1.0,
+      "subcategories": {
+        "여성의류": {
+          "id": "women_clothing",
+          "kakao_id": "women_fashion",
+          "confidence": 1.0
+        },
+        "남성의류": {
+          "id": "men_clothing",
+          "kakao_id": "men_fashion",
+          "confidence": 1.0
+        }
+      }
+    },
+    "패션잡화": {
+      "id": "fashion_accessories",
+      "kakao_id": "fashion_acc",
+      "confidence": 1.0,
+      "subcategories": {
+        "가방": {
+          "id": "bags",
+          "kakao_id": "bag",
+          "confidence": 1.0
+        },
+        "신발": {
+          "id": "shoes",
+          "kakao_id": "shoes",
+          "confidence": 1.0
+        }
+      }
+    },
+    "화장품/미용": {
+      "id": "50000002_skincare",
+      "kakao_id": "beauty",
+      "confidence": 1.0,
+      "keywords": ["화장품", "미용", "뷰티", "스킨케어", "메이크업", "cosmetics"],
+      "subcategories": {
+        "스킨케어": {
+          "id": "50000002_skincare",
+          "kakao_id": "skin_care",
+          "confidence": 1.0,
+          "keywords": ["스킨케어", "스킨", "피부관리", "토너", "세럼", "크림"]
+        },
+        "메이크업": {
+          "id": "50000002_makeup", 
+          "kakao_id": "makeup",
+          "confidence": 1.0,
+          "keywords": ["메이크업", "화장", "립스틱", "파운데이션", "아이섀도"]
+        }
+      }
+    },
+    "디지털": {
+      "id": "digital",
+      "kakao_id": "digital",
+      "confidence": 1.0,
+      "subcategories": {
+        "스마트폰": {
+          "id": "smartphones",
+          "kakao_id": "smartphone",
+          "confidence": 1.0
+        },
+        "태블릿": {
+          "id": "tablets",
+          "kakao_id": "tablet",
+          "confidence": 1.0
+        }
+      }
+    },
+    "가구/인테리어": {
+      "id": "furniture_interior",
+      "kakao_id": "home_interior",
+      "confidence": 0.9,
+      "subcategories": {
+        "소파": {
+          "id": "sofas",
+          "kakao_id": "sofa",
+          "confidence": 1.0
+        },
+        "침대": {
+          "id": "beds",
+          "kakao_id": "bed",
+          "confidence": 1.0
+        }
+      }
+    }
+  },
+  "naver_to_google": {
+    "패션의류": {
+      "id": "fashion_clothing",
+      "google_id": "apparel",
+      "confidence": 0.95,
+      "subcategories": {
+        "여성의류": {
+          "id": "women_clothing",
+          "google_id": "womens_clothes",
+          "confidence": 0.95
+        },
+        "남성의류": {
+          "id": "men_clothing",
+          "google_id": "mens_clothes",
+          "confidence": 0.95
+        }
+      }
+    },
+    "패션잡화": {
+      "id": "fashion_accessories",
+      "google_id": "accessories",
+      "confidence": 0.9,
+      "subcategories": {
+        "가방": {
+          "id": "bags",
+          "google_id": "handbags",
+          "confidence": 0.95
+        },
+        "신발": {
+          "id": "shoes",
+          "google_id": "footwear",
+          "confidence": 0.95
+        }
+      }
+    },
+    "화장품/미용": {
+      "id": "50000002_skincare",
+      "google_id": "beauty_products",
+      "confidence": 0.95,
+      "keywords": ["화장품", "미용", "뷰티", "스킨케어", "메이크업", "cosmetics"],
+      "subcategories": {
+        "스킨케어": {
+          "id": "50000002_skincare",
+          "google_id": "skin_care",
+          "confidence": 1.0,
+          "keywords": ["스킨케어", "스킨", "피부관리", "토너", "세럼", "크림"]
+        },
+        "메이크업": {
+          "id": "50000002_makeup",
+          "google_id": "cosmetics",
+          "confidence": 0.95,
+          "keywords": ["메이크업", "화장", "립스틱", "파운데이션", "아이섀도"]
+        }
+      }
+    },
+    "디지털": {
+      "id": "digital",
+      "google_id": "electronics",
+      "confidence": 0.9,
+      "subcategories": {
+        "스마트폰": {
+          "id": "smartphones",
+          "google_id": "cell_phones",
+          "confidence": 0.95
+        },
+        "태블릿": {
+          "id": "tablets",
+          "google_id": "tablets",
+          "confidence": 1.0
+        }
+      }
+    },
+    "가구/인테리어": {
+      "id": "furniture_interior",
+      "google_id": "home_garden",
+      "confidence": 0.85,
+      "subcategories": {
+        "소파": {
+          "id": "sofas",
+          "google_id": "sofas",
+          "confidence": 1.0
+        },
+        "침대": {
+          "id": "beds",
+          "google_id": "beds",
+          "confidence": 1.0
+        }
+      }
+    }
+  },
+  "kakao_to_naver": {
+    "fashion_clothes": {
+      "id": "fashion_clothes",
+      "naver_id": "패션의류",
+      "confidence": 1.0,
+      "subcategories": {
+        "women_fashion": {
+          "id": "women_fashion",
+          "naver_id": "여성의류",
+          "confidence": 1.0
+        },
+        "men_fashion": {
+          "id": "men_fashion",
+          "naver_id": "남성의류",
+          "confidence": 1.0
+        }
+      }
+    },
+    "fashion_acc": {
+      "id": "fashion_acc",
+      "naver_id": "패션잡화",
+      "confidence": 1.0,
+      "subcategories": {
+        "bag": {
+          "id": "bag",
+          "naver_id": "가방",
+          "confidence": 1.0
+        },
+        "shoes": {
+          "id": "shoes",
+          "naver_id": "신발",
+          "confidence": 1.0
+        }
+      }
+    },
+    "beauty": {
+      "id": "beauty",
+      "naver_id": "화장품/미용",
+      "confidence": 1.0,
+      "subcategories": {
+        "skin_care": {
+          "id": "skin_care",
+          "naver_id": "스킨케어",
+          "confidence": 1.0
+        },
+        "makeup": {
+          "id": "makeup",
+          "naver_id": "메이크업",
+          "confidence": 1.0
+        }
+      }
+    }
+  },
+  "google_to_naver": {
+    "apparel": {
+      "id": "apparel",
+      "naver_id": "패션의류",
+      "confidence": 0.95,
+      "subcategories": {
+        "womens_clothes": {
+          "id": "womens_clothes",
+          "naver_id": "여성의류",
+          "confidence": 0.95
+        },
+        "mens_clothes": {
+          "id": "mens_clothes",
+          "naver_id": "남성의류",
+          "confidence": 0.95
+        }
+      }
+    },
+    "accessories": {
+      "id": "accessories",
+      "naver_id": "패션잡화",
+      "confidence": 0.9,
+      "subcategories": {
+        "handbags": {
+          "id": "handbags",
+          "naver_id": "가방",
+          "confidence": 0.95
+        },
+        "footwear": {
+          "id": "footwear",
+          "naver_id": "신발",
+          "confidence": 0.95
+        }
+      }
+    },
+    "beauty_products": {
+      "id": "beauty_products",
+      "naver_id": "화장품/미용",
+      "confidence": 0.95,
+      "subcategories": {
+        "skin_care": {
+          "id": "skin_care",
+          "naver_id": "스킨케어",
+          "confidence": 1.0
+        },
+        "cosmetics": {
+          "id": "cosmetics",
+          "naver_id": "메이크업",
+          "confidence": 0.95
+        }
+      }
+    }
+  },
+  "naver_specific": {
+    "category_id_format": "numeric",
+    "subcategory_id_format": "parent_id_text",
+    "category_separator": "_",
+    "mapping_update_schedule": "monthly",
+    "auto_mapping_generation": true,
+    "confidence_threshold": 0.7,
+    "mapping_validation": {
+      "enabled": true,
+      "validation_frequency": "weekly",
+      "validation_method": "api_verification"
+    }
+  },
+  "metadata": {
+    "platform": "naver",
+    "mapped_platforms": ["kakao", "google"],
+    "total_mappings": {
+      "naver_to_kakao": 5,
+      "naver_to_google": 5,
+      "kakao_to_naver": 3,
+      "google_to_naver": 3
+    },
+    "creator": "구매대행분석 시스템",
+    "update_schedule": "monthly"
+  }
+}

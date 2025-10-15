@@ -1,0 +1,57 @@
+{
+  "startDate": "2025-06-30",
+  "endDate": "2025-08-05",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "제초제",
+      "keywords": [
+        "제초제"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 87.66894
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 62.38945
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 78.39145
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 65.96028
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 10.41214
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-08-05T17:32:31.446672",
+    "query_type": "keyword",
+    "keyword": "제초제",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-05\\20250805_173231_naver_trend_제초제.json",
+    "data_type": "trend"
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

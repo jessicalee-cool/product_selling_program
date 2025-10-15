@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "results": [
+    "가맹점",
+    "사업",
+    "사업아이템",
+    "사업자금",
+    "소상공인",
+    "스타트업",
+    "액셀러레이터",
+    "온라인사업",
+    "인큐베이터",
+    "자영업",
+    "창업",
+    "창업교육",
+    "창업대출",
+    "창업방법",
+    "창업아이템",
+    "창업자금",
+    "창업정보",
+    "창업지원",
+    "투자유치",
+    "프랜차이즈"
+  ],
+  "startDate": null,
+  "endDate": null,
+  "expansion_type": "keyword_expansion",
+  "expansion_summary": {
+    "total_groups": 4,
+    "expansion_type": "keyword_expansion",
+    "has_data_field": true,
+    "group_distribution": "structured"
+  },
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "창업",
+    "expanded_count": 20,
+    "group_count": 4,
+    "group_size": 5,
+    "expansion_method": "config.paths.current_affairs_loader",
+    "structure_unified": "ingredient_compatible"
+  },
+  "group_results": {
+    "창업_그룹1": {
+      "keywords": [
+        "가맹점",
+        "사업",
+        "사업아이템",
+        "사업자금",
+        "소상공인"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        "가맹점",
+        "사업",
+        "사업아이템",
+        "사업자금",
+        "소상공인"
+      ]
+    },
+    "창업_그룹2": {
+      "keywords": [
+        "스타트업",
+        "액셀러레이터",
+        "온라인사업",
+        "인큐베이터",
+        "자영업"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        "스타트업",
+        "액셀러레이터",
+        "온라인사업",
+        "인큐베이터",
+        "자영업"
+      ]
+    },
+    "창업_그룹3": {
+      "keywords": [
+        "창업",
+        "창업교육",
+        "창업대출",
+        "창업방법",
+        "창업아이템"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        "창업",
+        "창업교육",
+        "창업대출",
+        "창업방법",
+        "창업아이템"
+      ]
+    },
+    "창업_그룹4": {
+      "keywords": [
+        "창업자금",
+        "창업정보",
+        "창업지원",
+        "투자유치",
+        "프랜차이즈"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        "창업자금",
+        "창업정보",
+        "창업지원",
+        "투자유치",
+        "프랜차이즈"
+      ]
+    }
+  },
+  "metadata": {
+    "source": "naver",
+    "type": "datalab_search",
+    "timestamp": 1754129294.669051,
+    "successful_groups": 4,
+    "structure": "ingredient_unified",
+    "compatibility": "100%",
+    "search_time": "2025-08-02T19:08:14.669066",
+    "query_type": "keyword",
+    "keyword": "창업",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-02\\20250802_190814_naver_datalab_창업.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

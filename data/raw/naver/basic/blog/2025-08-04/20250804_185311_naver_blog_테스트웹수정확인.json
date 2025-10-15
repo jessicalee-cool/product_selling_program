@@ -1,0 +1,821 @@
+{
+  "lastBuildDate": "Mon, 04 Aug 2025 18:53:12 +0900",
+  "total": 52000,
+  "start": 1,
+  "display": 100,
+  "items": [
+    {
+      "title": "웹사이트 <b>테스트</b>로 성능 <b>확인</b>해볼까요",
+      "link": "https://blog.naver.com/zzang2zzang2e/223731495565",
+      "description": "웹사이트 <b>테스트</b>로 성능 <b>확인</b>해볼까요 웹사이트 <b>테스트</b>의 중요성 온라인 환경에서 사용자 경험은... 예를 들어, 특정 페이지에서 사용자들이 쉽게 이탈한다면 그 원인을 파악하고 <b>수정</b>할 수 있는 기회가 생기는... ",
+      "bloggername": "짱짱이",
+      "bloggerlink": "blog.naver.com/zzang2zzang2e",
+      "postdate": "20250120"
+    },
+    {
+      "title": "홈페이지 <b>수정</b>, 더 나은 웹사이트를 위한 필수 과정",
+      "link": "https://blog.naver.com/mrtywipo085p9/223928949063",
+      "description": "최신 <b>웹</b> 디자인 트렌드를 반영하거나, 고객이 선호하는 스타일로 <b>수정</b>하는 것이 중요합니다. 5.... 셋째, <b>수정</b> 후 <b>테스트</b>를 해야 합니다. <b>수정</b>한 홈페이지가 제대로 작동하는지, 모든 링크가 정상인지 <b>확인</b>하는... ",
+      "bloggername": "mrtywipo085p9님의 블로그",
+      "bloggerlink": "blog.naver.com/mrtywipo085p9",
+      "postdate": "20250710"
+    },
+    {
+      "title": "웹사이트 <b>테스트</b> 쉽게 이해하기 함께 알아봅시다",
+      "link": "https://blog.naver.com/itteminfo/223944867937",
+      "description": "파악하고 <b>수정</b>하는 과정이 얼마나 중요한지 다시 한번 느꼈어요. 마지막으로, <b>테스트</b> 후에는 반드시 다시 한 번 검증하는 절차를 통해 문제를 완벽히 해결했는지 <b>확인</b>하는 것이 필수라는 점도 알게 되었어요.... ",
+      "bloggername": "온세상 꿀 정보 모아",
+      "bloggerlink": "blog.naver.com/itteminfo",
+      "postdate": "20250724"
+    },
+    {
+      "title": "추천 Responsive Viewer로 뷰포트 반응형 <b>웹</b> <b>테스트</b>하기",
+      "link": "https://blog.naver.com/jejesis/223827135590",
+      "description": "CSS Grid / Flexbox 레이아웃 <b>테스트 웹</b> 개발에서는 display: flex 또는 grid 기반 레이아웃을 사용하는데, 이것들이 해상도별로 어떻게 재배치되는지 <b>확인</b>하려면 다중 창 <b>테스트</b>가 필수입니다. Responsive... ",
+      "bloggername": "받아가는 바다",
+      "bloggerlink": "blog.naver.com/jejesis",
+      "postdate": "20250409"
+    },
+    {
+      "title": "인증_웹로그인<b>테스트</b>IP설정 #고객사례_타이티팜리마스터",
+      "link": "https://blog.naver.com/hiveplatform/223954937137",
+      "description": "메뉴에서 <b>확인</b>할 수 있습니다. [그림1] <b>웹</b> 로그인 <b>테스트</b> IP 설정 메뉴 화면 ☑️ Hive SDK v4 Unity... 시 <b>웹</b> 뷰 스크롤이 되지 않도록 <b>수정</b>하는 등 여러 문제를 해결하였습니다. 자세한 내용은 아래의 각... ",
+      "bloggername": "Hive Platform",
+      "bloggerlink": "blog.naver.com/hiveplatform",
+      "postdate": "20250801"
+    },
+    {
+      "title": "<b>웹</b> 서버 구성 및 <b>웹</b> 페이지 연결 <b>테스트</b>하기 | 아마존 웹서비스",
+      "link": "https://blog.naver.com/infopub/223240707908",
+      "description": "2대의 <b>웹</b> 서버를 생성하고 로드 밸런스 <b>테스트</b>를 위한 <b>웹</b> 페이지를 작성합니다. 이후 ELB를... sudo yum install httpd sudo Services httpd start 11 인스턴스의 퍼블릭 DNS를 <b>확인</b> 후 <b>웹</b> 브라우저로 <b>웹</b>... ",
+      "bloggername": "IT 서적의 명가",
+      "bloggerlink": "blog.naver.com/infopub",
+      "postdate": "20231019"
+    },
+    {
+      "title": "HTML,CSS,JS 웹페이지 실시간 <b>테스트</b> 방법: 온라인 HTML... ",
+      "link": "https://blog.naver.com/catives/223880100852",
+      "description": "HTML, CSS, JavaScript를 지원하며, 코드 <b>수정</b> 시 실시간으로 결과물을 보여주며, 라이브러리를... HTML과 JavaScript 코드를 실시간으로 <b>테스트</b>하고 결과를 바로 <b>확인</b>할 수 있도록 지원. https... ",
+      "bloggername": "나는최고니까",
+      "bloggerlink": "blog.naver.com/catives",
+      "postdate": "20250527"
+    },
+    {
+      "title": "로고 제작 과정 4. <b>테스트</b> 및 최종 <b>수정</b>",
+      "link": "https://blog.naver.com/jyt7153/223862256194",
+      "description": "<b>확인</b> ＊반응형 <b>웹</b> 디자인 <b>확인</b>: 로고가 화면 크기에 따라 올바르게 조정되는지 점검 로고 제작 과정 4. <b>테스트</b> 및 최종 <b>수정</b> ＊다양한 브라우저에서 <b>테스트</b>: Chrome, Safari, Firefox, Edge 등에서 색상과 크기가... ",
+      "bloggername": "머니스노볼의 로고 디자인 이야기",
+      "bloggerlink": "blog.naver.com/jyt7153",
+      "postdate": "20250511"
+    },
+    {
+      "title": "Burp Suite, <b>웹</b> 보안 <b>테스트</b> 도구",
+      "link": "https://blog.naver.com/dreisechs/223863682162",
+      "description": "✔️ Repeater Repeater에서는 특정 요청을 반복적으로 <b>수정</b>해서 다시 보내고 결과 <b>확인</b>할 수... 여기서 Repeater로 로그인 요청을 보내면 ID나 비밀번호 값을 바꿔가며 반복 <b>테스트</b>할 수 있다.... ",
+      "bloggername": "!",
+      "bloggerlink": "blog.naver.com/dreisechs",
+      "postdate": "20250513"
+    },
+    {
+      "title": "단어 퀴즈 <b>테스트</b>, <b>웹</b> 개발 계획, GPT와 Claude와 함께라면... ",
+      "link": "https://blog.naver.com/puleunkls/223487596035",
+      "description": "문제를 직접 제작해서 올리면 <b>웹</b> 상에서 <b>테스트</b>를 진행할 수 있도록 하는 것, 더 나아가 학생... 개요 이 프로젝트는 XAMPP 환경에서 <b>웹</b> 페이지를 통해 다양한 유형의 문제를 풀고, 그 결과를 <b>확인</b> 및 분석할... ",
+      "bloggername": "푸른국어학원",
+      "bloggerlink": "blog.naver.com/puleunkls",
+      "postdate": "20240622"
+    },
+    {
+      "title": "웹사이트제작 비용 업체 선택과 실제 제작 후기 공유",
+      "link": "https://blog.naver.com/design_gaon_/223877916132",
+      "description": "웹사이트제작 비용 업체 견적 <b>확인</b>하기! 콘텐츠 <b>수정</b>에 대한 접근 권한이 단순한 문의로만... 개발은 디자인 시안이 확정된 후 시작되었으며, 최종 작업 전에 <b>테스트</b> 사이트에서 전체 흐름을 점검하였어요. 제작... ",
+      "bloggername": "미리네 HOME",
+      "bloggerlink": "blog.naver.com/design_gaon_",
+      "postdate": "20250526"
+    },
+    {
+      "title": "웹개발자는 무슨 일을 할까? 코딩으로 만드는 세상",
+      "link": "https://blog.naver.com/dalkishabet/223923853670",
+      "description": "웹상에서 <b>테스트</b>한 후 문제점을 <b>확인</b>하고 <b>수정</b>한다. 기존에 개발된 프로그램을 유지 및 보수한다.... 이에 따라 <b>웹</b> 관련 인력 수요가 증가할 것으로 보입니다. <b>웹</b> 이용 확대 홈네트워크를 통해 민원업무... ",
+      "bloggername": "꿈꾸는 행복한 교육",
+      "bloggerlink": "blog.naver.com/dalkishabet",
+      "postdate": "20250729"
+    },
+    {
+      "title": "바이브 코딩으로 나만의 웹과 앱을 개발하기",
+      "link": "https://blog.naver.com/jonathanshim/223952025516",
+      "description": "이른바 바이브 코딩이라고 일상 생활 언어로 명령어를 넣어 프로그램을 만들고, 세부 사항은 <b>수정</b>하... 결과를 <b>확인</b>할 수 있는 <b>테스트</b> 앱를 만들어 줘. 물어보는 문항은 아래 9가지 문항이고 각 문항에 대한... ",
+      "bloggername": "심정섭의 학군과 교육",
+      "bloggerlink": "blog.naver.com/jonathanshim",
+      "postdate": "20250730"
+    },
+    {
+      "title": "웹디자인학원 수업과 취업 준비 후기",
+      "link": "https://blog.naver.com/onlyyour486/223942163703",
+      "description": "웹디자인기능사 자격증 자격증 취득도 하나의 목표이기 때문에 시험 정보에 대해서도 꼼꼼히 <b>확인</b>했어... 그래서 레벨<b>테스트</b> 후에 수업을 듣게 되는데요. 덕분에 어려움 없이 공부를 할 수 있었던 것 같아요.... ",
+      "bloggername": "비타민의 무엇이든 기록하는 일상",
+      "bloggerlink": "blog.naver.com/onlyyour486",
+      "postdate": "20250722"
+    },
+    {
+      "title": "부스트캠프 <b>웹</b>・모바일에서... (+ 문제 해결력 <b>테스트</b> 꿀팁)",
+      "link": "https://blog.naver.com/boostcamp_official/223463594813",
+      "description": "만들어냈는지 <b>확인</b>할 수 있었습니다. 수료생의 이야기를 통해 부스트캠프 <b>웹</b>・모바일에서 &quot;나는 어떻게 성장할 수 있을지&quot; 그려 볼수 있길 바랍니다. :) - 문제 해결력 <b>테스트</b> 준비 꿀팁에 대한 내용도 있으니... ",
+      "bloggername": "boostcamp",
+      "bloggerlink": "blog.naver.com/boostcamp_official",
+      "postdate": "20240530"
+    },
+    {
+      "title": "웹사이트제작 비용 전문 업체와 제작 후기 절약 꿀팁",
+      "link": "https://blog.naver.com/dailyconnect/223880598709",
+      "description": "웹사이트제작 비용을 제공하는 업체의 견적을 <b>확인</b>하였어요. 콘텐츠 <b>수정</b>을 위한 접근 권한이 단순... 개발은 디자인 시안이 확정된 후 시작되었으며, 최종 작업 전에 <b>테스트</b> 사이트에서 전반적인 흐름을... ",
+      "bloggername": "뷰티 건강 꿀팁 모음",
+      "bloggerlink": "blog.naver.com/dailyconnect",
+      "postdate": "20250528"
+    },
+    {
+      "title": "때 거쳐야 하는 과정과 관련된 UX/UI 용어 - 4) <b>테스트</b> &amp; 개선",
+      "link": "https://blog.naver.com/iamstudybible/223785933349",
+      "description": "사용자의 실제 행동을 분석하고, 더 나은 경험을 제공하기 위해 지속적으로 <b>수정</b>하는 것이... &quot; &quot;로그인 없이 비회원 주문이 가능한지 <b>확인</b>해 보세요.&quot; 3. 사용자 모집 &amp; <b>테스트</b> 진행 실제 사용자(타겟... ",
+      "bloggername": "HYEOK",
+      "bloggerlink": "blog.naver.com/iamstudybible",
+      "postdate": "20250307"
+    },
+    {
+      "title": "웹사이트제작 업체 선택 기준과 실제 제작 과정 기록",
+      "link": "https://blog.naver.com/mtman001/223866509269",
+      "description": "맞는지를 <b>확인</b>할 수 있었다 또한 유지보수 가능 여부도 체크했다 제작이 완료된 이후 기본적인 보안 업데이트나 에러 <b>수정</b>이 가능한 구조인지 정기 유지관리를 지원하는지 여부가 실제 운영에서 큰 차이를... ",
+      "bloggername": "내 몸이 좋아하는 이야기",
+      "bloggerlink": "blog.naver.com/mtman001",
+      "postdate": "20250516"
+    },
+    {
+      "title": "웹사이트 사용자 경험(UX) <b>테스트</b> 방법",
+      "link": "https://blog.naver.com/hinsights/223539506143",
+      "description": "이를 통해 웹사이트가 사용자 친화적이고 접근 가능한지 <b>확인</b>할 수 있습니다. 사용자 경험을 향상시킴으로써, 고객의 만족도를 높이고 이탈률을 줄이는 데에 기여하게 됩니다. UX <b>테스트</b>의 주요 유형 UX... ",
+      "bloggername": "Hinsights",
+      "bloggerlink": "blog.naver.com/hinsights",
+      "postdate": "20240807"
+    },
+    {
+      "title": "커스텀 키보드 <b>웹</b> 소프트웨어 VIA 설정하기",
+      "link": "https://blog.naver.com/13_11_16a/223887028393",
+      "description": "이 설정에서는 키보드가 제대로 입력되는지 '<b>테스트</b>' 할 수 있는 항목이다. Reset Keyboard: 키보드... Varo Pastel V108 제품의 경우 전용프로그램 대신 VIA <b>웹</b> 소프트웨어를 통해 <b>수정</b>이 가능하기 때문에, 혹여... ",
+      "bloggername": "파푸리카",
+      "bloggerlink": "blog.naver.com/13_11_16a",
+      "postdate": "20250603"
+    },
+    {
+      "title": "코딩 1도 몰라도 웹앱 만든다고?! 바이브 코딩이면... ",
+      "link": "https://blog.naver.com/dhan0213/223902162787",
+      "description": "진행 ✅결과 <b>확인</b> ✅<b>테스트</b> 및 디버깅 (완성될때까지 반복) 체크포인트가 생성될때마다 비용을... &quot;Select&quot;를 선택한 후 화면에서 <b>수정</b>이 필요한 곳을 선택하여 즉시 <b>수정</b>할 수 있다. 바이브코딩... ",
+      "bloggername": "종이책을 좋아하는 개발자",
+      "bloggerlink": "blog.naver.com/dhan0213",
+      "postdate": "20250617"
+    },
+    {
+      "title": "반응형 웹사이트 제작비용 고려해야 할 주요 요소",
+      "link": "https://blog.naver.com/leemakrye/223827158511",
+      "description": "모든 기능을 각기 다른 화면 크기에서 동일하게 제공하려면, 추가적인 <b>테스트</b>와 <b>수정</b>을 거쳐야 한다.... 그래서 나는 희명웹에서 제공하는 유지보수 서비스에 대해서도 함께 <b>확인</b>했다. 서비스는 단순히 웹사이트... ",
+      "bloggername": "내 삶을 담는 공간",
+      "bloggerlink": "blog.naver.com/leemakrye",
+      "postdate": "20250409"
+    },
+    {
+      "title": "네이버 웹마스터 도구 설정",
+      "link": "https://blog.naver.com/playwebon/223880828292",
+      "description": "Google의 Mobile-Friendly <b>테스트</b> 도구로 <b>확인</b>해보는 것도 좋은 방법입니다.  정기적인 점검과 유지보수... 정기적으로 수집 현황을 점검하고, 누락된 페이지나 오류 페이지를 빠르게 <b>수정</b>하는 것이 검색... ",
+      "bloggername": "✅홈페이지제작 - 플레이웹⭐",
+      "bloggerlink": "blog.naver.com/playwebon",
+      "postdate": "20250531"
+    },
+    {
+      "title": "홈페이지 <b>수정</b>, 어렵고, 오류가 잦아 고민이라면? | 유지보수는... ",
+      "link": "https://blog.naver.com/freewebclub2001/223835639322",
+      "description": "업체인지 <b>확인</b>하세요! 홈페이지 제작 매스티지는 네이버에서도 <b>확인</b> 가능한 국내 최다 사이트... &quot; 경험이 많은 <b>웹</b> 퍼블리셔, 개발자, 보안 엔지니어로 구성된 전문 인력이 문제 진단부터 <b>수정</b>, <b>테스트</b>... ",
+      "bloggername": "[홈페이지제작]UX Expert MASSTIGE",
+      "bloggerlink": "blog.naver.com/freewebclub2001",
+      "postdate": "20250416"
+    },
+    {
+      "title": "웹사이트번역 많이 따져보고 결정해야 하는 이유",
+      "link": "https://blog.naver.com/gns_corp/223949441507",
+      "description": "준비가 끝난 사이트는 자체적으로 <b>테스트</b>를 진행하고 있습니다. 제대로 구동이 되는지 오타가 있어 <b>수정</b>이 필요한 곳은 없는지 <b>확인</b>을 합니다. 이러한 과정은 매우 중요하며 의뢰를 주신 모든 내용은... ",
+      "bloggername": "주식회사 지앤에스",
+      "bloggerlink": "blog.naver.com/gns_corp",
+      "postdate": "20250728"
+    },
+    {
+      "title": "데이터 보안을 강화하는 방법과 웹사이트 <b>수정</b>하기",
+      "link": "https://blog.naver.com/dbusydrops96/223445834518",
+      "description": "적절한 <b>테스트</b>가 필요하다 셋째로, <b>수정</b> 작업 후에는 웹사이트의 보안을 모니터링하고 지속적으로... 통해 <b>수정</b>된 보안 기능이 효과적으로 작동하는지 <b>확인</b>할 수 있다 또한, 웹사이트를 방문하는 사용자의... ",
+      "bloggername": "공이열둘",
+      "bloggerlink": "blog.naver.com/dbusydrops96",
+      "postdate": "20240513"
+    },
+    {
+      "title": "2025년 웹사이트 견적서 완벽 해부 (feat. 똑똑하게 예산... ",
+      "link": "https://blog.naver.com/vizensoft/223957960185",
+      "description": "반응형 <b>웹</b> 구현, 인터랙션 개발 개발 (Back-end) 25 - 35% 서버, 데이터베이스 구축, API 개발, 기능 구현 PM 및 QA 10 - 15% 일정/리소스 관리, 커뮤니케이션, 기능/호환성/보안 <b>테스트</b> 참고: 위 비중은 프로젝트의... ",
+      "bloggername": "비젠소프트 홈페이지제작 웹에이전시 BLOG",
+      "bloggerlink": "blog.naver.com/vizensoft",
+      "postdate": "20250804"
+    },
+    {
+      "title": "문화도시 의정부 '마법모자 <b>테스트</b>' - 로컬 사업 추천 웹서비스",
+      "link": "https://blog.naver.com/gr2nb2/223481070970",
+      "description": "문화도시 의정부 '마법모자 <b>테스트</b>' 제작: 2023.03.18 - 2023.04.02 게시: 2023.04.05 - 2023.12.31 출처 | 2023... (기획자가 제일 기쁠 때: 개발 구현이 기깔나게 되었을 때) 초기 플로우 기획 (<b>수정</b> 전) 초기 기획에는 캐릭터... ",
+      "bloggername": "broaden mind",
+      "bloggerlink": "blog.naver.com/gr2nb2",
+      "postdate": "20240616"
+    },
+    {
+      "title": "홈페이지제작 방법 웹사이트 업체를 통해 해결",
+      "link": "https://blog.naver.com/limychacha_/223918607875",
+      "description": "실제 <b>테스트</b>할 때도 스마트폰, 태블릿, 노트북까지 하나하나 점검해가며 UI가 깨지지 않도록 <b>확인</b>해주셨... 누구나 쉽게 텍스트를 <b>수정</b>하거나 이미지를 교체할 수 있게 만들어주셨고, 별도 개발자 없이... ",
+      "bloggername": "나",
+      "bloggerlink": "blog.naver.com/limychacha_",
+      "postdate": "20250702"
+    },
+    {
+      "title": "Firebase로 서버리스 <b>웹</b> 앱 빌드하기",
+      "link": "https://blog.naver.com/magicwordcafebabe/223859976862",
+      "description": "주소 <b>확인</b> <b>테스트</b> 중인 Site ID의 Default URL : student-bucket-qwiklabs-gcp-02-4ffdb38c2b16-cb1e2 배포... 열림 <b>웹</b> 앱에 고객 페이지 추가 소스 <b>수정</b> 후 재배포 인증된 사용자가 입력한 내용을... ",
+      "bloggername": "내꿈을찾아서",
+      "bloggerlink": "blog.naver.com/magicwordcafebabe",
+      "postdate": "20250509"
+    },
+    {
+      "title": "내가 보려고 정리한 &lt;<b>웹</b> 개발 기본 용어&gt; : 6편 배포/운영/<b>테스트</b>... ",
+      "link": "https://blog.naver.com/hyns_blog/223941398600",
+      "description": "* 간단히 말해, '자동화된 생산 라인'처럼 코드가 <b>수정</b>되면 자동으로 <b>테스트</b>하고 배포까지 이어지는... 동작하는지 <b>확인</b>하는 <b>테스트</b>를 의미합니다. - '부품 하나하나를 검사하는 것'처럼 프로그램의 각... ",
+      "bloggername": "스크랩404",
+      "bloggerlink": "blog.naver.com/hyns_blog",
+      "postdate": "20250721"
+    },
+    {
+      "title": "회사홈페이지제작, LG 글로벌 웹사이트 리뉴얼 업체",
+      "link": "https://blog.naver.com/ekrqnfl32/223904425467",
+      "description": "정보를 <b>확인</b> 할 수 있습니다. 4. 자주 <b>수정</b>되는 정보 = 통합 관리 어드민 구축 또한 해당 정보는... *턴키 방식* 소프트웨어 개발 프로젝트에서, 계약 업체가 시스템 구축, 설치, 설정, 통합, <b>테스트</b> 등 모든... ",
+      "bloggername": "주식회사 긱다이브 공식 블로그",
+      "bloggerlink": "blog.naver.com/ekrqnfl32",
+      "postdate": "20250619"
+    },
+    {
+      "title": "웹페이지제작업체 추천과 실제 제작 경험담",
+      "link": "https://blog.naver.com/byacj/223914127703",
+      "description": "중간에 제가 요청을 했던 <b>수정</b> 사항도 신속하게 반영해 주셨고, 완전히 디자인이 확정이 된 이후에는... 전 <b>테스트</b> 단계에서 결제 연동과 알림톡 또 보안 인증 등 부가적인 부분들도 꼼꼼하게 <b>확인</b>하고 세팅을 해... ",
+      "bloggername": "미담기획 공식블로그",
+      "bloggerlink": "blog.naver.com/byacj",
+      "postdate": "20250627"
+    },
+    {
+      "title": "- 소스코드, 인프라, <b>웹</b>, 모바일 앱 취약점 진단, 침투<b>테스트</b>",
+      "link": "https://blog.naver.com/softwidesec/223689923858",
+      "description": "진단 <b>웹</b>/앱 모의해킹 침투 <b>테스트</b> 소스코드 취약점 진단 시큐어코딩 진단 툴을 이용한 소스코드... 사전 준비 1차 진단 <b>수정</b> 조치 2차(이행) 진단 진단 대상 협의 진단 기준 협의 진단 환경 세팅 취약점 1차 진단... ",
+      "bloggername": "소프트와이드시큐리티",
+      "bloggerlink": "blog.naver.com/softwidesec",
+      "postdate": "20241212"
+    },
+    {
+      "title": "반응형 <b>웹</b> 홈페이지 <b>테스트</b> 도구 모바일 시뮬레이터",
+      "link": "https://blog.naver.com/snslive/223023596930",
+      "description": "반응형 <b>웹</b> 홈페이지 <b>테스트</b> 도구 모바일 시뮬레이터 안녕하세요 이웃님들 현재 홈페이지나 블로그를 운영하시는 분들은 스킨을 변경하거나 뭔가 프로그램을 <b>수정</b>했을때 PC뿐 아니라 다양한... ",
+      "bloggername": "SNSLIVE의 전국여행과 맛집찾기",
+      "bloggerlink": "blog.naver.com/snslive",
+      "postdate": "20230303"
+    },
+    {
+      "title": "아임웹 노코드 웹빌더 동영상 강의 추천",
+      "link": "https://blog.naver.com/ateli9r/223756519765",
+      "description": "최종 <b>확인</b> 및 <b>테스트</b> 편집이 끝나면 F11로 미리보기를 하거나 스마트폰에서 실제로 <b>확인</b>하며 <b>수정</b>사... v=0C15B8UHOfs 아임웹은 누구나 쉽게 홈페이지를 제작할 수 있는 <b>웹</b> 빌더 서비스지만, 디자인이나 <b>웹</b>... ",
+      "bloggername": "이름없는 공방",
+      "bloggerlink": "blog.naver.com/ateli9r",
+      "postdate": "20250211"
+    },
+    {
+      "title": "회사웹사이트제작 진행하는 프로세스 소개",
+      "link": "https://blog.naver.com/hmweb/223950184472",
+      "description": "<b>테스트</b> 및 <b>수정</b> 모든 기능이 정상적으로 작동하는지 <b>확인</b>합니다. 다양한 <b>웹</b> 브라우저(크롬, 엣지, 파이어폭스 등)와 기기(PC, 모바일, 태블릿)에서 웹사이트가 깨지지 않고 잘 보이는지 <b>확인</b>합니다. 오타, 이미지... ",
+      "bloggername": "홈페이지제작업체ㅣ희명웹 1551-5762",
+      "bloggerlink": "blog.naver.com/hmweb",
+      "postdate": "20250728"
+    },
+    {
+      "title": "API Platform, 지금 바로 연동할 시점 – 무료 <b>테스트</b>지원까지",
+      "link": "https://blog.naver.com/knetbiz/223951101442",
+      "description": "✅전자세금계산서 발급 API 정발급, <b>수정</b>발급, 역발행, 대량발급 등 모두 지원됩니다. 국세청 전송도... 1️⃣무료 <b>테스트</b>베드 제공 실제 API 연동 전, 기능 <b>테스트</b>가 가능합니다. 2️⃣언어별 샘플 코드 제공... ",
+      "bloggername": "바로빌, 세금계산서를 쉽고 편하게",
+      "bloggerlink": "blog.naver.com/knetbiz",
+      "postdate": "20250729"
+    },
+    {
+      "title": "엔트리시트(가쿠치카, 자기PR, 지원동기), 적성검사(웹<b>테스트</b>)",
+      "link": "https://blog.naver.com/sinamin714/223913408315",
+      "description": "일본 취업은 엔트리&gt;회사설명회&gt;ES제출&gt;웹<b>테스트</b>&gt;그룹디스커션&gt;1차면접&gt;2차면접&gt;최종면접&gt;내내정... 메일 <b>확인</b>도 정말 꼼꼼하게 해야하고, 다른 메일들이랑 섞이거나 내가 일상적으로 사용하는 계정에 취준이... ",
+      "bloggername": "나민의 동글동글 블로그",
+      "bloggerlink": "blog.naver.com/sinamin714",
+      "postdate": "20250627"
+    },
+    {
+      "title": "[테크스테이션] <b>웹</b> 애플리케이션 보안 진단의 전략적 중요성과... ",
+      "link": "https://blog.naver.com/c-platform/223913698088",
+      "description": "<b>웹</b> 보안 <b>테스트</b>를 위한 강력한 도구로, 프록시 기능을 활용하여 HTTP 요청 및 응답을 가로채고 <b>수정</b>할... 취약점 점검뿐만 아니라, 보안 정책 준수 여부를 <b>확인</b>하고 상세한 보고서를 제공하여 보안 강화에... ",
+      "bloggername": "씨플랫폼 공식 블로그",
+      "bloggerlink": "blog.naver.com/c-platform",
+      "postdate": "20250715"
+    },
+    {
+      "title": "️ 홈페이지제작 - 플레이웹",
+      "link": "https://blog.naver.com/playwebon/223875925054",
+      "description": "요즘 소비자는 검색을 통해 기업이나 브랜드를 먼저 <b>확인</b>합니다. 블로그나 SNS보다 더욱 신뢰를 주는... 호환성 <b>테스트</b> 관리자 오류 대응 및 <b>수정</b> 이미지, 텍스트 업데이트 요청 시 빠른 처리  언제든지 “우리... ",
+      "bloggername": "✅홈페이지제작 - 플레이웹⭐",
+      "bloggerlink": "blog.naver.com/playwebon",
+      "postdate": "20250524"
+    },
+    {
+      "title": "[AWS] 3tier <b>웹</b> 서버 구성하기 (5) - DB Server 구성하기",
+      "link": "https://blog.naver.com/classmethodkr/223863966775",
+      "description": "php파일을 <b>수정</b>해 보겠습니다. ※간단한 커넥션 <b>테스트</b> 이므로 PDO 작성 및 커넥션 모듈화는... 것을 <b>확인</b>할 수 있습니다. 마치며 이번 포스팅으로 <b>웹</b> 서버 구성의 기본이라고도 할 수 있는... ",
+      "bloggername": "Classmethod Korea",
+      "bloggerlink": "blog.naver.com/classmethodkr",
+      "postdate": "20250513"
+    },
+    {
+      "title": "나만의 웹페이지, Notion으로 5분 만에 만들기 (예시 포함)",
+      "link": "https://blog.naver.com/g-yeongandpaws/223953747907",
+      "description": "아래 이미지는 제가 직접 만들어본 노션 <b>테스트</b> 페이지예요. <b>테스트 웹</b>페이지: 왜 Notion이... <b>수정</b>하면 실시간 반영돼요 한 번 만든 링크는 그대로 두고, 내용만 <b>수정</b>해도 자동 반영돼요. 공지사항, 소개... ",
+      "bloggername": "심가의 미니라이프",
+      "bloggerlink": "blog.naver.com/g-yeongandpaws",
+      "postdate": "20250731"
+    },
+    {
+      "title": "클로드 AI 코딩 잘하는 Claude 3.7 소넷 발표 웹페이지 제작",
+      "link": "https://blog.naver.com/success_instinct/223773893153",
+      "description": "코드 검색, 편집, <b>테스트</b>, 깃허브(GitHub) 연동까지 가능하답니다. ✅ 코드 자동화 – 반복적인 코딩 작업을 자동화 ✅ 깃허브 연동 – 코드 <b>수정</b> 후 즉시 커밋 가능 ✅ 다양한 OS 지원 개인적인 기대와... ",
+      "bloggername": "AI 똑똑한친구들",
+      "bloggerlink": "blog.naver.com/success_instinct",
+      "postdate": "20250225"
+    },
+    {
+      "title": "제작, 어떻게 진행되는지 한번에 알아보기 - 이노바이트 (<b>테스트</b>",
+      "link": "https://blog.naver.com/quddnr4864/223921603323",
+      "description": "5) 최종 검수 및 오픈 완성된 사이트를 함께 <b>확인</b>하고, <b>수정</b> 사항을 반영합니다. 문제없이 작동되는지 <b>확인</b>한 후, 공식 도메인으로 사이트를 오픈합니다. 6) 사후 관리 및 유지보수 오픈 이후에도 <b>수정</b> 요청이나... ",
+      "bloggername": "치즈계란토마토",
+      "bloggerlink": "blog.naver.com/quddnr4864",
+      "postdate": "20250704"
+    },
+    {
+      "title": "[웹트너의 사업일지_241118] 한의원 홈페이지 <b>수정</b> 작업... ",
+      "link": "https://blog.naver.com/webtner/223665360272",
+      "description": "오늘 <b>수정</b> 작업을 얼른 마무리한 이유는 아임웹 기능 검토를 진행하기 위해서였다! 아임웹 홈페이지 내 아래 두 가지 기능을 구현하기 위해 <b>테스트</b> 홈페이지를 만들어서 <b>확인</b>을 진행하였다. &lt;검토사항1&gt; 아임웹... ",
+      "bloggername": "웹트너의 홈페이지 제작 이야기",
+      "bloggerlink": "blog.naver.com/webtner",
+      "postdate": "20241118"
+    },
+    {
+      "title": "프론트엔드와 백엔드로 나누어지는 <b>웹</b> 개발 기술",
+      "link": "https://blog.naver.com/zzang-gu0705/223790650251",
+      "description": "<b>웹</b> 개발은 웹사이트나 <b>웹</b> 애플리케이션을 설계, 개발, 배포하는 과정을 말해요. 이 작업은 웹을... <b>테스트</b>해 버그나 오류를 찾아내고 <b>수정</b>해요. 여러 기기와 브라우저에서 동작을 <b>확인</b>하며, 성능과... ",
+      "bloggername": "짱구 인생다이어리 BLOG",
+      "bloggerlink": "blog.naver.com/zzang-gu0705",
+      "postdate": "20250310"
+    },
+    {
+      "title": "웹사이트번역 중요한 부분이라 생각한다면",
+      "link": "https://blog.naver.com/por2904/223882734311",
+      "description": "그리고 중간에 작업물을 <b>확인</b>하시면서 <b>수정</b>이나 추가가 필요한 상황이 생기기도 하죠 이때 소통이... 작업이 완료되면 <b>테스트</b>를 통해 제대로 구현이 되는지 <b>확인</b>을 합니다. 이때 감수 팀에서 매끄럽게... ",
+      "bloggername": "지앤에스",
+      "bloggerlink": "blog.naver.com/por2904",
+      "postdate": "20250530"
+    },
+    {
+      "title": "반응형 웹사이트 제작 비용, 희명웹을 선택하는 이유는?",
+      "link": "https://blog.naver.com/soary81/223778470962",
+      "description": "것을 <b>확인</b>할 수 있습니다. 그리고 처음에도 이야기드렸지만 반응형 웹사이트 제작을 하는 이유가... 수십, 수백번 <b>테스트</b>를 거쳐 QC를 통과했다 할지라도, 실무에서 사용하다 보면 예기치 못한 오류나 문제점을... ",
+      "bloggername": "소라윙즈의 소소한 IT/게임 리뷰",
+      "bloggerlink": "blog.naver.com/soary81",
+      "postdate": "20250228"
+    },
+    {
+      "title": "안드로이드 <b>웹</b> 이미지(아이콘) 안 보임 현상 원인과 해결법",
+      "link": "https://blog.naver.com/motokim08/223934497009",
+      "description": "크롬, 삼성 인터넷 설정에서 이미지/자바스크립트 허용, 차단 내역을 한 번 더 <b>확인</b>하세요. 4)... 이미지·아이콘 HTTPS 일괄 <b>수정</b>, 웹표준 체크, 크로스<b>테스트</b> 5. 결론 및 체크리스트 모바일 <b>웹</b> 이미지(아이콘)... ",
+      "bloggername": "베짱이와 방앗간: 문화·금융·IT 이야기",
+      "bloggerlink": "blog.naver.com/motokim08",
+      "postdate": "20250715"
+    },
+    {
+      "title": "0704 금_※ 우분투 라이브 서버 ※ DVWA  ※ <b>웹</b> 취약점 <b>테스트</b>",
+      "link": "https://blog.naver.com/hwangsj010528/223921488608",
+      "description": "KALI : NAT로 어댑터 <b>수정</b> 후 <b>확인</b> 이더넷 추가 ## DVWA 설치 DVWA는 의도적으로 취약하게 만들어진 <b>웹</b> 애플리케이션 ## mysql &gt; &gt; &gt; 재시작 재부팅 후 칼리에서 접속 <b>확인</b> : http://192.168.111.10/DVWA",
+      "bloggername": "황성재",
+      "bloggerlink": "blog.naver.com/hwangsj010528",
+      "postdate": "20250704"
+    },
+    {
+      "title": "크롬 개발자도구로 <b>웹</b> 개발 <b>테스트</b> 하는 방법 1",
+      "link": "https://l2j.co.kr/2790?category=851474",
+      "description": "실시간으로 <b>수정</b>할 수 있는 도구 Resources : 현재 로딩된 웹페이지에서 사용된 리소스... 11 크롬 개발자도구로 <b>웹</b> 개발 <b>테스트</b> 하는 방법 1 (0) 2016.06.17 HTTP와 HTTPS를 구분해서... ",
+      "bloggername": "L2J with DuraBoys :: L2J with DuraBoys",
+      "bloggerlink": "https://l2j.co.kr/",
+      "postdate": "20160617"
+    },
+    {
+      "title": "보안 <b>테스트</b> 솔루션! <b>웹</b>·모바일·데스크탑 SAST, DAST... ",
+      "link": "https://blog.naver.com/softwidesec/222662841827",
+      "description": "제품군 <b>웹</b>, 모바일 및 오픈 소스 소프트웨어에 대한 정적, 동적 및 인터랙티브 보안 <b>테스트</b>를 모두 한 곳에서 진행 실행 가능한 보고 탐지된 각 취약점에 대한 실행 가능한 <b>수정</b> 권장 사항... ",
+      "bloggername": "소프트와이드시큐리티",
+      "bloggerlink": "blog.naver.com/softwidesec",
+      "postdate": "20220316"
+    },
+    {
+      "title": "HTML5 오프라인 <b>웹</b> <b>테스트</b>",
+      "link": "https://blog.naver.com/websearch/221721919821",
+      "description": "<b>테스트</b> 결과 <b>확인</b>된 내용은 다음과 같습니다. * 오프라인 웹은 appcache 파일이 <b>수정</b>되어야 관련 HTML 문서를 다시 다운로드하는 것 같다. * 오프라인 웹은 오프라인 된 상태에서도 <b>웹</b>... ",
+      "bloggername": "파워 프로그래머",
+      "bloggerlink": "blog.naver.com/websearch",
+      "postdate": "20191129"
+    },
+    {
+      "title": "[스프링 웹앱 프로젝트 #27 #28] 패스워드 <b>수정</b> 및 <b>테스트</b>",
+      "link": "https://loosie.tistory.com/143",
+      "description": "<b>수정</b> 1. 패스워드 탭 활성화 2. 새 패스워드와 새 패스워드 <b>확인</b> 값 일치... java // 패스워드 <b>수정</b> <b>테스트</b> @WithAccount(&quot;loosie&quot;) @DisplayName(&quot;패스워드 <b>수정</b> 폼... ",
+      "bloggername": "그릿 속의 해빗",
+      "bloggerlink": "https://loosie.tistory.com/",
+      "postdate": "20210304"
+    },
+    {
+      "title": "없는대로 :: 웹3 프론트엔드 어플리케이션 end-to-end <b>테스트</b>",
+      "link": "https://ingeec.tistory.com/123",
+      "description": "파일을 <b>수정</b>할 때마다 모든 Unit Test가 성공하는지 <b>확인</b>하며 개발했음 하지만, 모든 Unit... 상황에서만 <b>확인</b> 가능한 버그가 있었음 e2e <b>테스트</b> 도구, Cypress 현재 많이 쓰이는 e2e <b>테스트</b>... ",
+      "bloggername": "없으면 없는대로 :: 없으면 없는대로",
+      "bloggerlink": "https://ingeec.tistory.com/",
+      "postdate": "20230719"
+    },
+    {
+      "title": "지피티 <b>테스트</b> - 웹페이지 제작",
+      "link": "https://blog.naver.com/topgun_tech/223689494363",
+      "description": "지금은 샘플 <b>테스트</b>니까. 그리고 거기서 그 증상을 클릭하면. 예를 들어... 데이터를 <b>수정</b>하여 커스터마이징하세요! 자세한 정보는 GPT Online에서 <b>확인</b>하세요.",
+      "bloggername": "Topgun_Tech(탑건 테크)- 기술, 테크블로그",
+      "bloggerlink": "blog.naver.com/topgun_tech",
+      "postdate": "20241211"
+    },
+    {
+      "title": "위한 이클립스EE 에서 톰켓(6.x) 개발 환경 설정 및 <b>테스트</b> - 2",
+      "link": "https://blog.naver.com/free2824/60125980681",
+      "description": "server:HomePage&quot;/&gt; 라는 Element 가 추가 된것을 <b>확인</b> 할수가 있으실겁니다. <b>수정</b> 할 부분은 path... ^^) 이로서 기본적인 환경 설정과 <b>테스트</b>는 해본 셈이네요... 열나게 <b>웹</b> 개발을 할수... ",
+      "bloggername": "개방형 외토리~",
+      "bloggerlink": "blog.naver.com/free2824",
+      "postdate": "20110316"
+    },
+    {
+      "title": "(스크랩) <b>웹</b> 애플리케이션 보안 <b>테스트</b> 가이드",
+      "link": "https://blog.naver.com/genycho/222928610957",
+      "description": "있는지 <b>확인</b>하는 프로세스입니다. 예를 들어, 사용자는 웹사이트의 기능을 다른 사용자에게 거부하거나 의도하지 않은 방식으로 <b>웹</b> 애플리케이션의 기능을 변경할 수 없어야 합니다. 보안 <b>테스트</b>에... ",
+      "bloggername": "길에서찾는인생",
+      "bloggerlink": "blog.naver.com/genycho",
+      "postdate": "20221114"
+    },
+    {
+      "title": "<b>웹</b> 어플리케이션 개발을... 애자일 <b>테스트</b> 도구를 <b>확인</b>해... ",
+      "link": "https://blog.naver.com/goldpitcher/50116136162",
+      "description": "Bonfire는 현재 <b>테스트</b>하고 있는 <b>웹</b> 어플리케이션에서 바로 이해하기 위한 버그리포트를 할 수... 기능을 <b>테스트</b> 하거나 혹은 다른 버그에 대한 <b>수정</b>사항 <b>확인</b>하는 과정에서 발견됩니다. 그 때가... ",
+      "bloggername": "골드피처 (Atlassian Partner) (TEL) 1661-5137",
+      "bloggerlink": "blog.naver.com/goldpitcher",
+      "postdate": "20110719"
+    },
+    {
+      "title": "HCL AppScan 360°으로 더 빠르고 스마트한 <b>웹</b> 애플리케이션... ",
+      "link": "https://blog.naver.com/softwidesec/223817310426",
+      "description": "포괄적인 <b>테스트</b> 및 <b>수정</b> 솔루션 세트를 통해 지속적인 보안을 유지하고, 위험 및 규정 준수를... 결과, <b>테스트</b> 상태 및 개선 진행 상황을 사용자 정의 가능한 렌즈와 보기로 모두 한곳에서 <b>확인</b>할 수... ",
+      "bloggername": "소프트와이드시큐리티",
+      "bloggerlink": "blog.naver.com/softwidesec",
+      "postdate": "20250401"
+    },
+    {
+      "title": "웹사이트 개발의 모든 것",
+      "link": "https://blog.naver.com/dpamiad8059/223935925735",
+      "description": "이 과정에는 <b>웹</b> 페이지의 디자인, 기능, 사용자 경험(UX), 서버 관리 등이 포함됩니다. 웹사이트는... 작동하는지 <b>확인</b>합니다. 다양한 기기와 브라우저에서 <b>테스트</b>를 통해 버그를 <b>수정</b>하고, 사용자 경험을... ",
+      "bloggername": "사회복지행정의 문제점과 전달체계 문제점 및 개",
+      "bloggerlink": "blog.naver.com/dpamiad8059",
+      "postdate": "20250716"
+    },
+    {
+      "title": "알위브 <b>웹</b> 개발의 혁신적 도구로 떠오르다",
+      "link": "https://blog.naver.com/yein-/223757341123",
+      "description": "6.오픈 소스: GitHub에서 오픈 소스로 제공되어 개발자들이 자유롭게 소스 코드를 <b>확인</b>하고 <b>수정</b>할 수... 5.<b>테스트</b>: 완성된 웹사이트를 브라우저에서 <b>테스트</b>한다. 알위브는 다양한 브라우저 호환성을 지원하며... ",
+      "bloggername": "예인 코인에美친년",
+      "bloggerlink": "blog.naver.com/yein-",
+      "postdate": "20250212"
+    },
+    {
+      "title": "기업홈페이지제작 업체 수준에 따른 비용 차이",
+      "link": "https://blog.naver.com/qreeko/223958317207",
+      "description": "디자인은 촌스럽고 모바일 최적화도 안 되고, 속도가 느려 <b>테스트</b>하면서 답답함이 컸습니다. 모니터 속... FTP(File Transfer Protocol)는 <b>웹</b> 파일을 서버에 올리거나 <b>수정</b>할 때 쓰는 도구인데, 이전에는 내부 직원이... ",
+      "bloggername": "잡학다식",
+      "bloggerlink": "blog.naver.com/qreeko",
+      "postdate": "20250804"
+    },
+    {
+      "title": "홈페이지제작유지보수 - 플레이웹",
+      "link": "https://blog.naver.com/playwebon_com/223939566198",
+      "description": "메뉴를 <b>수정</b>할 수 있도록 관리자 페이지를 설계하고, 사용자 가이드를 제공합니다. 정기 보안 업데이트 및 호환성 <b>테스트 웹</b> 브라우저 버전 변화, 모바일 운영체제 변화에 따라 화면이 무너지지 않도록 사전... ",
+      "bloggername": "❇️홈페이지제작 - 플레이웹❇️",
+      "bloggerlink": "blog.naver.com/playwebon_com",
+      "postdate": "20250721"
+    },
+    {
+      "title": "2일차 - <b>웹</b> 크롤링 셀레니움 VBA로 뉴스 스크랩하기",
+      "link": "https://blog.naver.com/owl_cloud/223646798925",
+      "description": "셀레니움은 자동화된 <b>웹</b> <b>테스트</b>를 수행할 수 있도록 해주는 오픈 소스입니다. 저는 크롬을... 상단 탭 &gt; 파일 &gt; 옵션 버튼 클릭 리본 사용자 지정 &gt; 개발 도구 체크 &gt; <b>확인</b> 개발 도구를 추가하면 엑셀... ",
+      "bloggername": "구름이 리뷰모음집",
+      "bloggerlink": "blog.naver.com/owl_cloud",
+      "postdate": "20241104"
+    },
+    {
+      "title": "개발자 없이도 OK! 노코드 웹앱 제작과 기업용 노코드 툴 도입... ",
+      "link": "https://blog.naver.com/bjinja/223909805696",
+      "description": "효과를 <b>확인</b>할 수 있는 대표 사례입니다. 도입 전 문제점 부서별 협업 어려움 실시간 정보 공유 불가 IT... 및 <b>테스트</b> 실시간 <b>수정</b> 및 업데이트 운영 복잡성 최소화 전문 개발자 불필요 직관적인 관리... ",
+      "bloggername": "행정업무 간소화/ 정보화/ 자동화!! 노코드-마이앱스",
+      "bloggerlink": "blog.naver.com/bjinja",
+      "postdate": "20250624"
+    },
+    {
+      "title": "Live Server 확장설치를 활용한 <b>웹</b> 편집기 비주얼 스튜디오... ",
+      "link": "https://blog.naver.com/taehee09/223698750421",
+      "description": "해주면 <b>웹</b> 문서에서 사용하는 여러 파일들을 한번에 <b>확인</b> 및 관리가 되고 <b>수정</b>하면서 바로... 아무글이나 <b>테스트</b>겸 작성을 해봅니다. 저는 성시경의 난좋아 가사를 입력했어요. 줄까지 바꿔서 입력을... ",
+      "bloggername": "뒷북치는 포스팅",
+      "bloggerlink": "blog.naver.com/taehee09",
+      "postdate": "20241219"
+    },
+    {
+      "title": "<b>웹</b> 사이트 자동 로그인 프로그램 (feat. Windows Data... ",
+      "link": "https://blog.naver.com/jonghong0316/223940323568",
+      "description": "다른 <b>웹</b> 사이트에 접속하고자 할 경우 위 코드에서 <b>수정</b>할 부분이 있다. 1. 로그인할... 특히, 눈여겨 볼 점은 아래 그림 위쪽에 화살표로 나타내었듯, &quot;Chrome이 자동화된 <b>테스트</b>... ",
+      "bloggername": "•_•",
+      "bloggerlink": "blog.naver.com/jonghong0316",
+      "postdate": "20250720"
+    },
+    {
+      "title": "기업홈페이지 만들기 모바일 웹사이트 제작 핵심",
+      "link": "https://blog.naver.com/bluedayrain/223189323536",
+      "description": "제공하는 기능에 문제는 없는지 디자인과 컨텐츠는 적합한지 <b>확인</b>하며, 오류를 찾아 <b>수정</b>하고, 편의성이 부족한 부분은 개선해야 합니다. 5. 배포 <b>테스트</b>와 <b>수정</b>이 완료되면 실제 인터넷에 공개를 하는... ",
+      "bloggername": "★Ray Blog★",
+      "bloggerlink": "blog.naver.com/bluedayrain",
+      "postdate": "20230821"
+    },
+    {
+      "title": "Windows 애플리케이션 배포 기술: <b>웹</b> 페이지에서 한 번의... ",
+      "link": "https://blog.naver.com/axlovelee/223873093415",
+      "description": "레지스트리 <b>수정</b> 등 복잡한 설치 작업은 불가능 Windows 전용 macOS, 리눅스는 지원하지 않음 Visual... 클릭하면 <b>테스트</b>로 만든 프로젝트의 실행파일이 동작하는 걸 <b>확인</b>하실 수 있습니다.... ",
+      "bloggername": "악에게 지지말고 선으로 악을 이기라 -로마서12장21절",
+      "bloggerlink": "blog.naver.com/axlovelee",
+      "postdate": "20250521"
+    },
+    {
+      "title": "웹사이트제작 이후 지속적인 성장을 위한 유지보수 전략",
+      "link": "https://blog.naver.com/sally_company/223872910667",
+      "description": "최소 월 1회 이상 모든 구성 요소의 업데이트 상태를 <b>확인</b>하고 필요한 패치를 적용해야 합니다. [보안... 에서 <b>테스트</b>를 진행하여 디자인이나 기능 이슈를 발견하고 <b>수정</b>해야 합니다. [기술 스택 업데이트] <b>웹</b>... ",
+      "bloggername": "디펙트럼 - 작은 아이디어에서 시작되는 커다란 파장",
+      "bloggerlink": "blog.naver.com/sally_company",
+      "postdate": "20250522"
+    },
+    {
+      "title": "[시큐어로그 <b>웹</b> 모의해킹 교육] 기초 이론과 개념",
+      "link": "https://blog.naver.com/securelog/223472175867",
+      "description": "취약점을 <b>확인</b> ✔️예시 : 개발자가 어플리케이션의 소스 코드를 분석하여 보안 취약점을 찾아내고, 이를 <b>수정</b>하여 보안을 강화하는 경우 그레이박스 <b>테스트</b> (Gray Box Testing) ✔️목적 : 외부 공격자와 내부... ",
+      "bloggername": "시큐어로그",
+      "bloggerlink": "blog.naver.com/securelog",
+      "postdate": "20240607"
+    },
+    {
+      "title": "aws 기반 ci/cd 구축 3주차 ( EKS구성, 동적 <b>웹</b> 배포)",
+      "link": "https://blog.naver.com/lwy0335/223931088441",
+      "description": "접근 <b>웹</b> 페이지 정상 <b>확인</b> 이제 코드를 <b>수정</b> 후 자동으로 이미지를 빌드하고 업로드 후... 동적 <b>웹</b> 단일 서버 배포 ] 동적으로 개발이 된 웹을 <b>테스트</b>, 개발 환경이라고 가정하고 단일... ",
+      "bloggername": "암세 포",
+      "bloggerlink": "blog.naver.com/lwy0335",
+      "postdate": "20250712"
+    },
+    {
+      "title": "소프트웨어 <b>테스트</b> 기준 <b>확인</b>사항 완벽 정리",
+      "link": "https://blog.naver.com/thumbapp/223914530553",
+      "description": "소프트웨어 <b>테스트</b> 기준 <b>확인</b>사항 완벽 정리 <b>테스트</b>는 단순히 작동 여부를 <b>확 인</b>을 하는것을 넘어... <b>테스트</b> <b>테스트</b>는 개발 초기 단계부터 지속적으로 수행해야 합니다. 개발 후반부에 발견된 문제는 <b>수정</b>... ",
+      "bloggername": "닥터박사맘",
+      "bloggerlink": "blog.naver.com/thumbapp",
+      "postdate": "20250628"
+    },
+    {
+      "title": "홈페이지제작업체추천 - 플레이웹",
+      "link": "https://blog.naver.com/playwebon/223539986766",
+      "description": "- 기술력 : 최신 <b>웹</b> 기술을 사용하고 있는지 <b>확인</b>하는 것이 중요해요. - 사후 관리 : 홈페이지 제작 후... <b>테스트</b> : 사이트가 정상적으로 작동하는지 <b>테스트</b>하고 <b>수정</b>합니다. 5. 배포 및 유지보수 : 최종... ",
+      "bloggername": "✅홈페이지제작 - 플레이웹⭐",
+      "bloggerlink": "blog.naver.com/playwebon",
+      "postdate": "20240809"
+    },
+    {
+      "title": "웹사이트 개발 업체 선정 전 중요하게 봐야할 것들",
+      "link": "https://blog.naver.com/culteve/223843197325",
+      "description": "<b>테스트</b> 단계에서는 실제 기기에서 모두 <b>확인</b>할 수 있도록 시뮬레이션 환경도 공유해줘서 운영자가 직접... 텍스트 <b>수정</b>, 이미지 교체, 공지사항 등록 등 기본적인 콘텐츠 변경은 비개발자도 충분히 할 수 있게... ",
+      "bloggername": "♥ 일상과 성장하는 모습을 기록하는 공간",
+      "bloggerlink": "blog.naver.com/culteve",
+      "postdate": "20250422"
+    },
+    {
+      "title": "사용성 <b>테스트</b> 및 분석",
+      "link": "https://blog.naver.com/gjghwns1990/223927821180",
+      "description": "사용성 <b>테스트</b>를 통해 <b>확인</b>하고자 하는 목표를 명확히 정의 · 사이트의 역할, 사용자가 방문하는 목적... ③ <b>수정</b>·보완 1) <b>수정</b>·보완의 개념 · 웹사이트의 사용성과 선호도 <b>테스트</b> 결과를 바탕으로 <b>수정</b> 및 보완... ",
+      "bloggername": "허수의 기록유산",
+      "bloggerlink": "blog.naver.com/gjghwns1990",
+      "postdate": "20250709"
+    },
+    {
+      "title": "대구웹기초학원, HTML·CSS·JS 처음부터 제대로 배우는 법!",
+      "link": "https://blog.naver.com/pwb5926/223952463099",
+      "description": "<b>웹</b> 디자이너 : 디자인과 함께 퍼블리싱 기초까지 쇼핑몰 운영자 : HTML로 상세페이지 제작, <b>수정</b> 마케터... <b>테스트</b> 이 모든 것을 혼자 익히려면 많은 시간이 걸리고, 무엇보다도 &quot;이게 맞는 방식인지&quot; <b>확인</b>할... ",
+      "bloggername": "반짝이는 하루",
+      "bloggerlink": "blog.naver.com/pwb5926",
+      "postdate": "20250730"
+    },
+    {
+      "title": "반응형 웹사이트 제작, <b>확인</b> 후 진행하기",
+      "link": "https://blog.naver.com/supapa13/223279657984",
+      "description": "✓ 분야별 포트폴리오 <b>확인</b> ✓ 의뢰 - 제작 ✓ 결과물 <b>확인</b> 및 <b>수정</b> 진행 얼핏 보면 크게 다를 것 없는, 아주 일반적인 방식으로 큰 문제가 없어 보인다. 하지만 잘 생각해 보면, 결과물을 받은 후에 진행 의사를... ",
+      "bloggername": "세수하면이병헌 IT/자동차",
+      "bloggerlink": "blog.naver.com/supapa13",
+      "postdate": "20231201"
+    },
+    {
+      "title": "병원 홈페이지 제작, 맞춤형+반응형 웹사이트가 필수적인 이유... ",
+      "link": "https://blog.naver.com/cjs0308cjs/223952047407",
+      "description": "홈페이지부터 <b>확인</b>하죠. 검색하고, 들어가서 '진료과목'이나 '의료진' 보다가 '예약 버튼' 눌러보는 게... 모두 <b>테스트</b>해서 최종 오픈하고 오픈 이후에도 유지보수와 속도 개선을 계속 지원해요. 그리고 디자인... ",
+      "bloggername": "개발자가 쉽게 알려주는 IT정보",
+      "bloggerlink": "blog.naver.com/cjs0308cjs",
+      "postdate": "20250730"
+    },
+    {
+      "title": "웹사이트 제작, 홈페이지형 블로그 맡긴 업체",
+      "link": "https://blog.naver.com/songin06/223758235716",
+      "description": "시안을 <b>확인</b>했을 때는 펜션의 분위기와 이미지가 잘 담겨 있어 만족스러웠어요. 하지만 몇 가지 <b>수정</b>이... 환경에서 <b>테스트</b>를 진행했어요. 모바일과 PC에서 모두 원활하게 작동하는지 <b>확인</b>하는 과정도... ",
+      "bloggername": "소소한 일상?",
+      "bloggerlink": "blog.naver.com/songin06",
+      "postdate": "20250212"
+    },
+    {
+      "title": "Lovable로 1분만에 웹사이트 만들기",
+      "link": "https://blog.naver.com/nn45926/223957151329",
+      "description": "서비스 컨셉은 컨셉 활용도를 잘 <b>테스트</b>할 수 있도록 비교적 유니크한 아파트 거주자 심리 분석... 이 서비스는 사람들이 자신의 아파트 생활에 어떤 정서적 패턴이 있는지 <b>확인</b>하고, 이웃과의 관계나 주거... ",
+      "bloggername": "이공과 인문학의 접목.",
+      "bloggerlink": "blog.naver.com/nn45926",
+      "postdate": "20250803"
+    },
+    {
+      "title": "온라인 마케터 필독 AB <b>테스트</b> 뜻과 중요성 소개!",
+      "link": "https://blog.naver.com/ideakey2/223536888854",
+      "description": "따라서 서비스와 제품 출시 전에 새로운 혁신을 시도하거나 기존 서비스의 <b>수정</b>이 필요한데요. 이때 AB... AB <b>테스트</b>란 <b>웹</b> 페이지나 광고 시안 등에서 특정 요소만을 바꾸어 A안과 B안을 평가하는 리서치... ",
+      "bloggername": "아이디어키 공식블로그",
+      "bloggerlink": "blog.naver.com/ideakey2",
+      "postdate": "20240805"
+    },
+    {
+      "title": "웹에이전시가 필요한 이유와 나에게 맞는 회사 고르는 방법은",
+      "link": "https://blog.naver.com/welescafe/223839090132",
+      "description": "있는지 <b>확인</b>하세요. 2. 협업 프로세스 &amp; 커뮤니케이션 방식 - 기획 단계부터 디자인·개발·<b>테스트</b>·오픈까지 체계적으로 단계별 보고가 이뤄지는지, <b>수정</b> 요청에 대한 피드백 프로세스는 투명한지 살펴보세요.... ",
+      "bloggername": "해바라기네 일상",
+      "bloggerlink": "blog.naver.com/welescafe",
+      "postdate": "20250421"
+    },
+    {
+      "title": "축구 게임 6/19 Xbox PS5 PC 출시 예정 베타 <b>테스트</b> 가입 방법",
+      "link": "https://blog.naver.com/voodoo7/223882839318",
+      "description": "<b>테스트</b>결과 PC와 달리 콘솔 베타 초대장은 즉시 오지는 않는 것으로 <b>확인</b> 됐다. 슬로클랩의 새로운... 전에 <b>수정</b>될 가능성이 높아질 것으로 보인다. 리매치는 슬로클랩이 말했듯이 축구의 본질을 보여주는... ",
+      "bloggername": "티파의 게임 라이프",
+      "bloggerlink": "blog.naver.com/voodoo7",
+      "postdate": "20250530"
+    },
+    {
+      "title": "모바일 <b>웹</b> 사이트도 확실하게 종합광고대행사에서",
+      "link": "https://blog.naver.com/culteve/223830057627",
+      "description": "저희는 홈페이지 제작과 동시에 소규모 광고 패키지를 <b>테스트</b>로 운영했는데 그 결과, 콘텐츠를 어디에... 모바일 <b>웹</b> 사이트 오픈 후에도 몇 가지 텍스트나 이미지 <b>수정</b> 요청을 드렸는데 담당자 분이 바로 응답... ",
+      "bloggername": "♥ 일상과 성장하는 모습을 기록하는 공간",
+      "bloggerlink": "blog.naver.com/culteve",
+      "postdate": "20250411"
+    },
+    {
+      "title": "QA 및 <b>웹</b> 오픈: 성공적인 프로젝트 시작을 위한 필수 과정",
+      "link": "https://blog.naver.com/oxfyoujn3651x6/223903699891",
+      "description": "이 과정을 통해 개발 팀은 제품의 결함을 조기에 발견하고 <b>수정</b>할 수 있습니다.  <b>웹</b> 오픈이란... 구현되었는지 <b>확인</b>하고, 다양한 시나리오를 통해 <b>테스트</b>를 실시해야 합니다. 둘째, <b>웹</b> 오픈 전에는 반드시 성능... ",
+      "bloggername": "oxfyoujn3651x6님의 블로그",
+      "bloggerlink": "blog.naver.com/oxfyoujn3651x6",
+      "postdate": "20250618"
+    },
+    {
+      "title": "웹사이트 개발 필수 체크리스트 14가지 총정리",
+      "link": "https://blog.naver.com/wishket/223687204924",
+      "description": "다양한 브라우저에서 웹사이트가 정상적으로 작동하는지 <b>테스트</b>합니다. Chrome, Firefox, Safari 등 여러 브라우저에서 웹사이트가 일관된 모습과 기능을 제공하는지 <b>확인</b>합니다. ✅ 성능 최적화 작업을 했나요?... ",
+      "bloggername": "국내 1위 IT 아웃소싱 플랫폼, 위시켓",
+      "bloggerlink": "blog.naver.com/wishket",
+      "postdate": "20241209"
+    },
+    {
+      "title": "파이썬 웹앱 개발부터 배포까지, GitHub 연동과 도메인 연결... ",
+      "link": "https://blog.naver.com/o12486vs2/223955380174",
+      "description": "기능을 하나 개발할 때마다 즉시 실제 환경에서 <b>테스트</b>할 수 있고, 버그 <b>수정</b>도 몇 분 내에... 결과, <b>웹</b> 서비스 개발의 진입장벽이 현저히 낮아졌다는 것을 <b>확인</b>할 수 있었습니다. 기존에는... ",
+      "bloggername": "으뜸이네 파이썬",
+      "bloggerlink": "blog.naver.com/o12486vs2",
+      "postdate": "20250801"
+    },
+    {
+      "title": "[Ranorex Studio] <b>웹</b> 테스팅 하기 (1)",
+      "link": "https://blog.naver.com/mds_datasecurity/223491893885",
+      "description": "지 <b>확인</b>하는 간단한 <b>테스트</b> 시나리오를 살펴보겠습니다. 1. <b>웹</b> 브라우저에서 www.dropbox.com... 추가/삭제/<b>수정</b>하여 사용할 수 있습니다. 3번 step인 계정명, 비밀번호를 다른 것을 입력하고... ",
+      "bloggername": "MDS인텔리전스 블로그",
+      "bloggerlink": "blog.naver.com/mds_datasecurity",
+      "postdate": "20240626"
+    },
+    {
+      "title": "public <b>웹</b> 사이트의 정기 건강체크 - UI <b>테스트</b> 자동화 도구... ",
+      "link": "https://blog.naver.com/genycho/222578301108",
+      "description": "발견함...) (1) 사이트가 안 뜸 (QE가 우연히 발견) (변경내용) 텍스트 안내 문구 <b>수정</b> 및 몇몇... 공통 <b>확인</b>? 오브젝트 기반 - 장점 : UI <b>테스트</b> 방식 중에도 그나마 안정적이다 - 단점 : <b>웹</b>... ",
+      "bloggername": "길에서찾는인생",
+      "bloggerlink": "blog.naver.com/genycho",
+      "postdate": "20211125"
+    },
+    {
+      "title": "홈페이지 제작 진행과정, 어떻게 진행되나요? (feat.클리브웹)",
+      "link": "https://blog.naver.com/cleavelab/223941648366",
+      "description": "<b>웹</b> 설정, 메뉴 연결, 기능 구현이 이뤄집니다. 모든 기기에서 문제없이 보일 수 있도록 꼼꼼하게 작업합니다.  고객 피드백 : 1차 구현본 <b>확인</b> 후 <b>수정</b> 요청 가능 클리브디자인 홈페이지 제작 단계 5. <b>테스트</b> 및... ",
+      "bloggername": "클리브웹의 테크 톡톡",
+      "bloggerlink": "blog.naver.com/cleavelab",
+      "postdate": "20250721"
+    },
+    {
+      "title": "우리 웹사이트, 고객은 어디서 이탈할까? GA4와 Hotjar로... ",
+      "link": "https://blog.naver.com/vizensoft/223915202173",
+      "description": "시각적으로 <b>확인</b>하고, 어디서 이탈하는지 명확하게 파악할 수 있습니다. 이는 웹사이트 운영 기획자... 이를 통해 각 단계별 전환율과 이탈(드롭오프) 비율을 명확히 <b>확인</b>할 수 있으며, 어느 단계에서 가장... ",
+      "bloggername": "비젠소프트 홈페이지제작 웹에이전시 BLOG",
+      "bloggerlink": "blog.naver.com/vizensoft",
+      "postdate": "20250629"
+    },
+    {
+      "title": "[Node.js] 상품관리 웹페이지(목록, 추가, <b>수정</b>, 삭제)... ",
+      "link": "https://blog.naver.com/wideeyed/220944898963",
+      "description": "bookstore_web_service.js 파일(계속) ./user_views/view.jade 파일 이제 구현이 완료되었으니 <b>테스트</b>해... 다시 조회된 홤녀에 &quot;별것 아닌 이야기 5&quot;로 <b>수정</b>완료된 내용을 <b>확인</b>할 수 있다. 끝.",
+      "bloggername": "기술",
+      "bloggerlink": "blog.naver.com/wideeyed",
+      "postdate": "20170226"
+    },
+    {
+      "title": "바로 서체 <b>테스트</b>, 저작권 <b>확인</b>, 폰트 다운로드 및 설치(윈도우10)",
+      "link": "https://blog.naver.com/ahy1000/222389424652",
+      "description": "저작권을 <b>확인</b>하고, 다운로드를 받고 폰트를 설치해서 <b>테스트</b>해보고... 그렇게 기껏 폰트를 다운로드... 아래 내용을 찬찬히 보면 상업용으로 가능하나 <b>수정</b> 및 재배포 유료 판매는 허용되지 않는다고 되어... ",
+      "bloggername": "머니 인사이트",
+      "bloggerlink": "blog.naver.com/ahy1000",
+      "postdate": "20210608"
+    },
+    {
+      "title": "스프링 부트 <b>웹</b> 애플리케이션 제작(21): 프로필 <b>수정</b> <b>테스트</b>... ",
+      "link": "https://jaime-note.tistory.com/250",
+      "description": "SettingsController <b>수정</b> <b>테스트</b> 코드를 작성해야하는데 기존 컨트롤러를 왜... java 먼저 전체 코드를 <b>확인</b>해보겠습니다. package io.lcalmsky.app.settings.controller;... ",
+      "bloggername": "Jaime's 기술 블로그",
+      "bloggerlink": "https://jaime-note.tistory.com/",
+      "postdate": "20220223"
+    },
+    {
+      "title": "균일하게 렌더링되는지 <b>확인</b>하기 위해 어떻게 <b>테스트</b>합니까?",
+      "link": "https://blog.naver.com/fliondeso4025/222646160994",
+      "description": "그러나 <b>웹</b> 페이지가 여러 브라우저에서 올바르게 렌더링되는지 엄격하게 <b>테스트</b>하고 <b>확인</b>하기... CSS에서 <b>수정</b>하고 <b>수정</b>하십시오. 레이아웃이 올바른지 <b>확인</b>하려면 웹사이트를 BrowserShots.org 에... ",
+      "bloggername": "fliondeso4025님의블로그",
+      "bloggerlink": "blog.naver.com/fliondeso4025",
+      "postdate": "20220213"
+    },
+    {
+      "title": "크롬 반응형 <b>웹</b> <b>테스트</b> 도구 모바일 시뮬레이터",
+      "link": "https://lovedweb.com/444",
+      "description": "홈 » 소프트웨어 » 프로그램 크롬 반응형 <b>웹</b> <b>테스트</b> 도구 모바일 시뮬레이터 최종 업데이트: 2023년... 간단하게 블로그 스킨을 <b>수정</b>하거나 글 발행 후 <b>확인</b>하는 용도로 사용하기 좋습니다. 스킨의... ",
+      "bloggername": "웹법사의 마법서재 - 웹법사가 알려주는 마법 같은 웹과 컴퓨터 사용 방법",
+      "bloggerlink": "https://lovedweb.com/",
+      "postdate": "20230604"
+    },
+    {
+      "title": "모든 <b>웹</b> 페이지 접근 방식 <b>테스트</b>",
+      "link": "https://blog.naver.com/kizerain24023/222652513778",
+      "description": "다양한 브라우저를 사용하여 페이지 표시 일부 필드를 추가/제거하여 페이지 주소 <b>수정</b> 숫자 입력이... - 부하 <b>테스트</b>. <b>웹</b> 사이트는 많은 양의 사용자를 동시에 처리할 수 있어야 합니다. 가능한지 <b>테스트</b>해야... ",
+      "bloggername": "kizerain24023님의블로그",
+      "bloggerlink": "blog.naver.com/kizerain24023",
+      "postdate": "20220220"
+    }
+  ],
+  "metadata": {
+    "mapping_confidence": 0.0,
+    "search_time": "2025-08-04T18:53:11.750477",
+    "query_type": "keyword",
+    "keyword": "테스트웹수정확인",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\blog\\2025-08-04\\20250804_185311_naver_blog_테스트웹수정확인.json",
+    "data_type": "blog"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "blog",
+  "service_type": "blog"
+}

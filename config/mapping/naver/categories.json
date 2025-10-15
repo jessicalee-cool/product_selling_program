@@ -1,0 +1,148 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-05-06",
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2025-05-06",
+      "description": "네이버 전용 카테고리 파일 최초 생성 - 플랫폼별 분리 마스터 플랜 적용"
+    }
+  ],
+  "categories": {
+    "패션의류": {
+      "id": "fashion_clothing",
+      "naver_id": "50000000",
+      "description": "의류 및 패션 아이템",
+      "enabled": true,
+      "priority": 1,
+      "subcategories": {
+        "여성의류": {
+          "id": "women_clothing",
+          "naver_id": "50000000_women_clothing",
+          "keywords": [
+            "여성",
+            "여성복",
+            "여성의류"
+          ],
+          "enabled": true
+        },
+        "남성의류": {
+          "id": "men_clothing",
+          "naver_id": "50000000_men_clothing",
+          "keywords": [
+            "남성",
+            "남성복",
+            "남성의류"
+          ],
+          "enabled": true
+        },
+        "아우터": {
+          "id": "outerwear",
+          "naver_id": "50000000_outerwear",
+          "keywords": [
+            "자켓",
+            "코트",
+            "패딩",
+            "점퍼"
+          ],
+          "enabled": true
+        },
+        "상의": {
+          "id": "tops",
+          "naver_id": "50000000_tops",
+          "keywords": [
+            "티셔츠",
+            "블라우스",
+            "셔츠",
+            "니트",
+            "맨투맨"
+          ],
+          "enabled": true
+        },
+        "하의": {
+          "id": "bottoms",
+          "naver_id": "50000000_bottoms",
+          "keywords": [
+            "바지",
+            "청바지",
+            "스커트",
+            "레깅스"
+          ],
+          "enabled": true
+        },
+        "원피스": {
+          "id": "dresses",
+          "naver_id": "50000000_dresses",
+          "keywords": [
+            "드레스",
+            "원피스"
+          ],
+          "enabled": true
+        },
+        "언더웨어": {
+          "id": "underwear",
+          "naver_id": "50000000_underwear",
+          "keywords": [
+            "속옷",
+            "브라",
+            "팬티",
+            "란제리"
+          ],
+          "enabled": true
+        }
+      }
+    },
+    "패션잡화": {
+      "id": "fashion_accessories",
+      "naver_id": "50000001",
+      "description": "패션 관련 잡화 및 액세서리",
+      "enabled": true,
+      "priority": 2,
+      "subcategories": {
+        "가방": {
+          "id": "bags",
+          "naver_id": "50000001_bags",
+          "keywords": [
+            "백팩",
+            "숄더백",
+            "클러치",
+            "토트백"
+          ],
+          "enabled": true
+        },
+        "신발": {
+          "id": "shoes",
+          "naver_id": "50000001_shoes",
+          "keywords": [
+            "운동화",
+            "구두",
+            "샌들",
+            "로퍼",
+            "슬리퍼"
+          ],
+          "enabled": true
+        },
+        "모자": {
+          "id": "hats",
+          "naver_id": "50000001_hats",
+          "keywords": [
+            "캡",
+            "비니",
+            "버킷햇"
+          ],
+          "enabled": true
+        },
+        "쥬얼리": {
+          "id": "jewelry",
+          "naver_id": "50000001_jewelry",
+          "keywords": [
+            "귀걸이",
+            "목걸이",
+            "반지",
+            "팔찌"
+          ],
+          "enabled": true
+        },
+        "시계": {
+          "id": "watches",
+          "

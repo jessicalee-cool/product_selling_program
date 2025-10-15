@@ -1,0 +1,215 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-05-07",
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2025-05-07",
+      "description": "네이버 가격대 설정 파일 최초 생성 - 플랫폼별 분리 마스터 플랜 적용"
+    }
+  ],
+  "price_ranges": {
+    "저가": {
+      "range": "₩0~₩50,000",
+      "min": 0,
+      "max": 50000,
+      "display_name": "5만원 이하",
+      "api_parameter": "0:50000"
+    },
+    "중가": {
+      "range": "₩50,001~₩200,000",
+      "min": 50001,
+      "max": 200000,
+      "display_name": "5만원~20만원",
+      "api_parameter": "50001:200000"
+    },
+    "고가": {
+      "range": "₩200,001~",
+      "min": 200001,
+      "max": null,
+      "display_name": "20만원 이상",
+      "api_parameter": "200001:"
+    }
+  },
+  "category_price_mappings": {
+    "스마트폰": {
+      "price_category": "고가",
+      "typical_range": {
+        "min": 500000,
+        "max": 2000000,
+        "median": 1200000
+      },
+      "sub_ranges": {
+        "보급형": {
+          "range": "₩300,000~₩800,000",
+          "min": 300000,
+          "max": 800000
+        },
+        "중급형": {
+          "range": "₩800,001~₩1,200,000",
+          "min": 800001,
+          "max": 1200000
+        },
+        "프리미엄": {
+          "range": "₩1,200,001~",
+          "min": 1200001,
+          "max": null
+        }
+      },
+      "trending": "상승"
+    },
+    "이어폰": {
+      "price_category": "중가",
+      "typical_range": {
+        "min": 30000,
+        "max": 300000,
+        "median": 100000
+      },
+      "sub_ranges": {
+        "보급형": {
+          "range": "₩30,000~₩100,000",
+          "min": 30000,
+          "max": 100000
+        },
+        "중급형": {
+          "range": "₩100,001~₩200,000",
+          "min": 100001,
+          "max": 200000
+        },
+        "프리미엄": {
+          "range": "₩200,001~",
+          "min": 200001,
+          "max": null
+        }
+      },
+      "trending": "안정"
+    },
+    "노트북": {
+      "price_category": "고가",
+      "typical_range": {
+        "min": 800000,
+        "max": 3000000,
+        "median": 1500000
+      },
+      "sub_ranges": {
+        "보급형": {
+          "range": "₩800,000~₩1,200,000",
+          "min": 800000,
+          "max": 1200000
+        },
+        "중급형": {
+          "range": "₩1,200,001~₩2,000,000",
+          "min": 1200001,
+          "max": 2000000
+        },
+        "프리미엄": {
+          "range": "₩2,000,001~",
+          "min": 2000001,
+          "max": null
+        }
+      },
+      "trending": "상승"
+    },
+    "의류": {
+      "price_category": "중가",
+      "typical_range": {
+        "min": 20000,
+        "max": 300000,
+        "median": 80000
+      },
+      "sub_ranges": {
+        "보급형": {
+          "range": "₩20,000~₩50,000",
+          "min": 20000,
+          "max": 50000
+        },
+        "중급형": {
+          "range": "₩50,001~₩150,000",
+          "min": 50001,
+          "max": 150000
+        },
+        "프리미엄": {
+          "range": "₩150,001~",
+          "min": 150001,
+          "max": null
+        }
+      },
+      "trending": "안정"
+    },
+    "화장품": {
+      "price_category": "중가",
+      "typical_range": {
+        "min": 10000,
+        "max": 100000,
+        "median": 40000
+      },
+      "sub_ranges": {
+        "보급형": {
+          "range": "₩10,000~₩30,000",
+          "min": 10000,
+          "max": 30000
+        },
+        "중급형": {
+          "range": "₩30,001~₩70,000",
+          "min": 30001,
+          "max": 70000
+        },
+        "프리미엄": {
+          "range": "₩70,001~",
+          "min": 70001,
+          "max": null
+        }
+      },
+      "trending": "상승"
+    },
+    "가전제품": {
+      "price_category": "고가",
+      "typical_range": {
+        "min": 300000,
+        "max": 2000000,
+        "median": 800000
+      },
+      "sub_ranges": {
+        "보급형": {
+          "range": "₩300,000~₩600,000",
+          "min": 300000,
+          "max": 600000
+        },
+        "중급형": {
+          "range": "₩600,001~₩1,200,000",
+          "min": 600001,
+          "max": 1200000
+        },
+        "프리미엄": {
+          "range": "₩1,200,001~",
+          "min": 1200001,
+          "max": null
+        }
+      },
+      "trending": "안정"
+    }
+  },
+  "naver_specific": {
+    "price_filter_format": "minPrice:maxPrice",
+    "unlimited_max": "",
+    "api_price_parameters": {
+      "lprice": "최저가",
+      "hprice": "최고가",
+      "mallName": "판매처",
+      "maker": "제조사",
+      "brand": "브랜드"
+    },
+    "price_trend_data_collection": {
+      "interval_days": 7,
+      "lookback_period": 90,
+      "metrics": ["mean", "median", "min", "max", "std_dev"]
+    }
+  },
+  "metadata": {
+    "platform": "naver",
+    "total_categories": 6,
+    "creator": "구매대행분석 시스템",
+    "update_schedule": "monthly",
+    "currency": "KRW"
+  }
+}

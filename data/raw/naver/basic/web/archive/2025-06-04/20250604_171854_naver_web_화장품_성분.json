@@ -1,0 +1,54 @@
+{
+  "keyword": "화장품 성분",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "lastBuildDate": "Wed, 04 Jun 2025 17:18:55 +0900",
+      "total": 12820935,
+      "start": 1,
+      "display": 5,
+      "items": [
+        {
+          "title": "<b>성분</b>사전 소개 - 대한<b>화장품</b>협회",
+          "link": "https://kcia.or.kr/cid/about/intro_01.php",
+          "description": "대한<b>화장품</b>협회에서는 2002년 4월부터 식약처 용역연구개발사업으로 “<b>화장품</b> 전<b>성분</b> 인데스화 연구”를 수행하여 그 연구 결과를 바탕으로 전<b>성분</b> 표시제에 대비하여 <b>화장품 성분</b> 명칭의 표준화를 시작하였습니다. 2008년 <b>화장품 성분</b>명 표준화 위원회를 발족하였으며, 「<b>화장품</b>법」 제12조 및 동법 시행규칙 제21조제2호에 의거하여 협회 <b>성분</b>명 표준화 위원회에서는 <b>화장품</b> 성..."
+        },
+        {
+          "title": "<b>화장품 성분</b>사전 - 대한<b>화장품</b>협회",
+          "link": "https://kcia.or.kr/cid/main/",
+          "description": "2025년 제11차 위원회 (예정) 회의 개최일 : 2025-06-11 ; 2025년 제12차 위원회 (예정) 회의 개최일 : 2025-06-25"
+        },
+        {
+          "title": "<b>화장품</b> 정보는 화해 - <b>화장품 성분</b>과 정보, 리뷰 확인하고 구매 하세요",
+          "link": "https://www.hwahae.co.kr/",
+          "description": "<b>화장품 성분</b>과 정보, 리뷰는 화해! 내 피부에 맞고 연령대에 맞는 <b>화장품</b>을 찾으실 수 있어요. 요즘 뜨는 브랜드의 <b>화장품</b>들도 만나실 수 있습니다."
+        },
+        {
+          "title": "<b>성분</b>명 검색 - 대한<b>화장품</b>협회",
+          "link": "https://kcia.or.kr/cid/search/ingd_list.php",
+          "description": "<b>화장품 성분</b>사전은 &quot;<b>화장품</b> 전<b>성분</b> 표시&quot;에 사용하는 표준화 명칭을 제공하기 위한 것으로, <b>성분</b>사전에 등재된 모든 원료들이 <b>화장품</b>에 반드시 사용할 수 있다는 것은 아닙니다. <b>화장품</b> 원료의 사용가부를 판단하실 때는 <b>화장품</b>법 &lt;<b>화장품</b> 안전기준 등에 관한 규정&gt;, &lt;<b>화장품</b> 색소종류 기준 및 시험방법&gt;등을 확인하시기 바랍니다. AND (검색결과에 반드시 포함되어야 할 단어) : 결..."
+        },
+        {
+          "title": "<b>화장품</b> - 나무위키",
+          "link": "https://namu.wiki/w/%ED%99%94%EC%9E%A5%ED%92%88",
+          "description": "이런 의미에서 <b>화장품</b>의 본질에 가까운 것은, 어떤 인체작용을 목적으로 하는 기초<b>화장</b>이 아니라 분장(?)을 목적으로 하는 색조<b>화장</b> 등이다. <b>화장품</b>은 전<b>성분</b> 표시제를 도입하고 있어 <b>화장품</b>으로 분류되는 경우..."
+        }
+      ]
+    }
+  },
+  "timestamp": "2025-06-04T17:18:54.783444",
+  "mapping_confidence": 1.0,
+  "metadata": {
+    "search_time": "2025-06-04T17:18:54.783454",
+    "query_type": "keyword",
+    "keyword": "화장품 성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-06-04\\20250604_171854_naver_web_화장품_성분.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

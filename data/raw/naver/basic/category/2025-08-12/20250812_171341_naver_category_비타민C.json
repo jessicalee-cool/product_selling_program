@@ -1,0 +1,21 @@
+{
+  "error": true,
+  "error_message": "AttributeError: 'list' object has no attribute 'get'",
+  "keyword": "비타민C",
+  "collection_time": "2025-08-12T17:13:41.487590",
+  "method": "category_api_error",
+  "items": [],
+  "total_categories": 0,
+  "mapping_confidence": 1.0,
+  "metadata": {
+    "search_time": "2025-08-12T17:13:41.487598",
+    "query_type": "keyword",
+    "keyword": "비타민C",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\category\\2025-08-12\\20250812_171341_naver_category_비타민C.json",
+    "data_type": "category"
+  },
+  "api_module": "category",
+  "service_type": "category"
+}

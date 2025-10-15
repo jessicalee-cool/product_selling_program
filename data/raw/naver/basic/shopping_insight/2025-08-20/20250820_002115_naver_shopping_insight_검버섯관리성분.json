@@ -1,0 +1,22 @@
+{
+  "success": false,
+  "error": "매개변수 검증 실패",
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-08-20T00:21:15.128919",
+    "query_type": "keyword",
+    "keyword": "검버섯관리성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-08-20\\20250820_002115_naver_shopping_insight_검버섯관리성분.json",
+    "data_type": "shopping_insight"
+  },
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

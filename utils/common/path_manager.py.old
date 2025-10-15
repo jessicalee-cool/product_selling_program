@@ -1,0 +1,770 @@
+"""
+경로 관리 모듈 (개선 버전)
+
+이 모듈은 프로젝트의 파일 경로를 관리하는 유틸리티입니다.
+기능:
+- 프로젝트 루트 디렉토리 결정
+- 파일 및 디렉토리 경로 생성
+- 디렉토리 자동 생성
+- paths.json 설정 파일 사용
+- 스레드 안전한 싱글톤 패턴
+- 초기화 상태 추적 시스템
+"""
+
+import os
+import json
+import logging
+import datetime
+import threading
+from typing import Dict, List, Optional, Union
+
+
+class InitializationTracker:
+    """초기화 상태 추적 시스템"""
+    
+    def __init__(self):
+        self._initialized_components = set()
+        self._initialization_lock = threading.Lock()
+        self._initialization_count = {}
+    
+    def is_initialized(self, component_name: str) -> bool:
+        """컴포넌트가 이미 초기화되었는지 확인"""
+        return component_name in self._initialized_components
+    
+    def mark_initialized(self, component_name: str) -> bool:
+        """컴포넌트를 초기화 완료로 표시
+        
+        Returns:
+            bool: 첫 번째 초기화인 경우 True, 중복 초기화인 경우 False
+        """
+        with self._initialization_lock:
+            if component_name in self._initialized_components:
+                # 중복 초기화 카운트
+                self._initialization_count[component_name] = self._initialization_count.get(component_name, 1) + 1
+                return False  # 중복 초기화
+            
+            self._initialized_components.add(component_name)
+            self._initialization_count[component_name] = 1
+            return True  # 첫 번째 초기화
+    
+    def get_initialization_count(self, component_name: str) -> int:
+        """컴포넌트 초기화 횟수 반환"""
+        return self._initialization_count.get(component_name, 0)
+    
+    def prevent_duplicate_init(self, component_name: str) -> bool:
+        """중복 초기화 방지
+        
+        Returns:
+            bool: 초기화를 건너뛸지 여부 (True면 건너뜀)
+        """
+        if self.is_initialized(component_name):
+            count = self.get_initialization_count(component_name)
+            print(f"[SKIP] {component_name} 이미 초기화됨 (횟수: {count})")
+            return True  # 초기화 건너뜀
+        
+        is_first_init = self.mark_initialized(component_name)
+        if is_first_init:
+            print(f"[INIT] {component_name} 첫 번째 초기화 시작")
+        
+        return False  # 초기화 진행
+
+
+# 전역 초기화 추적기
+_global_init_tracker = InitializationTracker()
+
+
+class SingletonMeta(type):
+    """스레드 안전한 싱글톤 메타클래스"""
+    
+    _instances = {}
+    _lock = threading.Lock()
+    
+    def __call__(cls, *args, **kwargs):
+        if cls not in cls._instances:
+            with cls._lock:
+                # 더블 체크 패턴
+                if cls not in cls._instances:
+                    # 초기화 중복 방지 체크
+                    component_name = f"{cls.__name__}"
+                    
+                    if _global_init_tracker.prevent_duplicate_init(component_name):
+                        # 이미 초기화된 인스턴스가 있다면 반환
+                        if cls in cls._instances:
+                            return cls._instances[cls]
+                    
+                    # 새 인스턴스 생성
+                    instance = super().__call__(*args, **kwargs)
+                    cls._instances[cls] = instance
+                    print(f"[SINGLETON] {cls.__name__} 싱글톤 인스턴스 생성 완료")
+                    
+        return cls._instances[cls]
+
+
+class PathManager(metaclass=SingletonMeta):
+    """경로 관리 클래스 - 스레드 안전한 싱글톤 버전"""
+
+    def __init__(self):
+        """PathManager 초기화 - 중복 초기화 방지"""
+        component_name = "PathManager_init"
+        
+        # 이미 초기화된 경우 건너뜀
+        if _global_init_tracker.prevent_duplicate_init(component_name):
+            return
+        
+        print("PathManager 초기화 시작")
+        
+        # 로거 초기화 - 순환 참조 방지를 위해 직접 초기화
+        try:
+            # 순환 참조 방지: logging_utils 대신 직접 로거 생성
+            import logging
+            self.logger = logging.getLogger('path_manager')
+            self.logger.setLevel(logging.ERROR)  # 안전 모드
+            print("직접 로거 초기화 완료 (순환 참조 방지)")
+        except Exception as e:
+            print(f"로거 초기화 실패: {e}")
+            self.logger = None
+        
+        # 프로젝트 루트 설정 - 단순하고 안정적인 방식으로
+        self.project_root = self._find_project_root()
+        
+        # paths.json 설정 파일 로드
+        self.paths_config = self._load_paths_config()
+        
+        # 기본 디렉토리 생성 확인
+        self._ensure_base_directories()
+        
+        print(f"프로젝트 루트 경로: {self.project_root}")
+        print("PathManager 초기화 완료")
+    
+    def _find_project_root(self) -> str:
+        """프로젝트 루트 디렉토리 찾기"""
+        # 현재 파일 위치에서 시작
+        current_dir = os.path.dirname(os.path.abspath(__file__))
+        
+        # 상위 디렉토리로 이동하면서 프로젝트 루트 찾기
+        for _ in range(5):  # 최대 5단계 상위까지 검색
+            # 프로젝트 루트 식별 파일들 확인
+            indicators = ['config', 'src', 'utils', 'data']
+            if all(os.path.exists(os.path.join(current_dir, indicator)) for indicator in indicators):
+                return current_dir
+            
+            parent_dir = os.path.dirname(current_dir)
+            if parent_dir == current_dir:  # 루트 디렉토리에 도달
+                break
+            current_dir = parent_dir
+        
+        # 대체 경로들 시도
+        alt_paths = [
+            "D:\\구매대행분석",
+            "D:/구매대행분석", 
+            f"D:{os.sep}구매대행분석"
+        ]
+        
+        for path in alt_paths:
+            if os.path.exists(path):
+                return path
+                
+        # 기본값 반환
+        return "D:\\구매대행분석"
+    
+    def _load_paths_config(self) -> Dict:
+        """
+        경로 설정 파일 로드
+        
+        Returns:
+            로드된 경로 설정 데이터
+        """
+        paths_file = os.path.join(self.project_root, 'config', 'data_path', 'paths.json')
+        
+        try:
+            if os.path.exists(paths_file):
+                with open(paths_file, 'r', encoding='utf-8') as f:
+                    # 파일 내용 읽기
+                    config_data = json.load(f)
+                    print(f"paths.json 파일 로드됨: {paths_file}")
+                    
+                    # 네이버 기본 수집기 경로 로그 출력 (디버깅 용도)
+                    if ('collector_types' in config_data and 
+                        'naver' in config_data['collector_types'] and 
+                        'basic' in config_data['collector_types']['naver'] and
+                        'paths' in config_data['collector_types']['naver']['basic']):
+                        paths = config_data['collector_types']['naver']['basic']['paths']
+                        print(f"네이버 기본 수집기 경로: {paths}")
+                    
+                    return config_data
+            else:
+                print(f"경로 설정 파일을 찾을 수 없습니다: {paths_file}")
+        except Exception as e:
+            print(f"경로 설정 파일 로드 오류: {str(e)}")
+        
+        # 기본 설정 반환
+        return {
+            "base_paths": {
+                "raw_data": os.path.join(self.project_root, "data", "raw")
+            },
+            "processed_paths": {
+                "keywords": os.path.join(self.project_root, "data", "processed", "keywords"),
+                "trends": os.path.join(self.project_root, "data", "processed", "trends"),
+                "analysis": os.path.join(self.project_root, "data", "processed", "analysis")
+            },
+            "source_paths": {
+                "naver": os.path.join(self.project_root, "data", "raw", "naver"),
+                "kakao": os.path.join(self.project_root, "data", "raw", "kakao"),
+                "google": os.path.join(self.project_root, "data", "raw", "google")
+            },
+            "naming_patterns": {
+                "raw_data": "{YYYYmmdd}_{HHMMSS}_{source}_{type}_{keyword}.json"
+            }
+        }
+    
+    def _ensure_base_directories(self):
+        """기본 디렉토리 존재 확인 및 생성"""
+        try:
+            # 기본 경로 생성
+            for category in ['base_paths', 'processed_paths', 'source_paths']:
+                if category in self.paths_config:
+                    for _, path in self.paths_config[category].items():
+                        os.makedirs(path, exist_ok=True)
+                        # self.logger.debug(f"디렉토리 생성/확인: {path}")
+        except Exception as e:
+            print(f"기본 디렉토리 생성 중 오류: {str(e)}")
+    
+    def get_project_root(self) -> str:
+        """
+        프로젝트 루트 디렉토리 반환
+        
+        Returns:
+            프로젝트 루트 디렉토리 경로
+        """
+        return self.project_root
+    
+    def get_raw_data_path(self) -> str:
+        """
+        원시 데이터 디렉토리 경로 반환
+        
+        Returns:
+            원시 데이터 디렉토리 경로
+        """
+        raw_data_path = os.path.join(self.project_root, "data", "raw")
+        os.makedirs(raw_data_path, exist_ok=True)
+        return raw_data_path
+    
+    def get_full_path(self, path_elements, ensure_dir=True):
+        """
+        주어진 경로 요소들을 결합하여 전체 경로 생성
+        
+        Args:
+            path_elements: 경로 요소 리스트 또는 문자열
+            ensure_dir: 디렉토리 자동 생성 여부
+            
+        Returns:
+            생성된 전체 경로
+        """
+        try:
+            if isinstance(path_elements, str):
+                # 단일 문자열 경로로 주어진 경우
+                full_path = os.path.join(self.project_root, path_elements)
+            elif isinstance(path_elements, list):
+                # 경로 요소 리스트로 주어진 경우
+                full_path = os.path.join(self.project_root, *path_elements)
+            else:
+                raise ValueError("path_elements는 문자열 또는 문자열 리스트여야 합니다.")
+                
+            # 디렉토리 자동 생성 (필요한 경우)
+            if ensure_dir:
+                # 파일 경로인지 디렉토리 경로인지 판단
+                dir_path = os.path.dirname(full_path) if '.' in os.path.basename(full_path) else full_path
+                
+                if not os.path.exists(dir_path):
+                    os.makedirs(dir_path, exist_ok=True)
+                    # 순환 참조 방지: 로깅 대신 print 사용
+                    print(f"디렉토리 생성: {dir_path}")
+                
+            return full_path
+            
+        except Exception as e:
+            # 순환 참조 방지: 로깅 대신 print 사용
+            print(f"경로 생성 중 오류 발생: {str(e)}")
+            # 오류 발생 시 원래 경로 반환 (로깅은 되었지만 실패하지 않음)
+            if isinstance(path_elements, list):
+                return os.path.join(self.project_root, *path_elements)
+            return os.path.join(self.project_root, str(path_elements))
+    
+    def get_path(self, path_type: str, path_name: str = None, platform: str = None) -> str:
+        """
+        설정에서 경로 가져오기
+        
+        Args:
+            path_type: 경로 유형 (base_paths, processed_paths, source_paths)
+            path_name: 경로 이름
+            platform: 플랫폼 이름 (naver, kakao, google)
+            
+        Returns:
+            요청된 경로
+        """
+        # 경로 조회
+        if path_type == 'base_paths' and path_name:
+            if path_type in self.paths_config and path_name in self.paths_config[path_type]:
+                return self.paths_config[path_type][path_name]
+                
+        elif path_type == 'processed_paths' and path_name:
+            if path_type in self.paths_config and path_name in self.paths_config[path_type]:
+                return self.paths_config[path_type][path_name]
+                
+        elif path_type == 'source_paths' and platform:
+            if path_type in self.paths_config and platform in self.paths_config[path_type]:
+                source_path = self.paths_config[path_type][platform]
+                
+                # 하위 경로가 지정된 경우
+                if path_name and platform in self.paths_config.get('collector_types', {}):
+                    # collector_types 설정에서 경로 찾기
+                    for collector_type, config in self.paths_config['collector_types'][platform].items():
+                        if 'paths' in config and path_name in config['paths']:
+                            return os.path.join(source_path, collector_type, path_name)
+                
+                # 하위 경로 포함
+                if path_name:
+                    return os.path.join(source_path, path_name)
+                
+                return source_path
+        
+        # 경로를 찾지 못한 경우 기본 경로 구성
+        if path_type == 'base_paths':
+            return os.path.join(self.project_root, "data", "raw", path_name or "")
+        elif path_type == 'processed_paths':
+            return os.path.join(self.project_root, "data", "processed", path_name or "")
+        elif path_type == 'source_paths':
+            platform_path = os.path.join(self.project_root, "data", "raw", platform or "")
+            if path_name:
+                return os.path.join(platform_path, path_name)
+            return platform_path
+        
+        # 기타 경로 유형
+        return os.path.join(self.project_root, path_type, path_name or "")
+    
+    def ensure_directory(self, path):
+        """
+        디렉토리 존재 확인 및 생성
+        
+        Args:
+            path: 확인할 디렉토리 경로
+            
+        Returns:
+            생성된/확인된 디렉토리 경로
+        """
+        try:
+            # 전체 경로 생성
+            if not os.path.isabs(path):
+                path = os.path.join(self.project_root, path)
+                
+            # 디렉토리 생성
+            os.makedirs(path, exist_ok=True)
+            return path
+        except Exception as e:
+            # 순환 참조 방지: 로깅 대신 print 사용
+            print(f"디렉토리 생성 오류: {str(e)}")
+            return path
+    
+    def generate_file_name(self, platform, data_type, keyword, extension="json"):
+        """
+        설정 기반 파일명 생성
+        
+        Args:
+            platform: 플랫폼 이름 (naver, kakao, google)
+            data_type: 데이터 유형 (blog, news, shopping 등)
+            keyword: 검색 키워드
+            extension: 파일 확장자
+            
+        Returns:
+            생성된 파일명
+        """
+        # 날짜 기반 파일명 생성
+        now = datetime.datetime.now()
+        
+        # 안전한 파일명 생성 (특수문자 제거)
+        safe_keyword = "".join(c for c in keyword if c.isalnum() or c in [' ', '_', '-'])
+        safe_keyword = safe_keyword.replace(' ', '_')
+        
+        # 명명 패턴 사용
+        if 'naming_patterns' in self.paths_config and 'raw_data' in self.paths_config['naming_patterns']:
+            pattern = self.paths_config['naming_patterns']['raw_data']
+            filename = pattern.format(
+                YYYYmmdd=now.strftime('%Y%m%d'),
+                HHMMSS=now.strftime('%H%M%S'),
+                source=platform,
+                type=data_type,
+                keyword=safe_keyword
+            )
+        else:
+            # 기본 패턴
+            filename = f"{now.strftime('%Y%m%d')}_{now.strftime('%H%M%S')}_{platform}_{data_type}_{safe_keyword}.{extension}"
+        
+        # 확장자가 없으면 추가
+        if not filename.endswith(f".{extension}"):
+            filename = f"{filename}.{extension}"
+            
+        return filename
+    
+    def generate_file_path(self, platform, data_type, keyword, extension="json"):
+        """
+        파일 경로 생성 (날짜 폴더 구조 지원)
+        
+        Args:
+            platform: 플랫폼 이름 (naver, kakao, google)
+            data_type: 데이터 유형 (blog, news, shopping 등)
+            keyword: 검색 키워드
+            extension: 파일 확장자
+            
+        Returns:
+            생성된 파일 경로 (경로\플랫폼\수집기타입\소스\날짜\파일명.json)
+        """
+        # 파일명 생성
+        filename = self.generate_file_name(platform, data_type, keyword, extension)
+        
+        # 기본 경로 가져오기
+        base_dir = self.get_path('source_paths', data_type, platform)
+        
+        # 날짜 폴더 처리
+        if self.paths_config.get('directory_structure', {}).get('use_date_folders', False):
+            # 현재 날짜 폴더 생성
+            now = datetime.datetime.now()
+            date_format = self.paths_config.get('directory_structure', {}).get('date_folder_format', 'YYYY-MM-DD')
+            
+            if date_format == 'YYYY-MM-DD':
+                date_folder = now.strftime('%Y-%m-%d')
+            else:
+                # 기본 형식
+                date_folder = now.strftime('%Y-%m-%d')
+            
+            # 날짜 폴더 포함한 최종 경로 생성
+            final_dir = os.path.join(base_dir, date_folder)
+        else:
+            # 날짜 폴더 없는 기존 방식
+            final_dir = base_dir
+        
+        # 디렉토리 확인 및 생성
+        self.ensure_directory(final_dir)
+        
+        # 전체 파일 경로 반환
+        return os.path.join(final_dir, filename)
+    
+    def get_config_path(self, *path_parts):
+        """
+        설정 파일 경로 가져오기
+        
+        Args:
+            *path_parts: 경로 구성 요소들
+            
+        Returns:
+            생성된 설정 파일 경로
+        """
+        elements = ['config']
+        elements.extend(path_parts)
+        
+        # 설정 파일 경로 생성 (디렉토리 자동 생성 비활성화)
+        return self.get_full_path(elements, ensure_dir=False)
+    
+    def get_collector_config(self, platform: str, collector_type: str) -> Dict:
+        """
+        수집기 설정 가져오기
+        
+        Args:
+            platform: 플랫폼 이름 (naver, kakao, google)
+            collector_type: 수집기 유형 (basic, enhanced)
+            
+        Returns:
+            수집기 설정
+        """
+        if ('collector_types' in self.paths_config and 
+                platform in self.paths_config['collector_types'] and
+                collector_type in self.paths_config['collector_types'][platform]):
+            return self.paths_config['collector_types'][platform][collector_type]
+        return {}
+    
+    def get_metadata_structure(self, platform: str, collector_type: str) -> Dict:
+        """
+        메타데이터 구조 가져오기
+        
+        Args:
+            platform: 플랫폼 이름 (naver, kakao, google)
+            collector_type: 수집기 유형 (basic, enhanced)
+            
+        Returns:
+            메타데이터 구조
+        """
+        if ('metadata_structure' in self.paths_config and 
+                platform in self.paths_config['metadata_structure'] and
+                collector_type in self.paths_config['metadata_structure'][platform]):
+            return self.paths_config['metadata_structure'][platform][collector_type]
+        return {}
+    
+    def reload_paths_config(self):
+        """
+        paths.json 설정 파일 재로드
+        """
+        print("paths.json 설정 파일 재로드 중...")
+        self.paths_config = self._load_paths_config()
+        print("paths.json 설정 파일 재로드 완료")
+    
+    def validate_enhanced_paths(self, platform: str) -> Dict[str, bool]:
+        """
+        향상 수집기 경로 유효성 검사
+        
+        Args:
+            platform: 플랫폼 이름 (naver, kakao, google)
+            
+        Returns:
+            Dict[str, bool]: 각 경로별 유효성 결과
+        """
+        validation_results = {}
+        
+        try:
+            enhanced_config = self.get_collector_config(platform, 'enhanced')
+            if not enhanced_config or 'paths' not in enhanced_config:
+                print(f"{platform} 향상 수집기 설정을 찾을 수 없습니다.")
+                return {"config_missing": False}
+            
+            paths = enhanced_config['paths']
+            print(f"{platform} 향상 수집기 경로 검증 중: {len(paths)}개 경로")
+            
+            for path_name in paths:
+                try:
+                    # 경로 생성 시도
+                    full_path = self.get_path('source_paths', path_name, platform)
+                    
+                    # 디렉토리 생성 가능한지 확인
+                    os.makedirs(full_path, exist_ok=True)
+                    
+                    # 읽기/쓰기 권한 확인
+                    test_file = os.path.join(full_path, "test_access.tmp")
+                    with open(test_file, 'w') as f:
+                        f.write("test")
+                    os.remove(test_file)
+                    
+                    validation_results[path_name] = True
+                    print(f"경로 유효성 검사 통과: {path_name}")
+                    
+                except Exception as e:
+                    validation_results[path_name] = False
+                    print(f"경로 유효성 검사 실패: {path_name} - {str(e)}")
+            
+            # 전체 결과 요약
+            valid_count = sum(1 for result in validation_results.values() if result)
+            total_count = len(validation_results)
+            print(f"{platform} 향상 수집기 경로 검증 완료: {valid_count}/{total_count} 유효")
+            
+        except Exception as e:
+            print(f"향상 수집기 경로 검증 중 오류: {str(e)}")
+            validation_results["validation_error"] = False
+        
+        return validation_results
+    
+    def get_api_config(self, platform: str) -> Dict:
+        """
+        플랫폼별 API 설정 가져오기
+        
+        Args:
+            platform: 플랫폼 이름 (naver, kakao, google)
+            
+        Returns:
+            Dict: API 설정 데이터
+        """
+        api_config_path = self.get_config_path('apis', platform, 'api.json')
+        
+        try:
+            if os.path.exists(api_config_path):
+                with open(api_config_path, 'r', encoding='utf-8') as f:
+                    api_config = json.load(f)
+                    print(f"{platform} API 설정 로드 완료: {api_config_path}")
+                    return api_config
+            else:
+                print(f"{platform} API 설정 파일을 찾을 수 없습니다: {api_config_path}")
+        except Exception as e:
+            print(f"{platform} API 설정 로드 오류: {str(e)}")
+        
+        return {}
+    
+    def get_enhanced_features(self, platform: str) -> List[str]:
+        """
+        향상 수집기 지원 기능 목록 가져오기
+        
+        Args:
+            platform: 플랫폼 이름 (naver, kakao, google)
+            
+        Returns:
+            List[str]: 지원 기능 목록
+        """
+        metadata = self.get_metadata_structure(platform, 'enhanced')
+        
+        if 'meta' in metadata and 'features' in metadata['meta']:
+            return metadata['meta']['features']
+        
+        # 기본 향상 기능 목록
+        default_features = {
+            'naver': ['shopping_insight', 'trend_analysis', 'integrated_insights'],
+            'kakao': ['trend', 'vision'],
+            'google': ['trends', 'suggest', 'analytics']
+        }
+        
+        return default_features.get(platform, [])
+    
+    def is_enhanced_path_supported(self, platform: str, path_name: str) -> bool:
+        """
+        특정 경로가 향상 수집기에서 지원되는지 확인
+        
+        Args:
+            platform: 플랫폼 이름 (naver, kakao, google)
+            path_name: 확인할 경로 이름
+            
+        Returns:
+            bool: 지원 여부
+        """
+        enhanced_config = self.get_collector_config(platform, 'enhanced')
+        
+        if enhanced_config and 'paths' in enhanced_config:
+            return path_name in enhanced_config['paths']
+        
+        return False
+    
+    def get_shopping_insight_config(self, platform: str = 'naver') -> Dict:
+        """
+        쇼핑 인사이트 API 설정 가져오기
+        
+        Args:
+            platform: 플랫폼 이름 (기본값: naver)
+            
+        Returns:
+            Dict: 쇼핑 인사이트 API 설정
+        """
+        api_config = self.get_api_config(platform)
+        
+        if 'shopping_insight_config' in api_config:
+            return api_config['shopping_insight_config']
+        
+        # 기본 설정 반환
+        return {
+            "method": "POST",
+            "content_type": "application/json",
+            "auth_required": True,
+            "supported_categories": [],
+            "supported_time_units": ["date", "week", "month"],
+            "supported_devices": ["pc", "mo"],
+            "supported_genders": ["m", "f"]
+        }
+    
+    def create_enhanced_directory_structure(self, platform: str) -> Dict[str, str]:
+        """
+        향상 수집기 디렉토리 구조 생성
+        
+        Args:
+            platform: 플랫폼 이름 (naver, kakao, google)
+            
+        Returns:
+            Dict[str, str]: 생성된 디렉토리 경로들
+        """
+        created_paths = {}
+        
+        try:
+            enhanced_config = self.get_collector_config(platform, 'enhanced')
+            if not enhanced_config or 'paths' not in enhanced_config:
+                print(f"{platform} 향상 수집기 설정을 찾을 수 없습니다.")
+                return created_paths
+            
+            paths = enhanced_config['paths']
+            print(f"{platform} 향상 수집기 디렉토리 구조 생성 중: {len(paths)}개 경로")
+            
+            for path_name in paths:
+                try:
+                    full_path = self.get_path('source_paths', path_name, platform)
+                    os.makedirs(full_path, exist_ok=True)
+                    created_paths[path_name] = full_path
+                    print(f"디렉토리 생성 완료: {path_name} -> {full_path}")
+                    
+                except Exception as e:
+                    print(f"디렉토리 생성 실패: {path_name} - {str(e)}")
+            
+            print(f"{platform} 향상 수집기 디렉토리 구조 생성 완료: {len(created_paths)}개 경로")
+            
+        except Exception as e:
+            print(f"향상 수집기 디렉토리 구조 생성 중 오류: {str(e)}")
+        
+        return created_paths
+
+
+# 스레드 안전한 싱글톤 인스턴스
+_path_manager_instance = None
+_path_manager_lock = threading.Lock()
+
+def get_path_manager() -> PathManager:
+    """
+    PathManager 스레드 안전한 싱글톤 인스턴스 가져오기
+    
+    Returns:
+        PathManager 인스턴스
+    """
+    global _path_manager_instance
+    
+    if _path_manager_instance is None:
+        with _path_manager_lock:
+            # 더블 체크 패턴
+            if _path_manager_instance is None:
+                # 초기화 중복 방지
+                if _global_init_tracker.prevent_duplicate_init("get_path_manager"):
+                    # 이미 인스턴스가 있는 경우 반환
+                    if _path_manager_instance is not None:
+                        return _path_manager_instance
+                
+                print("[SINGLETON] PathManager 싱글톤 생성 중...")
+                _path_manager_instance = PathManager()
+                print("[SINGLETON] PathManager 싱글톤 생성 완료")
+    
+    return _path_manager_instance
+
+
+if __name__ == "__main__":
+    # 모듈 테스트용 코드
+    pm = get_path_manager()
+    print(f"프로젝트 루트: {pm.get_project_root()}")
+    print(f"설정 파일 경로: {pm.get_config_path('apis', 'naver', 'api.json')}")
+    
+    # 네이버 기본 수집기 경로 테스트
+    naver_basic_config = pm.get_collector_config('naver', 'basic')
+    print(f"\n네이버 기본 수집기 설정: {naver_basic_config}")
+    
+    # 네이버 향상 수집기 테스트
+    print("\n=== 네이버 향상 수집기 테스트 ===")
+    enhanced_config = pm.get_collector_config('naver', 'enhanced')
+    print(f"향상 수집기 설정: {enhanced_config}")
+    
+    if 'paths' in enhanced_config:
+        print(f"\n네이버 향상 수집기 경로 ({len(enhanced_config['paths'])}개):")
+        for path in enhanced_config['paths']:
+            full_path = pm.get_path('source_paths', path, 'naver')
+            print(f"- {path}: {full_path}")
+    
+    # 향상 수집기 기능 테스트
+    print(f"\n향상 수집기 지원 기능: {pm.get_enhanced_features('naver')}")
+    
+    # 경로 유효성 검사 테스트
+    print(f"\n향상 수집기 경로 유효성 검사:")
+    validation_results = pm.validate_enhanced_paths('naver')
+    for path, is_valid in validation_results.items():
+        status = "✓" if is_valid else "✗"
+        print(f"  {status} {path}")
+    
+    # API 설정 테스트
+    api_config = pm.get_api_config('naver')
+    if api_config:
+        print(f"\nAPI 설정 로드 성공:")
+        print(f"- 지원 수집기: {api_config.get('supported_collectors', [])}")
+        if 'shopping_insight' in api_config.get('endpoints', {}):
+            print(f"- 쇼핑 인사이트 API: {len(api_config['endpoints']['shopping_insight'])}개 엔드포인트")
+    
+    # 쇼핑 인사이트 설정 테스트
+    shopping_config = pm.get_shopping_insight_config('naver')
+    print(f"\n쇼핑 인사이트 설정:")
+    print(f"- 지원 카테고리: {len(shopping_config.get('supported_categories', []))}개")
+    print(f"- 지원 시간 단위: {shopping_config.get('supported_time_units', [])}")
+    
+    print(f"\n=== PathManager 향상 기능 테스트 완료 ===")
+

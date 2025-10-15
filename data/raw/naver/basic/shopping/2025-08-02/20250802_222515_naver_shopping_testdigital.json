@@ -1,0 +1,38 @@
+{
+  "lastBuildDate": "Sat, 02 Aug 2025 22:25:15 +0900",
+  "total": 1,
+  "start": 1,
+  "display": 1,
+  "items": [
+    {
+      "title": "Alligator 전압계 미터로 870 카운트 test Digital AC red 멀티 ANENG clip 전류계 19999 백라이트 jumper",
+      "link": "https://smartstore.naver.com/main/products/11721100395",
+      "image": "https://shopping-phinf.pstatic.net/main_8926561/89265610894.jpg",
+      "lprice": "37050",
+      "hprice": "",
+      "mallName": "솔레아루",
+      "productId": "89265610894",
+      "productType": "2",
+      "brand": "",
+      "maker": "",
+      "category1": "디지털/가전",
+      "category2": "네트워크장비",
+      "category3": "네트워크테스트기",
+      "category4": ""
+    }
+  ],
+  "metadata": {
+    "mapping_confidence": 0.0,
+    "price_range": {},
+    "search_time": "2025-08-02T22:25:15.462778",
+    "query_type": "keyword",
+    "keyword": "testdigital",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping\\2025-08-02\\20250802_222515_naver_shopping_testdigital.json",
+    "data_type": "shopping"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "shopping",
+  "service_type": "shop"
+}

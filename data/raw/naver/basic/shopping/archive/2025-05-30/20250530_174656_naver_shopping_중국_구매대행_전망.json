@@ -1,0 +1,19 @@
+{
+  "lastBuildDate": "Fri, 30 May 2025 17:46:56 +0900",
+  "total": 0,
+  "start": 1,
+  "display": 0,
+  "items": [],
+  "metadata": {
+    "search_time": "2025-05-30T17:46:56.104091",
+    "query_type": "keyword",
+    "keyword": "중국 구매대행 전망",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping\\2025-05-30\\20250530_174656_naver_shopping_중국_구매대행_전망.json",
+    "data_type": "shopping"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "shopping",
+  "service_type": "shop"
+}

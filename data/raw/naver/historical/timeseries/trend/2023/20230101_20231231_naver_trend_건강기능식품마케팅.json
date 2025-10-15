@@ -1,0 +1,176 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "건강기능식품마케팅",
+      "keywords": [
+        "건강기능식품마케팅"
+      ],
+      "data": [
+        {
+          "period": "2023-01-02",
+          "ratio": 28.57142
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 95.23809
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 100
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 23.80952
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 23.80952
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 23.80952
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 71.42857
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 100
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 47.61904
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 61.90476
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 23.80952
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 61.90476
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 23.80952
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 23.80952
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 47.61904
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 23.80952
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 57.14285
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 28.57142
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 47.61904
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 28.57142
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 33.33333
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 23.80952
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 23.80952
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 28.57142
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 28.57142
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 23.80952
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 23.80952
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 23.80952
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 23.80952
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.8,
+  "metadata": {
+    "search_time": "2025-07-29T22:12:42.783395",
+    "query_type": "keyword",
+    "keyword": "건강기능식품마케팅",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_건강기능식품마케팅.json",
+    "api_module": "trend",
+    "safe_keyword": "건강기능식품마케팅",
+    "collected_at": "2025-07-29T22:12:42.784419",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

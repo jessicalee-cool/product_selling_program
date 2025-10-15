@@ -1,0 +1,591 @@
+{
+  "success": true,
+  "data": [
+    {
+      "title": "디지털",
+      "category": [
+        "50000003"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-08",
+          "ratio": 98.41221
+        },
+        {
+          "period": "2025-07-09",
+          "ratio": 94.88349
+        },
+        {
+          "period": "2025-07-10",
+          "ratio": 89.41462
+        },
+        {
+          "period": "2025-07-11",
+          "ratio": 83.1407
+        },
+        {
+          "period": "2025-07-12",
+          "ratio": 80.29545
+        },
+        {
+          "period": "2025-07-13",
+          "ratio": 85.53224
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 87.7742
+        },
+        {
+          "period": "2025-07-15",
+          "ratio": 85.52491
+        },
+        {
+          "period": "2025-07-16",
+          "ratio": 85.35941
+        },
+        {
+          "period": "2025-07-17",
+          "ratio": 80.49741
+        },
+        {
+          "period": "2025-07-18",
+          "ratio": 76.70058
+        },
+        {
+          "period": "2025-07-19",
+          "ratio": 76.99018
+        },
+        {
+          "period": "2025-07-20",
+          "ratio": 82.37606
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 87.18271
+        },
+        {
+          "period": "2025-07-22",
+          "ratio": 86.62318
+        },
+        {
+          "period": "2025-07-23",
+          "ratio": 84.56749
+        },
+        {
+          "period": "2025-07-24",
+          "ratio": 81.15427
+        },
+        {
+          "period": "2025-07-25",
+          "ratio": 76.66743
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 76.17811
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 82.86557
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 87.46426
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 84.43794
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 80.42689
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 76.96712
+        },
+        {
+          "period": "2025-08-01",
+          "ratio": 76.31514
+        },
+        {
+          "period": "2025-08-02",
+          "ratio": 77.13269
+        },
+        {
+          "period": "2025-08-03",
+          "ratio": 81.52106
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 87.02549
+        },
+        {
+          "period": "2025-08-05",
+          "ratio": 86.06366
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source": "naver",
+    "type": "shopping_insight",
+    "category_id": "50000003",
+    "keyword": "디지털",
+    "start_date": "2025-07-07",
+    "end_date": "2025-08-06",
+    "gender": "",
+    "ages": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60"
+    ],
+    "device": "",
+    "collected_at": "2025-08-06T15:33:37.582193",
+    "data_points": 30,
+    "data_availability": "available",
+    "category_info": {
+      "id": "50000003",
+      "name": "디지털",
+      "type": "main",
+      "data": {
+        "id": "digital",
+        "naver_id": "50000003",
+        "description": "전자기기 및 디지털 제품",
+        "enabled": true,
+        "priority": 4,
+        "subcategories": {
+          "스마트폰": {
+            "id": "smartphones",
+            "naver_id": "50000003_smartphones",
+            "keywords": [
+              "휴대폰",
+              "핸드폰",
+              "아이폰",
+              "갤럭시"
+            ],
+            "enabled": true
+          },
+          "태블릿": {
+            "id": "tablets",
+            "naver_id": "50000003_tablets",
+            "keywords": [
+              "아이패드",
+              "갤럭시탭"
+            ],
+            "enabled": true
+          },
+          "노트북": {
+            "id": "laptops",
+            "naver_id": "50000003_laptops",
+            "keywords": [
+              "맥북",
+              "그램",
+              "노트북",
+              "랩탑"
+            ],
+            "enabled": true
+          },
+          "카메라": {
+            "id": "cameras",
+            "naver_id": "50000003_cameras",
+            "keywords": [
+              "디카",
+              "디지털카메라",
+              "미러리스",
+              "DSLR"
+            ],
+            "enabled": true
+          },
+          "웨어러블": {
+            "id": "wearables",
+            "naver_id": "50000003_wearables",
+            "keywords": [
+              "스마트워치",
+              "갤럭시워치",
+              "애플워치"
+            ],
+            "enabled": true
+          },
+          "오디오": {
+            "id": "audio",
+            "naver_id": "50000003_audio",
+            "keywords": [
+              "이어폰",
+              "헤드폰",
+              "스피커",
+              "블루투스"
+            ],
+            "enabled": true
+          },
+          "게임기": {
+            "id": "gaming",
+            "naver_id": "50000003_gaming",
+            "keywords": [
+              "플레이스테이션",
+              "닌텐도",
+              "엑스박스"
+            ],
+            "enabled": true
+          }
+        }
+      },
+      "platform_mappings": {
+        "kakao": null
+      },
+      "search_config": {
+        "category_id": "50000003",
+        "search_type": "디지털"
+      },
+      "demographics": {
+        "주요연령대": [
+          "20대",
+          "30대",
+          "40대"
+        ],
+        "주요성별": "m",
+        "보조연령대": [
+          "20대",
+          "30대"
+        ],
+        "보조성별": "f",
+        "age_codes": {
+          "20대": [
+            "3",
+            "4"
+          ],
+          "30대": [
+            "5",
+            "6"
+          ],
+          "40대": [
+            "7",
+            "8"
+          ]
+        },
+        "advanced_metrics": {
+          "소득수준": "중상",
+          "교육수준": "대졸이상",
+          "관심사": [
+            "IT",
+            "가전",
+            "게임"
+          ],
+          "구매빈도": "분기당 1회",
+          "평균지출": 500000
+        },
+        "category_id": "50000003"
+      },
+      "price_ranges": {
+        "price_category": "중가",
+        "price_category_info": {
+          "range": "₩50,001~₩200,000",
+          "min": 50001,
+          "max": 200000,
+          "display_name": "5만원~20만원",
+          "api_parameter": "50001:200000"
+        },
+        "typical_range": {
+          "min": 50001,
+          "max": 200000,
+          "median": 100000
+        },
+        "sub_ranges": {
+          "보급형": {
+            "range": "₩50,001~₩80,000",
+            "min": 50001,
+            "max": 80000
+          },
+          "중급형": {
+            "range": "₩80,001~₩150,000",
+            "min": 80001,
+            "max": 150000
+          },
+          "프리미엄": {
+            "range": "₩150,001~₩200,000",
+            "min": 150001,
+            "max": 200000
+          }
+        },
+        "trending": "안정",
+        "category_id": "50000003",
+        "api_parameter": "50001:200000"
+      },
+      "hierarchy": {
+        "parent_id": null,
+        "children": [
+          "50000003_smartphones",
+          "50000003_tablets"
+        ],
+        "siblings": [],
+        "level": 0,
+        "path": [
+          "50000003"
+        ],
+        "is_root": true,
+        "is_leaf": false
+      },
+      "enhanced": {
+        "search_settings": {},
+        "attributes": {},
+        "collection_interval": {},
+        "keywords": []
+      }
+    },
+    "search_time": "2025-08-06T15:33:37.587917",
+    "query_type": "keyword",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-08-06\\20250806_153337_naver_shopping_insight_디지털.json",
+    "data_type": "shopping_insight"
+  },
+  "expansion_type": "none",
+  "expansion_info": {
+    "type": "official_category_only",
+    "original_keyword": "디지털",
+    "expanded_count": 0,
+    "group_count": 1,
+    "expansion_method": "shopping_insight_category_only",
+    "fallback_used": false
+  },
+  "group_results": {
+    "디지털_카테고리데이터": {
+      "keywords": [
+        "디지털"
+      ],
+      "data": [
+        {
+          "title": "디지털",
+          "category": [
+            "50000003"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-08",
+              "ratio": 98.41221
+            },
+            {
+              "period": "2025-07-09",
+              "ratio": 94.88349
+            },
+            {
+              "period": "2025-07-10",
+              "ratio": 89.41462
+            },
+            {
+              "period": "2025-07-11",
+              "ratio": 83.1407
+            },
+            {
+              "period": "2025-07-12",
+              "ratio": 80.29545
+            },
+            {
+              "period": "2025-07-13",
+              "ratio": 85.53224
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 87.7742
+            },
+            {
+              "period": "2025-07-15",
+              "ratio": 85.52491
+            },
+            {
+              "period": "2025-07-16",
+              "ratio": 85.35941
+            },
+            {
+              "period": "2025-07-17",
+              "ratio": 80.49741
+            },
+            {
+              "period": "2025-07-18",
+              "ratio": 76.70058
+            },
+            {
+              "period": "2025-07-19",
+              "ratio": 76.99018
+            },
+            {
+              "period": "2025-07-20",
+              "ratio": 82.37606
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 87.18271
+            },
+            {
+              "period": "2025-07-22",
+              "ratio": 86.62318
+            },
+            {
+              "period": "2025-07-23",
+              "ratio": 84.56749
+            },
+            {
+              "period": "2025-07-24",
+              "ratio": 81.15427
+            },
+            {
+              "period": "2025-07-25",
+              "ratio": 76.66743
+            },
+            {
+              "period": "2025-07-26",
+              "ratio": 76.17811
+            },
+            {
+              "period": "2025-07-27",
+              "ratio": 82.86557
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 87.46426
+            },
+            {
+              "period": "2025-07-29",
+              "ratio": 84.43794
+            },
+            {
+              "period": "2025-07-30",
+              "ratio": 80.42689
+            },
+            {
+              "period": "2025-07-31",
+              "ratio": 76.96712
+            },
+            {
+              "period": "2025-08-01",
+              "ratio": 76.31514
+            },
+            {
+              "period": "2025-08-02",
+              "ratio": 77.13269
+            },
+            {
+              "period": "2025-08-03",
+              "ratio": 81.52106
+            },
+            {
+              "period": "2025-08-04",
+              "ratio": 87.02549
+            },
+            {
+              "period": "2025-08-05",
+              "ratio": 86.06366
+            }
+          ]
+        }
+      ],
+      "data_source": "naver_shopping_insight_api"
+    }
+  },
+  "group_count": 1,
+  "trend_analysis": {
+    "data_points": 30,
+    "start_date": "2025-07-07",
+    "end_date": "2025-08-05",
+    "min_value": 76.17811,
+    "max_value": 100.0,
+    "avg_value": 83.983149,
+    "std_dev": 6.1752738766389115,
+    "volatility": 0.07352991582441035,
+    "trend_direction": "하락",
+    "growth_rate": -10.48,
+    "trend_slope": -0.37509266963292814,
+    "trend_strength": "약함",
+    "recent_trend": {
+      "avg": 80.77886428571429,
+      "growth": 7.0085639268160165,
+      "volatility": 0.05428484970060191
+    }
+  },
+  "pattern_analysis": {
+    "weekly_pattern": {
+      "월": {
+        "avg": 89.89,
+        "count": 5
+      },
+      "화": {
+        "avg": 88.21,
+        "count": 5
+      },
+      "수": {
+        "avg": 86.31,
+        "count": 4
+      },
+      "목": {
+        "avg": 82.01,
+        "count": 4
+      },
+      "금": {
+        "avg": 78.21,
+        "count": 4
+      },
+      "토": {
+        "avg": 77.65,
+        "count": 4
+      },
+      "일": {
+        "avg": 83.07,
+        "count": 4
+      }
+    },
+    "peak_days": [
+      "월"
+    ],
+    "low_days": [
+      "토"
+    ],
+    "cyclical_pattern": null
+  },
+  "predictions": {
+    "next_day": 80.4,
+    "next_week": 78.15,
+    "confidence": "높음",
+    "method": "단순이동평균"
+  },
+  "composite_metrics": {
+    "trend_score": 20,
+    "stability_score": 90,
+    "momentum_score": 65,
+    "overall_score": 54,
+    "market_phase": "조정기"
+  },
+  "trend_summary": {
+    "main_trend": "하락 트렌드 (-10.5% 감소)",
+    "key_insights": [
+      "매우 안정적인 검색량"
+    ],
+    "recommendations": [],
+    "risk_level": "높음"
+  },
+  "enhancement_info": {
+    "phase": "2",
+    "fallback_used": false,
+    "data_source": "naver_shopping_insight_api_only",
+    "trend_analysis_applied": true,
+    "enhancement_timestamp": "2025-08-06T15:33:37.587907"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.7,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

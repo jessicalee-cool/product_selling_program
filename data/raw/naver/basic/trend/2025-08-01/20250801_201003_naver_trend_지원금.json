@@ -1,0 +1,1297 @@
+{
+  "success": true,
+  "results": [
+    {
+      "title": "고용지원",
+      "keywords": [
+        "고용지원"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 44.44444
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 66.66666
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 88.88888
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 33.33333
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "고용지원",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "공공지원",
+      "keywords": [
+        "공공지원"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 100
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "공공지원",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "교육지원",
+      "keywords": [
+        "교육지원"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 30
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 40
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 30
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 80
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 100
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "교육지원",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "농업지원금",
+      "keywords": [
+        "농업지원금"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 10
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 20
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 40
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "농업지원금",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "보조금",
+      "keywords": [
+        "보조금"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 73.38709
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 72.58064
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 67.74193
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 14.51612
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "보조금",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "복지지원",
+      "keywords": [
+        "복지지원"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 50
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 25
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "복지지원",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "소상공인지원",
+      "keywords": [
+        "소상공인지원"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 49.48132
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 53.83817
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 67.32365
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 33.60995
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "소상공인지원",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "재정지원",
+      "keywords": [
+        "재정지원"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 50
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 75
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "재정지원",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "정부지원금",
+      "keywords": [
+        "정부지원금"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 82.38369
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 73.07893
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 61.05593
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 14.95033
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "정부지원금",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "정부혜택",
+      "keywords": [
+        "정부혜택"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 16.66666
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 8.33333
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 83.33333
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "정부혜택",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "중소기업지원",
+      "keywords": [
+        "중소기업지원"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 63.49206
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 90.47619
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 92.06349
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 68.25396
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "중소기업지원",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "지원금",
+      "keywords": [
+        "지원금"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 56.392
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 89.07747
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 65.58992
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 11.25102
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "지원금",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "지원금금액",
+      "keywords": [
+        "지원금금액"
+      ],
+      "data": [
+        {
+          "period": "2025-07-07",
+          "ratio": 14.28571
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 42.85714
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 4.7619
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "지원금금액",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "지원금신청",
+      "keywords": [
+        "지원금신청"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 11.15585
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 32.6621
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 37.19291
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 5.01409
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "지원금신청",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "지원금자격",
+      "keywords": [
+        "지원금자격"
+      ],
+      "data": [],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "지원금자격",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "지원금조건",
+      "keywords": [
+        "지원금조건"
+      ],
+      "data": [
+        {
+          "period": "2025-07-21",
+          "ratio": 100
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "지원금조건",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "지원사업",
+      "keywords": [
+        "지원사업"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 67.03296
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 93.40659
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 85.71428
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 43.95604
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "지원사업",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "창업지원금",
+      "keywords": [
+        "창업지원금"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 96.17834
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 93.63057
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 84.07643
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 46.49681
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "창업지원금",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "청년지원금",
+      "keywords": [
+        "청년지원금"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 90.78812
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 88.53633
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 85.77277
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 73.59263
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "청년지원금",
+      "original_keyword": "지원금"
+    },
+    {
+      "title": "혜택",
+      "keywords": [
+        "혜택"
+      ],
+      "data": [
+        {
+          "period": "2025-06-30",
+          "ratio": 95.83333
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 86.90476
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 88.69047
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 54.7619
+        }
+      ],
+      "expanded_from": "지원금",
+      "expansion_type": "keyword_expansion",
+      "source_keyword": "혜택",
+      "original_keyword": "지원금"
+    }
+  ],
+  "total": 20,
+  "keyword_results": {
+    "고용지원": {
+      "results": [
+        {
+          "title": "고용지원",
+          "keywords": [
+            "고용지원"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 44.44444
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 66.66666
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 88.88888
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 33.33333
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "고용지원",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "고용지원",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "공공지원": {
+      "results": [
+        {
+          "title": "공공지원",
+          "keywords": [
+            "공공지원"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 100
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "공공지원",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "공공지원",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "교육지원": {
+      "results": [
+        {
+          "title": "교육지원",
+          "keywords": [
+            "교육지원"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 30
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 40
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 30
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 80
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 100
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "교육지원",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "교육지원",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "농업지원금": {
+      "results": [
+        {
+          "title": "농업지원금",
+          "keywords": [
+            "농업지원금"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 10
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 20
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 40
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "농업지원금",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "농업지원금",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "보조금": {
+      "results": [
+        {
+          "title": "보조금",
+          "keywords": [
+            "보조금"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 73.38709
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 72.58064
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 67.74193
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 14.51612
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "보조금",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "보조금",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "복지지원": {
+      "results": [
+        {
+          "title": "복지지원",
+          "keywords": [
+            "복지지원"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 50
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 25
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "복지지원",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "복지지원",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "소상공인지원": {
+      "results": [
+        {
+          "title": "소상공인지원",
+          "keywords": [
+            "소상공인지원"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 49.48132
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 53.83817
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 67.32365
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 33.60995
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "소상공인지원",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "소상공인지원",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "재정지원": {
+      "results": [
+        {
+          "title": "재정지원",
+          "keywords": [
+            "재정지원"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 50
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 75
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "재정지원",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "재정지원",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "정부지원금": {
+      "results": [
+        {
+          "title": "정부지원금",
+          "keywords": [
+            "정부지원금"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 82.38369
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 73.07893
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 61.05593
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 14.95033
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "정부지원금",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "정부지원금",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "정부혜택": {
+      "results": [
+        {
+          "title": "정부혜택",
+          "keywords": [
+            "정부혜택"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 16.66666
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 8.33333
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 83.33333
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "정부혜택",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "정부혜택",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "중소기업지원": {
+      "results": [
+        {
+          "title": "중소기업지원",
+          "keywords": [
+            "중소기업지원"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 63.49206
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 90.47619
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 92.06349
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 68.25396
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "중소기업지원",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "중소기업지원",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "지원금": {
+      "results": [
+        {
+          "title": "지원금",
+          "keywords": [
+            "지원금"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 56.392
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 89.07747
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 65.58992
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 11.25102
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "지원금",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "지원금",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "지원금금액": {
+      "results": [
+        {
+          "title": "지원금금액",
+          "keywords": [
+            "지원금금액"
+          ],
+          "data": [
+            {
+              "period": "2025-07-07",
+              "ratio": 14.28571
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 42.85714
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 4.7619
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "지원금금액",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "지원금금액",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "지원금신청": {
+      "results": [
+        {
+          "title": "지원금신청",
+          "keywords": [
+            "지원금신청"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 11.15585
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 32.6621
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 37.19291
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 5.01409
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "지원금신청",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "지원금신청",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "지원금자격": {
+      "results": [
+        {
+          "title": "지원금자격",
+          "keywords": [
+            "지원금자격"
+          ],
+          "data": [],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "지원금자격",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "지원금자격",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "지원금조건": {
+      "results": [
+        {
+          "title": "지원금조건",
+          "keywords": [
+            "지원금조건"
+          ],
+          "data": [
+            {
+              "period": "2025-07-21",
+              "ratio": 100
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "지원금조건",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "지원금조건",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "지원사업": {
+      "results": [
+        {
+          "title": "지원사업",
+          "keywords": [
+            "지원사업"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 67.03296
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 93.40659
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 85.71428
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 43.95604
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "지원사업",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "지원사업",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "창업지원금": {
+      "results": [
+        {
+          "title": "창업지원금",
+          "keywords": [
+            "창업지원금"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 96.17834
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 93.63057
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 84.07643
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 46.49681
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "창업지원금",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "창업지원금",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "청년지원금": {
+      "results": [
+        {
+          "title": "청년지원금",
+          "keywords": [
+            "청년지원금"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 90.78812
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 88.53633
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 85.77277
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 73.59263
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "청년지원금",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "청년지원금",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    },
+    "혜택": {
+      "results": [
+        {
+          "title": "혜택",
+          "keywords": [
+            "혜택"
+          ],
+          "data": [
+            {
+              "period": "2025-06-30",
+              "ratio": 95.83333
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 86.90476
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 88.69047
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 54.7619
+            }
+          ],
+          "expanded_from": "지원금",
+          "expansion_type": "keyword_expansion",
+          "source_keyword": "혜택",
+          "original_keyword": "지원금"
+        }
+      ],
+      "keyword": "혜택",
+      "collected_count": 1,
+      "original_keyword": "지원금"
+    }
+  },
+  "expansion_type": "keyword_expansion",
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "지원금",
+    "expanded_count": 20,
+    "total_keywords": 20,
+    "successful_keywords": 20,
+    "expansion_method": "config.paths.current_affairs_loader"
+  },
+  "metadata": {
+    "source": "naver",
+    "type": "trend_search",
+    "timestamp": 1754046603.3895059,
+    "api_calls_made": 20,
+    "search_time": "2025-08-01T20:10:03.389526",
+    "query_type": "keyword",
+    "keyword": "지원금",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-08-01\\20250801_201003_naver_trend_지원금.json",
+    "data_type": "trend"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "trend",
+  "service_type": "trend"
+}

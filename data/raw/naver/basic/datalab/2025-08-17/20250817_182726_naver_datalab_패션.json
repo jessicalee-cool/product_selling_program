@@ -1,0 +1,136 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "message": "확산 타입 미감지"
+  },
+  "success": true,
+  "results": {
+    "패션": {
+      "avg_score": 95.4,
+      "min_value": 87.04522,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        93.53961,
+        96.19177,
+        99.86399,
+        100,
+        95.47772,
+        95.64773,
+        87.04522
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 87.04522,
+        "max_value": 100,
+        "avg_value": 95.4,
+        "std_dev": 4.38,
+        "volatility": 0.046,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -2.1,
+        "trend_strength": "약함",
+        "trend_slope": -0.891,
+        "recent_trend": {
+          "growth": -9.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 86,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "패션": {
+      "avg_score": 95.4,
+      "min_value": 87.04522,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        93.53961,
+        96.19177,
+        99.86399,
+        100,
+        95.47772,
+        95.64773,
+        87.04522
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 87.04522,
+        "max_value": 100,
+        "avg_value": 95.4,
+        "std_dev": 4.38,
+        "volatility": 0.046,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -2.1,
+        "trend_strength": "약함",
+        "trend_slope": -0.891,
+        "recent_trend": {
+          "growth": -9.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 86,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "패션",
+      "avg_score": 95.4,
+      "priority_score": 86,
+      "trend_direction": "보합",
+      "stability": "높음"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "패션"
+    ],
+    "period": "2025-07-06 ~ 2025-08-17",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-17T18:27:26.735432",
+    "search_time": "2025-08-17T18:27:26.735605",
+    "query_type": "keyword",
+    "keyword": "패션",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-17\\20250817_182726_naver_datalab_패션.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.27999999999999997,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

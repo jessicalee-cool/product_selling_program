@@ -1,0 +1,4103 @@
+{
+  "sources": [
+    "blog",
+    "shopping",
+    "trend",
+    "shopping_insight",
+    "category",
+    "web"
+  ],
+  "by_source": {
+    "blog": {
+      "lastBuildDate": "Sun, 01 Jun 2025 23:37:09 +0900",
+      "total": 9947,
+      "start": 1,
+      "display": 5,
+      "items": [
+        {
+          "title": "<b>건강기능식품 위탁판매</b> 온라인창업",
+          "link": "https://blog.naver.com/kk0954/223850694611",
+          "description": "<b>건강기능식품 위탁판매</b> 온라인창업, 지금 도매몰에서 시작하세요! 온라인창업을 고민 중이신가요? 특히 요즘처럼 건강식품과 건강기능식품에 대한 관심이 높아진 시대에는 관련 판매 상품을 다루는 창업이... ",
+          "bloggername": "도매몰 (domae.or.kr)",
+          "bloggerlink": "blog.naver.com/kk0954",
+          "postdate": "20250430"
+        },
+        {
+          "title": "<b>건강기능식품 위탁판매</b> 진짜 수익 나올까?",
+          "link": "https://blog.naver.com/supercarholicc/223829272215",
+          "description": "이러한 시행착오를 줄이기 위해 저는 저의 경험을 바탕으로 <b>건강기능식품</b> 기반의 <b>위탁판매</b>/구매대행 창업을 정리한 전자책을 직접 만들었어요 <b>위탁판매</b>와 사입의 차이 자사몰 입점 흐름 (네이버 쇼핑 등)... ",
+          "bloggername": "쿠팡 스마트스토어 건강기능식품 사업 창업 판매",
+          "bloggerlink": "blog.naver.com/supercarholicc",
+          "postdate": "20250411"
+        },
+        {
+          "title": "<b>건강기능식품 위탁판매</b> 정말 직장인의 부수입이 될 수 있을까",
+          "link": "https://blog.naver.com/nicei55/223867080810",
+          "description": "지금처럼 쿠팡에서 주문이 들어왔다면, 나는 <b>건강</b>산이라는 <b>건강기능식품</b> 도매몰 사이트에 접속을 한다. 그리고 고객이 쿠팡을 통해 구매한 제품이 있는지 확인한다. 여기서 <b>위탁판매</b>의 큰 단점이 있다. 바로... ",
+          "bloggername": "지평남의 부업 월백도전기",
+          "bloggerlink": "blog.naver.com/nicei55",
+          "postdate": "20250516"
+        },
+        {
+          "title": "잘 팔리는 <b>건강기능식품 위탁판매</b> 소싱 방법",
+          "link": "https://blog.naver.com/windlycc/223825464609",
+          "description": "건강기능식품 판매업 영업신고 방법 2. 건기식 위탁판매 키워드 추천, 스테디셀러부터 시즌성까지 3. <b>건강기능식품 위탁판매</b>, 남들과 차별화하는 법 윈들리의 모든 콘텐츠는 사업자에게 도움이 될 만한 일반적인... ",
+          "bloggername": "윈들리 블로그 | 이커머스 사업 인사이트",
+          "bloggerlink": "blog.naver.com/windlycc",
+          "postdate": "20250407"
+        },
+        {
+          "title": "온라인창업 <b>건강기능식품</b> 도매 <b>위탁판매</b> 엠에스굿포유",
+          "link": "https://blog.naver.com/anarche69/223795036573",
+          "description": "엠에스굿포유 <b>건강</b><b>식품</b>도매 업체를 소개하려고 해요. 엠에스굿포유는 초보자도 부담 없이 <b>위탁판매</b>할 수 있도록 체계적인 교육과 서비스를 제공하는데요. 특히, <b>건강기능식품</b> 중심의 다양한 상품을 다룰 수... ",
+          "bloggername": "생활건강 인플루언서 비타민아재",
+          "bloggerlink": "blog.naver.com/anarche69",
+          "postdate": "20250313"
+        }
+      ],
+      "metadata": {
+        "search_time": "2025-06-01T23:37:09.106775",
+        "query_type": "keyword",
+        "keyword": "건강기능식품 위탁판매",
+        "collector_id": "naver_basic_collector",
+        "collector_version": "1.0.0",
+        "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\blog\\2025-06-01\\20250601_233709_naver_blog_건강기능식품_위탁판매.json",
+        "data_type": "blog"
+      },
+      "mapping_confidence": 1.0,
+      "api_module": "blog",
+      "service_type": "blog"
+    },
+    "shopping": {
+      "lastBuildDate": "Sun, 01 Jun 2025 23:37:08 +0900",
+      "total": 3843,
+      "start": 1,
+      "display": 5,
+      "items": [
+        {
+          "title": "[컨설팅] PREMIUM <b>건강기능식품 위탁</b>판매쇼핑몰제작+제품공급+마케팅 교육",
+          "link": "https://smartstore.naver.com/main/products/10955676557",
+          "image": "https://shopping-phinf.pstatic.net/main_8850018/88500182592.jpg",
+          "lprice": "5500000",
+          "hprice": "",
+          "mallName": "인셉션 창업센터",
+          "productId": "88500182592",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "여가/생활편의",
+          "category2": "생활편의",
+          "category3": "온라인 콘텐츠",
+          "category4": "기타 콘텐츠"
+        },
+        {
+          "title": "[컨설팅] STANDARD/DELUXE <b>건강기능식품 위탁</b>판매쇼핑몰제작+제품공급+마케팅 교육",
+          "link": "https://smartstore.naver.com/main/products/10955504228",
+          "image": "https://shopping-phinf.pstatic.net/main_8850001/88500010263.1.jpg",
+          "lprice": "1650000",
+          "hprice": "",
+          "mallName": "인셉션 창업센터",
+          "productId": "88500010263",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "여가/생활편의",
+          "category2": "생활편의",
+          "category3": "온라인 콘텐츠",
+          "category4": "기타 콘텐츠"
+        },
+        {
+          "title": "5년근 황풍정 홍삼농축액 240g X 1병/경북 풍기/황풍정 <b>위탁</b>판매몰/쇼핑백/무료배송",
+          "link": "https://smartstore.naver.com/main/products/100277908",
+          "image": "https://shopping-phinf.pstatic.net/main_6230752/6230752113.4.jpg",
+          "lprice": "115830",
+          "hprice": "",
+          "mallName": "금산인삼",
+          "productId": "6230752113",
+          "productType": "3",
+          "brand": "황풍정",
+          "maker": "풍기인삼농협",
+          "category1": "식품",
+          "category2": "건강식품",
+          "category3": "홍삼",
+          "category4": "홍삼액"
+        },
+        {
+          "title": "황풍정 5년근 홍삼농축액 240g병 경북풍기 황풍정<b>위탁</b>몰  1개",
+          "link": "https://link.coupang.com/re/PCSNAVERPCSDP?pageKey=8203537434&ctag=8203537434&lptag=P8203537434&itemId=118853032&vendorItemId=71215161193&spec=10305199",
+          "image": "https://shopping-phinf.pstatic.net/main_4888990/48889904649.jpg",
+          "lprice": "99000",
+          "hprice": "",
+          "mallName": "쿠팡",
+          "productId": "48889904649",
+          "productType": "3",
+          "brand": "황풍정",
+          "maker": "풍기인삼농협",
+          "category1": "식품",
+          "category2": "건강식품",
+          "category3": "홍삼",
+          "category4": "홍삼액"
+        },
+        {
+          "title": "내몸에 홍국메가 영양제 콜레스테롤 중성지방 HDL 개선 LDL 낮추는 홍국 음식 좋은방법",
+          "link": "https://smartstore.naver.com/main/products/8905298408",
+          "image": "https://shopping-phinf.pstatic.net/main_8644979/86449798731.2.jpg",
+          "lprice": "39000",
+          "hprice": "",
+          "mallName": "내몸프로젝트",
+          "productId": "86449798731",
+          "productType": "2",
+          "brand": "내몸프로젝트",
+          "maker": "콜마비앤에이치",
+          "category1": "식품",
+          "category2": "건강식품",
+          "category3": "영양제",
+          "category4": "기타건강보조식품"
+        }
+      ],
+      "metadata": {
+        "search_time": "2025-06-01T23:37:08.976263",
+        "query_type": "keyword",
+        "keyword": "건강기능식품 위탁판매",
+        "collector_id": "naver_basic_collector",
+        "collector_version": "1.0.0",
+        "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping\\2025-06-01\\20250601_233708_naver_shopping_건강기능식품_위탁판매.json",
+        "data_type": "shopping"
+      },
+      "mapping_confidence": 1.0,
+      "api_module": "shopping",
+      "service_type": "shop"
+    },
+    "trend": {
+      "items": [
+        {
+          "title": "트렌드: Group_1",
+          "period": "2025-04-28",
+          "ratio": 76.08426,
+          "keyword": "Group_1",
+          "source_type": "trend"
+        },
+        {
+          "title": "트렌드: Group_1",
+          "period": "2025-05-05",
+          "ratio": 73.35811,
+          "keyword": "Group_1",
+          "source_type": "trend"
+        },
+        {
+          "title": "트렌드: Group_1",
+          "period": "2025-05-12",
+          "ratio": 97.02602,
+          "keyword": "Group_1",
+          "source_type": "trend"
+        },
+        {
+          "title": "트렌드: Group_1",
+          "period": "2025-05-19",
+          "ratio": 100,
+          "keyword": "Group_1",
+          "source_type": "trend"
+        },
+        {
+          "title": "트렌드: Group_1",
+          "period": "2025-05-26",
+          "ratio": 93.30855,
+          "keyword": "Group_1",
+          "source_type": "trend"
+        }
+      ],
+      "total": 5
+    },
+    "shopping_insight": {
+      "items": [
+        {
+          "title": "일별 검색량: 2025-05-02",
+          "period": "2025-05-02",
+          "ratio": 77.77252,
+          "description": "검색 비율: 77.77",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-03",
+          "period": "2025-05-03",
+          "ratio": 74.78535,
+          "description": "검색 비율: 74.79",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-04",
+          "period": "2025-05-04",
+          "ratio": 72.189,
+          "description": "검색 비율: 72.19",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-05",
+          "period": "2025-05-05",
+          "ratio": 80.18926,
+          "description": "검색 비율: 80.19",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-06",
+          "period": "2025-05-06",
+          "ratio": 93.86379,
+          "description": "검색 비율: 93.86",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-07",
+          "period": "2025-05-07",
+          "ratio": 98.98257,
+          "description": "검색 비율: 98.98",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-08",
+          "period": "2025-05-08",
+          "ratio": 93.91987,
+          "description": "검색 비율: 93.92",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-09",
+          "period": "2025-05-09",
+          "ratio": 88.89543,
+          "description": "검색 비율: 88.90",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-10",
+          "period": "2025-05-10",
+          "ratio": 83.98956,
+          "description": "검색 비율: 83.99",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-11",
+          "period": "2025-05-11",
+          "ratio": 89.81481,
+          "description": "검색 비율: 89.81",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-12",
+          "period": "2025-05-12",
+          "ratio": 100,
+          "description": "검색 비율: 100.00",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-13",
+          "period": "2025-05-13",
+          "ratio": 96.89525,
+          "description": "검색 비율: 96.90",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-14",
+          "period": "2025-05-14",
+          "ratio": 94.7621,
+          "description": "검색 비율: 94.76",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-15",
+          "period": "2025-05-15",
+          "ratio": 93.89777,
+          "description": "검색 비율: 93.90",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-16",
+          "period": "2025-05-16",
+          "ratio": 80.89054,
+          "description": "검색 비율: 80.89",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-17",
+          "period": "2025-05-17",
+          "ratio": 73.57499,
+          "description": "검색 비율: 73.57",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-18",
+          "period": "2025-05-18",
+          "ratio": 82.32023,
+          "description": "검색 비율: 82.32",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-19",
+          "period": "2025-05-19",
+          "ratio": 92.21048,
+          "description": "검색 비율: 92.21",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-20",
+          "period": "2025-05-20",
+          "ratio": 90.02042,
+          "description": "검색 비율: 90.02",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-21",
+          "period": "2025-05-21",
+          "ratio": 87.9329,
+          "description": "검색 비율: 87.93",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-22",
+          "period": "2025-05-22",
+          "ratio": 85.72124,
+          "description": "검색 비율: 85.72",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-23",
+          "period": "2025-05-23",
+          "ratio": 77.55142,
+          "description": "검색 비율: 77.55",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-24",
+          "period": "2025-05-24",
+          "ratio": 73.44878,
+          "description": "검색 비율: 73.45",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-25",
+          "period": "2025-05-25",
+          "ratio": 79.64624,
+          "description": "검색 비율: 79.65",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-26",
+          "period": "2025-05-26",
+          "ratio": 90.67584,
+          "description": "검색 비율: 90.68",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-27",
+          "period": "2025-05-27",
+          "ratio": 88.07598,
+          "description": "검색 비율: 88.08",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-28",
+          "period": "2025-05-28",
+          "ratio": 86.10969,
+          "description": "검색 비율: 86.11",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-29",
+          "period": "2025-05-29",
+          "ratio": 83.66499,
+          "description": "검색 비율: 83.66",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-30",
+          "period": "2025-05-30",
+          "ratio": 73.86297,
+          "description": "검색 비율: 73.86",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        },
+        {
+          "title": "일별 검색량: 2025-05-31",
+          "period": "2025-05-31",
+          "ratio": 68.07077,
+          "description": "검색 비율: 68.07",
+          "keyword": "건강기능식품 위탁판매",
+          "source_type": "shopping_insight",
+          "data_type": "daily_trend"
+        }
+      ],
+      "total": 30
+    },
+    "category": {
+      "categories": {
+        "패션의류": "50000000",
+        "여성의류": "50000000_women_clothing",
+        "남성의류": "50000000_men_clothing",
+        "아우터": "50000000_outerwear",
+        "상의": "50000000_tops",
+        "하의": "50000000_bottoms",
+        "원피스": "50000000_dresses",
+        "언더웨어": "50000000_underwear",
+        "패션잡화": "50000001",
+        "가방": "50000001_bags",
+        "신발": "50000001_shoes",
+        "모자": "50000001_hats",
+        "쥬얼리": "50000001_jewelry",
+        "시계": "50000001_watches",
+        "안경": "50000001_eyewear",
+        "벨트": "50000001_belts",
+        "뷰티": "50000002",
+        "스킨케어": "50000002_skincare",
+        "메이크업": "50000002_makeup",
+        "향수": "50000002_perfume",
+        "헤어케어": "50000002_haircare",
+        "바디케어": "50000002_bodycare",
+        "네일": "50000002_nails",
+        "미용기기": "50000002_beauty_devices",
+        "디지털": "50000003",
+        "스마트폰": "50000003_smartphones",
+        "태블릿": "50000003_tablets",
+        "노트북": "50000003_laptops",
+        "카메라": "50000003_cameras",
+        "웨어러블": "50000003_wearables",
+        "오디오": "50000003_audio",
+        "게임기": "50000003_gaming",
+        "가구/인테리어": "50000004",
+        "소파": "50000004_sofas",
+        "침대": "50000004_beds",
+        "테이블": "50000004_tables",
+        "의자": "50000004_chairs",
+        "조명": "50000004_lighting",
+        "수납/정리": "50000007_storage_organization",
+        "인테리어소품": "50000004_decor",
+        "공구": "50000005",
+        "전동공구": "50000005_power_tools",
+        "수공구": "50000005_hand_tools",
+        "측정공구": "50000005_measuring_tools",
+        "정원공구": "50000005_garden_tools",
+        "농기계": "50000006",
+        "경작기계": "50000006_cultivation_machinery",
+        "수확기계": "50000006_harvesting_machinery",
+        "관리기계": "50000006_maintenance_machinery",
+        "농업용장비": "50000006_agricultural_equipment",
+        "생활용품": "50000007",
+        "욕실용품": "50000007_bathroom_supplies",
+        "주방용품": "50000007_kitchen_supplies",
+        "청소용품": "50000007_cleaning_supplies",
+        "시즌상품": "50000008",
+        "여름": "50000008_summer",
+        "겨울": "50000008_winter",
+        "명절": "50000008_holidays",
+        "기념일": "50000008_special_days",
+        "연령층상품": "50000009",
+        "10대": "50000009_teens",
+        "20대": "50000009_twenties",
+        "30대": "50000009_thirties",
+        "40~50대": "50000009_middle_age",
+        "60대이상": "50000009_seniors",
+        "건강/영양": "50000010",
+        "건강기능식품": "50000010_health_functional_food",
+        "다이어트": "50000010_diet_supplement",
+        "단백질": "50000010_protein",
+        "오메가": "50000010_omega",
+        "유산균": "50000010_probiotics",
+        "비타민": "50000010_vitamins",
+        "여성건강": "50000010_womens_health",
+        "남성건강": "50000010_mens_health"
+      },
+      "items": [
+        {
+          "id": "50000000",
+          "name": "패션의류",
+          "level": 1,
+          "enabled": true,
+          "priority": 1,
+          "keywords": []
+        },
+        {
+          "id": "50000000_women_clothing",
+          "name": "여성의류",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "여성",
+            "여성복",
+            "여성의류"
+          ]
+        },
+        {
+          "id": "50000000_men_clothing",
+          "name": "남성의류",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "남성",
+            "남성복",
+            "남성의류"
+          ]
+        },
+        {
+          "id": "50000000_outerwear",
+          "name": "아우터",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "자켓",
+            "코트",
+            "패딩",
+            "점퍼"
+          ]
+        },
+        {
+          "id": "50000000_tops",
+          "name": "상의",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "티셔츠",
+            "블라우스",
+            "셔츠",
+            "니트",
+            "맨투맨"
+          ]
+        },
+        {
+          "id": "50000000_bottoms",
+          "name": "하의",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "바지",
+            "청바지",
+            "스커트",
+            "레깅스"
+          ]
+        },
+        {
+          "id": "50000000_dresses",
+          "name": "원피스",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "드레스",
+            "원피스"
+          ]
+        },
+        {
+          "id": "50000000_underwear",
+          "name": "언더웨어",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "속옷",
+            "브라",
+            "팬티",
+            "란제리"
+          ]
+        },
+        {
+          "id": "50000001",
+          "name": "패션잡화",
+          "level": 1,
+          "enabled": true,
+          "priority": 2,
+          "keywords": []
+        },
+        {
+          "id": "50000001_bags",
+          "name": "가방",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "백팩",
+            "숄더백",
+            "클러치",
+            "토트백"
+          ]
+        },
+        {
+          "id": "50000001_shoes",
+          "name": "신발",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "운동화",
+            "구두",
+            "샌들",
+            "로퍼",
+            "슬리퍼"
+          ]
+        },
+        {
+          "id": "50000001_hats",
+          "name": "모자",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "캡",
+            "비니",
+            "버킷햇"
+          ]
+        },
+        {
+          "id": "50000001_jewelry",
+          "name": "쥬얼리",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "귀걸이",
+            "목걸이",
+            "반지",
+            "팔찌"
+          ]
+        },
+        {
+          "id": "50000001_watches",
+          "name": "시계",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "손목시계",
+            "스마트워치"
+          ]
+        },
+        {
+          "id": "50000001_eyewear",
+          "name": "안경",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "선글라스",
+            "안경"
+          ]
+        },
+        {
+          "id": "50000001_belts",
+          "name": "벨트",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "허리띠",
+            "벨트"
+          ]
+        },
+        {
+          "id": "50000002",
+          "name": "뷰티",
+          "level": 1,
+          "enabled": true,
+          "priority": 3,
+          "keywords": [
+            "화장품",
+            "뷰티",
+            "미용",
+            "코스메틱"
+          ]
+        },
+        {
+          "id": "50000002_skincare",
+          "name": "스킨케어",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "스킨",
+            "스킨케어",
+            "로션",
+            "에센스",
+            "세럼",
+            "크림",
+            "마스크팩",
+            "화장품"
+          ]
+        },
+        {
+          "id": "50000002_makeup",
+          "name": "메이크업",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "메이크업",
+            "파운데이션",
+            "립스틱",
+            "아이섀도우",
+            "블러셔",
+            "마스카라",
+            "화장품"
+          ]
+        },
+        {
+          "id": "50000002_perfume",
+          "name": "향수",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "향수",
+            "오드퍼퓸",
+            "바디미스트"
+          ]
+        },
+        {
+          "id": "50000002_haircare",
+          "name": "헤어케어",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "샴푸",
+            "컨디셔너",
+            "트리트먼트",
+            "염색약"
+          ]
+        },
+        {
+          "id": "50000002_bodycare",
+          "name": "바디케어",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "바디워시",
+            "바디로션",
+            "바디스크럽"
+          ]
+        },
+        {
+          "id": "50000002_nails",
+          "name": "네일",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "네일칼라",
+            "매니큐어",
+            "페디큐어"
+          ]
+        },
+        {
+          "id": "50000002_beauty_devices",
+          "name": "미용기기",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "마사지기",
+            "피부관리기",
+            "고데기"
+          ]
+        },
+        {
+          "id": "50000003",
+          "name": "디지털",
+          "level": 1,
+          "enabled": true,
+          "priority": 4,
+          "keywords": []
+        },
+        {
+          "id": "50000003_smartphones",
+          "name": "스마트폰",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "휴대폰",
+            "핸드폰",
+            "아이폰",
+            "갤럭시"
+          ]
+        },
+        {
+          "id": "50000003_tablets",
+          "name": "태블릿",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "아이패드",
+            "갤럭시탭"
+          ]
+        },
+        {
+          "id": "50000003_laptops",
+          "name": "노트북",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "맥북",
+            "그램",
+            "노트북",
+            "랩탑"
+          ]
+        },
+        {
+          "id": "50000003_cameras",
+          "name": "카메라",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "디카",
+            "디지털카메라",
+            "미러리스",
+            "DSLR"
+          ]
+        },
+        {
+          "id": "50000003_wearables",
+          "name": "웨어러블",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "스마트워치",
+            "갤럭시워치",
+            "애플워치"
+          ]
+        },
+        {
+          "id": "50000003_audio",
+          "name": "오디오",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "이어폰",
+            "헤드폰",
+            "스피커",
+            "블루투스"
+          ]
+        },
+        {
+          "id": "50000003_gaming",
+          "name": "게임기",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "플레이스테이션",
+            "닌텐도",
+            "엑스박스"
+          ]
+        },
+        {
+          "id": "50000004",
+          "name": "가구/인테리어",
+          "level": 1,
+          "enabled": true,
+          "priority": 5,
+          "keywords": []
+        },
+        {
+          "id": "50000004_sofas",
+          "name": "소파",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "쇼파",
+            "소파",
+            "리클라이너"
+          ]
+        },
+        {
+          "id": "50000004_beds",
+          "name": "침대",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "침대",
+            "매트리스",
+            "토퍼"
+          ]
+        },
+        {
+          "id": "50000004_tables",
+          "name": "테이블",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "책상",
+            "식탁",
+            "커피테이블"
+          ]
+        },
+        {
+          "id": "50000004_chairs",
+          "name": "의자",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "의자",
+            "스툴",
+            "벤치"
+          ]
+        },
+        {
+          "id": "50000004_lighting",
+          "name": "조명",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "스탠드",
+            "천장등",
+            "무드등"
+          ]
+        },
+        {
+          "id": "50000004_storage",
+          "name": "수납/정리",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "수납장",
+            "옷장",
+            "서랍장"
+          ]
+        },
+        {
+          "id": "50000004_decor",
+          "name": "인테리어소품",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "쿠션",
+            "거울",
+            "액자",
+            "화분"
+          ]
+        },
+        {
+          "id": "50000005",
+          "name": "공구",
+          "level": 1,
+          "enabled": true,
+          "priority": 6,
+          "keywords": []
+        },
+        {
+          "id": "50000005_power_tools",
+          "name": "전동공구",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "전동드릴",
+            "임팩트드라이버",
+            "그라인더",
+            "전기톱"
+          ]
+        },
+        {
+          "id": "50000005_hand_tools",
+          "name": "수공구",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "망치",
+            "드라이버",
+            "렌치",
+            "펜치"
+          ]
+        },
+        {
+          "id": "50000005_measuring_tools",
+          "name": "측정공구",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "줄자",
+            "수평계",
+            "각도기",
+            "디지털계측기"
+          ]
+        },
+        {
+          "id": "50000005_garden_tools",
+          "name": "정원공구",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "원예가위",
+            "잔디깎이",
+            "분무기",
+            "삽"
+          ]
+        },
+        {
+          "id": "50000006",
+          "name": "농기계",
+          "level": 1,
+          "enabled": true,
+          "priority": 7,
+          "keywords": []
+        },
+        {
+          "id": "50000006_cultivation_machinery",
+          "name": "경작기계",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "경운기",
+            "관리기",
+            "트랙터"
+          ]
+        },
+        {
+          "id": "50000006_harvesting_machinery",
+          "name": "수확기계",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "콤바인",
+            "예취기",
+            "탈곡기"
+          ]
+        },
+        {
+          "id": "50000006_maintenance_machinery",
+          "name": "관리기계",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "분무기",
+            "제초기",
+            "파종기"
+          ]
+        },
+        {
+          "id": "50000006_agricultural_equipment",
+          "name": "농업용장비",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "농업용드론",
+            "급수장치",
+            "비닐하우스시설"
+          ]
+        },
+        {
+          "id": "50000007",
+          "name": "생활용품",
+          "level": 1,
+          "enabled": true,
+          "priority": 8,
+          "keywords": []
+        },
+        {
+          "id": "50000007_bathroom_supplies",
+          "name": "욕실용품",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "샴푸",
+            "비누",
+            "수건",
+            "치약"
+          ]
+        },
+        {
+          "id": "50000007_kitchen_supplies",
+          "name": "주방용품",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "프라이팬",
+            "냄비",
+            "식기",
+            "조리도구"
+          ]
+        },
+        {
+          "id": "50000007_storage_organization",
+          "name": "수납/정리",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "행거",
+            "수납박스",
+            "옷걸이",
+            "서랍장"
+          ]
+        },
+        {
+          "id": "50000007_cleaning_supplies",
+          "name": "청소용품",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "청소기",
+            "걸레",
+            "세제",
+            "먼지떨이"
+          ]
+        },
+        {
+          "id": "50000008",
+          "name": "시즌상품",
+          "level": 1,
+          "enabled": true,
+          "priority": 9,
+          "keywords": []
+        },
+        {
+          "id": "50000008_summer",
+          "name": "여름",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "수영복",
+            "선풍기",
+            "에어컨",
+            "선크림"
+          ]
+        },
+        {
+          "id": "50000008_winter",
+          "name": "겨울",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "전기히터",
+            "온열매트",
+            "겨울장갑",
+            "목도리"
+          ]
+        },
+        {
+          "id": "50000008_holidays",
+          "name": "명절",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "설선물세트",
+            "추석선물",
+            "명절음식",
+            "제수용품"
+          ]
+        },
+        {
+          "id": "50000008_special_days",
+          "name": "기념일",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "크리스마스트리",
+            "발렌타인데이",
+            "할로윈",
+            "생일파티용품"
+          ]
+        },
+        {
+          "id": "50000009",
+          "name": "연령층상품",
+          "level": 1,
+          "enabled": true,
+          "priority": 10,
+          "keywords": []
+        },
+        {
+          "id": "50000009_teens",
+          "name": "10대",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "학생가방",
+            "틴트",
+            "학용품",
+            "교복"
+          ]
+        },
+        {
+          "id": "50000009_twenties",
+          "name": "20대",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "면접정장",
+            "취업용품",
+            "대학생용품",
+            "원룸가구",
+            "다이어트보조제",
+            "피부영양제",
+            "수험생영양제"
+          ]
+        },
+        {
+          "id": "50000009_thirties",
+          "name": "30대",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "유아용품",
+            "출산준비물",
+            "신혼용품",
+            "직장인용품",
+            "임신영양제",
+            "엽산",
+            "철분제"
+          ]
+        },
+        {
+          "id": "50000009_middle_age",
+          "name": "40~50대",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "골프웨어",
+            "건강기능식품",
+            "안티에이징",
+            "등산용품",
+            "관절영양제",
+            "혈관건강"
+          ]
+        },
+        {
+          "id": "50000009_seniors",
+          "name": "60대이상",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "건강보조식품",
+            "실버용품",
+            "효도선물",
+            "편의용품",
+            "골다공증",
+            "혈압관리"
+          ]
+        },
+        {
+          "id": "50000010",
+          "name": "건강/영양",
+          "level": 1,
+          "enabled": true,
+          "priority": 11,
+          "keywords": []
+        },
+        {
+          "id": "50000010_health_functional_food",
+          "name": "건강기능식품",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "건강기능식품",
+            "건기식",
+            "영양제",
+            "비타민",
+            "미네랄",
+            "건강기능식품성분",
+            "건강기능식품선호하는성분",
+            "홈쇼핑건기식성분",
+            "건기식추천성분",
+            "영양제성분분석",
+            "건기식성분",
+            "영양성분"
+          ]
+        },
+        {
+          "id": "50000010_diet_supplement",
+          "name": "다이어트",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "다이어트",
+            "체중감량",
+            "슬리밍",
+            "다이어트보조제",
+            "가르시니아",
+            "녹차추출물"
+          ]
+        },
+        {
+          "id": "50000010_protein",
+          "name": "단백질",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "단백질",
+            "프로틴",
+            "아미노산",
+            "BCAA",
+            "크레아틴",
+            "웨이프로틴"
+          ]
+        },
+        {
+          "id": "50000010_omega",
+          "name": "오메가",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "오메가3",
+            "피쉬오일",
+            "EPA",
+            "DHA",
+            "뇌건강",
+            "심혈관"
+          ]
+        },
+        {
+          "id": "50000010_probiotics",
+          "name": "유산균",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "유산균",
+            "프로바이오틱스",
+            "장건강",
+            "소화개선",
+            "면역력"
+          ]
+        },
+        {
+          "id": "50000010_vitamins",
+          "name": "비타민",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "비타민C",
+            "비타민D",
+            "비타민B",
+            "종합비타민",
+            "멀티비타민",
+            "면역비타민"
+          ]
+        },
+        {
+          "id": "50000010_womens_health",
+          "name": "여성건강",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "철분",
+            "엽산",
+            "임산부영양제",
+            "여성호르몬",
+            "갱년기",
+            "콜라겐"
+          ]
+        },
+        {
+          "id": "50000010_mens_health",
+          "name": "남성건강",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "아연",
+            "마카",
+            "쏘팔메토",
+            "남성호르몬",
+            "전립선",
+            "정력"
+          ]
+        }
+      ],
+      "total_categories": 75,
+      "timestamp": "2025-06-01T23:37:09.492204",
+      "success": true,
+      "method": "category_manager",
+      "metadata": {
+        "search_time": "2025-06-01T23:37:09.492304",
+        "query_type": "keyword",
+        "keyword": "건강기능식품 위탁판매",
+        "collector_id": "naver_basic_collector",
+        "collector_version": "1.0.0",
+        "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\category\\2025-06-01\\20250601_233709_naver_category_건강기능식품_위탁판매.json",
+        "data_type": "category"
+      },
+      "matched_categories": [],
+      "matched_count": 0,
+      "keyword": "건강기능식품 위탁판매",
+      "mapping_confidence": 1.0,
+      "api_module": "category",
+      "service_type": "category"
+    },
+    "web": {
+      "items": [
+        {
+          "title": "<b>건강기능식품 위탁판매</b> 준비하는법, 비용",
+          "link": "https://blog.naver.com/hongu_2/223235239471",
+          "description": "정부24에서 온라인에서도 가능하고, 구청 위생과에 직접 내방하여도 가능하다고합니다. 필요한 서류는 사업자등록증, 신분증, <b>건강기능식품</b>교육수료증입니다."
+        },
+        {
+          "title": "<b>건강기능식품 위탁판매</b>, 남들과 차별화하는 법",
+          "link": "https://www.windly.cc/blog/dropshipping-agent-interview-sellingnam",
+          "description": "시급 1,800원의 주유소 알바생이었던 셀링남님은 쇼핑몰 창업의 꿈을 이루고자 <b>위탁판매</b> 사업에 뛰어들었어요. 현재는 급증하는 <b>판매</b>량에 매일 정신없는 하루를 보낼 만큼의 사업 성장을 이루어냈다고 해요. 그의 <b>건강기능식품 위탁판매</b> 이야기를 함께 만나봐요."
+        },
+        {
+          "title": "<b>건강기능식품 위탁 판매</b> 자격_구매대행_국내_해외_비용",
+          "link": "https://blog.naver.com/woaini99/222982280287",
+          "description": "지루하지만,, 빨리 듣기 <b>기능</b> 없습니더 ㅎㅎ 4) <b>식품</b> 안전 나라에 영업 등록을 하시면 됩니다.... 신고--&gt; <b>건강기능식품</b> 영업신고증 출력 해외 <b>건강</b><b>식품 위탁 판매</b>시 (국내도 듣고 해외도 듣고) 국내: 일반..."
+        },
+        {
+          "title": "잘 팔리는 <b>건강기능식품 위탁판매</b> 소싱 방법",
+          "link": "https://www.windly.cc/blog/best-health-supplement-sourcing-guide",
+          "description": "소비자들의 클릭을 불러일으키는 키워드를 발굴하는 법부터 공급업체 신뢰도 검증 방법까지, <b>건강기능식품 위탁판매</b>의 성공적인 소싱 전략을 한눈에 확인해보세요."
+        },
+        {
+          "title": "<b>건강기능식품</b> <b>판매</b>업 영업신고 방법",
+          "link": "https://www.windly.cc/blog/health-functional-food-selling-guide",
+          "description": "온라인에서 <b>건강기능식품</b> <b>판매</b>를 시작하려면 필요한 영업신고 절차와 주의사항을 알아보세요. 법적 요건과 필수 절차를 정확히 확인하는 것이 성공적인 <b>판매</b>의 첫걸음이 될 거예요."
+        }
+      ],
+      "total": 5940370
+    }
+  },
+  "unified_items": [
+    {
+      "title": "<b>건강기능식품 위탁판매</b> 온라인창업",
+      "link": "https://blog.naver.com/kk0954/223850694611",
+      "description": "<b>건강기능식품 위탁판매</b> 온라인창업, 지금 도매몰에서 시작하세요! 온라인창업을 고민 중이신가요? 특히 요즘처럼 건강식품과 건강기능식품에 대한 관심이 높아진 시대에는 관련 판매 상품을 다루는 창업이... ",
+      "published_date": "",
+      "source_type": "blog",
+      "original_data": {
+        "title": "<b>건강기능식품 위탁판매</b> 온라인창업",
+        "link": "https://blog.naver.com/kk0954/223850694611",
+        "description": "<b>건강기능식품 위탁판매</b> 온라인창업, 지금 도매몰에서 시작하세요! 온라인창업을 고민 중이신가요? 특히 요즘처럼 건강식품과 건강기능식품에 대한 관심이 높아진 시대에는 관련 판매 상품을 다루는 창업이... ",
+        "bloggername": "도매몰 (domae.or.kr)",
+        "bloggerlink": "blog.naver.com/kk0954",
+        "postdate": "20250430"
+      },
+      "_source": "blog"
+    },
+    {
+      "title": "<b>건강기능식품 위탁판매</b> 진짜 수익 나올까?",
+      "link": "https://blog.naver.com/supercarholicc/223829272215",
+      "description": "이러한 시행착오를 줄이기 위해 저는 저의 경험을 바탕으로 <b>건강기능식품</b> 기반의 <b>위탁판매</b>/구매대행 창업을 정리한 전자책을 직접 만들었어요 <b>위탁판매</b>와 사입의 차이 자사몰 입점 흐름 (네이버 쇼핑 등)... ",
+      "published_date": "",
+      "source_type": "blog",
+      "original_data": {
+        "title": "<b>건강기능식품 위탁판매</b> 진짜 수익 나올까?",
+        "link": "https://blog.naver.com/supercarholicc/223829272215",
+        "description": "이러한 시행착오를 줄이기 위해 저는 저의 경험을 바탕으로 <b>건강기능식품</b> 기반의 <b>위탁판매</b>/구매대행 창업을 정리한 전자책을 직접 만들었어요 <b>위탁판매</b>와 사입의 차이 자사몰 입점 흐름 (네이버 쇼핑 등)... ",
+        "bloggername": "쿠팡 스마트스토어 건강기능식품 사업 창업 판매",
+        "bloggerlink": "blog.naver.com/supercarholicc",
+        "postdate": "20250411"
+      },
+      "_source": "blog"
+    },
+    {
+      "title": "<b>건강기능식품 위탁판매</b> 정말 직장인의 부수입이 될 수 있을까",
+      "link": "https://blog.naver.com/nicei55/223867080810",
+      "description": "지금처럼 쿠팡에서 주문이 들어왔다면, 나는 <b>건강</b>산이라는 <b>건강기능식품</b> 도매몰 사이트에 접속을 한다. 그리고 고객이 쿠팡을 통해 구매한 제품이 있는지 확인한다. 여기서 <b>위탁판매</b>의 큰 단점이 있다. 바로... ",
+      "published_date": "",
+      "source_type": "blog",
+      "original_data": {
+        "title": "<b>건강기능식품 위탁판매</b> 정말 직장인의 부수입이 될 수 있을까",
+        "link": "https://blog.naver.com/nicei55/223867080810",
+        "description": "지금처럼 쿠팡에서 주문이 들어왔다면, 나는 <b>건강</b>산이라는 <b>건강기능식품</b> 도매몰 사이트에 접속을 한다. 그리고 고객이 쿠팡을 통해 구매한 제품이 있는지 확인한다. 여기서 <b>위탁판매</b>의 큰 단점이 있다. 바로... ",
+        "bloggername": "지평남의 부업 월백도전기",
+        "bloggerlink": "blog.naver.com/nicei55",
+        "postdate": "20250516"
+      },
+      "_source": "blog"
+    },
+    {
+      "title": "잘 팔리는 <b>건강기능식품 위탁판매</b> 소싱 방법",
+      "link": "https://blog.naver.com/windlycc/223825464609",
+      "description": "건강기능식품 판매업 영업신고 방법 2. 건기식 위탁판매 키워드 추천, 스테디셀러부터 시즌성까지 3. <b>건강기능식품 위탁판매</b>, 남들과 차별화하는 법 윈들리의 모든 콘텐츠는 사업자에게 도움이 될 만한 일반적인... ",
+      "published_date": "",
+      "source_type": "blog",
+      "original_data": {
+        "title": "잘 팔리는 <b>건강기능식품 위탁판매</b> 소싱 방법",
+        "link": "https://blog.naver.com/windlycc/223825464609",
+        "description": "건강기능식품 판매업 영업신고 방법 2. 건기식 위탁판매 키워드 추천, 스테디셀러부터 시즌성까지 3. <b>건강기능식품 위탁판매</b>, 남들과 차별화하는 법 윈들리의 모든 콘텐츠는 사업자에게 도움이 될 만한 일반적인... ",
+        "bloggername": "윈들리 블로그 | 이커머스 사업 인사이트",
+        "bloggerlink": "blog.naver.com/windlycc",
+        "postdate": "20250407"
+      },
+      "_source": "blog"
+    },
+    {
+      "title": "온라인창업 <b>건강기능식품</b> 도매 <b>위탁판매</b> 엠에스굿포유",
+      "link": "https://blog.naver.com/anarche69/223795036573",
+      "description": "엠에스굿포유 <b>건강</b><b>식품</b>도매 업체를 소개하려고 해요. 엠에스굿포유는 초보자도 부담 없이 <b>위탁판매</b>할 수 있도록 체계적인 교육과 서비스를 제공하는데요. 특히, <b>건강기능식품</b> 중심의 다양한 상품을 다룰 수... ",
+      "published_date": "",
+      "source_type": "blog",
+      "original_data": {
+        "title": "온라인창업 <b>건강기능식품</b> 도매 <b>위탁판매</b> 엠에스굿포유",
+        "link": "https://blog.naver.com/anarche69/223795036573",
+        "description": "엠에스굿포유 <b>건강</b><b>식품</b>도매 업체를 소개하려고 해요. 엠에스굿포유는 초보자도 부담 없이 <b>위탁판매</b>할 수 있도록 체계적인 교육과 서비스를 제공하는데요. 특히, <b>건강기능식품</b> 중심의 다양한 상품을 다룰 수... ",
+        "bloggername": "생활건강 인플루언서 비타민아재",
+        "bloggerlink": "blog.naver.com/anarche69",
+        "postdate": "20250313"
+      },
+      "_source": "blog"
+    },
+    {
+      "title": "[컨설팅] PREMIUM <b>건강기능식품 위탁</b>판매쇼핑몰제작+제품공급+마케팅 교육",
+      "link": "https://smartstore.naver.com/main/products/10955676557",
+      "description": "가격: 5500000원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "[컨설팅] PREMIUM <b>건강기능식품 위탁</b>판매쇼핑몰제작+제품공급+마케팅 교육",
+        "link": "https://smartstore.naver.com/main/products/10955676557",
+        "image": "https://shopping-phinf.pstatic.net/main_8850018/88500182592.jpg",
+        "lprice": "5500000",
+        "hprice": "",
+        "mallName": "인셉션 창업센터",
+        "productId": "88500182592",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "여가/생활편의",
+        "category2": "생활편의",
+        "category3": "온라인 콘텐츠",
+        "category4": "기타 콘텐츠"
+      },
+      "price": "5500000",
+      "_source": "shopping"
+    },
+    {
+      "title": "[컨설팅] STANDARD/DELUXE <b>건강기능식품 위탁</b>판매쇼핑몰제작+제품공급+마케팅 교육",
+      "link": "https://smartstore.naver.com/main/products/10955504228",
+      "description": "가격: 1650000원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "[컨설팅] STANDARD/DELUXE <b>건강기능식품 위탁</b>판매쇼핑몰제작+제품공급+마케팅 교육",
+        "link": "https://smartstore.naver.com/main/products/10955504228",
+        "image": "https://shopping-phinf.pstatic.net/main_8850001/88500010263.1.jpg",
+        "lprice": "1650000",
+        "hprice": "",
+        "mallName": "인셉션 창업센터",
+        "productId": "88500010263",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "여가/생활편의",
+        "category2": "생활편의",
+        "category3": "온라인 콘텐츠",
+        "category4": "기타 콘텐츠"
+      },
+      "price": "1650000",
+      "_source": "shopping"
+    },
+    {
+      "title": "5년근 황풍정 홍삼농축액 240g X 1병/경북 풍기/황풍정 <b>위탁</b>판매몰/쇼핑백/무료배송",
+      "link": "https://smartstore.naver.com/main/products/100277908",
+      "description": "가격: 115830원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "5년근 황풍정 홍삼농축액 240g X 1병/경북 풍기/황풍정 <b>위탁</b>판매몰/쇼핑백/무료배송",
+        "link": "https://smartstore.naver.com/main/products/100277908",
+        "image": "https://shopping-phinf.pstatic.net/main_6230752/6230752113.4.jpg",
+        "lprice": "115830",
+        "hprice": "",
+        "mallName": "금산인삼",
+        "productId": "6230752113",
+        "productType": "3",
+        "brand": "황풍정",
+        "maker": "풍기인삼농협",
+        "category1": "식품",
+        "category2": "건강식품",
+        "category3": "홍삼",
+        "category4": "홍삼액"
+      },
+      "price": "115830",
+      "_source": "shopping"
+    },
+    {
+      "title": "황풍정 5년근 홍삼농축액 240g병 경북풍기 황풍정<b>위탁</b>몰  1개",
+      "link": "https://link.coupang.com/re/PCSNAVERPCSDP?pageKey=8203537434&ctag=8203537434&lptag=P8203537434&itemId=118853032&vendorItemId=71215161193&spec=10305199",
+      "description": "가격: 99000원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "황풍정 5년근 홍삼농축액 240g병 경북풍기 황풍정<b>위탁</b>몰  1개",
+        "link": "https://link.coupang.com/re/PCSNAVERPCSDP?pageKey=8203537434&ctag=8203537434&lptag=P8203537434&itemId=118853032&vendorItemId=71215161193&spec=10305199",
+        "image": "https://shopping-phinf.pstatic.net/main_4888990/48889904649.jpg",
+        "lprice": "99000",
+        "hprice": "",
+        "mallName": "쿠팡",
+        "productId": "48889904649",
+        "productType": "3",
+        "brand": "황풍정",
+        "maker": "풍기인삼농협",
+        "category1": "식품",
+        "category2": "건강식품",
+        "category3": "홍삼",
+        "category4": "홍삼액"
+      },
+      "price": "99000",
+      "_source": "shopping"
+    },
+    {
+      "title": "내몸에 홍국메가 영양제 콜레스테롤 중성지방 HDL 개선 LDL 낮추는 홍국 음식 좋은방법",
+      "link": "https://smartstore.naver.com/main/products/8905298408",
+      "description": "가격: 39000원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "내몸에 홍국메가 영양제 콜레스테롤 중성지방 HDL 개선 LDL 낮추는 홍국 음식 좋은방법",
+        "link": "https://smartstore.naver.com/main/products/8905298408",
+        "image": "https://shopping-phinf.pstatic.net/main_8644979/86449798731.2.jpg",
+        "lprice": "39000",
+        "hprice": "",
+        "mallName": "내몸프로젝트",
+        "productId": "86449798731",
+        "productType": "2",
+        "brand": "내몸프로젝트",
+        "maker": "콜마비앤에이치",
+        "category1": "식품",
+        "category2": "건강식품",
+        "category3": "영양제",
+        "category4": "기타건강보조식품"
+      },
+      "price": "39000",
+      "_source": "shopping"
+    },
+    {
+      "title": "트렌드: Group_1",
+      "link": "",
+      "description": "검색량: 76.08426",
+      "published_date": "",
+      "source_type": "trend",
+      "original_data": {
+        "title": "트렌드: Group_1",
+        "period": "2025-04-28",
+        "ratio": 76.08426,
+        "keyword": "Group_1",
+        "source_type": "trend"
+      },
+      "_source": "trend"
+    },
+    {
+      "title": "트렌드: Group_1",
+      "link": "",
+      "description": "검색량: 73.35811",
+      "published_date": "",
+      "source_type": "trend",
+      "original_data": {
+        "title": "트렌드: Group_1",
+        "period": "2025-05-05",
+        "ratio": 73.35811,
+        "keyword": "Group_1",
+        "source_type": "trend"
+      },
+      "_source": "trend"
+    },
+    {
+      "title": "트렌드: Group_1",
+      "link": "",
+      "description": "검색량: 97.02602",
+      "published_date": "",
+      "source_type": "trend",
+      "original_data": {
+        "title": "트렌드: Group_1",
+        "period": "2025-05-12",
+        "ratio": 97.02602,
+        "keyword": "Group_1",
+        "source_type": "trend"
+      },
+      "_source": "trend"
+    },
+    {
+      "title": "트렌드: Group_1",
+      "link": "",
+      "description": "검색량: 100",
+      "published_date": "",
+      "source_type": "trend",
+      "original_data": {
+        "title": "트렌드: Group_1",
+        "period": "2025-05-19",
+        "ratio": 100,
+        "keyword": "Group_1",
+        "source_type": "trend"
+      },
+      "_source": "trend"
+    },
+    {
+      "title": "트렌드: Group_1",
+      "link": "",
+      "description": "검색량: 93.30855",
+      "published_date": "",
+      "source_type": "trend",
+      "original_data": {
+        "title": "트렌드: Group_1",
+        "period": "2025-05-26",
+        "ratio": 93.30855,
+        "keyword": "Group_1",
+        "source_type": "trend"
+      },
+      "_source": "trend"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-02, 비율: 77.77252",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-02",
+        "period": "2025-05-02",
+        "ratio": 77.77252,
+        "description": "검색 비율: 77.77",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-03, 비율: 74.78535",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-03",
+        "period": "2025-05-03",
+        "ratio": 74.78535,
+        "description": "검색 비율: 74.79",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-04, 비율: 72.189",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-04",
+        "period": "2025-05-04",
+        "ratio": 72.189,
+        "description": "검색 비율: 72.19",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-05, 비율: 80.18926",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-05",
+        "period": "2025-05-05",
+        "ratio": 80.18926,
+        "description": "검색 비율: 80.19",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-06, 비율: 93.86379",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-06",
+        "period": "2025-05-06",
+        "ratio": 93.86379,
+        "description": "검색 비율: 93.86",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-07, 비율: 98.98257",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-07",
+        "period": "2025-05-07",
+        "ratio": 98.98257,
+        "description": "검색 비율: 98.98",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-08, 비율: 93.91987",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-08",
+        "period": "2025-05-08",
+        "ratio": 93.91987,
+        "description": "검색 비율: 93.92",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-09, 비율: 88.89543",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-09",
+        "period": "2025-05-09",
+        "ratio": 88.89543,
+        "description": "검색 비율: 88.90",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-10, 비율: 83.98956",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-10",
+        "period": "2025-05-10",
+        "ratio": 83.98956,
+        "description": "검색 비율: 83.99",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-11, 비율: 89.81481",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-11",
+        "period": "2025-05-11",
+        "ratio": 89.81481,
+        "description": "검색 비율: 89.81",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-12, 비율: 100",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-12",
+        "period": "2025-05-12",
+        "ratio": 100,
+        "description": "검색 비율: 100.00",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-13, 비율: 96.89525",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-13",
+        "period": "2025-05-13",
+        "ratio": 96.89525,
+        "description": "검색 비율: 96.90",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-14, 비율: 94.7621",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-14",
+        "period": "2025-05-14",
+        "ratio": 94.7621,
+        "description": "검색 비율: 94.76",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-15, 비율: 93.89777",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-15",
+        "period": "2025-05-15",
+        "ratio": 93.89777,
+        "description": "검색 비율: 93.90",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-16, 비율: 80.89054",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-16",
+        "period": "2025-05-16",
+        "ratio": 80.89054,
+        "description": "검색 비율: 80.89",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-17, 비율: 73.57499",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-17",
+        "period": "2025-05-17",
+        "ratio": 73.57499,
+        "description": "검색 비율: 73.57",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-18, 비율: 82.32023",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-18",
+        "period": "2025-05-18",
+        "ratio": 82.32023,
+        "description": "검색 비율: 82.32",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-19, 비율: 92.21048",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-19",
+        "period": "2025-05-19",
+        "ratio": 92.21048,
+        "description": "검색 비율: 92.21",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-20, 비율: 90.02042",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-20",
+        "period": "2025-05-20",
+        "ratio": 90.02042,
+        "description": "검색 비율: 90.02",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-21, 비율: 87.9329",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-21",
+        "period": "2025-05-21",
+        "ratio": 87.9329,
+        "description": "검색 비율: 87.93",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-22, 비율: 85.72124",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-22",
+        "period": "2025-05-22",
+        "ratio": 85.72124,
+        "description": "검색 비율: 85.72",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-23, 비율: 77.55142",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-23",
+        "period": "2025-05-23",
+        "ratio": 77.55142,
+        "description": "검색 비율: 77.55",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-24, 비율: 73.44878",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-24",
+        "period": "2025-05-24",
+        "ratio": 73.44878,
+        "description": "검색 비율: 73.45",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-25, 비율: 79.64624",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-25",
+        "period": "2025-05-25",
+        "ratio": 79.64624,
+        "description": "검색 비율: 79.65",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-26, 비율: 90.67584",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-26",
+        "period": "2025-05-26",
+        "ratio": 90.67584,
+        "description": "검색 비율: 90.68",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-27, 비율: 88.07598",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-27",
+        "period": "2025-05-27",
+        "ratio": 88.07598,
+        "description": "검색 비율: 88.08",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-28, 비율: 86.10969",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-28",
+        "period": "2025-05-28",
+        "ratio": 86.10969,
+        "description": "검색 비율: 86.11",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-29, 비율: 83.66499",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-29",
+        "period": "2025-05-29",
+        "ratio": 83.66499,
+        "description": "검색 비율: 83.66",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-30, 비율: 73.86297",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-30",
+        "period": "2025-05-30",
+        "ratio": 73.86297,
+        "description": "검색 비율: 73.86",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "쇼핑 인사이트: 건강기능식품 위탁판매",
+      "link": "",
+      "description": "기간: 2025-05-31, 비율: 68.07077",
+      "published_date": "",
+      "source_type": "shopping_insight",
+      "original_data": {
+        "title": "일별 검색량: 2025-05-31",
+        "period": "2025-05-31",
+        "ratio": 68.07077,
+        "description": "검색 비율: 68.07",
+        "keyword": "건강기능식품 위탁판매",
+        "source_type": "shopping_insight",
+        "data_type": "daily_trend"
+      },
+      "_source": "shopping_insight"
+    },
+    {
+      "title": "카테고리: 패션의류",
+      "link": "",
+      "description": "ID: 50000000",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000000",
+        "name": "패션의류",
+        "level": 1,
+        "enabled": true,
+        "priority": 1,
+        "keywords": []
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 여성의류",
+      "link": "",
+      "description": "ID: 50000000_women_clothing",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000000_women_clothing",
+        "name": "여성의류",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "여성",
+          "여성복",
+          "여성의류"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 남성의류",
+      "link": "",
+      "description": "ID: 50000000_men_clothing",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000000_men_clothing",
+        "name": "남성의류",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "남성",
+          "남성복",
+          "남성의류"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 아우터",
+      "link": "",
+      "description": "ID: 50000000_outerwear",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000000_outerwear",
+        "name": "아우터",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "자켓",
+          "코트",
+          "패딩",
+          "점퍼"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 상의",
+      "link": "",
+      "description": "ID: 50000000_tops",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000000_tops",
+        "name": "상의",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "티셔츠",
+          "블라우스",
+          "셔츠",
+          "니트",
+          "맨투맨"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 하의",
+      "link": "",
+      "description": "ID: 50000000_bottoms",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000000_bottoms",
+        "name": "하의",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "바지",
+          "청바지",
+          "스커트",
+          "레깅스"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 원피스",
+      "link": "",
+      "description": "ID: 50000000_dresses",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000000_dresses",
+        "name": "원피스",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "드레스",
+          "원피스"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 언더웨어",
+      "link": "",
+      "description": "ID: 50000000_underwear",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000000_underwear",
+        "name": "언더웨어",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "속옷",
+          "브라",
+          "팬티",
+          "란제리"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 패션잡화",
+      "link": "",
+      "description": "ID: 50000001",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000001",
+        "name": "패션잡화",
+        "level": 1,
+        "enabled": true,
+        "priority": 2,
+        "keywords": []
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 가방",
+      "link": "",
+      "description": "ID: 50000001_bags",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000001_bags",
+        "name": "가방",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "백팩",
+          "숄더백",
+          "클러치",
+          "토트백"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 신발",
+      "link": "",
+      "description": "ID: 50000001_shoes",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000001_shoes",
+        "name": "신발",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "운동화",
+          "구두",
+          "샌들",
+          "로퍼",
+          "슬리퍼"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 모자",
+      "link": "",
+      "description": "ID: 50000001_hats",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000001_hats",
+        "name": "모자",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "캡",
+          "비니",
+          "버킷햇"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 쥬얼리",
+      "link": "",
+      "description": "ID: 50000001_jewelry",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000001_jewelry",
+        "name": "쥬얼리",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "귀걸이",
+          "목걸이",
+          "반지",
+          "팔찌"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 시계",
+      "link": "",
+      "description": "ID: 50000001_watches",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000001_watches",
+        "name": "시계",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "손목시계",
+          "스마트워치"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 안경",
+      "link": "",
+      "description": "ID: 50000001_eyewear",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000001_eyewear",
+        "name": "안경",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "선글라스",
+          "안경"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 벨트",
+      "link": "",
+      "description": "ID: 50000001_belts",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000001_belts",
+        "name": "벨트",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "허리띠",
+          "벨트"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 뷰티",
+      "link": "",
+      "description": "ID: 50000002",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000002",
+        "name": "뷰티",
+        "level": 1,
+        "enabled": true,
+        "priority": 3,
+        "keywords": [
+          "화장품",
+          "뷰티",
+          "미용",
+          "코스메틱"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 스킨케어",
+      "link": "",
+      "description": "ID: 50000002_skincare",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000002_skincare",
+        "name": "스킨케어",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "스킨",
+          "스킨케어",
+          "로션",
+          "에센스",
+          "세럼",
+          "크림",
+          "마스크팩",
+          "화장품"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 메이크업",
+      "link": "",
+      "description": "ID: 50000002_makeup",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000002_makeup",
+        "name": "메이크업",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "메이크업",
+          "파운데이션",
+          "립스틱",
+          "아이섀도우",
+          "블러셔",
+          "마스카라",
+          "화장품"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 향수",
+      "link": "",
+      "description": "ID: 50000002_perfume",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000002_perfume",
+        "name": "향수",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "향수",
+          "오드퍼퓸",
+          "바디미스트"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 헤어케어",
+      "link": "",
+      "description": "ID: 50000002_haircare",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000002_haircare",
+        "name": "헤어케어",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "샴푸",
+          "컨디셔너",
+          "트리트먼트",
+          "염색약"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 바디케어",
+      "link": "",
+      "description": "ID: 50000002_bodycare",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000002_bodycare",
+        "name": "바디케어",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "바디워시",
+          "바디로션",
+          "바디스크럽"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 네일",
+      "link": "",
+      "description": "ID: 50000002_nails",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000002_nails",
+        "name": "네일",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "네일칼라",
+          "매니큐어",
+          "페디큐어"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 미용기기",
+      "link": "",
+      "description": "ID: 50000002_beauty_devices",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000002_beauty_devices",
+        "name": "미용기기",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "마사지기",
+          "피부관리기",
+          "고데기"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 디지털",
+      "link": "",
+      "description": "ID: 50000003",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000003",
+        "name": "디지털",
+        "level": 1,
+        "enabled": true,
+        "priority": 4,
+        "keywords": []
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 스마트폰",
+      "link": "",
+      "description": "ID: 50000003_smartphones",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000003_smartphones",
+        "name": "스마트폰",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "휴대폰",
+          "핸드폰",
+          "아이폰",
+          "갤럭시"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 태블릿",
+      "link": "",
+      "description": "ID: 50000003_tablets",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000003_tablets",
+        "name": "태블릿",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "아이패드",
+          "갤럭시탭"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 노트북",
+      "link": "",
+      "description": "ID: 50000003_laptops",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000003_laptops",
+        "name": "노트북",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "맥북",
+          "그램",
+          "노트북",
+          "랩탑"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 카메라",
+      "link": "",
+      "description": "ID: 50000003_cameras",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000003_cameras",
+        "name": "카메라",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "디카",
+          "디지털카메라",
+          "미러리스",
+          "DSLR"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 웨어러블",
+      "link": "",
+      "description": "ID: 50000003_wearables",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000003_wearables",
+        "name": "웨어러블",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "스마트워치",
+          "갤럭시워치",
+          "애플워치"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 오디오",
+      "link": "",
+      "description": "ID: 50000003_audio",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000003_audio",
+        "name": "오디오",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "이어폰",
+          "헤드폰",
+          "스피커",
+          "블루투스"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 게임기",
+      "link": "",
+      "description": "ID: 50000003_gaming",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000003_gaming",
+        "name": "게임기",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "플레이스테이션",
+          "닌텐도",
+          "엑스박스"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 가구/인테리어",
+      "link": "",
+      "description": "ID: 50000004",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000004",
+        "name": "가구/인테리어",
+        "level": 1,
+        "enabled": true,
+        "priority": 5,
+        "keywords": []
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 소파",
+      "link": "",
+      "description": "ID: 50000004_sofas",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000004_sofas",
+        "name": "소파",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "쇼파",
+          "소파",
+          "리클라이너"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 침대",
+      "link": "",
+      "description": "ID: 50000004_beds",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000004_beds",
+        "name": "침대",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "침대",
+          "매트리스",
+          "토퍼"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 테이블",
+      "link": "",
+      "description": "ID: 50000004_tables",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000004_tables",
+        "name": "테이블",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "책상",
+          "식탁",
+          "커피테이블"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 의자",
+      "link": "",
+      "description": "ID: 50000004_chairs",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000004_chairs",
+        "name": "의자",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "의자",
+          "스툴",
+          "벤치"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 조명",
+      "link": "",
+      "description": "ID: 50000004_lighting",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000004_lighting",
+        "name": "조명",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "스탠드",
+          "천장등",
+          "무드등"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 수납/정리",
+      "link": "",
+      "description": "ID: 50000004_storage",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000004_storage",
+        "name": "수납/정리",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "수납장",
+          "옷장",
+          "서랍장"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 인테리어소품",
+      "link": "",
+      "description": "ID: 50000004_decor",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000004_decor",
+        "name": "인테리어소품",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "쿠션",
+          "거울",
+          "액자",
+          "화분"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 공구",
+      "link": "",
+      "description": "ID: 50000005",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000005",
+        "name": "공구",
+        "level": 1,
+        "enabled": true,
+        "priority": 6,
+        "keywords": []
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 전동공구",
+      "link": "",
+      "description": "ID: 50000005_power_tools",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000005_power_tools",
+        "name": "전동공구",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "전동드릴",
+          "임팩트드라이버",
+          "그라인더",
+          "전기톱"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 수공구",
+      "link": "",
+      "description": "ID: 50000005_hand_tools",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000005_hand_tools",
+        "name": "수공구",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "망치",
+          "드라이버",
+          "렌치",
+          "펜치"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 측정공구",
+      "link": "",
+      "description": "ID: 50000005_measuring_tools",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000005_measuring_tools",
+        "name": "측정공구",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "줄자",
+          "수평계",
+          "각도기",
+          "디지털계측기"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 정원공구",
+      "link": "",
+      "description": "ID: 50000005_garden_tools",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000005_garden_tools",
+        "name": "정원공구",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "원예가위",
+          "잔디깎이",
+          "분무기",
+          "삽"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 농기계",
+      "link": "",
+      "description": "ID: 50000006",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000006",
+        "name": "농기계",
+        "level": 1,
+        "enabled": true,
+        "priority": 7,
+        "keywords": []
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 경작기계",
+      "link": "",
+      "description": "ID: 50000006_cultivation_machinery",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000006_cultivation_machinery",
+        "name": "경작기계",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "경운기",
+          "관리기",
+          "트랙터"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 수확기계",
+      "link": "",
+      "description": "ID: 50000006_harvesting_machinery",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000006_harvesting_machinery",
+        "name": "수확기계",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "콤바인",
+          "예취기",
+          "탈곡기"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 관리기계",
+      "link": "",
+      "description": "ID: 50000006_maintenance_machinery",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000006_maintenance_machinery",
+        "name": "관리기계",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "분무기",
+          "제초기",
+          "파종기"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 농업용장비",
+      "link": "",
+      "description": "ID: 50000006_agricultural_equipment",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000006_agricultural_equipment",
+        "name": "농업용장비",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "농업용드론",
+          "급수장치",
+          "비닐하우스시설"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 생활용품",
+      "link": "",
+      "description": "ID: 50000007",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000007",
+        "name": "생활용품",
+        "level": 1,
+        "enabled": true,
+        "priority": 8,
+        "keywords": []
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 욕실용품",
+      "link": "",
+      "description": "ID: 50000007_bathroom_supplies",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000007_bathroom_supplies",
+        "name": "욕실용품",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "샴푸",
+          "비누",
+          "수건",
+          "치약"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 주방용품",
+      "link": "",
+      "description": "ID: 50000007_kitchen_supplies",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000007_kitchen_supplies",
+        "name": "주방용품",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "프라이팬",
+          "냄비",
+          "식기",
+          "조리도구"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 수납/정리",
+      "link": "",
+      "description": "ID: 50000007_storage_organization",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000007_storage_organization",
+        "name": "수납/정리",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "행거",
+          "수납박스",
+          "옷걸이",
+          "서랍장"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 청소용품",
+      "link": "",
+      "description": "ID: 50000007_cleaning_supplies",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000007_cleaning_supplies",
+        "name": "청소용품",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "청소기",
+          "걸레",
+          "세제",
+          "먼지떨이"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 시즌상품",
+      "link": "",
+      "description": "ID: 50000008",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000008",
+        "name": "시즌상품",
+        "level": 1,
+        "enabled": true,
+        "priority": 9,
+        "keywords": []
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 여름",
+      "link": "",
+      "description": "ID: 50000008_summer",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000008_summer",
+        "name": "여름",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "수영복",
+          "선풍기",
+          "에어컨",
+          "선크림"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 겨울",
+      "link": "",
+      "description": "ID: 50000008_winter",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000008_winter",
+        "name": "겨울",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "전기히터",
+          "온열매트",
+          "겨울장갑",
+          "목도리"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 명절",
+      "link": "",
+      "description": "ID: 50000008_holidays",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000008_holidays",
+        "name": "명절",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "설선물세트",
+          "추석선물",
+          "명절음식",
+          "제수용품"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 기념일",
+      "link": "",
+      "description": "ID: 50000008_special_days",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000008_special_days",
+        "name": "기념일",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "크리스마스트리",
+          "발렌타인데이",
+          "할로윈",
+          "생일파티용품"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 연령층상품",
+      "link": "",
+      "description": "ID: 50000009",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000009",
+        "name": "연령층상품",
+        "level": 1,
+        "enabled": true,
+        "priority": 10,
+        "keywords": []
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 10대",
+      "link": "",
+      "description": "ID: 50000009_teens",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000009_teens",
+        "name": "10대",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "학생가방",
+          "틴트",
+          "학용품",
+          "교복"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 20대",
+      "link": "",
+      "description": "ID: 50000009_twenties",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000009_twenties",
+        "name": "20대",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "면접정장",
+          "취업용품",
+          "대학생용품",
+          "원룸가구",
+          "다이어트보조제",
+          "피부영양제",
+          "수험생영양제"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 30대",
+      "link": "",
+      "description": "ID: 50000009_thirties",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000009_thirties",
+        "name": "30대",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "유아용품",
+          "출산준비물",
+          "신혼용품",
+          "직장인용품",
+          "임신영양제",
+          "엽산",
+          "철분제"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 40~50대",
+      "link": "",
+      "description": "ID: 50000009_middle_age",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000009_middle_age",
+        "name": "40~50대",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "골프웨어",
+          "건강기능식품",
+          "안티에이징",
+          "등산용품",
+          "관절영양제",
+          "혈관건강"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 60대이상",
+      "link": "",
+      "description": "ID: 50000009_seniors",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000009_seniors",
+        "name": "60대이상",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "건강보조식품",
+          "실버용품",
+          "효도선물",
+          "편의용품",
+          "골다공증",
+          "혈압관리"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 건강/영양",
+      "link": "",
+      "description": "ID: 50000010",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000010",
+        "name": "건강/영양",
+        "level": 1,
+        "enabled": true,
+        "priority": 11,
+        "keywords": []
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 건강기능식품",
+      "link": "",
+      "description": "ID: 50000010_health_functional_food",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000010_health_functional_food",
+        "name": "건강기능식품",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "건강기능식품",
+          "건기식",
+          "영양제",
+          "비타민",
+          "미네랄",
+          "건강기능식품성분",
+          "건강기능식품선호하는성분",
+          "홈쇼핑건기식성분",
+          "건기식추천성분",
+          "영양제성분분석",
+          "건기식성분",
+          "영양성분"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 다이어트",
+      "link": "",
+      "description": "ID: 50000010_diet_supplement",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000010_diet_supplement",
+        "name": "다이어트",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "다이어트",
+          "체중감량",
+          "슬리밍",
+          "다이어트보조제",
+          "가르시니아",
+          "녹차추출물"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 단백질",
+      "link": "",
+      "description": "ID: 50000010_protein",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000010_protein",
+        "name": "단백질",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "단백질",
+          "프로틴",
+          "아미노산",
+          "BCAA",
+          "크레아틴",
+          "웨이프로틴"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 오메가",
+      "link": "",
+      "description": "ID: 50000010_omega",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000010_omega",
+        "name": "오메가",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "오메가3",
+          "피쉬오일",
+          "EPA",
+          "DHA",
+          "뇌건강",
+          "심혈관"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 유산균",
+      "link": "",
+      "description": "ID: 50000010_probiotics",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000010_probiotics",
+        "name": "유산균",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "유산균",
+          "프로바이오틱스",
+          "장건강",
+          "소화개선",
+          "면역력"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 비타민",
+      "link": "",
+      "description": "ID: 50000010_vitamins",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000010_vitamins",
+        "name": "비타민",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "비타민C",
+          "비타민D",
+          "비타민B",
+          "종합비타민",
+          "멀티비타민",
+          "면역비타민"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 여성건강",
+      "link": "",
+      "description": "ID: 50000010_womens_health",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000010_womens_health",
+        "name": "여성건강",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "철분",
+          "엽산",
+          "임산부영양제",
+          "여성호르몬",
+          "갱년기",
+          "콜라겐"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "카테고리: 남성건강",
+      "link": "",
+      "description": "ID: 50000010_mens_health",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000010_mens_health",
+        "name": "남성건강",
+        "level": 2,
+        "enabled": true,
+        "priority": 999,
+        "keywords": [
+          "아연",
+          "마카",
+          "쏘팔메토",
+          "남성호르몬",
+          "전립선",
+          "정력"
+        ]
+      },
+      "_source": "category"
+    },
+    {
+      "title": "<b>건강기능식품 위탁판매</b> 준비하는법, 비용",
+      "link": "https://blog.naver.com/hongu_2/223235239471",
+      "description": "정부24에서 온라인에서도 가능하고, 구청 위생과에 직접 내방하여도 가능하다고합니다. 필요한 서류는 사업자등록증, 신분증, <b>건강기능식품</b>교육수료증입니다.",
+      "published_date": "",
+      "source_type": "web",
+      "original_data": {
+        "title": "<b>건강기능식품 위탁판매</b> 준비하는법, 비용",
+        "link": "https://blog.naver.com/hongu_2/223235239471",
+        "description": "정부24에서 온라인에서도 가능하고, 구청 위생과에 직접 내방하여도 가능하다고합니다. 필요한 서류는 사업자등록증, 신분증, <b>건강기능식품</b>교육수료증입니다."
+      },
+      "_source": "web"
+    },
+    {
+      "title": "<b>건강기능식품 위탁판매</b>, 남들과 차별화하는 법",
+      "link": "https://www.windly.cc/blog/dropshipping-agent-interview-sellingnam",
+      "description": "시급 1,800원의 주유소 알바생이었던 셀링남님은 쇼핑몰 창업의 꿈을 이루고자 <b>위탁판매</b> 사업에 뛰어들었어요. 현재는 급증하는 <b>판매</b>량에 매일 정신없는 하루를 보낼 만큼의 사업 성장을 이루어냈다고 해요. 그의 <b>건강기능식품 위탁판매</b> 이야기를 함께 만나봐요.",
+      "published_date": "",
+      "source_type": "web",
+      "original_data": {
+        "title": "<b>건강기능식품 위탁판매</b>, 남들과 차별화하는 법",
+        "link": "https://www.windly.cc/blog/dropshipping-agent-interview-sellingnam",
+        "description": "시급 1,800원의 주유소 알바생이었던 셀링남님은 쇼핑몰 창업의 꿈을 이루고자 <b>위탁판매</b> 사업에 뛰어들었어요. 현재는 급증하는 <b>판매</b>량에 매일 정신없는 하루를 보낼 만큼의 사업 성장을 이루어냈다고 해요. 그의 <b>건강기능식품 위탁판매</b> 이야기를 함께 만나봐요."
+      },
+      "_source": "web"
+    },
+    {
+      "title": "<b>건강기능식품 위탁 판매</b> 자격_구매대행_국내_해외_비용",
+      "link": "https://blog.naver.com/woaini99/222982280287",
+      "description": "지루하지만,, 빨리 듣기 <b>기능</b> 없습니더 ㅎㅎ 4) <b>식품</b> 안전 나라에 영업 등록을 하시면 됩니다.... 신고--&gt; <b>건강기능식품</b> 영업신고증 출력 해외 <b>건강</b><b>식품 위탁 판매</b>시 (국내도 듣고 해외도 듣고) 국내: 일반...",
+      "published_date": "",
+      "source_type": "web",
+      "original_data": {
+        "title": "<b>건강기능식품 위탁 판매</b> 자격_구매대행_국내_해외_비용",
+        "link": "https://blog.naver.com/woaini99/222982280287",
+        "description": "지루하지만,, 빨리 듣기 <b>기능</b> 없습니더 ㅎㅎ 4) <b>식품</b> 안전 나라에 영업 등록을 하시면 됩니다.... 신고--&gt; <b>건강기능식품</b> 영업신고증 출력 해외 <b>건강</b><b>식품 위탁 판매</b>시 (국내도 듣고 해외도 듣고) 국내: 일반..."
+      },
+      "_source": "web"
+    },
+    {
+      "title": "잘 팔리는 <b>건강기능식품 위탁판매</b> 소싱 방법",
+      "link": "https://www.windly.cc/blog/best-health-supplement-sourcing-guide",
+      "description": "소비자들의 클릭을 불러일으키는 키워드를 발굴하는 법부터 공급업체 신뢰도 검증 방법까지, <b>건강기능식품 위탁판매</b>의 성공적인 소싱 전략을 한눈에 확인해보세요.",
+      "published_date": "",
+      "source_type": "web",
+      "original_data": {
+        "title": "잘 팔리는 <b>건강기능식품 위탁판매</b> 소싱 방법",
+        "link": "https://www.windly.cc/blog/best-health-supplement-sourcing-guide",
+        "description": "소비자들의 클릭을 불러일으키는 키워드를 발굴하는 법부터 공급업체 신뢰도 검증 방법까지, <b>건강기능식품 위탁판매</b>의 성공적인 소싱 전략을 한눈에 확인해보세요."
+      },
+      "_source": "web"
+    },
+    {
+      "title": "<b>건강기능식품</b> <b>판매</b>업 영업신고 방법",
+      "link": "https://www.windly.cc/blog/health-functional-food-selling-guide",
+      "description": "온라인에서 <b>건강기능식품</b> <b>판매</b>를 시작하려면 필요한 영업신고 절차와 주의사항을 알아보세요. 법적 요건과 필수 절차를 정확히 확인하는 것이 성공적인 <b>판매</b>의 첫걸음이 될 거예요.",
+      "published_date": "",
+      "source_type": "web",
+      "original_data": {
+        "title": "<b>건강기능식품</b> <b>판매</b>업 영업신고 방법",
+        "link": "https://www.windly.cc/blog/health-functional-food-selling-guide",
+        "description": "온라인에서 <b>건강기능식품</b> <b>판매</b>를 시작하려면 필요한 영업신고 절차와 주의사항을 알아보세요. 법적 요건과 필수 절차를 정확히 확인하는 것이 성공적인 <b>판매</b>의 첫걸음이 될 거예요."
+      },
+      "_source": "web"
+    }
+  ],
+  "statistics": {
+    "total_sources": 6,
+    "total_items": 125,
+    "items_by_source": {
+      "blog": 5,
+      "shopping": 5,
+      "trend": 5,
+      "shopping_insight": 30,
+      "category": 75,
+      "web": 5
+    },
+    "source_contribution": {
+      "blog": {
+        "count": 5,
+        "percentage": 4.0
+      },
+      "shopping": {
+        "count": 5,
+        "percentage": 4.0
+      },
+      "trend": {
+        "count": 5,
+        "percentage": 4.0
+      },
+      "shopping_insight": {
+        "count": 30,
+        "percentage": 24.0
+      },
+      "category": {
+        "count": 75,
+        "percentage": 60.0
+      },
+      "web": {
+        "count": 5,
+        "percentage": 4.0
+      }
+    },
+    "data_points_by_source": {
+      "blog": {
+        "items": 5,
+        "data_points": 5,
+        "description": "개별 항목"
+      },
+      "shopping": {
+        "items": 5,
+        "data_points": 5,
+        "description": "개별 항목"
+      },
+      "trend": {
+        "items": 5,
+        "data_points": 5,
+        "description": "주간 트렌드 데이터"
+      },
+      "shopping_insight": {
+        "items": 30,
+        "data_points": 30,
+        "description": "일별 검색량 데이터"
+      },
+      "category": {
+        "items": 75,
+        "data_points": 75,
+        "description": "개별 항목"
+      },
+      "web": {
+        "items": 5,
+        "data_points": 5,
+        "description": "개별 항목"
+      }
+    }
+  },
+  "insights": {
+    "dominant_sources": [
+      [
+        "category",
+        75
+      ],
+      [
+        "shopping_insight",
+        30
+      ],
+      [
+        "blog",
+        5
+      ]
+    ],
+    "content_diversity": "high",
+    "key_findings": [
+      "풍부한 데이터 수집됨",
+      "다양한 소스에서 균형잡힌 데이터 확보"
+    ]
+  },
+  "collection_metadata": {
+    "keyword": "건강기능식품 위탁판매",
+    "timestamp": "2025-06-01T23:37:09.825157",
+    "target_sources": [
+      "blog",
+      "shopping",
+      "trend",
+      "shopping_insight",
+      "category",
+      "web"
+    ],
+    "successful_sources": [
+      "blog",
+      "shopping",
+      "trend",
+      "shopping_insight",
+      "category",
+      "web"
+    ],
+    "failed_sources": [],
+    "collection_stats": {
+      "blog": {
+        "items_count": 5,
+        "total_available": 9947
+      },
+      "shopping": {
+        "items_count": 5,
+        "total_available": 3843
+      },
+      "trend": {
+        "items_count": 5,
+        "total_available": 5
+      },
+      "shopping_insight": {
+        "items_count": 30,
+        "total_available": 30
+      },
+      "category": {
+        "items_count": 75,
+        "total_available": 0
+      },
+      "web": {
+        "items_count": 5,
+        "total_available": 5940370
+      }
+    }
+  },
+  "integration_metadata": {
+    "deduplication_enabled": true,
+    "normalization_enabled": true,
+    "integration_timestamp": "2025-06-01T23:37:09.838166",
+    "total_sources": 6,
+    "successful_sources": 6,
+    "total_items": 125
+  },
+  "mapping_confidence": 1.0,
+  "metadata": {
+    "search_time": "2025-06-01T23:37:09.838266",
+    "query_type": "keyword",
+    "keyword": "건강기능식품 위탁판매",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\integrated\\2025-06-01\\20250601_233709_naver_integrated_건강기능식품_위탁판매.json",
+    "data_type": "integrated"
+  },
+  "api_module": "integrated",
+  "service_type": "integrated"
+}

@@ -1,0 +1,225 @@
+{
+  "expansion_info": {
+    "type": "keyword",
+    "original_keyword": "검버섯관리성분",
+    "group_count": 5,
+    "expanded_count": 25,
+    "group_size": 5,
+    "expansion_method": "multi_call_keyword",
+    "source": "recovery_from_save",
+    "data_type": "datalab"
+  },
+  "success": true,
+  "results": {
+    "검버섯관리성분_그룹1": {
+      "avg_score": 82.6,
+      "min_value": 67.48743,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        91.20603,
+        84.62311,
+        67.48743,
+        100,
+        69.89949
+      ],
+      "dates": [
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 67.48743,
+        "max_value": 100,
+        "avg_value": 82.6,
+        "std_dev": 13.88,
+        "volatility": 0.168,
+        "data_points": 5,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -10.0,
+        "trend_strength": "보통",
+        "trend_slope": -2.724
+      },
+      "priority_score": 74,
+      "rank": 2,
+      "expanded_from": "검버섯관리성분",
+      "expansion_type": "ingredient",
+      "group_name": "검버섯관리성분_그룹1",
+      "group_ingredients": [
+        "하이드로퀴논",
+        "레티노이드",
+        "아데노신",
+        "펩타이드",
+        "레스베라트롤"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "검버섯관리성분_그룹2": {
+      "avg_score": 1.0,
+      "min_value": 0.61962,
+      "max_value": 1.37693,
+      "data_points": 5,
+      "values": [
+        0.61962,
+        0.65404,
+        1.06712,
+        1.23924,
+        1.37693
+      ],
+      "dates": [
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.61962,
+        "max_value": 1.37693,
+        "avg_value": 1.0,
+        "std_dev": 0.34,
+        "volatility": 0.345,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 92.8,
+        "trend_strength": "강함",
+        "trend_slope": 0.21
+      },
+      "priority_score": 40,
+      "rank": 5,
+      "expanded_from": "검버섯관리성분",
+      "expansion_type": "ingredient",
+      "group_name": "검버섯관리성분_그룹2",
+      "group_ingredients": [
+        "비타민E",
+        "글루타티온",
+        "비타민A",
+        "글리콜산",
+        "락틱산"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "검버섯관리성분_그룹3": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "검버섯관리성분",
+      "expansion_type": "ingredient",
+      "group_name": "검버섯관리성분_그룹3",
+      "group_ingredients": [
+        "시트르산",
+        "피틴산",
+        "리놀레산",
+        "선인장추출물",
+        "알로에폴리사카라이드"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "검버섯관리성분_그룹4": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "검버섯관리성분",
+      "expansion_type": "ingredient",
+      "group_name": "검버섯관리성분_그룹4",
+      "group_ingredients": [
+        "키토산",
+        "콘드로이틴설페이트",
+        "황금추출물",
+        "황련추출물",
+        "백작약추출물"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "검버섯관리성분_그룹5": {
+      "avg_score": 78.0,
+      "min_value": 55.04587,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        100,
+        87.61467,
+        55.04587,
+        66.97247,
+        80.27522
+      ],
+      "dates": [
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 55.04587,
+        "max_value": 100,
+        "avg_value": 78.0,
+        "std_dev": 17.54,
+        "volatility": 0.225,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -28.1,
+        "trend_strength": "강함",
+        "trend_slope": -6.009
+      },
+      "priority_score": 67,
+      "rank": 1,
+      "expanded_from": "검버섯관리성분",
+      "expansion_type": "ingredient",
+      "group_name": "검버섯관리성분_그룹5",
+      "group_ingredients": [
+        "시호추출물",
+        "매실추출물",
+        "산수유추출물",
+        "구기자추출물",
+        "루신"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    }
+  },
+  "total_groups": 5,
+  "successful_groups": 5,
+  "expansion_type": "ingredient",
+  "expansion_summary": {
+    "total_groups": 5,
+    "successful_groups": 5,
+    "expansion_type": "ingredient",
+    "group_distribution": "structured",
+    "has_data_field": true
+  },
+  "original_keyword": "검버섯관리성분",
+  "metadata": {
+    "api_module": "naver_datalab",
+    "service_type": "datalab",
+    "collection_method": "ingredient_expansion",
+    "timestamp": 1755526723.7743535,
+    "group_count": 5,
+    "search_time": "2025-08-18T23:18:43.774398",
+    "query_type": "keyword",
+    "keyword": "검버섯관리성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-18\\20250818_231843_naver_datalab_검버섯관리성분.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

@@ -1,0 +1,92 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "message": "확산 타입 미감지"
+  },
+  "success": true,
+  "results": {
+    "트렌드테스트": {
+      "avg_score": 100.0,
+      "min_value": 100,
+      "max_value": 100,
+      "data_points": 1,
+      "values": [
+        100
+      ],
+      "dates": [
+        "2025-07-21"
+      ],
+      "basic_stats": {
+        "min_value": 100,
+        "max_value": 100,
+        "avg_value": 100,
+        "std_dev": 0,
+        "volatility": 0.0,
+        "data_points": 1,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "error": "트렌드 분석을 위한 데이터 부족"
+      },
+      "priority_score": 90,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "트렌드테스트": {
+      "avg_score": 100.0,
+      "min_value": 100,
+      "max_value": 100,
+      "data_points": 1,
+      "values": [
+        100
+      ],
+      "dates": [
+        "2025-07-21"
+      ],
+      "basic_stats": {
+        "min_value": 100,
+        "max_value": 100,
+        "avg_value": 100,
+        "std_dev": 0,
+        "volatility": 0.0,
+        "data_points": 1,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "error": "트렌드 분석을 위한 데이터 부족"
+      },
+      "priority_score": 90,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "트렌드테스트",
+      "avg_score": 100.0,
+      "priority_score": 90,
+      "trend_direction": "알 수 없음",
+      "stability": "높음"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "트렌드테스트"
+    ],
+    "period": "2025-06-26 ~ 2025-08-07",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-07T11:00:42.835512",
+    "search_time": "2025-08-07T11:00:42.835685",
+    "query_type": "keyword",
+    "keyword": "트렌드테스트",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-07\\20250807_110042_naver_datalab_트렌드테스트.json",
+    "data_type": "datalab"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

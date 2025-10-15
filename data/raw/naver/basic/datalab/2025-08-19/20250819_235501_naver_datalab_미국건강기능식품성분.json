@@ -1,0 +1,42 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "original_keyword": "미국건강기능식품성분",
+    "group_count": 1,
+    "expanded_count": 1,
+    "group_size": 1,
+    "expansion_method": "no_expansion",
+    "source": "recovery_from_save",
+    "data_type": "datalab"
+  },
+  "success": true,
+  "results": {},
+  "total_groups": 1,
+  "successful_groups": 0,
+  "expansion_type": "ingredient",
+  "expansion_summary": {
+    "total_groups": 1,
+    "successful_groups": 0,
+    "expansion_type": "ingredient",
+    "group_distribution": "structured",
+    "has_data_field": true
+  },
+  "original_keyword": "미국건강기능식품성분",
+  "metadata": {
+    "api_module": "naver_datalab",
+    "service_type": "datalab",
+    "collection_method": "ingredient_expansion",
+    "timestamp": 1755615301.2444367,
+    "group_count": 0,
+    "search_time": "2025-08-19T23:55:01.244446",
+    "query_type": "keyword",
+    "keyword": "미국건강기능식품성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-19\\20250819_235501_naver_datalab_미국건강기능식품성분.json",
+    "data_type": "datalab"
+  },
+  "mapping_confidence": 0.8,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

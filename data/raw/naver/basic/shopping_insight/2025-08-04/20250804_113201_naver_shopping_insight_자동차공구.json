@@ -1,0 +1,22 @@
+{
+  "success": false,
+  "error": "매개변수 검증 실패",
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.5599999999999999,
+  "metadata": {
+    "search_time": "2025-08-04T11:32:01.582000",
+    "query_type": "keyword",
+    "keyword": "자동차공구",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-08-04\\20250804_113201_naver_shopping_insight_자동차공구.json",
+    "data_type": "shopping_insight"
+  },
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

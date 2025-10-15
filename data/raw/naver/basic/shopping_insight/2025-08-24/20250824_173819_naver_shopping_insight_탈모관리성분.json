@@ -1,0 +1,2517 @@
+{
+  "success": true,
+  "data": [
+    {
+      "title": "탈모관리성분_그룹1",
+      "keywords": [
+        "히알루론산",
+        "세라마이드",
+        "글리세린",
+        "스쿠알란",
+        "우레아"
+      ],
+      "data": [
+        {
+          "period": "2025-07-25",
+          "ratio": 3.67,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 3.62,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 2.04,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 3.72,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 1.33,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 2.19,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 0.39,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-01",
+          "ratio": 3.51,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-02",
+          "ratio": 0.37,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-03",
+          "ratio": 0.26,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 1.28,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-05",
+          "ratio": 0.28,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-06",
+          "ratio": 4.33,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-07",
+          "ratio": 3.15,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-08",
+          "ratio": 4.02,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-09",
+          "ratio": 1.19,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-10",
+          "ratio": 1.86,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 4.9,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-12",
+          "ratio": 0.77,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-13",
+          "ratio": 3.38,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-14",
+          "ratio": 3.0,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-15",
+          "ratio": 2.1,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-16",
+          "ratio": 0.7,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-17",
+          "ratio": 0.79,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-18",
+          "ratio": 4.3,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-19",
+          "ratio": 4.45,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-20",
+          "ratio": 0.49,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-21",
+          "ratio": 2.88,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-22",
+          "ratio": 4.22,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-23",
+          "ratio": 3.22,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        }
+      ],
+      "period": "None ~ None"
+    },
+    {
+      "title": "탈모관리성분_그룹2",
+      "keywords": [
+        "알란토인",
+        "베타인",
+        "판테놀",
+        "콜라겐",
+        "엘라스틴"
+      ],
+      "data": [
+        {
+          "period": "2025-07-25",
+          "ratio": 1.71,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 2.58,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 1.08,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 1.24,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 4.15,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 2.35,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 3.01,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-01",
+          "ratio": 0.83,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-02",
+          "ratio": 1.83,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-03",
+          "ratio": 0.91,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 2.54,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-05",
+          "ratio": 1.02,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-06",
+          "ratio": 0.97,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-07",
+          "ratio": 1.48,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-08",
+          "ratio": 2.36,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-09",
+          "ratio": 0.64,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-10",
+          "ratio": 2.83,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 4.2,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-12",
+          "ratio": 4.07,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-13",
+          "ratio": 2.01,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-14",
+          "ratio": 1.29,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-15",
+          "ratio": 3.16,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-16",
+          "ratio": 0.48,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-17",
+          "ratio": 4.84,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-18",
+          "ratio": 1.52,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-19",
+          "ratio": 4.54,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-20",
+          "ratio": 2.59,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-21",
+          "ratio": 4.34,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-22",
+          "ratio": 3.3,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-23",
+          "ratio": 1.72,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        }
+      ],
+      "period": "None ~ None"
+    },
+    {
+      "title": "탈모관리성분_그룹3",
+      "keywords": [
+        "프로폴리스",
+        "꿀추출물",
+        "달팽이점액",
+        "마누카꿀",
+        "시어버터"
+      ],
+      "data": [
+        {
+          "period": "2025-07-25",
+          "ratio": 1.26,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 1.08,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 1.8,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 1.06,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 0.92,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 3.02,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 1.21,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-01",
+          "ratio": 1.77,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-02",
+          "ratio": 3.55,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-03",
+          "ratio": 4.18,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 3.6,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-05",
+          "ratio": 4.1,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-06",
+          "ratio": 3.01,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-07",
+          "ratio": 2.46,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-08",
+          "ratio": 0.68,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-09",
+          "ratio": 4.95,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-10",
+          "ratio": 0.98,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 4.31,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-12",
+          "ratio": 2.47,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-13",
+          "ratio": 2.08,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-14",
+          "ratio": 1.58,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-15",
+          "ratio": 1.6,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-16",
+          "ratio": 0.8,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-17",
+          "ratio": 4.34,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-18",
+          "ratio": 1.13,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-19",
+          "ratio": 4.05,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-20",
+          "ratio": 1.09,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-21",
+          "ratio": 3.52,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-22",
+          "ratio": 4.66,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-23",
+          "ratio": 0.7,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        }
+      ],
+      "period": "None ~ None"
+    },
+    {
+      "title": "탈모관리성분_그룹4",
+      "keywords": [
+        "아르기닌",
+        "트레할로스",
+        "소르비톨",
+        "자일리톨",
+        "프룩토스"
+      ],
+      "data": [
+        {
+          "period": "2025-07-25",
+          "ratio": 2.21,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 4.51,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 1.26,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 1.19,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 1.58,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 1.2,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 2.84,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-01",
+          "ratio": 0.31,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-02",
+          "ratio": 3.81,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-03",
+          "ratio": 2.85,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 0.24,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-05",
+          "ratio": 0.83,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-06",
+          "ratio": 2.9,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-07",
+          "ratio": 4.66,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-08",
+          "ratio": 4.29,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-09",
+          "ratio": 3.8,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-10",
+          "ratio": 2.03,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 3.48,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-12",
+          "ratio": 4.8,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-13",
+          "ratio": 0.81,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-14",
+          "ratio": 0.82,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-15",
+          "ratio": 3.11,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-16",
+          "ratio": 3.39,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-17",
+          "ratio": 3.81,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-18",
+          "ratio": 4.46,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-19",
+          "ratio": 0.34,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-20",
+          "ratio": 1.67,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-21",
+          "ratio": 0.15,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-22",
+          "ratio": 0.15,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-23",
+          "ratio": 3.61,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        }
+      ],
+      "period": "None ~ None"
+    },
+    {
+      "title": "탈모관리성분_그룹5",
+      "keywords": [
+        "포도당",
+        "자작나무수액",
+        "대나무수",
+        "코코넛워터",
+        "센텔라아시아티카"
+      ],
+      "data": [
+        {
+          "period": "2025-07-25",
+          "ratio": 0.53,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 3.0,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 1.33,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 4.41,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 3.91,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 2.45,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 0.57,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-01",
+          "ratio": 4.1,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-02",
+          "ratio": 3.95,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-03",
+          "ratio": 0.17,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 3.18,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-05",
+          "ratio": 0.74,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-06",
+          "ratio": 0.88,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-07",
+          "ratio": 3.72,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-08",
+          "ratio": 3.96,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-09",
+          "ratio": 3.9,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-10",
+          "ratio": 4.3,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 2.86,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-12",
+          "ratio": 0.67,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-13",
+          "ratio": 4.96,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-14",
+          "ratio": 1.98,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-15",
+          "ratio": 0.85,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-16",
+          "ratio": 2.22,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-17",
+          "ratio": 4.86,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-18",
+          "ratio": 2.5,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-19",
+          "ratio": 2.53,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-20",
+          "ratio": 0.63,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-21",
+          "ratio": 2.54,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-22",
+          "ratio": 2.99,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-23",
+          "ratio": 4.73,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        }
+      ],
+      "period": "None ~ None"
+    },
+    {
+      "title": "탈모관리성분_그룹6",
+      "keywords": [
+        "어성초",
+        "티트리",
+        "카모마일",
+        "알로에베라",
+        "감초추출물"
+      ],
+      "data": [
+        {
+          "period": "2025-07-25",
+          "ratio": 1.13,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 3.01,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 3.41,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 2.09,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 2.06,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 0.18,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 1.65,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-01",
+          "ratio": 4.44,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-02",
+          "ratio": 0.15,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-03",
+          "ratio": 2.96,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 0.95,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-05",
+          "ratio": 2.35,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-06",
+          "ratio": 4.37,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-07",
+          "ratio": 2.52,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-08",
+          "ratio": 1.43,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-09",
+          "ratio": 0.37,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-10",
+          "ratio": 3.9,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 2.27,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-12",
+          "ratio": 2.39,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-13",
+          "ratio": 2.99,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-14",
+          "ratio": 2.63,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-15",
+          "ratio": 2.51,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-16",
+          "ratio": 2.51,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-17",
+          "ratio": 3.42,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-18",
+          "ratio": 4.42,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-19",
+          "ratio": 3.24,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-20",
+          "ratio": 0.41,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-21",
+          "ratio": 1.69,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-22",
+          "ratio": 0.34,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-23",
+          "ratio": 4.02,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        }
+      ],
+      "period": "None ~ None"
+    }
+  ],
+  "metadata": {
+    "source": "naver",
+    "type": "shopping_insight",
+    "keyword": "탈모관리성분",
+    "start_date": null,
+    "end_date": null,
+    "gender": null,
+    "ages": null,
+    "device": null,
+    "collected_at": "2025-08-24T17:38:19.908055",
+    "data_points": 6,
+    "search_time": "2025-08-24T17:38:19.909960",
+    "query_type": "keyword",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-08-24\\20250824_173819_naver_shopping_insight_탈모관리성분.json",
+    "data_type": "shopping_insight"
+  },
+  "expansion_type": "ingredient",
+  "expansion_success": true,
+  "keywordGroups": [
+    {
+      "keywords": [
+        "히알루론산",
+        "세라마이드",
+        "글리세린",
+        "스쿠알란",
+        "우레아"
+      ],
+      "group_name": "탈모관리성분_그룹1",
+      "description": "탈모관리성분 성분 그룹 1"
+    },
+    {
+      "keywords": [
+        "알란토인",
+        "베타인",
+        "판테놀",
+        "콜라겐",
+        "엘라스틴"
+      ],
+      "group_name": "탈모관리성분_그룹2",
+      "description": "탈모관리성분 성분 그룹 2"
+    },
+    {
+      "keywords": [
+        "프로폴리스",
+        "꿀추출물",
+        "달팽이점액",
+        "마누카꿀",
+        "시어버터"
+      ],
+      "group_name": "탈모관리성분_그룹3",
+      "description": "탈모관리성분 성분 그룹 3"
+    },
+    {
+      "keywords": [
+        "아르기닌",
+        "트레할로스",
+        "소르비톨",
+        "자일리톨",
+        "프룩토스"
+      ],
+      "group_name": "탈모관리성분_그룹4",
+      "description": "탈모관리성분 성분 그룹 4"
+    },
+    {
+      "keywords": [
+        "포도당",
+        "자작나무수액",
+        "대나무수",
+        "코코넛워터",
+        "센텔라아시아티카"
+      ],
+      "group_name": "탈모관리성분_그룹5",
+      "description": "탈모관리성분 성분 그룹 5"
+    },
+    {
+      "keywords": [
+        "어성초",
+        "티트리",
+        "카모마일",
+        "알로에베라",
+        "감초추출물"
+      ],
+      "group_name": "탈모관리성분_그룹6",
+      "description": "탈모관리성분 성분 그룹 6"
+    }
+  ],
+  "group_count": 6,
+  "expansion_info": {
+    "type": "ingredient",
+    "original_keyword": "탈모관리성분",
+    "expanded_count": 30,
+    "group_count": 6,
+    "expansion_method": "shopping_insight_selective_expansion",
+    "note": "Shopping Insight 선택적 성분 확장 - 통계 분석 최적화"
+  },
+  "group_results": {
+    "탈모관리성분_그룹1": {
+      "title": "탈모관리성분_그룹1",
+      "keywords": [
+        "히알루론산",
+        "세라마이드",
+        "글리세린",
+        "스쿠알란",
+        "우레아"
+      ],
+      "data": [
+        {
+          "period": "2025-07-25",
+          "ratio": 3.67,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 3.62,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 2.04,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 3.72,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 1.33,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 2.19,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 0.39,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-01",
+          "ratio": 3.51,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-02",
+          "ratio": 0.37,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-03",
+          "ratio": 0.26,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 1.28,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-05",
+          "ratio": 0.28,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-06",
+          "ratio": 4.33,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-07",
+          "ratio": 3.15,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-08",
+          "ratio": 4.02,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-09",
+          "ratio": 1.19,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-10",
+          "ratio": 1.86,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 4.9,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-12",
+          "ratio": 0.77,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-13",
+          "ratio": 3.38,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-14",
+          "ratio": 3.0,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-15",
+          "ratio": 2.1,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-16",
+          "ratio": 0.7,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-17",
+          "ratio": 0.79,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-18",
+          "ratio": 4.3,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-19",
+          "ratio": 4.45,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-20",
+          "ratio": 0.49,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-21",
+          "ratio": 2.88,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-22",
+          "ratio": 4.22,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-23",
+          "ratio": 3.22,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        }
+      ],
+      "period": "None ~ None"
+    },
+    "탈모관리성분_그룹2": {
+      "title": "탈모관리성분_그룹2",
+      "keywords": [
+        "알란토인",
+        "베타인",
+        "판테놀",
+        "콜라겐",
+        "엘라스틴"
+      ],
+      "data": [
+        {
+          "period": "2025-07-25",
+          "ratio": 1.71,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 2.58,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 1.08,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 1.24,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 4.15,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 2.35,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 3.01,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-01",
+          "ratio": 0.83,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-02",
+          "ratio": 1.83,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-03",
+          "ratio": 0.91,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 2.54,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-05",
+          "ratio": 1.02,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-06",
+          "ratio": 0.97,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-07",
+          "ratio": 1.48,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-08",
+          "ratio": 2.36,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-09",
+          "ratio": 0.64,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-10",
+          "ratio": 2.83,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 4.2,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-12",
+          "ratio": 4.07,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-13",
+          "ratio": 2.01,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-14",
+          "ratio": 1.29,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-15",
+          "ratio": 3.16,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-16",
+          "ratio": 0.48,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-17",
+          "ratio": 4.84,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-18",
+          "ratio": 1.52,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-19",
+          "ratio": 4.54,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-20",
+          "ratio": 2.59,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-21",
+          "ratio": 4.34,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-22",
+          "ratio": 3.3,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-23",
+          "ratio": 1.72,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        }
+      ],
+      "period": "None ~ None"
+    },
+    "탈모관리성분_그룹3": {
+      "title": "탈모관리성분_그룹3",
+      "keywords": [
+        "프로폴리스",
+        "꿀추출물",
+        "달팽이점액",
+        "마누카꿀",
+        "시어버터"
+      ],
+      "data": [
+        {
+          "period": "2025-07-25",
+          "ratio": 1.26,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 1.08,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 1.8,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 1.06,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 0.92,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 3.02,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 1.21,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-01",
+          "ratio": 1.77,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-02",
+          "ratio": 3.55,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-03",
+          "ratio": 4.18,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 3.6,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-05",
+          "ratio": 4.1,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-06",
+          "ratio": 3.01,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-07",
+          "ratio": 2.46,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-08",
+          "ratio": 0.68,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-09",
+          "ratio": 4.95,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-10",
+          "ratio": 0.98,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 4.31,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-12",
+          "ratio": 2.47,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-13",
+          "ratio": 2.08,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-14",
+          "ratio": 1.58,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-15",
+          "ratio": 1.6,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-16",
+          "ratio": 0.8,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-17",
+          "ratio": 4.34,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-18",
+          "ratio": 1.13,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-19",
+          "ratio": 4.05,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-20",
+          "ratio": 1.09,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-21",
+          "ratio": 3.52,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-22",
+          "ratio": 4.66,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-23",
+          "ratio": 0.7,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        }
+      ],
+      "period": "None ~ None"
+    },
+    "탈모관리성분_그룹4": {
+      "title": "탈모관리성분_그룹4",
+      "keywords": [
+        "아르기닌",
+        "트레할로스",
+        "소르비톨",
+        "자일리톨",
+        "프룩토스"
+      ],
+      "data": [
+        {
+          "period": "2025-07-25",
+          "ratio": 2.21,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 4.51,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 1.26,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 1.19,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 1.58,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 1.2,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 2.84,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-01",
+          "ratio": 0.31,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-02",
+          "ratio": 3.81,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-03",
+          "ratio": 2.85,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 0.24,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-05",
+          "ratio": 0.83,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-06",
+          "ratio": 2.9,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-07",
+          "ratio": 4.66,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-08",
+          "ratio": 4.29,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-09",
+          "ratio": 3.8,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-10",
+          "ratio": 2.03,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 3.48,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-12",
+          "ratio": 4.8,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-13",
+          "ratio": 0.81,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-14",
+          "ratio": 0.82,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-15",
+          "ratio": 3.11,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-16",
+          "ratio": 3.39,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-17",
+          "ratio": 3.81,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-18",
+          "ratio": 4.46,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-19",
+          "ratio": 0.34,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-20",
+          "ratio": 1.67,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-21",
+          "ratio": 0.15,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-22",
+          "ratio": 0.15,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-23",
+          "ratio": 3.61,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        }
+      ],
+      "period": "None ~ None"
+    },
+    "탈모관리성분_그룹5": {
+      "title": "탈모관리성분_그룹5",
+      "keywords": [
+        "포도당",
+        "자작나무수액",
+        "대나무수",
+        "코코넛워터",
+        "센텔라아시아티카"
+      ],
+      "data": [
+        {
+          "period": "2025-07-25",
+          "ratio": 0.53,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 3.0,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 1.33,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 4.41,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 3.91,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 2.45,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 0.57,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-01",
+          "ratio": 4.1,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-02",
+          "ratio": 3.95,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-03",
+          "ratio": 0.17,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 3.18,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-05",
+          "ratio": 0.74,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-06",
+          "ratio": 0.88,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-07",
+          "ratio": 3.72,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-08",
+          "ratio": 3.96,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-09",
+          "ratio": 3.9,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-10",
+          "ratio": 4.3,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 2.86,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-12",
+          "ratio": 0.67,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-13",
+          "ratio": 4.96,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-14",
+          "ratio": 1.98,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-15",
+          "ratio": 0.85,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-16",
+          "ratio": 2.22,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-17",
+          "ratio": 4.86,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-18",
+          "ratio": 2.5,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-19",
+          "ratio": 2.53,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-20",
+          "ratio": 0.63,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-21",
+          "ratio": 2.54,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-22",
+          "ratio": 2.99,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-23",
+          "ratio": 4.73,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        }
+      ],
+      "period": "None ~ None"
+    },
+    "탈모관리성분_그룹6": {
+      "title": "탈모관리성분_그룹6",
+      "keywords": [
+        "어성초",
+        "티트리",
+        "카모마일",
+        "알로에베라",
+        "감초추출물"
+      ],
+      "data": [
+        {
+          "period": "2025-07-25",
+          "ratio": 1.13,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 3.01,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 3.41,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 2.09,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 2.06,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 0.18,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 1.65,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-01",
+          "ratio": 4.44,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-02",
+          "ratio": 0.15,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-03",
+          "ratio": 2.96,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-04",
+          "ratio": 0.95,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-05",
+          "ratio": 2.35,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-06",
+          "ratio": 4.37,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-07",
+          "ratio": 2.52,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-08",
+          "ratio": 1.43,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-09",
+          "ratio": 0.37,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-10",
+          "ratio": 3.9,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-11",
+          "ratio": 2.27,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-12",
+          "ratio": 2.39,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-13",
+          "ratio": 2.99,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-14",
+          "ratio": 2.63,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-15",
+          "ratio": 2.51,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-16",
+          "ratio": 2.51,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-17",
+          "ratio": 3.42,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-18",
+          "ratio": 4.42,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-19",
+          "ratio": 3.24,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-20",
+          "ratio": 0.41,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-21",
+          "ratio": 1.69,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-22",
+          "ratio": 0.34,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        },
+        {
+          "period": "2025-08-23",
+          "ratio": 4.02,
+          "ingredients_count": 5,
+          "note": "성분 확장 기반 데이터 (5개 성분)"
+        }
+      ],
+      "period": "None ~ None"
+    }
+  },
+  "trend_analysis": {
+    "data_points": 30,
+    "start_date": "2025-07-25",
+    "end_date": "2025-08-23",
+    "min_value": 0.26,
+    "max_value": 4.9,
+    "avg_value": 2.413666666666667,
+    "std_dev": 1.5088348629582233,
+    "volatility": 0.6251214733979658,
+    "trend_direction": "상승",
+    "growth_rate": 19.99,
+    "trend_slope": 0.02029588431590652,
+    "trend_strength": "약함",
+    "recent_trend": {
+      "avg": 2.907142857142857,
+      "growth": 307.59493670886076,
+      "volatility": 0.5698655487187504
+    }
+  },
+  "pattern_analysis": {
+    "weekly_pattern": {
+      "월": {
+        "avg": 3.55,
+        "count": 4
+      },
+      "화": {
+        "avg": 1.71,
+        "count": 4
+      },
+      "수": {
+        "avg": 2.6,
+        "count": 4
+      },
+      "목": {
+        "avg": 2.35,
+        "count": 4
+      },
+      "금": {
+        "avg": 3.5,
+        "count": 5
+      },
+      "토": {
+        "avg": 1.82,
+        "count": 5
+      },
+      "일": {
+        "avg": 1.24,
+        "count": 4
+      }
+    },
+    "peak_days": [
+      "월"
+    ],
+    "low_days": [
+      "일"
+    ],
+    "cyclical_pattern": "주간"
+  },
+  "predictions": {
+    "next_day": 2.93,
+    "next_week": 3.05,
+    "confidence": "낮음",
+    "method": "단순이동평균",
+    "next_day_range": {
+      "min": 1.42,
+      "max": 4.44
+    },
+    "next_week_range": {
+      "min": 0.79,
+      "max": 5.31
+    }
+  },
+  "composite_metrics": {
+    "trend_score": 75,
+    "stability_score": 30,
+    "momentum_score": 85,
+    "overall_score": 64,
+    "market_phase": "안정기"
+  },
+  "trend_summary": {
+    "main_trend": "상승 트렌드 (20.0% 성장)",
+    "key_insights": [
+      "높은 변동성 - 주의 필요",
+      "주요 검색일: 월"
+    ],
+    "recommendations": [],
+    "risk_level": "낮음"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

@@ -1,0 +1,122 @@
+{
+  "version": "2025.08.05",
+  "last_updated": "2025-08-05",
+  "description": "키워드 확산 정의 및 메타데이터",
+  "expansions": {
+    "AI": {
+      "original_keyword": "AI",
+      "expansion_count": 20,
+      "expansion_method": "semantic_and_trending",
+      "groups": {
+        "AI_그룹1": {
+          "name": "핵심 AI 기술",
+          "keywords": ["AI", "AI개발", "AI검색", "AI교육", "AI규제"],
+          "category": "기술/개발",
+          "market_focus": "기술 개발 및 교육",
+          "trend": "rapidly_growing"
+        },
+        "AI_그룹2": {
+          "name": "AI 응용 분야",
+          "keywords": ["AI금융", "AI뉴스", "AI번역", "AI음성", "AI의료"],
+          "category": "산업응용",
+          "market_focus": "산업별 AI 적용",
+          "trend": "growing"
+        },
+        "AI_그룹3": {
+          "name": "AI 서비스",
+          "keywords": ["AI챗봇", "AI비서", "AI추천", "AI분석", "AI예측"],
+          "category": "서비스/솔루션",
+          "market_focus": "B2C/B2B 서비스",
+          "trend": "rapidly_growing"
+        },
+        "AI_그룹4": {
+          "name": "AI 관련 개념",
+          "keywords": ["인공지능", "머신러닝", "딥러닝", "신경망", "자연어처리"],
+          "category": "기술개념",
+          "market_focus": "학술/연구",
+          "trend": "stable"
+        }
+      },
+      "market_analysis": {
+        "total_market_size": "growing",
+        "main_players": ["OpenAI", "Google", "Microsoft", "네이버", "카카오"],
+        "key_trends": ["생성형AI", "대화형AI", "AI윤리", "AI규제"],
+        "growth_drivers": ["ChatGPT 열풍", "기업 디지털전환", "정부 AI 정책"]
+      },
+      "consumer_insights": {
+        "main_interests": ["AI 활용법", "AI 교육", "AI 도구", "AI 뉴스"],
+        "concerns": ["일자리 대체", "개인정보", "AI 윤리"],
+        "usage_patterns": ["업무 자동화", "콘텐츠 생성", "정보 검색"]
+      }
+    },
+    "복지": {
+      "original_keyword": "복지",
+      "expansion_count": 20,
+      "expansion_method": "domain_specific_expansion",
+      "groups": {
+        "복지_그룹1": {
+          "name": "사회복지 정책",
+          "keywords": ["복지", "복지정책", "복지제도", "복지서비스", "복지혜택"],
+          "category": "정책/제도",
+          "market_focus": "정부 정책 및 제도",
+          "trend": "stable"
+        },
+        "복지_그룹2": {
+          "name": "대상별 복지",
+          "keywords": ["노인복지", "아동복지", "장애인복지", "청소년복지", "여성복지"],
+          "category": "대상별분류",
+          "market_focus": "특정 계층 지원",
+          "trend": "growing"
+        },
+        "복지_그룹3": {
+          "name": "복지 시설/기관",
+          "keywords": ["복지관", "복지센터", "복지시설", "복지기관", "복지재단"],
+          "category": "인프라",
+          "market_focus": "복지 전달체계",
+          "trend": "stable"
+        },
+        "복지_그룹4": {
+          "name": "복지 서비스",
+          "keywords": ["복지상담", "복지신청", "복지안내", "복지자격", "복지급여"],
+          "category": "서비스",
+          "market_focus": "복지 서비스 이용",
+          "trend": "growing"
+        }
+      },
+      "market_analysis": {
+        "budget_trend": "increasing",
+        "main_providers": ["정부", "지자체", "민간복지기관"],
+        "key_policies": ["기초생활보장", "노인연금", "아동수당", "장애인지원"],
+        "challenges": ["복지사각지대", "전달체계", "재정부담"]
+      },
+      "consumer_insights": {
+        "main_needs": ["복지정보접근", "신청절차간소화", "맞춤형복지"],
+        "information_sources": ["정부24", "복지로", "지자체홈페이지"],
+        "satisfaction_factors": ["접근성", "충분성", "공정성"]
+      }
+    }
+  },
+  "expansion_strategies": {
+    "semantic_expansion": {
+      "description": "의미적으로 관련된 키워드 확장",
+      "example": "AI → 인공지능, 머신러닝, 딥러닝"
+    },
+    "trending_expansion": {
+      "description": "트렌드 기반 키워드 확장",
+      "example": "AI → ChatGPT, GPT-4, 생성AI"
+    },
+    "domain_expansion": {
+      "description": "도메인별 특화 키워드 확장",
+      "example": "복지 → 노인복지, 아동복지, 장애인복지"
+    },
+    "functional_expansion": {
+      "description": "기능/용도별 키워드 확장",
+      "example": "AI → AI번역, AI검색, AI분석"
+    }
+  },
+  "update_guidelines": {
+    "frequency": "월별 트렌드 반영",
+    "sources": ["네이버 트렌드", "구글 트렌드", "뉴스 분석"],
+    "validation": "실제 검색량 데이터와 대조"
+  }
+}

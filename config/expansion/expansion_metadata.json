@@ -1,0 +1,126 @@
+{
+  "version": "2025.08.05",
+  "last_updated": "2025-08-05",
+  "description": "확산 시스템 전체 메타데이터",
+  "expansion_types": {
+    "none": {
+      "name": "일반 키워드",
+      "description": "확산 없이 단일 키워드만 검색",
+      "use_cases": ["특정 제품명", "브랜드명", "고유명사"],
+      "data_structure": {
+        "expansion_type": "none",
+        "items": "직접 검색 결과"
+      }
+    },
+    "keyword_expansion": {
+      "name": "키워드 확산",
+      "description": "의미적/기능적으로 관련된 20개 키워드로 확산",
+      "use_cases": ["트렌드 분석", "시장 조사", "관련어 파악"],
+      "data_structure": {
+        "expansion_type": "keyword_expansion",
+        "expanded_count": 20,
+        "groups": "4개 그룹으로 분류",
+        "items": "각 확산 키워드별 검색 결과"
+      }
+    },
+    "ingredient": {
+      "name": "성분 확산",
+      "description": "40개 성분 그룹으로 체계적 확산",
+      "use_cases": ["성분별 시장 분석", "카테고리 분석", "트렌드 파악"],
+      "data_structure": {
+        "expansion_type": "ingredient",
+        "group_count": 40,
+        "group_results": "그룹별 검색 결과",
+        "items": "전체 통합 결과"
+      }
+    }
+  },
+  "modules_supporting_expansion": {
+    "ingredient": {
+      "supported_modules": ["blog", "shopping", "datalab", "trend"],
+      "reason": "대량 데이터 수집 및 트렌드 분석에 적합"
+    },
+    "keyword_expansion": {
+      "supported_modules": ["blog", "shopping", "news", "web", "datalab", "trend", "category"],
+      "reason": "다양한 소스에서 연관 키워드 수집 가능"
+    }
+  },
+  "sampling_strategy": {
+    "integration_limits": {
+      "large_sources": {
+        "modules": ["blog", "shopping", "news", "web"],
+        "limit": 50,
+        "reason": "주요 콘텐츠 소스"
+      },
+      "small_sources": {
+        "modules": ["category", "trend", "datalab"],
+        "limit": 20,
+        "reason": "메타데이터 중심 소스"
+      },
+      "special_cases": {
+        "shopping_insight": {
+          "limit": 1,
+          "reason": "단일 인사이트 데이터"
+        },
+        "ingredient_expansion": {
+          "blog_shopping_limit": "그룹당 1개",
+          "reason": "40개 그룹 균등 샘플링"
+        }
+      }
+    }
+  },
+  "ai_analysis_guidelines": {
+    "data_interpretation": {
+      "expansion_type_none": "단일 키워드의 직접적인 시장 반응 분석",
+      "expansion_type_keyword": "연관 키워드를 통한 시장 트렌드 및 소비자 관심사 파악",
+      "expansion_type_ingredient": "카테고리별 시장 점유율 및 성장 추세 분석"
+    },
+    "key_metrics": {
+      "volume": "검색량/게시물량을 통한 관심도 측정",
+      "sentiment": "긍정/부정 비율을 통한 소비자 인식 분석",
+      "trends": "시계열 데이터를 통한 성장/하락 추세 파악",
+      "correlation": "연관 키워드/성분 간 상관관계 분석"
+    },
+    "reporting_template": {
+      "executive_summary": "핵심 발견사항 3-5개",
+      "detailed_analysis": {
+        "market_size": "전체 시장 규모 및 성장률",
+        "key_players": "주요 브랜드/제품",
+        "consumer_insights": "소비자 니즈 및 페인포인트",
+        "opportunities": "시장 기회 및 틈새시장"
+      },
+      "recommendations": {
+        "short_term": "3-6개월 내 실행 가능한 전략",
+        "long_term": "1-2년 장기 전략"
+      }
+    }
+  },
+  "data_quality_standards": {
+    "completeness": {
+      "minimum_sources": 5,
+      "minimum_items": 100,
+      "group_coverage": "성분확산의 경우 최소 30개 그룹"
+    },
+    "accuracy": {
+      "keyword_relevance": "관련도 70% 이상",
+      "date_freshness": "최근 3개월 내 데이터 50% 이상"
+    },
+    "consistency": {
+      "metadata_required": ["expansion_type", "original_keyword", "timestamp"],
+      "source_tracking": "모든 아이템에 integrated_source 필수"
+    }
+  },
+  "future_enhancements": {
+    "planned_features": [
+      "동적 그룹 생성 (시장 변화 반영)",
+      "AI 기반 자동 확산 키워드 추천",
+      "실시간 트렌드 반영 확산",
+      "크로스 플랫폼 확산 (네이버-구글-카카오)"
+    ],
+    "research_areas": [
+      "감성 분석 고도화",
+      "이미지 기반 트렌드 분석",
+      "소비자 여정 매핑"
+    ]
+  }
+}

@@ -1,0 +1,2431 @@
+{
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "창업",
+    "expanded_count": 20,
+    "group_count": 4,
+    "group_size": 5,
+    "expansion_method": "config.paths.current_affairs_loader",
+    "structure_unified": "ingredient_compatible"
+  },
+  "success": true,
+  "results": [
+    {
+      "avg_score": 28.6,
+      "min_value": 3.90905,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        12.74641,
+        17.93234,
+        34.02777,
+        100,
+        21.23655,
+        10.30465,
+        3.90905
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 3.90905,
+        "max_value": 100,
+        "avg_value": 28.6,
+        "std_dev": 32.89,
+        "volatility": 1.15,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 57.0,
+        "trend_strength": "강함",
+        "trend_slope": -1.949,
+        "recent_trend": {
+          "growth": -62.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 34,
+      "rank": 1,
+      "title": "가맹점",
+      "keyword": "가맹점",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹1",
+      "source_keyword": "가맹점",
+      "group_keywords": [
+        "가맹점",
+        "사업",
+        "사업아이템",
+        "사업자금",
+        "소상공인"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 84.6,
+      "min_value": 41.52392,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        93.73892,
+        93.32545,
+        85.76491,
+        90.07678,
+        87.59598,
+        41.52392
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 41.52392,
+        "max_value": 100,
+        "avg_value": 84.6,
+        "std_dev": 19.55,
+        "volatility": 0.231,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -20.3,
+        "trend_strength": "강함",
+        "trend_slope": -6.82,
+        "recent_trend": {
+          "growth": -52.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 71,
+      "rank": 1,
+      "title": "사업",
+      "keyword": "사업",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹1",
+      "source_keyword": "사업",
+      "group_keywords": [
+        "가맹점",
+        "사업",
+        "사업아이템",
+        "사업자금",
+        "소상공인"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 80.7,
+      "min_value": 37.17434,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        87.77555,
+        87.77555,
+        89.47895,
+        82.96593,
+        80.06012,
+        37.17434
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 37.17434,
+        "max_value": 100,
+        "avg_value": 80.7,
+        "std_dev": 20.21,
+        "volatility": 0.25,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -21.2,
+        "trend_strength": "강함",
+        "trend_slope": -7.454,
+        "recent_trend": {
+          "growth": -53.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 69,
+      "rank": 1,
+      "title": "사업아이템",
+      "keyword": "사업아이템",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹1",
+      "source_keyword": "사업아이템",
+      "group_keywords": [
+        "가맹점",
+        "사업",
+        "사업아이템",
+        "사업자금",
+        "소상공인"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 60.3,
+      "min_value": 19.11764,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        92.64705,
+        70.58823,
+        58.82352,
+        45.58823,
+        35.29411,
+        19.11764
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 19.11764,
+        "max_value": 100,
+        "avg_value": 60.3,
+        "std_dev": 29.63,
+        "volatility": 0.491,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -54.7,
+        "trend_strength": "강함",
+        "trend_slope": -13.655,
+        "recent_trend": {
+          "growth": -45.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 45,
+      "rank": 1,
+      "title": "사업자금",
+      "keyword": "사업자금",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹1",
+      "source_keyword": "사업자금",
+      "group_keywords": [
+        "가맹점",
+        "사업",
+        "사업아이템",
+        "사업자금",
+        "소상공인"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 53.6,
+      "min_value": 22.01342,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        39.51005,
+        40.28392,
+        100,
+        78.42561,
+        53.08095,
+        41.61641,
+        22.01342
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 22.01342,
+        "max_value": 100,
+        "avg_value": 53.6,
+        "std_dev": 26.73,
+        "volatility": 0.499,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -18.6,
+        "trend_strength": "강함",
+        "trend_slope": -3.455,
+        "recent_trend": {
+          "growth": -47.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 48,
+      "rank": 1,
+      "title": "소상공인",
+      "keyword": "소상공인",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹1",
+      "source_keyword": "소상공인",
+      "group_keywords": [
+        "가맹점",
+        "사업",
+        "사업아이템",
+        "사업자금",
+        "소상공인"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 56.9,
+      "min_value": 21.21074,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        92.20366,
+        48.70212,
+        46.13359,
+        43.37447,
+        46.84153,
+        21.21074
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 21.21074,
+        "max_value": 100,
+        "avg_value": 56.9,
+        "std_dev": 28.42,
+        "volatility": 0.499,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -50.9,
+        "trend_strength": "강함",
+        "trend_slope": -11.872,
+        "recent_trend": {
+          "growth": -54.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 43,
+      "rank": 1,
+      "title": "스타트업",
+      "keyword": "스타트업",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹2",
+      "source_keyword": "스타트업",
+      "group_keywords": [
+        "스타트업",
+        "액셀러레이터",
+        "온라인사업",
+        "인큐베이터",
+        "자영업"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 79.5,
+      "min_value": 47.78761,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        76.99115,
+        100,
+        84.51327,
+        74.33628,
+        90.26548,
+        82.30088,
+        47.78761
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 47.78761,
+        "max_value": 100,
+        "avg_value": 79.5,
+        "std_dev": 16.37,
+        "volatility": 0.206,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -15.5,
+        "trend_strength": "강함",
+        "trend_slope": -4.188,
+        "recent_trend": {
+          "growth": -41.9,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 70,
+      "rank": 1,
+      "title": "액셀러레이터",
+      "keyword": "액셀러레이터",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹2",
+      "source_keyword": "액셀러레이터",
+      "group_keywords": [
+        "스타트업",
+        "액셀러레이터",
+        "온라인사업",
+        "인큐베이터",
+        "자영업"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 83.6,
+      "min_value": 45.86466,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        95.48872,
+        90.6015,
+        92.10526,
+        88.34586,
+        72.93233,
+        100,
+        45.86466
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 45.86466,
+        "max_value": 100,
+        "avg_value": 83.6,
+        "std_dev": 18.67,
+        "volatility": 0.223,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -17.2,
+        "trend_strength": "강함",
+        "trend_slope": -5.33,
+        "recent_trend": {
+          "growth": -54.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 72,
+      "rank": 1,
+      "title": "온라인사업",
+      "keyword": "온라인사업",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹2",
+      "source_keyword": "온라인사업",
+      "group_keywords": [
+        "스타트업",
+        "액셀러레이터",
+        "온라인사업",
+        "인큐베이터",
+        "자영업"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 86.8,
+      "min_value": 48.26522,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        88.97455,
+        90.59367,
+        96.76175,
+        93.0609,
+        100,
+        89.97686,
+        48.26522
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 48.26522,
+        "max_value": 100,
+        "avg_value": 86.8,
+        "std_dev": 17.45,
+        "volatility": 0.201,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -10.1,
+        "trend_strength": "보통",
+        "trend_slope": -4.29,
+        "recent_trend": {
+          "growth": -46.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 75,
+      "rank": 1,
+      "title": "인큐베이터",
+      "keyword": "인큐베이터",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹2",
+      "source_keyword": "인큐베이터",
+      "group_keywords": [
+        "스타트업",
+        "액셀러레이터",
+        "온라인사업",
+        "인큐베이터",
+        "자영업"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 81.0,
+      "min_value": 38.97435,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        94.74358,
+        100,
+        90.0641,
+        93.26923,
+        76.85897,
+        72.82051,
+        38.97435
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 38.97435,
+        "max_value": 100,
+        "avg_value": 81.0,
+        "std_dev": 20.95,
+        "volatility": 0.259,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -25.8,
+        "trend_strength": "강함",
+        "trend_slope": -8.388,
+        "recent_trend": {
+          "growth": -46.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 68,
+      "rank": 1,
+      "title": "자영업",
+      "keyword": "자영업",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹2",
+      "source_keyword": "자영업",
+      "group_keywords": [
+        "스타트업",
+        "액셀러레이터",
+        "온라인사업",
+        "인큐베이터",
+        "자영업"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 76.4,
+      "min_value": 46.56911,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        70.77709,
+        100,
+        67.06918,
+        66.77084,
+        84.11706,
+        99.23284,
+        46.56911
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 46.56911,
+        "max_value": 100,
+        "avg_value": 76.4,
+        "std_dev": 19.32,
+        "volatility": 0.253,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -6.4,
+        "trend_strength": "보통",
+        "trend_slope": -2.04,
+        "recent_trend": {
+          "growth": -53.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 69,
+      "rank": 1,
+      "title": "창업",
+      "keyword": "창업",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹3",
+      "source_keyword": "창업",
+      "group_keywords": [
+        "창업",
+        "창업교육",
+        "창업대출",
+        "창업방법",
+        "창업아이템"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 74.9,
+      "min_value": 31.6,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        91.6,
+        81.59999,
+        75.6,
+        75.6,
+        68,
+        31.6
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 31.6,
+        "max_value": 100,
+        "avg_value": 74.9,
+        "std_dev": 21.9,
+        "volatility": 0.293,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -31.1,
+        "trend_strength": "강함",
+        "trend_slope": -9.229,
+        "recent_trend": {
+          "growth": -53.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 62,
+      "rank": 1,
+      "title": "창업교육",
+      "keyword": "창업교육",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹3",
+      "source_keyword": "창업교육",
+      "group_keywords": [
+        "창업",
+        "창업교육",
+        "창업대출",
+        "창업방법",
+        "창업아이템"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 81.1,
+      "min_value": 40.54197,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        94.42082,
+        94.73963,
+        85.54729,
+        75.34537,
+        77.09883,
+        40.54197
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 40.54197,
+        "max_value": 100,
+        "avg_value": 81.1,
+        "std_dev": 20.14,
+        "volatility": 0.248,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -27.8,
+        "trend_strength": "강함",
+        "trend_slope": -8.3,
+        "recent_trend": {
+          "growth": -47.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 68,
+      "rank": 1,
+      "title": "창업대출",
+      "keyword": "창업대출",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹3",
+      "source_keyword": "창업대출",
+      "group_keywords": [
+        "창업",
+        "창업교육",
+        "창업대출",
+        "창업방법",
+        "창업아이템"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 100.0,
+      "min_value": 100,
+      "max_value": 100,
+      "data_points": 1,
+      "values": [
+        100
+      ],
+      "dates": [
+        "2025-07-14"
+      ],
+      "basic_stats": {
+        "min_value": 100,
+        "max_value": 100,
+        "avg_value": 100,
+        "std_dev": 0,
+        "volatility": 0.0,
+        "data_points": 1,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "error": "트렌드 분석을 위한 데이터 부족"
+      },
+      "priority_score": 90,
+      "rank": 1,
+      "title": "창업방법",
+      "keyword": "창업방법",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹3",
+      "source_keyword": "창업방법",
+      "group_keywords": [
+        "창업",
+        "창업교육",
+        "창업대출",
+        "창업방법",
+        "창업아이템"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 62.8,
+      "min_value": 29.31978,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        60.35965,
+        100,
+        66.45817,
+        63.40891,
+        61.84519,
+        58.01407,
+        29.31978
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 29.31978,
+        "max_value": 100,
+        "avg_value": 62.8,
+        "std_dev": 20.61,
+        "volatility": 0.328,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -29.7,
+        "trend_strength": "강함",
+        "trend_slope": -6.489,
+        "recent_trend": {
+          "growth": -49.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 56,
+      "rank": 1,
+      "title": "창업아이템",
+      "keyword": "창업아이템",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹3",
+      "source_keyword": "창업아이템",
+      "group_keywords": [
+        "창업",
+        "창업교육",
+        "창업대출",
+        "창업방법",
+        "창업아이템"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 84.1,
+      "min_value": 44.51612,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        100,
+        99.35483,
+        96.77419,
+        94.19354,
+        75.48387,
+        78.70967,
+        44.51612
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 44.51612,
+        "max_value": 100,
+        "avg_value": 84.1,
+        "std_dev": 20.08,
+        "volatility": 0.239,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -25.8,
+        "trend_strength": "강함",
+        "trend_slope": -8.18,
+        "recent_trend": {
+          "growth": -43.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 70,
+      "rank": 1,
+      "title": "창업자금",
+      "keyword": "창업자금",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹4",
+      "source_keyword": "창업자금",
+      "group_keywords": [
+        "창업자금",
+        "창업정보",
+        "창업지원",
+        "투자유치",
+        "프랜차이즈"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 85.5,
+      "min_value": 43.62469,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        93.42421,
+        89.3344,
+        89.97594,
+        86.60785,
+        95.82999,
+        100,
+        43.62469
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 43.62469,
+        "max_value": 100,
+        "avg_value": 85.5,
+        "std_dev": 19.01,
+        "volatility": 0.222,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -10.3,
+        "trend_strength": "보통",
+        "trend_slope": -4.365,
+        "recent_trend": {
+          "growth": -56.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 74,
+      "rank": 1,
+      "title": "창업정보",
+      "keyword": "창업정보",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹4",
+      "source_keyword": "창업정보",
+      "group_keywords": [
+        "창업자금",
+        "창업정보",
+        "창업지원",
+        "투자유치",
+        "프랜차이즈"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 84.1,
+      "min_value": 43.01765,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        85.23274,
+        100,
+        92.61637,
+        88.2825,
+        85.23274,
+        94.54253,
+        43.01765
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 43.01765,
+        "max_value": 100,
+        "avg_value": 84.1,
+        "std_dev": 18.9,
+        "volatility": 0.225,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -16.0,
+        "trend_strength": "강함",
+        "trend_slope": -5.177,
+        "recent_trend": {
+          "growth": -54.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 72,
+      "rank": 1,
+      "title": "창업지원",
+      "keyword": "창업지원",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹4",
+      "source_keyword": "창업지원",
+      "group_keywords": [
+        "창업자금",
+        "창업정보",
+        "창업지원",
+        "투자유치",
+        "프랜차이즈"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 82.1,
+      "min_value": 53.74149,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        87.41496,
+        100,
+        91.83673,
+        83.33333,
+        74.82993,
+        83.67346,
+        53.74149
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 53.74149,
+        "max_value": 100,
+        "avg_value": 82.1,
+        "std_dev": 14.75,
+        "volatility": 0.18,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -20.6,
+        "trend_strength": "강함",
+        "trend_slope": -5.381,
+        "recent_trend": {
+          "growth": -35.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 72,
+      "rank": 1,
+      "title": "투자유치",
+      "keyword": "투자유치",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹4",
+      "source_keyword": "투자유치",
+      "group_keywords": [
+        "창업자금",
+        "창업정보",
+        "창업지원",
+        "투자유치",
+        "프랜차이즈"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    {
+      "avg_score": 75.0,
+      "min_value": 38.81294,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        59.55035,
+        100,
+        65.88129,
+        78.41726,
+        87.98561,
+        94.67625,
+        38.81294
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 38.81294,
+        "max_value": 100,
+        "avg_value": 75.0,
+        "std_dev": 21.69,
+        "volatility": 0.289,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -0.2,
+        "trend_strength": "약함",
+        "trend_slope": -1.813,
+        "recent_trend": {
+          "growth": -59.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 69,
+      "rank": 1,
+      "title": "프랜차이즈",
+      "keyword": "프랜차이즈",
+      "expanded_from": "창업",
+      "expansion_type": "keyword_expansion",
+      "group_name": "창업_그룹4",
+      "source_keyword": "프랜차이즈",
+      "group_keywords": [
+        "창업자금",
+        "창업정보",
+        "창업지원",
+        "투자유치",
+        "프랜차이즈"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    }
+  ],
+  "startDate": null,
+  "endDate": null,
+  "expansion_type": "keyword_expansion",
+  "expansion_summary": {
+    "total_groups": 4,
+    "expansion_type": "keyword_expansion",
+    "has_data_field": true,
+    "group_distribution": "structured"
+  },
+  "group_results": {
+    "창업_그룹1": {
+      "keywords": [
+        "가맹점",
+        "사업",
+        "사업아이템",
+        "사업자금",
+        "소상공인"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 28.6,
+          "min_value": 3.90905,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            12.74641,
+            17.93234,
+            34.02777,
+            100,
+            21.23655,
+            10.30465,
+            3.90905
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 3.90905,
+            "max_value": 100,
+            "avg_value": 28.6,
+            "std_dev": 32.89,
+            "volatility": 1.15,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "상승",
+            "growth_rate": 57.0,
+            "trend_strength": "강함",
+            "trend_slope": -1.949,
+            "recent_trend": {
+              "growth": -62.1,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 34,
+          "rank": 1,
+          "title": "가맹점",
+          "keyword": "가맹점",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹1",
+          "source_keyword": "가맹점",
+          "group_keywords": [
+            "가맹점",
+            "사업",
+            "사업아이템",
+            "사업자금",
+            "소상공인"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 84.6,
+          "min_value": 41.52392,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            93.73892,
+            93.32545,
+            85.76491,
+            90.07678,
+            87.59598,
+            41.52392
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 41.52392,
+            "max_value": 100,
+            "avg_value": 84.6,
+            "std_dev": 19.55,
+            "volatility": 0.231,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -20.3,
+            "trend_strength": "강함",
+            "trend_slope": -6.82,
+            "recent_trend": {
+              "growth": -52.6,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 71,
+          "rank": 1,
+          "title": "사업",
+          "keyword": "사업",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹1",
+          "source_keyword": "사업",
+          "group_keywords": [
+            "가맹점",
+            "사업",
+            "사업아이템",
+            "사업자금",
+            "소상공인"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 80.7,
+          "min_value": 37.17434,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            87.77555,
+            87.77555,
+            89.47895,
+            82.96593,
+            80.06012,
+            37.17434
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 37.17434,
+            "max_value": 100,
+            "avg_value": 80.7,
+            "std_dev": 20.21,
+            "volatility": 0.25,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -21.2,
+            "trend_strength": "강함",
+            "trend_slope": -7.454,
+            "recent_trend": {
+              "growth": -53.6,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 69,
+          "rank": 1,
+          "title": "사업아이템",
+          "keyword": "사업아이템",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹1",
+          "source_keyword": "사업아이템",
+          "group_keywords": [
+            "가맹점",
+            "사업",
+            "사업아이템",
+            "사업자금",
+            "소상공인"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 60.3,
+          "min_value": 19.11764,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            92.64705,
+            70.58823,
+            58.82352,
+            45.58823,
+            35.29411,
+            19.11764
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 19.11764,
+            "max_value": 100,
+            "avg_value": 60.3,
+            "std_dev": 29.63,
+            "volatility": 0.491,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -54.7,
+            "trend_strength": "강함",
+            "trend_slope": -13.655,
+            "recent_trend": {
+              "growth": -45.8,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 45,
+          "rank": 1,
+          "title": "사업자금",
+          "keyword": "사업자금",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹1",
+          "source_keyword": "사업자금",
+          "group_keywords": [
+            "가맹점",
+            "사업",
+            "사업아이템",
+            "사업자금",
+            "소상공인"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 53.6,
+          "min_value": 22.01342,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            39.51005,
+            40.28392,
+            100,
+            78.42561,
+            53.08095,
+            41.61641,
+            22.01342
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 22.01342,
+            "max_value": 100,
+            "avg_value": 53.6,
+            "std_dev": 26.73,
+            "volatility": 0.499,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -18.6,
+            "trend_strength": "강함",
+            "trend_slope": -3.455,
+            "recent_trend": {
+              "growth": -47.1,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 48,
+          "rank": 1,
+          "title": "소상공인",
+          "keyword": "소상공인",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹1",
+          "source_keyword": "소상공인",
+          "group_keywords": [
+            "가맹점",
+            "사업",
+            "사업아이템",
+            "사업자금",
+            "소상공인"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    },
+    "창업_그룹2": {
+      "keywords": [
+        "스타트업",
+        "액셀러레이터",
+        "온라인사업",
+        "인큐베이터",
+        "자영업"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 56.9,
+          "min_value": 21.21074,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            92.20366,
+            48.70212,
+            46.13359,
+            43.37447,
+            46.84153,
+            21.21074
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 21.21074,
+            "max_value": 100,
+            "avg_value": 56.9,
+            "std_dev": 28.42,
+            "volatility": 0.499,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -50.9,
+            "trend_strength": "강함",
+            "trend_slope": -11.872,
+            "recent_trend": {
+              "growth": -54.7,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 43,
+          "rank": 1,
+          "title": "스타트업",
+          "keyword": "스타트업",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹2",
+          "source_keyword": "스타트업",
+          "group_keywords": [
+            "스타트업",
+            "액셀러레이터",
+            "온라인사업",
+            "인큐베이터",
+            "자영업"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 79.5,
+          "min_value": 47.78761,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            76.99115,
+            100,
+            84.51327,
+            74.33628,
+            90.26548,
+            82.30088,
+            47.78761
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 47.78761,
+            "max_value": 100,
+            "avg_value": 79.5,
+            "std_dev": 16.37,
+            "volatility": 0.206,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -15.5,
+            "trend_strength": "강함",
+            "trend_slope": -4.188,
+            "recent_trend": {
+              "growth": -41.9,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 70,
+          "rank": 1,
+          "title": "액셀러레이터",
+          "keyword": "액셀러레이터",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹2",
+          "source_keyword": "액셀러레이터",
+          "group_keywords": [
+            "스타트업",
+            "액셀러레이터",
+            "온라인사업",
+            "인큐베이터",
+            "자영업"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 83.6,
+          "min_value": 45.86466,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            95.48872,
+            90.6015,
+            92.10526,
+            88.34586,
+            72.93233,
+            100,
+            45.86466
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 45.86466,
+            "max_value": 100,
+            "avg_value": 83.6,
+            "std_dev": 18.67,
+            "volatility": 0.223,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -17.2,
+            "trend_strength": "강함",
+            "trend_slope": -5.33,
+            "recent_trend": {
+              "growth": -54.1,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 72,
+          "rank": 1,
+          "title": "온라인사업",
+          "keyword": "온라인사업",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹2",
+          "source_keyword": "온라인사업",
+          "group_keywords": [
+            "스타트업",
+            "액셀러레이터",
+            "온라인사업",
+            "인큐베이터",
+            "자영업"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 86.8,
+          "min_value": 48.26522,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            88.97455,
+            90.59367,
+            96.76175,
+            93.0609,
+            100,
+            89.97686,
+            48.26522
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 48.26522,
+            "max_value": 100,
+            "avg_value": 86.8,
+            "std_dev": 17.45,
+            "volatility": 0.201,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -10.1,
+            "trend_strength": "보통",
+            "trend_slope": -4.29,
+            "recent_trend": {
+              "growth": -46.4,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 75,
+          "rank": 1,
+          "title": "인큐베이터",
+          "keyword": "인큐베이터",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹2",
+          "source_keyword": "인큐베이터",
+          "group_keywords": [
+            "스타트업",
+            "액셀러레이터",
+            "온라인사업",
+            "인큐베이터",
+            "자영업"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 81.0,
+          "min_value": 38.97435,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            94.74358,
+            100,
+            90.0641,
+            93.26923,
+            76.85897,
+            72.82051,
+            38.97435
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 38.97435,
+            "max_value": 100,
+            "avg_value": 81.0,
+            "std_dev": 20.95,
+            "volatility": 0.259,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -25.8,
+            "trend_strength": "강함",
+            "trend_slope": -8.388,
+            "recent_trend": {
+              "growth": -46.5,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 68,
+          "rank": 1,
+          "title": "자영업",
+          "keyword": "자영업",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹2",
+          "source_keyword": "자영업",
+          "group_keywords": [
+            "스타트업",
+            "액셀러레이터",
+            "온라인사업",
+            "인큐베이터",
+            "자영업"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    },
+    "창업_그룹3": {
+      "keywords": [
+        "창업",
+        "창업교육",
+        "창업대출",
+        "창업방법",
+        "창업아이템"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 76.4,
+          "min_value": 46.56911,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            70.77709,
+            100,
+            67.06918,
+            66.77084,
+            84.11706,
+            99.23284,
+            46.56911
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 46.56911,
+            "max_value": 100,
+            "avg_value": 76.4,
+            "std_dev": 19.32,
+            "volatility": 0.253,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -6.4,
+            "trend_strength": "보통",
+            "trend_slope": -2.04,
+            "recent_trend": {
+              "growth": -53.1,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 69,
+          "rank": 1,
+          "title": "창업",
+          "keyword": "창업",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹3",
+          "source_keyword": "창업",
+          "group_keywords": [
+            "창업",
+            "창업교육",
+            "창업대출",
+            "창업방법",
+            "창업아이템"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 74.9,
+          "min_value": 31.6,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            91.6,
+            81.59999,
+            75.6,
+            75.6,
+            68,
+            31.6
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 31.6,
+            "max_value": 100,
+            "avg_value": 74.9,
+            "std_dev": 21.9,
+            "volatility": 0.293,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -31.1,
+            "trend_strength": "강함",
+            "trend_slope": -9.229,
+            "recent_trend": {
+              "growth": -53.5,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 62,
+          "rank": 1,
+          "title": "창업교육",
+          "keyword": "창업교육",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹3",
+          "source_keyword": "창업교육",
+          "group_keywords": [
+            "창업",
+            "창업교육",
+            "창업대출",
+            "창업방법",
+            "창업아이템"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 81.1,
+          "min_value": 40.54197,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            94.42082,
+            94.73963,
+            85.54729,
+            75.34537,
+            77.09883,
+            40.54197
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 40.54197,
+            "max_value": 100,
+            "avg_value": 81.1,
+            "std_dev": 20.14,
+            "volatility": 0.248,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -27.8,
+            "trend_strength": "강함",
+            "trend_slope": -8.3,
+            "recent_trend": {
+              "growth": -47.4,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 68,
+          "rank": 1,
+          "title": "창업대출",
+          "keyword": "창업대출",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹3",
+          "source_keyword": "창업대출",
+          "group_keywords": [
+            "창업",
+            "창업교육",
+            "창업대출",
+            "창업방법",
+            "창업아이템"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 100.0,
+          "min_value": 100,
+          "max_value": 100,
+          "data_points": 1,
+          "values": [
+            100
+          ],
+          "dates": [
+            "2025-07-14"
+          ],
+          "basic_stats": {
+            "min_value": 100,
+            "max_value": 100,
+            "avg_value": 100,
+            "std_dev": 0,
+            "volatility": 0.0,
+            "data_points": 1,
+            "stability": "높음"
+          },
+          "trend_analysis": {
+            "error": "트렌드 분석을 위한 데이터 부족"
+          },
+          "priority_score": 90,
+          "rank": 1,
+          "title": "창업방법",
+          "keyword": "창업방법",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹3",
+          "source_keyword": "창업방법",
+          "group_keywords": [
+            "창업",
+            "창업교육",
+            "창업대출",
+            "창업방법",
+            "창업아이템"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 62.8,
+          "min_value": 29.31978,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            60.35965,
+            100,
+            66.45817,
+            63.40891,
+            61.84519,
+            58.01407,
+            29.31978
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 29.31978,
+            "max_value": 100,
+            "avg_value": 62.8,
+            "std_dev": 20.61,
+            "volatility": 0.328,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -29.7,
+            "trend_strength": "강함",
+            "trend_slope": -6.489,
+            "recent_trend": {
+              "growth": -49.5,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 56,
+          "rank": 1,
+          "title": "창업아이템",
+          "keyword": "창업아이템",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹3",
+          "source_keyword": "창업아이템",
+          "group_keywords": [
+            "창업",
+            "창업교육",
+            "창업대출",
+            "창업방법",
+            "창업아이템"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    },
+    "창업_그룹4": {
+      "keywords": [
+        "창업자금",
+        "창업정보",
+        "창업지원",
+        "투자유치",
+        "프랜차이즈"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 5,
+      "failed_keywords": [],
+      "data": [
+        {
+          "avg_score": 84.1,
+          "min_value": 44.51612,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            100,
+            99.35483,
+            96.77419,
+            94.19354,
+            75.48387,
+            78.70967,
+            44.51612
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 44.51612,
+            "max_value": 100,
+            "avg_value": 84.1,
+            "std_dev": 20.08,
+            "volatility": 0.239,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -25.8,
+            "trend_strength": "강함",
+            "trend_slope": -8.18,
+            "recent_trend": {
+              "growth": -43.4,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 70,
+          "rank": 1,
+          "title": "창업자금",
+          "keyword": "창업자금",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹4",
+          "source_keyword": "창업자금",
+          "group_keywords": [
+            "창업자금",
+            "창업정보",
+            "창업지원",
+            "투자유치",
+            "프랜차이즈"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 85.5,
+          "min_value": 43.62469,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            93.42421,
+            89.3344,
+            89.97594,
+            86.60785,
+            95.82999,
+            100,
+            43.62469
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 43.62469,
+            "max_value": 100,
+            "avg_value": 85.5,
+            "std_dev": 19.01,
+            "volatility": 0.222,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -10.3,
+            "trend_strength": "보통",
+            "trend_slope": -4.365,
+            "recent_trend": {
+              "growth": -56.4,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 74,
+          "rank": 1,
+          "title": "창업정보",
+          "keyword": "창업정보",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹4",
+          "source_keyword": "창업정보",
+          "group_keywords": [
+            "창업자금",
+            "창업정보",
+            "창업지원",
+            "투자유치",
+            "프랜차이즈"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 84.1,
+          "min_value": 43.01765,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            85.23274,
+            100,
+            92.61637,
+            88.2825,
+            85.23274,
+            94.54253,
+            43.01765
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 43.01765,
+            "max_value": 100,
+            "avg_value": 84.1,
+            "std_dev": 18.9,
+            "volatility": 0.225,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -16.0,
+            "trend_strength": "강함",
+            "trend_slope": -5.177,
+            "recent_trend": {
+              "growth": -54.5,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 72,
+          "rank": 1,
+          "title": "창업지원",
+          "keyword": "창업지원",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹4",
+          "source_keyword": "창업지원",
+          "group_keywords": [
+            "창업자금",
+            "창업정보",
+            "창업지원",
+            "투자유치",
+            "프랜차이즈"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 82.1,
+          "min_value": 53.74149,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            87.41496,
+            100,
+            91.83673,
+            83.33333,
+            74.82993,
+            83.67346,
+            53.74149
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 53.74149,
+            "max_value": 100,
+            "avg_value": 82.1,
+            "std_dev": 14.75,
+            "volatility": 0.18,
+            "data_points": 7,
+            "stability": "보통"
+          },
+          "trend_analysis": {
+            "direction": "하락",
+            "growth_rate": -20.6,
+            "trend_strength": "강함",
+            "trend_slope": -5.381,
+            "recent_trend": {
+              "growth": -35.8,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 72,
+          "rank": 1,
+          "title": "투자유치",
+          "keyword": "투자유치",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹4",
+          "source_keyword": "투자유치",
+          "group_keywords": [
+            "창업자금",
+            "창업정보",
+            "창업지원",
+            "투자유치",
+            "프랜차이즈"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        },
+        {
+          "avg_score": 75.0,
+          "min_value": 38.81294,
+          "max_value": 100,
+          "data_points": 7,
+          "values": [
+            59.55035,
+            100,
+            65.88129,
+            78.41726,
+            87.98561,
+            94.67625,
+            38.81294
+          ],
+          "dates": [
+            "2025-06-30",
+            "2025-07-07",
+            "2025-07-14",
+            "2025-07-21",
+            "2025-07-28",
+            "2025-08-04",
+            "2025-08-11"
+          ],
+          "basic_stats": {
+            "min_value": 38.81294,
+            "max_value": 100,
+            "avg_value": 75.0,
+            "std_dev": 21.69,
+            "volatility": 0.289,
+            "data_points": 7,
+            "stability": "낮음"
+          },
+          "trend_analysis": {
+            "direction": "보합",
+            "growth_rate": -0.2,
+            "trend_strength": "약함",
+            "trend_slope": -1.813,
+            "recent_trend": {
+              "growth": -59.0,
+              "direction": "하락"
+            }
+          },
+          "priority_score": 69,
+          "rank": 1,
+          "title": "프랜차이즈",
+          "keyword": "프랜차이즈",
+          "expanded_from": "창업",
+          "expansion_type": "keyword_expansion",
+          "group_name": "창업_그룹4",
+          "source_keyword": "프랜차이즈",
+          "group_keywords": [
+            "창업자금",
+            "창업정보",
+            "창업지원",
+            "투자유치",
+            "프랜차이즈"
+          ],
+          "expansion_method": "config.paths.ingredient_loader"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "source": "naver",
+    "type": "datalab_search",
+    "timestamp": 1755136048.2722847,
+    "successful_groups": 4,
+    "structure": "ingredient_unified",
+    "compatibility": "100%",
+    "search_time": "2025-08-14T10:47:28.272322",
+    "query_type": "keyword",
+    "keyword": "창업",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-14\\20250814_104728_naver_datalab_창업.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

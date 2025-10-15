@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatGPT Bridge Control Panel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            width: 90%;
+            max-width: 800px;
+            padding: 30px;
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+        
+        .status-bar {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 30px;
+            padding: 15px;
+            background: #f5f5f5;
+            border-radius: 10px;
+        }
+        
+        .status-item {
+            text-align: center;
+        }
+        
+        .status-label {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        
+        .status-value {
+            font-size: 18px;
+            font-weight: bold;
+        }
+        
+        .status-value.connected {
+            color: #4CAF50;
+        }
+        
+        .status-value.disconnected {
+            color: #f44336;
+        }
+        
+        .chat-area {
+            height: 300px;
+            overflow-y: auto;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 20px;
+            background: #fafafa;
+        }
+        
+        .message {
+            margin-bottom: 15px;
+            padding: 10px;
+            border-radius: 8px;
+        }
+        
+        .message.sent {
+            background: #e3f2fd;
+            margin-left: 20%;
+            text-align: right;
+        }
+        
+        .message.received {
+            background: #f1f8e9;
+            margin-right: 20%;
+        }
+        
+        .message-time {
+            font-size: 11px;
+            color: #999;
+            margin-top: 5px;
+        }
+        
+        .input-area {
+            display: flex;
+            gap: 10px;
+        }
+        
+        #messageInput {
+            flex: 1;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        
+        #messageInput:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        
+        button {
+            padding: 12px 30px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        button:hover {
+            background: #5a67d8;
+        }
+        
+        button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+        
+        .controls {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .controls button {
+            flex: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 ChatGPT Bridge Control Panel</h1>
+        
+        <div class="status-bar">
+            <div class="status-item">
+                <div class="status-label">서버 연결</div>
+                <div class="status-value" id="serverStatus">연결 중...</div>
+            </div>
+            <div class="status-item">
+                <div class="status-label">ChatGPT 상태</div>
+                <div class="status-value" id="chatgptStatus">대기 중...</div>
+            </div>
+            <div class="status-item">
+                <div class="status-label">메시지 수</div>
+                <div class="status-value" id="messageCount">0</div>
+            </div>
+        </div>
+        
+        <div class="chat-area" id="chatArea">
+            <div style="text-align: center; color: #999; padding: 50px;">
+                메시지가 여기에 표시됩니다
+            </div>
+        </div>
+        
+        <div class="input-area">
+            <input type="text" id="messageInput" placeholder="ChatGPT에 보낼 메시지를 입력하세요..." />
+            <button id="sendButton" onclick="sendMessage()">전송</button>
+        </div>
+        
+        <div class="controls">
+            <button onclick="checkStatus()">상태 확인</button>
+            <button onclick="clearChat()">대화 초기화</button>
+            <button onclick="reconnect()">재연결</button>
+        </div>
+    </div>
+    
+    <script>
+        let ws = null;
+        let messageCount = 0;
+        
+        // WebSocket 연결
+        function connect() {
+            ws = new WebSocket('ws://localhost:8766');
+            
+            ws.onopen = function() {
+                console.log('Connected to bridge server');
+                updateStatus('serverStatus', '연결됨', true);
+                
+                // GUI 클라이언트로 등록
+                ws.send(JSON.stringify({
+                    type: 'register',
+                    client: 'gui'
+                }));
+                
+                // 상태 확인
+                checkStatus();
+            };
+            
+            ws.onmessage = function(event) {
+                const data = JSON.parse(event.data);
+                handleMessage(data);
+            };
+            
+            ws.onerror = function(error) {
+                console.error('WebSocket error:', error);
+                updateStatus('serverStatus', '오류', false);
+            };
+            
+            ws.onclose = function() {
+                console.log('Disconnected from bridge server');
+                updateStatus('serverStatus', '연결 끊김', false);
+                updateStatus('chatgptStatus', '연결 끊김', false);
+            };
+        }
+        
+        // 메시지 처리
+        function handleMessage(data) {
+            switch(data.type) {
+                case 'registered':
+                    console.log('Registered as GUI client');
+                    break;
+                    
+                case 'chatgpt_response':
+                    addMessage(data.message, 'received');
+                    break;
+                    
+                case 'status_response':
+                    updateStatus('chatgptStatus', 
+                        data.chatgpt_connected ? '연결됨' : '연결 안됨',
+                        data.chatgpt_connected);
+                    break;
+                    
+                case 'error':
+                    alert('오류: ' + data.message);
+                    break;
+            }
+        }
+        
+        // 메시지 전송
+        function sendMessage() {
+            const input = document.getElementById('messageInput');
+            const message = input.value.trim();
+            
+            if(!message) return;
+            
+            if(ws && ws.readyState === WebSocket.OPEN) {
+                ws.send(JSON.stringify({
+                    type: 'send_to_chatgpt',
+                    message: message
+                }));
+                
+                addMessage(message, 'sent');
+                input.value = '';
+            } else {
+                alert('서버와 연결되지 않았습니다');
+            }
+        }
+        
+        // 메시지 추가
+        function addMessage(text, type) {
+            const chatArea = document.getElementById('chatArea');
+            
+            // 초기 메시지 제거
+            if(messageCount === 0) {
+                chatArea.innerHTML = '';
+            }
+            
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${type}`;
+            
+            const textDiv = document.createElement('div');
+            textDiv.textContent = text;
+            messageDiv.appendChild(textDiv);
+            
+            const timeDiv = document.createElement('div');
+            timeDiv.className = 'message-time';
+            timeDiv.textContent = new Date().toLocaleTimeString();
+            messageDiv.appendChild(timeDiv);
+            
+            chatArea.appendChild(messageDiv);
+            chatArea.scrollTop = chatArea.scrollHeight;
+            
+            messageCount++;
+            document.getElementById('messageCount').textContent = messageCount;
+        }
+        
+        // 상태 업데이트
+        function updateStatus(elementId, text, isConnected) {
+            const element = document.getElementById(elementId);
+            element.textContent = text;
+            element.className = 'status-value ' + (isConnected ? 'connected' : 'disconnected');
+        }
+        
+        // 상태 확인
+        function checkStatus() {
+            if(ws && ws.readyState === WebSocket.OPEN) {
+                ws.send(JSON.stringify({type: 'status'}));
+            }
+        }
+        
+        // 대화 초기화
+        function clearChat() {
+            document.getElementById('chatArea').innerHTML = 
+                '<div style="text-align: center; color: #999; padding: 50px;">메시지가 여기에 표시됩니다</div>';
+            messageCount = 0;
+            document.getElementById('messageCount').textContent = '0';
+        }
+        
+        // 재연결
+        function reconnect() {
+            if(ws) {
+                ws.close();
+            }
+            setTimeout(connect, 500);
+        }
+        
+        // Enter 키로 전송
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('messageInput').addEventListener('keypress', function(e) {
+                if(e.key === 'Enter') {
+                    sendMessage();
+                }
+            });
+            
+            // 자동 연결
+            connect();
+        });
+    </script>
+</body>
+</html>

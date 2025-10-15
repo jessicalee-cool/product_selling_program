@@ -1,0 +1,2492 @@
+{
+  "success": true,
+  "sources": {
+    "blog": {
+      "status": "success",
+      "count": 2,
+      "has_data": true
+    },
+    "shopping": {
+      "status": "empty",
+      "count": 0,
+      "has_data": false
+    },
+    "news": {
+      "status": "empty",
+      "count": 0,
+      "has_data": false
+    },
+    "trend": {
+      "status": "success",
+      "count": 1,
+      "has_data": true
+    },
+    "shopping_insight": {
+      "status": "empty",
+      "count": 0,
+      "has_data": false
+    },
+    "category": {
+      "status": "success",
+      "count": 75,
+      "has_data": true
+    },
+    "web": {
+      "status": "success",
+      "count": 74,
+      "has_data": true
+    },
+    "datalab": {
+      "status": "empty",
+      "count": 0,
+      "has_data": false
+    }
+  },
+  "items": [
+    {
+      "title": "AI로 패션 데이터 분석하고 트렌드 예측하여 돈벌기",
+      "link": "https://blog.naver.com/alotta/223843106275",
+      "description": "패션 트렌드 예측과 데이터 분석으로 수익을 창출하는 인공지능(AI) 활용 전략: 2025년 패션 산업에서 인공지능(AI)의 도입은 필수가 되며, 데이터 분석과 트렌드 예측을 통해 실질적인 수익 창출이... ",
+      "bloggername": "알았다 - 애인사이",
+      "bloggerlink": "blog.naver.com/alotta",
+      "postdate": "20250422",
+      "integrated_source": "blog"
+    },
+    {
+      "title": "AI 맞춤형 여행 계획 서비스 제공하여 돈벌기",
+      "link": "https://blog.naver.com/alotta/223812293431",
+      "description": "네이버 데이터랩 (Naver <b>DataLab</b>) – 여행 및 관광 관련 검색 트렌드 분석 한국관광공사 (KTO) – 관광 산업 관련 통계와 최신 보고서 서울관광재단 (STO) – 서울 관광 동향 및 방문객 데이터 중소기업벤처부... ",
+      "bloggername": "알았다 - 애인사이",
+      "bloggerlink": "blog.naver.com/alotta",
+      "postdate": "20250327",
+      "integrated_source": "blog"
+    },
+    {
+      "title": "test_datalab_integration",
+      "keywords": [
+        "test_datalab_integration"
+      ],
+      "data": [],
+      "source": "trend",
+      "type": "trend_data",
+      "integrated_source": "trend"
+    },
+    {
+      "id": "50000000",
+      "name": "패션의류",
+      "level": 1,
+      "enabled": true,
+      "priority": 1,
+      "keywords": [],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000000_women_clothing",
+      "name": "여성의류",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "여성",
+        "여성복",
+        "여성의류"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000000_men_clothing",
+      "name": "남성의류",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "남성",
+        "남성복",
+        "남성의류"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000000_outerwear",
+      "name": "아우터",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "자켓",
+        "코트",
+        "패딩",
+        "점퍼"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000000_tops",
+      "name": "상의",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "티셔츠",
+        "블라우스",
+        "셔츠",
+        "니트",
+        "맨투맨"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000000_bottoms",
+      "name": "하의",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "바지",
+        "청바지",
+        "스커트",
+        "레깅스"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000000_dresses",
+      "name": "원피스",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "드레스",
+        "원피스"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000000_underwear",
+      "name": "언더웨어",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "속옷",
+        "브라",
+        "팬티",
+        "란제리"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000001",
+      "name": "패션잡화",
+      "level": 1,
+      "enabled": true,
+      "priority": 2,
+      "keywords": [],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000001_bags",
+      "name": "가방",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "백팩",
+        "숄더백",
+        "클러치",
+        "토트백"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000001_shoes",
+      "name": "신발",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "운동화",
+        "구두",
+        "샌들",
+        "로퍼",
+        "슬리퍼"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000001_hats",
+      "name": "모자",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "캡",
+        "비니",
+        "버킷햇"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000001_jewelry",
+      "name": "쥬얼리",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "귀걸이",
+        "목걸이",
+        "반지",
+        "팔찌"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000001_watches",
+      "name": "시계",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "손목시계",
+        "스마트워치"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000001_eyewear",
+      "name": "안경",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "선글라스",
+        "안경"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000001_belts",
+      "name": "벨트",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "허리띠",
+        "벨트"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000002",
+      "name": "뷰티",
+      "level": 1,
+      "enabled": true,
+      "priority": 3,
+      "keywords": [
+        "화장품",
+        "뷰티",
+        "미용",
+        "코스메틱"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000002_skincare",
+      "name": "스킨케어",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "스킨",
+        "스킨케어",
+        "로션",
+        "에센스",
+        "세럼",
+        "크림",
+        "마스크팩",
+        "화장품"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000002_makeup",
+      "name": "메이크업",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "메이크업",
+        "파운데이션",
+        "립스틱",
+        "아이섀도우",
+        "블러셔",
+        "마스카라",
+        "화장품"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "id": "50000002_perfume",
+      "name": "향수",
+      "level": 2,
+      "enabled": true,
+      "priority": 999,
+      "keywords": [
+        "향수",
+        "오드퍼퓸",
+        "바디미스트"
+      ],
+      "integrated_source": "category"
+    },
+    {
+      "title": "Home - <b>DATALAB</b> A.U.Th.",
+      "link": "https://datalab.csd.auth.gr/",
+      "description": "Welcome to the <b>DATALAB</b> A.U.Th. website. <b>DATALAB</b> is an active research group engaged in R&amp;D on ICT complex data science and engineering technologies, offering end-to-end multi way and multi scope analytics.",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "DEV login · Issue #1 · <b>datalab</b>-api/go_api-rest · GitHub",
+      "link": "https://github.com/datalab-api/go_api-rest/issues/1",
+      "description": "dev <b>test</b> <b>integration</b>",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - ruc-<b>datalab</b>/Unicorn",
+      "link": "https://github.com/ruc-datalab/Unicorn",
+      "description": "Code Structure ; -- data # datasets for 20 matching tasks · -- figs # figures · -- main.py # pre-train Unicorn under unified prediction setting with the given 20 datasets (section 5.2 in paper) · -- main-zero.py # pre-train Unicorn under zero-shot setting (section 5.3 in paper) · -- main-zero-ins.py # pre-train Unicorn under zero-shot setting with instruction instruction (section 5.3 in paper) · -- finetune.py # fine-tune Unicorn with new dataset · -- <b>test</b>.py # <b>test</b> new dataset with ...",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - <b>datalab</b>-to/marker: Convert PDF to markdown + JSON quickly with high accuracy",
+      "link": "https://github.com/datalab-to/marker",
+      "description": "Converts PDF, image, PPTX, DOCX, XLSX, HTML, EPUB files in all languages ; Formats tables, forms, equations, inline math, links, references, and code blocks ; Extracts and saves images",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "웹로그 데이터를 빅쿼리를 이용하여 리포팅 하기 :: Cloud Life",
+      "link": "https://whitechoi.tistory.com/38",
+      "description": "“bq_<b>test</b>”라는 이름으로 생성한다. 테이블을 생성하기 위해 앞에서 생성한 데이터셋(“bq_<b>test</b>”)의 우측의 +모양의... bq_<b>test</b> table access_log time_format %s time_field time fetch_schema true...",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Workflow runs · <b>datalab</b>-to/marker · GitHub",
+      "link": "https://github.com/datalab-to/marker/actions",
+      "description": "Mijn wijzigingen ; Marker CLA Assistant #1928: Pull request #733 synchronize by ; Marker CLA Assistant #1927: Pull request #733 synchronize by ; Marker CLA Assistant #1926: Pull request #733 opened by ; truncated image ; Headings in Markdown Output Are mostly all Flat (No consistent Hierarchy)",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Workflow runs · <b>datalab</b>-to/pdftext · GitHub",
+      "link": "https://github.com/datalab-to/pdftext/actions",
+      "description": "Performance improvements ; <b>Integration</b> <b>test</b> #45: Commit 4021f6e pushed by VikParuchuri ; Unit tests #45: Commit 4021f6e pushed by VikParuchuri",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "CUDA Out-of-Memory Error on Linux with LLM <b>Integration</b> - VM Environment · Issue #711 · <b>datalab</b>-to/marke....",
+      "link": "https://github.com/datalab-to/marker/issues/711",
+      "description": "Environment Details ; OS: Ubuntu with VM/PCIe passthrough · GPU: NVIDIA GeForce GTX 1070 (8GB VRAM) · Driver: 570.133.07 · CUDA: 12.6 (PyTorch 2.7.0+cu126) · Python: 3.10 · marker-pdf: 1.7.3 (upgraded from 1.6.2) · surya-ocr: 0.14.2 (upgraded from 0.13.1)",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "FAQ - cleanlab",
+      "link": "https://docs.cleanlab.ai/stable/tutorials/faq.html",
+      "description": "from cleanlab import <b>Datalab</b> ; from datasets import Dataset, Features, Value, ClassLabel ; # Example 1: Labels as a list of strings",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Workflow runs · <b>datalab</b>-to/surya · GitHub",
+      "link": "https://github.com/datalab-to/surya/actions",
+      "description": "surya_ocr is constantly crashing when processing a 600 dpi image or pdf ; Unit tests #403: Commit acc205a pushed by VikParuchuri ; <b>Integration</b> <b>test</b> #403: Commit acc205a pushed by VikParuchuri",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Ecosystem · OData - the Best Way to REST",
+      "link": "https://www.odata.org/ecosystem/",
+      "description": "1C: Enterprise built-in OData service, 1C:Enterprise, leading platform for business automation in Russia and CIS (more than 1M installations and 300k developers) now provides an OData service for access its data. ; API Server, The CData API Server creates bidirectional OData entrypoints to SaaS &amp; on-premise data sources. This lightweight application supports the creation of OData feeds for a variety of popular data sources, including: QuickBooks, Salesforce, SharePoint, NetSuite CRM &amp; ERP, Dynamics CRM, Twitter, MySQL, Oracle DB, SQLite, Excel Files, and more. ; Acumatica, Acumatica is a cloud- and browser-based enterprise resource planning (ERP) solution. Business data and lists created in generic inquiries can be exposed as OData endpoints. ; Blue Spatial Server, Blue Spatial Server allows you to upload data in various spatial formats and optionally expose those layers as OData. Blue Spatial also supports Esri REST (Geoservices REST Spec) and WMS. ; BrightstarDB, A SQL Server <b>Integration</b> Services script for importing OData into SQL Server. ; Conduit, Conduit provides businesses with a secure data transit solution that connects data systems and sources to any business intelligence visualization tools. The SQL to Odata connector in Conduit exposes SQL data as an Odata quickly and easily without any development or engineering effort required. ; Dashjoin Low Code Development Platform, The Dashjoin Open Source &amp; Cloud Native Low Code Development Platform connects to relational, document, and graph databases and makes them available via OData. The platform offers powerful access control mechanisms, a query editor, and graphical layout designers. ; Databoom, Databoom is a BaaS (Backend as a Service) that uses OData and SPARQL for graph database access. ; GeoREST, GeoREST is a web-centric framework for distributing geospatial data. It allows RESTful feature-based access to spatial data sources, including full editing capabilities, through a MapGuide server or directly via FDO. ; Gizur OData server, Open source OData...",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - d2as2/<b>datalab</b>",
+      "link": "https://github.com/d2as2/datalab",
+      "description": "Type ; containers · redirect stderr to /dev/null for &quot;docker tag -f&quot; (#2016) ; docs · Remove files for Sphinx docs; they go on other repo now. ; sources · Compare against referer header if no origin header present (#2013)",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Labels · <b>datalab</b>-org/<b>datalab</b> · GitHub",
+      "link": "https://github.com/datalab-org/datalab/labels",
+      "description": "33 labels ; API · For issues/PRs pertaining to the API ; blocked ; bug · Something isn't working ; build · For issues/PRs pertaining to the build or deployment of the package ; CI · For issues/PRs regarding the continuous <b>integration</b> ; datablock · An issue pertaining to a specific datablock ; dependency_updates · For issues/PRs that update the dependencies of the package ; design-discussion · For issues describing broader design decisions and functionality. ...",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Resample an Imbalanced Dataset | <b>DataLab</b>",
+      "link": "https://www.datacamp.com/datalab/templates/template-python-resample-a-dataset",
+      "description": "Resampling is an important technique when you have a classification problem with an imbalance in classes. An imbalanced dataset can cause machine learning models to perform poorly and overpredict the majority class. In some settings, this type of bias can result in major costs (such as fraud detection and medical diagnosis). Balancing a dataset can be a way to avoid the issues that arise from a class imbalance and ensure that your classification model performs well. You can use this template to ...",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Cases Archive - JADS",
+      "link": "https://www.jads.nl/cases/",
+      "description": "Data science and AI in accountancy: greater efficiency at BGH | Rademaker ; Optimizing plant-based meat production with LiveKindly Collective ; Automated reporting: Kortels' data <b>integration</b> with PowerBI",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Align AI vs. <b>DataLab</b> Comparison",
+      "link": "https://sourceforge.net/software/compare/Align-AI-vs-DataLab/",
+      "description": "Related Products ; Google Cloud BigQuery ; DataBuck is an AI-powered data validation platform that automates risk detection across dynamic, high-volume, and evolving data environments. DataBuck empowers your teams to: ✅ Enhance trust in analytics and reports, ensuring they are built on accurate and reliable data. ✅ Reduce maintenance costs by minimizing manual intervention. ✅ Scale operations 10x faster compared to traditional tools, enabling seamless adaptability in ever-changing data eco...",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "AI Chatbot intergration on Cell Level and Notebook Level · livebook-dev livebook · Discussion #2696 · ....",
+      "link": "https://github.com/livebook-dev/livebook/discussions/2696",
+      "description": "hi I was <b>test</b> one of platform hmm <b>datalab</b> from datacamp which is where are implemented ai chatbot which is handle cell level and notebook level of code handling i apprieate if try to implement, you...",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "<b>DataLab</b> vs. SayData Comparison",
+      "link": "https://sourceforge.net/software/compare/DataLab-vs-SayData/",
+      "description": "Related Products ; Google Cloud BigQuery ; DataBuck is an AI-powered data validation platform that automates risk detection across dynamic, high-volume, and evolving data environments. DataBuck empowers your teams to: ✅ Enhance trust in analytics and reports, ensuring they are built on accurate and reliable data. ✅ Reduce maintenance costs by minimizing manual intervention. ✅ Scale operations 10x faster compared to traditional tools, enabling seamless adaptability in ever-changing data eco...",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - TU-Wien-<b>dataLAB</b>/pynix: Onboarding project for new devs",
+      "link": "https://github.com/TU-Wien-dataLAB/pynix",
+      "description": "Initial setup ; Create a branch to work in · git switch -c &lt;branchname&gt; ; Install the requirements · (venv) cd pynix &amp;&amp; python -m pip install -r requirements.txt ; Install pynix in development mode · (venv) python -m pip install -e .",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "<b>DataLab</b> Reviews in 2025",
+      "link": "https://sourceforge.net/software/product/DataLab/",
+      "description": "IBM Cognos Analytics ; Beye ; SayData ; Brewit",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "datalabs · PyPI",
+      "link": "https://pypi.org/project/datalabs/",
+      "description": "Data Diagnostics: <b>DataLab</b> allows for analysis and understanding of data to uncover undesirable traits such as hate speech, gender bias, or label imbalance. ; Operation Standardization: <b>DataLab</b> provides and standardizes a large number of data processing operations, including aggregating, preprocessing, featurizing, editing and prompting operations. ; Data Search: <b>DataLab</b> provides a semantic dataset search tool to help identify appropriate datasets given a textual description of an idea.",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Try MongoDB Atlas Products",
+      "link": "https://www.mongodb.com/try",
+      "description": "MongoDB Atlas · MongoDB Enterprise Advanced · MongoDB Community Edition · Tools · Atlas SQL Interface",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "add a unit <b>test</b> that `<b>datalab</b>.issues` solely contains numeric and boolean values · Issue #937 · cleanla....",
+      "link": "https://github.com/cleanlab/cleanlab/issues/937",
+      "description": "Can go in this file: https://github.com/cleanlab/cleanlab/blob/master/tests/<b>datalab</b>/<b>test_datalab</b>.py Also add a second unit <b>test</b> that <b>datalab</b>.issue_summary solely contains numeric values.",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Releases · cleanlab/cleanlab",
+      "link": "https://github.com/cleanlab/cleanlab/releases",
+      "description": "What's Changed ; Added issue manager for detecting identifier columns by @MaxJoas in #1120 ; Fixed numpy2 compatibility by @GaetanLepage in #1224 ; Updated CI to macos-13 instead of 12 by @jwmueller in #1219",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "jamovi - open statistical software for the desktop and cloud",
+      "link": "https://www.jamovi.org/",
+      "description": "Help me choose ; stats made simple ; R <b>integration</b> ; Free and open",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Orchestrated Backup and Disaster Recovery with NetApp <b>Integration</b>",
+      "link": "https://www.veeam.com/blog/netapp-ontap-integration-dr-orchestration.html",
+      "description": "Backup, orchestration and NetApp <b>integration</b> ; Technology continues to evolve to support business operations, helping streamline meeting the day-to-day demands of the modern world. As the data center grows to support a multitude of applications, more factors should be considered when it comes to protecting data and recovering from data loss and/or downtime. When it comes to eliminating data loss and combating downtime due to some type of disaster, a DR plan should be in place for every business....",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - koslab/ansible-pydatalab: Ansible playbook for creating a python based <b>datalab</b>",
+      "link": "https://github.com/koslab/ansible-pydatalab",
+      "description": "Type ; config · refactor playbook into smaller components ; libs · add jupyterhub ; notebooks · use dimplejs to render spark demo data",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - omeos-fork/<b>datalab</b>-to.marker: Convert PDF to markdown + JSON quickly with high accuracy",
+      "link": "https://github.com/omeos-fork/datalab-to.marker",
+      "description": "Converts PDF, image, PPTX, DOCX, XLSX, HTML, EPUB files in all languages ; Formats tables, forms, equations, inline math, links, references, and code blocks ; Extracts and saves images",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Dashboard [Jenkins]",
+      "link": "https://ci-builds.apache.org/",
+      "description": "This is a public build and <b>test</b> server for projects of the Apache Software Foundation. All... CXF ― ― ― - <b>DataLab</b> ― ― ― - DB ― ― ― - DeltaSpike ― ― ― - Directory...",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "DataCore SANsymphony plug-in now Available!",
+      "link": "https://www.veeam.com/blog/datacore-sansymphony-plugin.html",
+      "description": "There is one unique, additional aspect that is provided by the DataCore SANsymphony plug-in, however. SANsymphony can present a storage virtualization capability for dissimilar storage systems. What is also noteworthy is that this is a software-only solution! This can introduce even more storage devices where you can have a Veeam-integrated experience. The plug-in’s main capabilities are what brings the best backup experience, let’s overview them now: I really enjoy the Veeam Explorer for St...",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Brewit vs. <b>DataLab</b> Comparison",
+      "link": "https://sourceforge.net/software/compare/Brewit-vs-DataLab/",
+      "description": "Related Products ; Google Cloud BigQuery ; DataBuck ; icCube ; DbVisualizer ; Quaeris ; Kubit ; Windocks ; Google Cloud SQL ; Vertex AI ; IBM Watson Discovery",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - cyxxy/dataproc-initialization-actions: Run in all nodes of your cluster before the cluster start....",
+      "link": "https://github.com/cyxxy/dataproc-initialization-actions",
+      "description": "Cloud Dataproc Initialization Actions ; When creating a Google Cloud Dataproc cluster, you can specify initialization actions in executables and/or scripts that Cloud Dataproc will run on all nodes in your Cloud Dataproc cluster immediately after the cluster is set up. Initialization actions often set up job dependencies, such as installing Python packages, so that jobs can be submitted to the cluster without having to install dependencies when the jobs are run. Initialization actions are stored...",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - canoas/<b>DataLab</b>",
+      "link": "https://github.com/canoas/DataLab",
+      "description": "Type ; ConfigTool · merge config file simplification (no local debug, yet) ; DAISY · original commit - Updated to Azure SDK 1.6 ; DataLoader · removed out of date storage credentials with replacement tokens",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "CircuitVerse - Online Digital Logic Circuit Simulator",
+      "link": "https://circuitverse.org/",
+      "description": "Explore Digital circuits online with CircuitVerse. With our easy to use simulator interface, you will be building circuits in no time.",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - nikg/<b>DataLab</b>",
+      "link": "https://github.com/nikg/DataLab",
+      "description": "Type ; ConfigTool · merge config file simplification (no local debug, yet) ; DAISY · original commit - Updated to Azure SDK 1.6 ; DataLoader · removed out of date storage credentials with replacement tokens",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "cleanvision/tests/<b>test_</b>visualize.py at main · cleanlab/cleanvision · GitHub",
+      "link": "https://github.com/cleanlab/cleanvision/blob/main/tests/test_visualize.py",
+      "description": "import random · from unittest.mock import patch · import pytest · from PIL import Image · import cleanvision · from cleanvision import Imagelab · from cleanvision.utils.utils import get_filepaths · @pytest.fixture() · def folder_imagelab(generate_local_dataset): imagelab = Imagelab(data_path=generate_local_dataset) · return imagelab · @pytest.fixture() · def hf_imagelab(hf_dataset): imagelab = Imagelab(hf_dataset=hf_dataset, image_key=&quot;image&quot;) · return imagelab · @pytes...",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - umang-sh/<b>datalab</b>: Interactive tools and developer experiences for Big Data on Google Cloud Platf....",
+      "link": "https://github.com/umang-sh/datalab",
+      "description": "Google Cloud <b>DataLab</b> ; Google Cloud <b>DataLab</b> provides a productive, interactive, and integrated tool to explore, visualize, analyze and transform data, bringing together the power of Python, SQL, JavaScript, and the Google Cloud Platform with services such as BigQuery and Storage. <b>DataLab</b> builds on the interactive notebooks, and the foundation of Jupyter (formerly IPython) to enable developers, data scientists and data analysts to easily work with their data from exploration to developing and dep...",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "News | <b>DATALAB</b> A.U.Th.",
+      "link": "https://datalab-old.csd.auth.gr/news/",
+      "description": "The 3rd issue of the RAINBOW newsletter is out! ; Online workshop on “Data Analytics to strengthen Healthcare Cybersecurity – The example of the CUREX project” ; Entrepreneurship in the Covid Era Workshop",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - uds-<b>datalab</b>/PDBF: PDBF - A Toolkit for Creating Janiform Data Documents",
+      "link": "https://github.com/uds-datalab/PDBF",
+      "description": "Lukas Lange updated documentation ; data · updated documentation ; examples · versioning 1.2.7 ; external-tools · - Updated phantomjs for windows and linux to version 2.1.1",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - digsci/datalabs: A Cloud-Native Virtual <b>DataLab</b>",
+      "link": "https://github.com/digsci/datalabs",
+      "description": "Graham Dean Added citation link to customisation ; cloud-native · Updated to relect move to JupyterHub ; container-based · Added citation link to customisation ; doc · Added in useful features of JupyterHub",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "16 Best Data Masking Software in 2025",
+      "link": "https://www.softwaresuggest.com/data-masking-software",
+      "description": "PHEMI Health <b>DataLab</b> ; IRI FieldShield ; Objective Redact ; Oracle Data Masking and Subsetting ; IBM Security Guardium Data Encryption",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - bbc/connected-data-pseudocone",
+      "link": "https://github.com/bbc/connected-data-pseudocone",
+      "description": "Bettiher =NO-TICKET: Change table structure used as input ; app · =NO-TICKET: Change table structure used as input ; tests · =NO-TICKET: Change table structure used as input ; .drone.yml · + <b>DATALAB</b>-676: change database.py to load data dump in memory only on…",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Onboarding for Veeam Recovery Orchestrator - Step 6 DataLabs and Virtual Labs | Veeam Community Resource ....",
+      "link": "https://community.veeam.com/onboarding-for-veeam-recovery-orchestrator-175/onboarding-for-veeam-recovery-orchestrator-step-6-datalabs-and-virtual-labs-10213",
+      "description": "Virtual Lab · Virtual Lab builds a Linux virtual machine (proxy appliance) that acts like a router and gateway between your production and Isolated Networks. Isolated network and Re-IP settings are configured in the Virtual Labs wizard. Virtual Labs is a standalone, independent feature in Veeam Backup &amp; Replication. Veeam Recovery Orchestrator leverages this functionality for DataLabs. DataLabs · DataLabs requires a Virtual Lab to be built in your Veeam Backup &amp; Replication console. When you...",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GPG Suite",
+      "link": "https://gpgtools.com/",
+      "description": "Everything you need to get started with secure communication and encrypting files in one simple package leveraging the power of OpenPGP/GPG",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Microdata: Personal Income of Migrants, Australia",
+      "link": "https://www.abs.gov.au/statistics/microdata-tablebuilder/available-microdata-tablebuilder/personal-income-migrants-australia",
+      "description": "Employee income · Own unincorporated business income · Investment income · Other income (excludes Government pensions and allowances) · Total income (excludes Government pensions and allowances)",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - <b>datalab</b>-to/docext: An on-premises, OCR-free unstructured data extraction, markdown conversion an....",
+      "link": "https://github.com/datalab-to/docext",
+      "description": "docext ; We're excited to announce the release of Nanonets-OCR-s, a compact 3B parameter model specifically trained for efficient image to markdown conversion with semantic understanding for images, signatures, watermarks, etc.! · 📢 Read the full announcement | 🤗 Hugging Face model · docext is a comprehensive on-premises document intelligence toolkit powered by vision-language models (VLMs). It provides three core capabilities: 📄 PDF &amp; Image to Markdown Conversion: Transform documents ...",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - awkgroupag/<b>datalab</b>: Set-up and control your own Eraneos Data Lab using a Jupyter Notebook",
+      "link": "https://github.com/awkgroupag/datalab",
+      "description": "Type ; lab · Revert: helm: ensure helm repos are up-to-date ; .gitignore · Update .gitignore: add .gitattributes ; README.md · Update readme",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Onboarding for Veeam Recovery Orchestrator | Veeam Community Resource Hub",
+      "link": "https://community.veeam.com/onboarding-for-veeam-recovery-orchestrator-175",
+      "description": "9 Topics ; Onboarding for Veeam Recovery Orchestrator ; Onboarding for Veeam Recovery Orchestrator - Summary of useful resources ; Onboarding for Veeam Recovery Orchestrator - Step 7 Testing orchestration plans &amp; configuring reports",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "GitHub - 42technologies/dataproc-initialization-actions: Run in all nodes of your cluster before the clus....",
+      "link": "https://github.com/42technologies/dataproc-initialization-actions",
+      "description": "Type ; alluxio · [alluxio] Edit text, also clarify component/init action order. (Googl… ; atlas · [atlas]: remove dependency on bdutil_helpers (GoogleCloudDataproc#785) ; beam · Add a notice for using regional init action buckets. (GoogleCloudData…",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    },
+    {
+      "title": "Google Cloud Platform Blog: Live from Next Paris: Empowering Developers to Build Smart Applications",
+      "link": "https://cloudplatform.googleblog.com/2015/10/live-from-Next-Paris-empowering-developers-to-build-smart-applications.html",
+      "description": "Cloud <b>Datalab</b> is an interactive tool that enables you to write code to: ; Explore, transform, visualize and process data in Google Cloud Platform. ; Combine code from multiple languages seamlessly: Python, SQL and JavaScript (BigQuery UDF). ; Build and <b>test</b> data pipeline for deployment to BigQuery.",
+      "source": "web",
+      "type": "web_search_data",
+      "integrated_source": "web"
+    }
+  ],
+  "total": 152,
+  "collected_data": {
+    "blog": {
+      "lastBuildDate": "Sun, 03 Aug 2025 18:19:56 +0900",
+      "total": 2,
+      "start": 1,
+      "display": 2,
+      "items": [
+        {
+          "title": "AI로 패션 데이터 분석하고 트렌드 예측하여 돈벌기",
+          "link": "https://blog.naver.com/alotta/223843106275",
+          "description": "패션 트렌드 예측과 데이터 분석으로 수익을 창출하는 인공지능(AI) 활용 전략: 2025년 패션 산업에서 인공지능(AI)의 도입은 필수가 되며, 데이터 분석과 트렌드 예측을 통해 실질적인 수익 창출이... ",
+          "bloggername": "알았다 - 애인사이",
+          "bloggerlink": "blog.naver.com/alotta",
+          "postdate": "20250422"
+        },
+        {
+          "title": "AI 맞춤형 여행 계획 서비스 제공하여 돈벌기",
+          "link": "https://blog.naver.com/alotta/223812293431",
+          "description": "네이버 데이터랩 (Naver <b>DataLab</b>) – 여행 및 관광 관련 검색 트렌드 분석 한국관광공사 (KTO) – 관광 산업 관련 통계와 최신 보고서 서울관광재단 (STO) – 서울 관광 동향 및 방문객 데이터 중소기업벤처부... ",
+          "bloggername": "알았다 - 애인사이",
+          "bloggerlink": "blog.naver.com/alotta",
+          "postdate": "20250327"
+        }
+      ],
+      "metadata": {
+        "mapping_confidence": 0.0,
+        "search_time": "2025-08-03T18:19:54.818156",
+        "query_type": "keyword",
+        "keyword": "test_datalab_integration",
+        "collector_id": "naver_basic_collector",
+        "collector_version": "1.0.0",
+        "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\blog\\2025-08-03\\20250803_181954_naver_blog_test_datalab_integration.json",
+        "data_type": "blog"
+      },
+      "mapping_confidence": 0.0,
+      "api_module": "blog",
+      "service_type": "blog"
+    },
+    "shopping": {
+      "lastBuildDate": "Sun, 03 Aug 2025 18:19:56 +0900",
+      "total": 0,
+      "start": 1,
+      "display": 0,
+      "items": [],
+      "metadata": {
+        "mapping_confidence": 0.0,
+        "price_range": {},
+        "search_time": "2025-08-03T18:19:54.690719",
+        "query_type": "keyword",
+        "keyword": "test_datalab_integration",
+        "collector_id": "naver_basic_collector",
+        "collector_version": "1.0.0",
+        "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping\\2025-08-03\\20250803_181954_naver_shopping_test_datalab_integration.json",
+        "data_type": "shopping"
+      },
+      "mapping_confidence": 0.0,
+      "api_module": "shopping",
+      "service_type": "shop"
+    },
+    "news": {
+      "lastBuildDate": "Sun, 03 Aug 2025 18:19:56 +0900",
+      "total": 0,
+      "start": 1,
+      "display": 0,
+      "items": [],
+      "metadata": {
+        "source": "naver",
+        "type": "news",
+        "timestamp": "2025-08-03T18:19:54.905805",
+        "request_params": {
+          "keyword": "test_datalab_integration",
+          "display": 100,
+          "start": 1,
+          "sort": "sim"
+        },
+        "search_time": "2025-08-03T18:19:54.906009",
+        "query_type": "keyword",
+        "keyword": "test_datalab_integration",
+        "collector_id": "naver_basic_collector",
+        "collector_version": "1.0.0",
+        "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\news\\2025-08-03\\20250803_181954_naver_news_test_datalab_integration.json",
+        "data_type": "news"
+      },
+      "expansion_type": "none",
+      "expansion_info": {
+        "type": "none",
+        "original_keyword": "test_datalab_integration",
+        "expanded_count": 0,
+        "group_count": 1,
+        "group_size": 0,
+        "expansion_method": "no_expansion"
+      },
+      "group_results": {
+        "test_datalab_integration_원본": {
+          "keywords": [
+            "test_datalab_integration"
+          ],
+          "data": []
+        }
+      },
+      "group_count": 1,
+      "mapping_confidence": 0.0,
+      "api_module": "news",
+      "service_type": "news"
+    },
+    "trend": {
+      "items": [
+        {
+          "title": "test_datalab_integration",
+          "keywords": [
+            "test_datalab_integration"
+          ],
+          "data": [],
+          "source": "trend",
+          "type": "trend_data"
+        }
+      ],
+      "total": 1,
+      "source": "trend",
+      "original_structure": "results"
+    },
+    "shopping_insight": {
+      "items": [],
+      "total": 0,
+      "source": "shopping_insight",
+      "error": "unknown_structure",
+      "available_keys": [
+        "success",
+        "error",
+        "mapping_confidence",
+        "metadata",
+        "api_module",
+        "service_type"
+      ]
+    },
+    "category": {
+      "categories": {
+        "패션의류": "50000000",
+        "여성의류": "50000000_women_clothing",
+        "남성의류": "50000000_men_clothing",
+        "아우터": "50000000_outerwear",
+        "상의": "50000000_tops",
+        "하의": "50000000_bottoms",
+        "원피스": "50000000_dresses",
+        "언더웨어": "50000000_underwear",
+        "패션잡화": "50000001",
+        "가방": "50000001_bags",
+        "신발": "50000001_shoes",
+        "모자": "50000001_hats",
+        "쥬얼리": "50000001_jewelry",
+        "시계": "50000001_watches",
+        "안경": "50000001_eyewear",
+        "벨트": "50000001_belts",
+        "뷰티": "50000002",
+        "스킨케어": "50000002_skincare",
+        "메이크업": "50000002_makeup",
+        "향수": "50000002_perfume",
+        "헤어케어": "50000002_haircare",
+        "바디케어": "50000002_bodycare",
+        "네일": "50000002_nails",
+        "미용기기": "50000002_beauty_devices",
+        "디지털": "50000003",
+        "스마트폰": "50000003_smartphones",
+        "태블릿": "50000003_tablets",
+        "노트북": "50000003_laptops",
+        "카메라": "50000003_cameras",
+        "웨어러블": "50000003_wearables",
+        "오디오": "50000003_audio",
+        "게임기": "50000003_gaming",
+        "가구/인테리어": "50000004",
+        "소파": "50000004_sofas",
+        "침대": "50000004_beds",
+        "테이블": "50000004_tables",
+        "의자": "50000004_chairs",
+        "조명": "50000004_lighting",
+        "수납/정리": "50000007_storage_organization",
+        "인테리어소품": "50000004_decor",
+        "공구": "50000005",
+        "전동공구": "50000005_power_tools",
+        "수공구": "50000005_hand_tools",
+        "측정공구": "50000005_measuring_tools",
+        "정원공구": "50000005_garden_tools",
+        "농기계": "50000006",
+        "경작기계": "50000006_cultivation_machinery",
+        "수확기계": "50000006_harvesting_machinery",
+        "관리기계": "50000006_maintenance_machinery",
+        "농업용장비": "50000006_agricultural_equipment",
+        "생활용품": "50000007",
+        "욕실용품": "50000007_bathroom_supplies",
+        "주방용품": "50000007_kitchen_supplies",
+        "청소용품": "50000007_cleaning_supplies",
+        "시즌상품": "50000008",
+        "여름": "50000008_summer",
+        "겨울": "50000008_winter",
+        "명절": "50000008_holidays",
+        "기념일": "50000008_special_days",
+        "연령층상품": "50000009",
+        "10대": "50000009_teens",
+        "20대": "50000009_twenties",
+        "30대": "50000009_thirties",
+        "40~50대": "50000009_middle_age",
+        "60대이상": "50000009_seniors",
+        "건강/영양": "50000010",
+        "건강기능식품": "50000010_health_functional_food",
+        "다이어트": "50000010_diet_supplement",
+        "단백질": "50000010_protein",
+        "오메가": "50000010_omega",
+        "유산균": "50000010_probiotics",
+        "비타민": "50000010_vitamins",
+        "여성건강": "50000010_womens_health",
+        "남성건강": "50000010_mens_health"
+      },
+      "items": [
+        {
+          "id": "50000000",
+          "name": "패션의류",
+          "level": 1,
+          "enabled": true,
+          "priority": 1,
+          "keywords": []
+        },
+        {
+          "id": "50000000_women_clothing",
+          "name": "여성의류",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "여성",
+            "여성복",
+            "여성의류"
+          ]
+        },
+        {
+          "id": "50000000_men_clothing",
+          "name": "남성의류",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "남성",
+            "남성복",
+            "남성의류"
+          ]
+        },
+        {
+          "id": "50000000_outerwear",
+          "name": "아우터",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "자켓",
+            "코트",
+            "패딩",
+            "점퍼"
+          ]
+        },
+        {
+          "id": "50000000_tops",
+          "name": "상의",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "티셔츠",
+            "블라우스",
+            "셔츠",
+            "니트",
+            "맨투맨"
+          ]
+        },
+        {
+          "id": "50000000_bottoms",
+          "name": "하의",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "바지",
+            "청바지",
+            "스커트",
+            "레깅스"
+          ]
+        },
+        {
+          "id": "50000000_dresses",
+          "name": "원피스",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "드레스",
+            "원피스"
+          ]
+        },
+        {
+          "id": "50000000_underwear",
+          "name": "언더웨어",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "속옷",
+            "브라",
+            "팬티",
+            "란제리"
+          ]
+        },
+        {
+          "id": "50000001",
+          "name": "패션잡화",
+          "level": 1,
+          "enabled": true,
+          "priority": 2,
+          "keywords": []
+        },
+        {
+          "id": "50000001_bags",
+          "name": "가방",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "백팩",
+            "숄더백",
+            "클러치",
+            "토트백"
+          ]
+        },
+        {
+          "id": "50000001_shoes",
+          "name": "신발",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "운동화",
+            "구두",
+            "샌들",
+            "로퍼",
+            "슬리퍼"
+          ]
+        },
+        {
+          "id": "50000001_hats",
+          "name": "모자",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "캡",
+            "비니",
+            "버킷햇"
+          ]
+        },
+        {
+          "id": "50000001_jewelry",
+          "name": "쥬얼리",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "귀걸이",
+            "목걸이",
+            "반지",
+            "팔찌"
+          ]
+        },
+        {
+          "id": "50000001_watches",
+          "name": "시계",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "손목시계",
+            "스마트워치"
+          ]
+        },
+        {
+          "id": "50000001_eyewear",
+          "name": "안경",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "선글라스",
+            "안경"
+          ]
+        },
+        {
+          "id": "50000001_belts",
+          "name": "벨트",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "허리띠",
+            "벨트"
+          ]
+        },
+        {
+          "id": "50000002",
+          "name": "뷰티",
+          "level": 1,
+          "enabled": true,
+          "priority": 3,
+          "keywords": [
+            "화장품",
+            "뷰티",
+            "미용",
+            "코스메틱"
+          ]
+        },
+        {
+          "id": "50000002_skincare",
+          "name": "스킨케어",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "스킨",
+            "스킨케어",
+            "로션",
+            "에센스",
+            "세럼",
+            "크림",
+            "마스크팩",
+            "화장품"
+          ]
+        },
+        {
+          "id": "50000002_makeup",
+          "name": "메이크업",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "메이크업",
+            "파운데이션",
+            "립스틱",
+            "아이섀도우",
+            "블러셔",
+            "마스카라",
+            "화장품"
+          ]
+        },
+        {
+          "id": "50000002_perfume",
+          "name": "향수",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "향수",
+            "오드퍼퓸",
+            "바디미스트"
+          ]
+        },
+        {
+          "id": "50000002_haircare",
+          "name": "헤어케어",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "샴푸",
+            "컨디셔너",
+            "트리트먼트",
+            "염색약"
+          ]
+        },
+        {
+          "id": "50000002_bodycare",
+          "name": "바디케어",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "바디워시",
+            "바디로션",
+            "바디스크럽"
+          ]
+        },
+        {
+          "id": "50000002_nails",
+          "name": "네일",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "네일칼라",
+            "매니큐어",
+            "페디큐어"
+          ]
+        },
+        {
+          "id": "50000002_beauty_devices",
+          "name": "미용기기",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "마사지기",
+            "피부관리기",
+            "고데기"
+          ]
+        },
+        {
+          "id": "50000003",
+          "name": "디지털",
+          "level": 1,
+          "enabled": true,
+          "priority": 4,
+          "keywords": []
+        },
+        {
+          "id": "50000003_smartphones",
+          "name": "스마트폰",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "휴대폰",
+            "핸드폰",
+            "아이폰",
+            "갤럭시"
+          ]
+        },
+        {
+          "id": "50000003_tablets",
+          "name": "태블릿",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "아이패드",
+            "갤럭시탭"
+          ]
+        },
+        {
+          "id": "50000003_laptops",
+          "name": "노트북",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "맥북",
+            "그램",
+            "노트북",
+            "랩탑"
+          ]
+        },
+        {
+          "id": "50000003_cameras",
+          "name": "카메라",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "디카",
+            "디지털카메라",
+            "미러리스",
+            "DSLR"
+          ]
+        },
+        {
+          "id": "50000003_wearables",
+          "name": "웨어러블",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "스마트워치",
+            "갤럭시워치",
+            "애플워치"
+          ]
+        },
+        {
+          "id": "50000003_audio",
+          "name": "오디오",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "이어폰",
+            "헤드폰",
+            "스피커",
+            "블루투스"
+          ]
+        },
+        {
+          "id": "50000003_gaming",
+          "name": "게임기",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "플레이스테이션",
+            "닌텐도",
+            "엑스박스"
+          ]
+        },
+        {
+          "id": "50000004",
+          "name": "가구/인테리어",
+          "level": 1,
+          "enabled": true,
+          "priority": 5,
+          "keywords": []
+        },
+        {
+          "id": "50000004_sofas",
+          "name": "소파",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "쇼파",
+            "소파",
+            "리클라이너"
+          ]
+        },
+        {
+          "id": "50000004_beds",
+          "name": "침대",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "침대",
+            "매트리스",
+            "토퍼"
+          ]
+        },
+        {
+          "id": "50000004_tables",
+          "name": "테이블",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "책상",
+            "식탁",
+            "커피테이블"
+          ]
+        },
+        {
+          "id": "50000004_chairs",
+          "name": "의자",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "의자",
+            "스툴",
+            "벤치"
+          ]
+        },
+        {
+          "id": "50000004_lighting",
+          "name": "조명",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "스탠드",
+            "천장등",
+            "무드등"
+          ]
+        },
+        {
+          "id": "50000004_storage",
+          "name": "수납/정리",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "수납장",
+            "옷장",
+            "서랍장"
+          ]
+        },
+        {
+          "id": "50000004_decor",
+          "name": "인테리어소품",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "쿠션",
+            "거울",
+            "액자",
+            "화분"
+          ]
+        },
+        {
+          "id": "50000005",
+          "name": "공구",
+          "level": 1,
+          "enabled": true,
+          "priority": 6,
+          "keywords": []
+        },
+        {
+          "id": "50000005_power_tools",
+          "name": "전동공구",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "전동드릴",
+            "임팩트드라이버",
+            "그라인더",
+            "전기톱"
+          ]
+        },
+        {
+          "id": "50000005_hand_tools",
+          "name": "수공구",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "망치",
+            "드라이버",
+            "렌치",
+            "펜치"
+          ]
+        },
+        {
+          "id": "50000005_measuring_tools",
+          "name": "측정공구",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "줄자",
+            "수평계",
+            "각도기",
+            "디지털계측기"
+          ]
+        },
+        {
+          "id": "50000005_garden_tools",
+          "name": "정원공구",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "원예가위",
+            "잔디깎이",
+            "분무기",
+            "삽"
+          ]
+        },
+        {
+          "id": "50000006",
+          "name": "농기계",
+          "level": 1,
+          "enabled": true,
+          "priority": 7,
+          "keywords": []
+        },
+        {
+          "id": "50000006_cultivation_machinery",
+          "name": "경작기계",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "경운기",
+            "관리기",
+            "트랙터"
+          ]
+        },
+        {
+          "id": "50000006_harvesting_machinery",
+          "name": "수확기계",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "콤바인",
+            "예취기",
+            "탈곡기"
+          ]
+        },
+        {
+          "id": "50000006_maintenance_machinery",
+          "name": "관리기계",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "분무기",
+            "제초기",
+            "파종기"
+          ]
+        },
+        {
+          "id": "50000006_agricultural_equipment",
+          "name": "농업용장비",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "농업용드론",
+            "급수장치",
+            "비닐하우스시설"
+          ]
+        },
+        {
+          "id": "50000007",
+          "name": "생활용품",
+          "level": 1,
+          "enabled": true,
+          "priority": 8,
+          "keywords": []
+        },
+        {
+          "id": "50000007_bathroom_supplies",
+          "name": "욕실용품",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "샴푸",
+            "비누",
+            "수건",
+            "치약"
+          ]
+        },
+        {
+          "id": "50000007_kitchen_supplies",
+          "name": "주방용품",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "프라이팬",
+            "냄비",
+            "식기",
+            "조리도구"
+          ]
+        },
+        {
+          "id": "50000007_storage_organization",
+          "name": "수납/정리",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "행거",
+            "수납박스",
+            "옷걸이",
+            "서랍장"
+          ]
+        },
+        {
+          "id": "50000007_cleaning_supplies",
+          "name": "청소용품",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "청소기",
+            "걸레",
+            "세제",
+            "먼지떨이"
+          ]
+        },
+        {
+          "id": "50000008",
+          "name": "시즌상품",
+          "level": 1,
+          "enabled": true,
+          "priority": 9,
+          "keywords": []
+        },
+        {
+          "id": "50000008_summer",
+          "name": "여름",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "수영복",
+            "선풍기",
+            "에어컨",
+            "선크림"
+          ]
+        },
+        {
+          "id": "50000008_winter",
+          "name": "겨울",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "전기히터",
+            "온열매트",
+            "겨울장갑",
+            "목도리"
+          ]
+        },
+        {
+          "id": "50000008_holidays",
+          "name": "명절",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "설선물세트",
+            "추석선물",
+            "명절음식",
+            "제수용품"
+          ]
+        },
+        {
+          "id": "50000008_special_days",
+          "name": "기념일",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "크리스마스트리",
+            "발렌타인데이",
+            "할로윈",
+            "생일파티용품"
+          ]
+        },
+        {
+          "id": "50000009",
+          "name": "연령층상품",
+          "level": 1,
+          "enabled": true,
+          "priority": 10,
+          "keywords": []
+        },
+        {
+          "id": "50000009_teens",
+          "name": "10대",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "학생가방",
+            "틴트",
+            "학용품",
+            "교복"
+          ]
+        },
+        {
+          "id": "50000009_twenties",
+          "name": "20대",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "면접정장",
+            "취업용품",
+            "대학생용품",
+            "원룸가구",
+            "다이어트보조제",
+            "피부영양제",
+            "수험생영양제"
+          ]
+        },
+        {
+          "id": "50000009_thirties",
+          "name": "30대",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "유아용품",
+            "출산준비물",
+            "신혼용품",
+            "직장인용품",
+            "임신영양제",
+            "엽산",
+            "철분제"
+          ]
+        },
+        {
+          "id": "50000009_middle_age",
+          "name": "40~50대",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "골프웨어",
+            "건강기능식품",
+            "안티에이징",
+            "등산용품",
+            "관절영양제",
+            "혈관건강"
+          ]
+        },
+        {
+          "id": "50000009_seniors",
+          "name": "60대이상",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "건강보조식품",
+            "실버용품",
+            "효도선물",
+            "편의용품",
+            "골다공증",
+            "혈압관리"
+          ]
+        },
+        {
+          "id": "50000010",
+          "name": "건강/영양",
+          "level": 1,
+          "enabled": true,
+          "priority": 11,
+          "keywords": []
+        },
+        {
+          "id": "50000010_health_functional_food",
+          "name": "건강기능식품",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "건강기능식품",
+            "건기식",
+            "영양제",
+            "비타민",
+            "미네랄",
+            "건강기능식품성분",
+            "건강기능식품선호하는성분",
+            "홈쇼핑건기식성분",
+            "건기식추천성분",
+            "영양제성분분석",
+            "건기식성분",
+            "영양성분"
+          ]
+        },
+        {
+          "id": "50000010_diet_supplement",
+          "name": "다이어트",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "다이어트",
+            "체중감량",
+            "슬리밍",
+            "다이어트보조제",
+            "가르시니아",
+            "녹차추출물"
+          ]
+        },
+        {
+          "id": "50000010_protein",
+          "name": "단백질",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "단백질",
+            "프로틴",
+            "아미노산",
+            "BCAA",
+            "크레아틴",
+            "웨이프로틴"
+          ]
+        },
+        {
+          "id": "50000010_omega",
+          "name": "오메가",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "오메가3",
+            "피쉬오일",
+            "EPA",
+            "DHA",
+            "뇌건강",
+            "심혈관"
+          ]
+        },
+        {
+          "id": "50000010_probiotics",
+          "name": "유산균",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "유산균",
+            "프로바이오틱스",
+            "장건강",
+            "소화개선",
+            "면역력"
+          ]
+        },
+        {
+          "id": "50000010_vitamins",
+          "name": "비타민",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "비타민C",
+            "비타민D",
+            "비타민B",
+            "종합비타민",
+            "멀티비타민",
+            "면역비타민"
+          ]
+        },
+        {
+          "id": "50000010_womens_health",
+          "name": "여성건강",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "철분",
+            "엽산",
+            "임산부영양제",
+            "여성호르몬",
+            "갱년기",
+            "콜라겐"
+          ]
+        },
+        {
+          "id": "50000010_mens_health",
+          "name": "남성건강",
+          "level": 2,
+          "enabled": true,
+          "priority": 999,
+          "keywords": [
+            "아연",
+            "마카",
+            "쏘팔메토",
+            "남성호르몬",
+            "전립선",
+            "정력"
+          ]
+        }
+      ],
+      "total_categories": 75,
+      "timestamp": "2025-08-03T18:19:55.725298",
+      "success": true,
+      "method": "category_manager",
+      "metadata": {
+        "timestamp": "2025-08-03T18:19:55.718450",
+        "level": "all",
+        "include_hierarchy": false,
+        "platform": "naver",
+        "source": "naver_categories.json",
+        "version": "1.0.0",
+        "search_time": "2025-08-03T18:19:55.725407",
+        "query_type": "keyword",
+        "keyword": "test_datalab_integration",
+        "collector_id": "naver_basic_collector",
+        "collector_version": "1.0.0",
+        "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\category\\2025-08-03\\20250803_181955_naver_category_test_datalab_integration.json",
+        "data_type": "category"
+      },
+      "matched_categories": [],
+      "matched_count": 0,
+      "keyword": "test_datalab_integration",
+      "mapping_confidence": 0.0,
+      "api_module": "category",
+      "service_type": "category"
+    },
+    "web": {
+      "items": [
+        {
+          "title": "Home - <b>DATALAB</b> A.U.Th.",
+          "link": "https://datalab.csd.auth.gr/",
+          "description": "Welcome to the <b>DATALAB</b> A.U.Th. website. <b>DATALAB</b> is an active research group engaged in R&amp;D on ICT complex data science and engineering technologies, offering end-to-end multi way and multi scope analytics.",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "DEV login · Issue #1 · <b>datalab</b>-api/go_api-rest · GitHub",
+          "link": "https://github.com/datalab-api/go_api-rest/issues/1",
+          "description": "dev <b>test</b> <b>integration</b>",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - ruc-<b>datalab</b>/Unicorn",
+          "link": "https://github.com/ruc-datalab/Unicorn",
+          "description": "Code Structure ; -- data # datasets for 20 matching tasks · -- figs # figures · -- main.py # pre-train Unicorn under unified prediction setting with the given 20 datasets (section 5.2 in paper) · -- main-zero.py # pre-train Unicorn under zero-shot setting (section 5.3 in paper) · -- main-zero-ins.py # pre-train Unicorn under zero-shot setting with instruction instruction (section 5.3 in paper) · -- finetune.py # fine-tune Unicorn with new dataset · -- <b>test</b>.py # <b>test</b> new dataset with ...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - <b>datalab</b>-to/marker: Convert PDF to markdown + JSON quickly with high accuracy",
+          "link": "https://github.com/datalab-to/marker",
+          "description": "Converts PDF, image, PPTX, DOCX, XLSX, HTML, EPUB files in all languages ; Formats tables, forms, equations, inline math, links, references, and code blocks ; Extracts and saves images",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "웹로그 데이터를 빅쿼리를 이용하여 리포팅 하기 :: Cloud Life",
+          "link": "https://whitechoi.tistory.com/38",
+          "description": "“bq_<b>test</b>”라는 이름으로 생성한다. 테이블을 생성하기 위해 앞에서 생성한 데이터셋(“bq_<b>test</b>”)의 우측의 +모양의... bq_<b>test</b> table access_log time_format %s time_field time fetch_schema true...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Workflow runs · <b>datalab</b>-to/marker · GitHub",
+          "link": "https://github.com/datalab-to/marker/actions",
+          "description": "Mijn wijzigingen ; Marker CLA Assistant #1928: Pull request #733 synchronize by ; Marker CLA Assistant #1927: Pull request #733 synchronize by ; Marker CLA Assistant #1926: Pull request #733 opened by ; truncated image ; Headings in Markdown Output Are mostly all Flat (No consistent Hierarchy)",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Workflow runs · <b>datalab</b>-to/pdftext · GitHub",
+          "link": "https://github.com/datalab-to/pdftext/actions",
+          "description": "Performance improvements ; <b>Integration</b> <b>test</b> #45: Commit 4021f6e pushed by VikParuchuri ; Unit tests #45: Commit 4021f6e pushed by VikParuchuri",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "CUDA Out-of-Memory Error on Linux with LLM <b>Integration</b> - VM Environment · Issue #711 · <b>datalab</b>-to/marke....",
+          "link": "https://github.com/datalab-to/marker/issues/711",
+          "description": "Environment Details ; OS: Ubuntu with VM/PCIe passthrough · GPU: NVIDIA GeForce GTX 1070 (8GB VRAM) · Driver: 570.133.07 · CUDA: 12.6 (PyTorch 2.7.0+cu126) · Python: 3.10 · marker-pdf: 1.7.3 (upgraded from 1.6.2) · surya-ocr: 0.14.2 (upgraded from 0.13.1)",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "FAQ - cleanlab",
+          "link": "https://docs.cleanlab.ai/stable/tutorials/faq.html",
+          "description": "from cleanlab import <b>Datalab</b> ; from datasets import Dataset, Features, Value, ClassLabel ; # Example 1: Labels as a list of strings",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Workflow runs · <b>datalab</b>-to/surya · GitHub",
+          "link": "https://github.com/datalab-to/surya/actions",
+          "description": "surya_ocr is constantly crashing when processing a 600 dpi image or pdf ; Unit tests #403: Commit acc205a pushed by VikParuchuri ; <b>Integration</b> <b>test</b> #403: Commit acc205a pushed by VikParuchuri",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Ecosystem · OData - the Best Way to REST",
+          "link": "https://www.odata.org/ecosystem/",
+          "description": "1C: Enterprise built-in OData service, 1C:Enterprise, leading platform for business automation in Russia and CIS (more than 1M installations and 300k developers) now provides an OData service for access its data. ; API Server, The CData API Server creates bidirectional OData entrypoints to SaaS &amp; on-premise data sources. This lightweight application supports the creation of OData feeds for a variety of popular data sources, including: QuickBooks, Salesforce, SharePoint, NetSuite CRM &amp; ERP, Dynamics CRM, Twitter, MySQL, Oracle DB, SQLite, Excel Files, and more. ; Acumatica, Acumatica is a cloud- and browser-based enterprise resource planning (ERP) solution. Business data and lists created in generic inquiries can be exposed as OData endpoints. ; Blue Spatial Server, Blue Spatial Server allows you to upload data in various spatial formats and optionally expose those layers as OData. Blue Spatial also supports Esri REST (Geoservices REST Spec) and WMS. ; BrightstarDB, A SQL Server <b>Integration</b> Services script for importing OData into SQL Server. ; Conduit, Conduit provides businesses with a secure data transit solution that connects data systems and sources to any business intelligence visualization tools. The SQL to Odata connector in Conduit exposes SQL data as an Odata quickly and easily without any development or engineering effort required. ; Dashjoin Low Code Development Platform, The Dashjoin Open Source &amp; Cloud Native Low Code Development Platform connects to relational, document, and graph databases and makes them available via OData. The platform offers powerful access control mechanisms, a query editor, and graphical layout designers. ; Databoom, Databoom is a BaaS (Backend as a Service) that uses OData and SPARQL for graph database access. ; GeoREST, GeoREST is a web-centric framework for distributing geospatial data. It allows RESTful feature-based access to spatial data sources, including full editing capabilities, through a MapGuide server or directly via FDO. ; Gizur OData server, Open source OData...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - d2as2/<b>datalab</b>",
+          "link": "https://github.com/d2as2/datalab",
+          "description": "Type ; containers · redirect stderr to /dev/null for &quot;docker tag -f&quot; (#2016) ; docs · Remove files for Sphinx docs; they go on other repo now. ; sources · Compare against referer header if no origin header present (#2013)",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Labels · <b>datalab</b>-org/<b>datalab</b> · GitHub",
+          "link": "https://github.com/datalab-org/datalab/labels",
+          "description": "33 labels ; API · For issues/PRs pertaining to the API ; blocked ; bug · Something isn't working ; build · For issues/PRs pertaining to the build or deployment of the package ; CI · For issues/PRs regarding the continuous <b>integration</b> ; datablock · An issue pertaining to a specific datablock ; dependency_updates · For issues/PRs that update the dependencies of the package ; design-discussion · For issues describing broader design decisions and functionality. ...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Resample an Imbalanced Dataset | <b>DataLab</b>",
+          "link": "https://www.datacamp.com/datalab/templates/template-python-resample-a-dataset",
+          "description": "Resampling is an important technique when you have a classification problem with an imbalance in classes. An imbalanced dataset can cause machine learning models to perform poorly and overpredict the majority class. In some settings, this type of bias can result in major costs (such as fraud detection and medical diagnosis). Balancing a dataset can be a way to avoid the issues that arise from a class imbalance and ensure that your classification model performs well. You can use this template to ...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Cases Archive - JADS",
+          "link": "https://www.jads.nl/cases/",
+          "description": "Data science and AI in accountancy: greater efficiency at BGH | Rademaker ; Optimizing plant-based meat production with LiveKindly Collective ; Automated reporting: Kortels' data <b>integration</b> with PowerBI",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Align AI vs. <b>DataLab</b> Comparison",
+          "link": "https://sourceforge.net/software/compare/Align-AI-vs-DataLab/",
+          "description": "Related Products ; Google Cloud BigQuery ; DataBuck is an AI-powered data validation platform that automates risk detection across dynamic, high-volume, and evolving data environments. DataBuck empowers your teams to: ✅ Enhance trust in analytics and reports, ensuring they are built on accurate and reliable data. ✅ Reduce maintenance costs by minimizing manual intervention. ✅ Scale operations 10x faster compared to traditional tools, enabling seamless adaptability in ever-changing data eco...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "AI Chatbot intergration on Cell Level and Notebook Level · livebook-dev livebook · Discussion #2696 · ....",
+          "link": "https://github.com/livebook-dev/livebook/discussions/2696",
+          "description": "hi I was <b>test</b> one of platform hmm <b>datalab</b> from datacamp which is where are implemented ai chatbot which is handle cell level and notebook level of code handling i apprieate if try to implement, you...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "<b>DataLab</b> vs. SayData Comparison",
+          "link": "https://sourceforge.net/software/compare/DataLab-vs-SayData/",
+          "description": "Related Products ; Google Cloud BigQuery ; DataBuck is an AI-powered data validation platform that automates risk detection across dynamic, high-volume, and evolving data environments. DataBuck empowers your teams to: ✅ Enhance trust in analytics and reports, ensuring they are built on accurate and reliable data. ✅ Reduce maintenance costs by minimizing manual intervention. ✅ Scale operations 10x faster compared to traditional tools, enabling seamless adaptability in ever-changing data eco...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - TU-Wien-<b>dataLAB</b>/pynix: Onboarding project for new devs",
+          "link": "https://github.com/TU-Wien-dataLAB/pynix",
+          "description": "Initial setup ; Create a branch to work in · git switch -c &lt;branchname&gt; ; Install the requirements · (venv) cd pynix &amp;&amp; python -m pip install -r requirements.txt ; Install pynix in development mode · (venv) python -m pip install -e .",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "<b>DataLab</b> Reviews in 2025",
+          "link": "https://sourceforge.net/software/product/DataLab/",
+          "description": "IBM Cognos Analytics ; Beye ; SayData ; Brewit",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "datalabs · PyPI",
+          "link": "https://pypi.org/project/datalabs/",
+          "description": "Data Diagnostics: <b>DataLab</b> allows for analysis and understanding of data to uncover undesirable traits such as hate speech, gender bias, or label imbalance. ; Operation Standardization: <b>DataLab</b> provides and standardizes a large number of data processing operations, including aggregating, preprocessing, featurizing, editing and prompting operations. ; Data Search: <b>DataLab</b> provides a semantic dataset search tool to help identify appropriate datasets given a textual description of an idea.",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Try MongoDB Atlas Products",
+          "link": "https://www.mongodb.com/try",
+          "description": "MongoDB Atlas · MongoDB Enterprise Advanced · MongoDB Community Edition · Tools · Atlas SQL Interface",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "add a unit <b>test</b> that `<b>datalab</b>.issues` solely contains numeric and boolean values · Issue #937 · cleanla....",
+          "link": "https://github.com/cleanlab/cleanlab/issues/937",
+          "description": "Can go in this file: https://github.com/cleanlab/cleanlab/blob/master/tests/<b>datalab</b>/<b>test_datalab</b>.py Also add a second unit <b>test</b> that <b>datalab</b>.issue_summary solely contains numeric values.",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Releases · cleanlab/cleanlab",
+          "link": "https://github.com/cleanlab/cleanlab/releases",
+          "description": "What's Changed ; Added issue manager for detecting identifier columns by @MaxJoas in #1120 ; Fixed numpy2 compatibility by @GaetanLepage in #1224 ; Updated CI to macos-13 instead of 12 by @jwmueller in #1219",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "jamovi - open statistical software for the desktop and cloud",
+          "link": "https://www.jamovi.org/",
+          "description": "Help me choose ; stats made simple ; R <b>integration</b> ; Free and open",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Orchestrated Backup and Disaster Recovery with NetApp <b>Integration</b>",
+          "link": "https://www.veeam.com/blog/netapp-ontap-integration-dr-orchestration.html",
+          "description": "Backup, orchestration and NetApp <b>integration</b> ; Technology continues to evolve to support business operations, helping streamline meeting the day-to-day demands of the modern world. As the data center grows to support a multitude of applications, more factors should be considered when it comes to protecting data and recovering from data loss and/or downtime. When it comes to eliminating data loss and combating downtime due to some type of disaster, a DR plan should be in place for every business....",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - koslab/ansible-pydatalab: Ansible playbook for creating a python based <b>datalab</b>",
+          "link": "https://github.com/koslab/ansible-pydatalab",
+          "description": "Type ; config · refactor playbook into smaller components ; libs · add jupyterhub ; notebooks · use dimplejs to render spark demo data",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - omeos-fork/<b>datalab</b>-to.marker: Convert PDF to markdown + JSON quickly with high accuracy",
+          "link": "https://github.com/omeos-fork/datalab-to.marker",
+          "description": "Converts PDF, image, PPTX, DOCX, XLSX, HTML, EPUB files in all languages ; Formats tables, forms, equations, inline math, links, references, and code blocks ; Extracts and saves images",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Dashboard [Jenkins]",
+          "link": "https://ci-builds.apache.org/",
+          "description": "This is a public build and <b>test</b> server for projects of the Apache Software Foundation. All... CXF ― ― ― - <b>DataLab</b> ― ― ― - DB ― ― ― - DeltaSpike ― ― ― - Directory...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "DataCore SANsymphony plug-in now Available!",
+          "link": "https://www.veeam.com/blog/datacore-sansymphony-plugin.html",
+          "description": "There is one unique, additional aspect that is provided by the DataCore SANsymphony plug-in, however. SANsymphony can present a storage virtualization capability for dissimilar storage systems. What is also noteworthy is that this is a software-only solution! This can introduce even more storage devices where you can have a Veeam-integrated experience. The plug-in’s main capabilities are what brings the best backup experience, let’s overview them now: I really enjoy the Veeam Explorer for St...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Brewit vs. <b>DataLab</b> Comparison",
+          "link": "https://sourceforge.net/software/compare/Brewit-vs-DataLab/",
+          "description": "Related Products ; Google Cloud BigQuery ; DataBuck ; icCube ; DbVisualizer ; Quaeris ; Kubit ; Windocks ; Google Cloud SQL ; Vertex AI ; IBM Watson Discovery",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - cyxxy/dataproc-initialization-actions: Run in all nodes of your cluster before the cluster start....",
+          "link": "https://github.com/cyxxy/dataproc-initialization-actions",
+          "description": "Cloud Dataproc Initialization Actions ; When creating a Google Cloud Dataproc cluster, you can specify initialization actions in executables and/or scripts that Cloud Dataproc will run on all nodes in your Cloud Dataproc cluster immediately after the cluster is set up. Initialization actions often set up job dependencies, such as installing Python packages, so that jobs can be submitted to the cluster without having to install dependencies when the jobs are run. Initialization actions are stored...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - canoas/<b>DataLab</b>",
+          "link": "https://github.com/canoas/DataLab",
+          "description": "Type ; ConfigTool · merge config file simplification (no local debug, yet) ; DAISY · original commit - Updated to Azure SDK 1.6 ; DataLoader · removed out of date storage credentials with replacement tokens",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "CircuitVerse - Online Digital Logic Circuit Simulator",
+          "link": "https://circuitverse.org/",
+          "description": "Explore Digital circuits online with CircuitVerse. With our easy to use simulator interface, you will be building circuits in no time.",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - nikg/<b>DataLab</b>",
+          "link": "https://github.com/nikg/DataLab",
+          "description": "Type ; ConfigTool · merge config file simplification (no local debug, yet) ; DAISY · original commit - Updated to Azure SDK 1.6 ; DataLoader · removed out of date storage credentials with replacement tokens",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "cleanvision/tests/<b>test_</b>visualize.py at main · cleanlab/cleanvision · GitHub",
+          "link": "https://github.com/cleanlab/cleanvision/blob/main/tests/test_visualize.py",
+          "description": "import random · from unittest.mock import patch · import pytest · from PIL import Image · import cleanvision · from cleanvision import Imagelab · from cleanvision.utils.utils import get_filepaths · @pytest.fixture() · def folder_imagelab(generate_local_dataset): imagelab = Imagelab(data_path=generate_local_dataset) · return imagelab · @pytest.fixture() · def hf_imagelab(hf_dataset): imagelab = Imagelab(hf_dataset=hf_dataset, image_key=&quot;image&quot;) · return imagelab · @pytes...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - umang-sh/<b>datalab</b>: Interactive tools and developer experiences for Big Data on Google Cloud Platf....",
+          "link": "https://github.com/umang-sh/datalab",
+          "description": "Google Cloud <b>DataLab</b> ; Google Cloud <b>DataLab</b> provides a productive, interactive, and integrated tool to explore, visualize, analyze and transform data, bringing together the power of Python, SQL, JavaScript, and the Google Cloud Platform with services such as BigQuery and Storage. <b>DataLab</b> builds on the interactive notebooks, and the foundation of Jupyter (formerly IPython) to enable developers, data scientists and data analysts to easily work with their data from exploration to developing and dep...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "News | <b>DATALAB</b> A.U.Th.",
+          "link": "https://datalab-old.csd.auth.gr/news/",
+          "description": "The 3rd issue of the RAINBOW newsletter is out! ; Online workshop on “Data Analytics to strengthen Healthcare Cybersecurity – The example of the CUREX project” ; Entrepreneurship in the Covid Era Workshop",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - uds-<b>datalab</b>/PDBF: PDBF - A Toolkit for Creating Janiform Data Documents",
+          "link": "https://github.com/uds-datalab/PDBF",
+          "description": "Lukas Lange updated documentation ; data · updated documentation ; examples · versioning 1.2.7 ; external-tools · - Updated phantomjs for windows and linux to version 2.1.1",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - digsci/datalabs: A Cloud-Native Virtual <b>DataLab</b>",
+          "link": "https://github.com/digsci/datalabs",
+          "description": "Graham Dean Added citation link to customisation ; cloud-native · Updated to relect move to JupyterHub ; container-based · Added citation link to customisation ; doc · Added in useful features of JupyterHub",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "16 Best Data Masking Software in 2025",
+          "link": "https://www.softwaresuggest.com/data-masking-software",
+          "description": "PHEMI Health <b>DataLab</b> ; IRI FieldShield ; Objective Redact ; Oracle Data Masking and Subsetting ; IBM Security Guardium Data Encryption",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - bbc/connected-data-pseudocone",
+          "link": "https://github.com/bbc/connected-data-pseudocone",
+          "description": "Bettiher =NO-TICKET: Change table structure used as input ; app · =NO-TICKET: Change table structure used as input ; tests · =NO-TICKET: Change table structure used as input ; .drone.yml · + <b>DATALAB</b>-676: change database.py to load data dump in memory only on…",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Onboarding for Veeam Recovery Orchestrator - Step 6 DataLabs and Virtual Labs | Veeam Community Resource ....",
+          "link": "https://community.veeam.com/onboarding-for-veeam-recovery-orchestrator-175/onboarding-for-veeam-recovery-orchestrator-step-6-datalabs-and-virtual-labs-10213",
+          "description": "Virtual Lab · Virtual Lab builds a Linux virtual machine (proxy appliance) that acts like a router and gateway between your production and Isolated Networks. Isolated network and Re-IP settings are configured in the Virtual Labs wizard. Virtual Labs is a standalone, independent feature in Veeam Backup &amp; Replication. Veeam Recovery Orchestrator leverages this functionality for DataLabs. DataLabs · DataLabs requires a Virtual Lab to be built in your Veeam Backup &amp; Replication console. When you...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GPG Suite",
+          "link": "https://gpgtools.com/",
+          "description": "Everything you need to get started with secure communication and encrypting files in one simple package leveraging the power of OpenPGP/GPG",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Microdata: Personal Income of Migrants, Australia",
+          "link": "https://www.abs.gov.au/statistics/microdata-tablebuilder/available-microdata-tablebuilder/personal-income-migrants-australia",
+          "description": "Employee income · Own unincorporated business income · Investment income · Other income (excludes Government pensions and allowances) · Total income (excludes Government pensions and allowances)",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - <b>datalab</b>-to/docext: An on-premises, OCR-free unstructured data extraction, markdown conversion an....",
+          "link": "https://github.com/datalab-to/docext",
+          "description": "docext ; We're excited to announce the release of Nanonets-OCR-s, a compact 3B parameter model specifically trained for efficient image to markdown conversion with semantic understanding for images, signatures, watermarks, etc.! · 📢 Read the full announcement | 🤗 Hugging Face model · docext is a comprehensive on-premises document intelligence toolkit powered by vision-language models (VLMs). It provides three core capabilities: 📄 PDF &amp; Image to Markdown Conversion: Transform documents ...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - awkgroupag/<b>datalab</b>: Set-up and control your own Eraneos Data Lab using a Jupyter Notebook",
+          "link": "https://github.com/awkgroupag/datalab",
+          "description": "Type ; lab · Revert: helm: ensure helm repos are up-to-date ; .gitignore · Update .gitignore: add .gitattributes ; README.md · Update readme",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Onboarding for Veeam Recovery Orchestrator | Veeam Community Resource Hub",
+          "link": "https://community.veeam.com/onboarding-for-veeam-recovery-orchestrator-175",
+          "description": "9 Topics ; Onboarding for Veeam Recovery Orchestrator ; Onboarding for Veeam Recovery Orchestrator - Summary of useful resources ; Onboarding for Veeam Recovery Orchestrator - Step 7 Testing orchestration plans &amp; configuring reports",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - 42technologies/dataproc-initialization-actions: Run in all nodes of your cluster before the clus....",
+          "link": "https://github.com/42technologies/dataproc-initialization-actions",
+          "description": "Type ; alluxio · [alluxio] Edit text, also clarify component/init action order. (Googl… ; atlas · [atlas]: remove dependency on bdutil_helpers (GoogleCloudDataproc#785) ; beam · Add a notice for using regional init action buckets. (GoogleCloudData…",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Google Cloud Platform Blog: Live from Next Paris: Empowering Developers to Build Smart Applications",
+          "link": "https://cloudplatform.googleblog.com/2015/10/live-from-Next-Paris-empowering-developers-to-build-smart-applications.html",
+          "description": "Cloud <b>Datalab</b> is an interactive tool that enables you to write code to: ; Explore, transform, visualize and process data in Google Cloud Platform. ; Combine code from multiple languages seamlessly: Python, SQL and JavaScript (BigQuery UDF). ; Build and <b>test</b> data pipeline for deployment to BigQuery.",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - UCA-<b>Datalab</b>/covid-npi: Non-pharmaceutical interventions during COVID",
+          "link": "https://github.com/UCA-Datalab/covid-npi",
+          "description": "Type ; covidnpi · Rename files to English ; data · Move datos to data ; images · README new format ; <b>test</b> · Translate &quot;medidas&quot; to &quot;interventions&quot; .gitignore · Update script stores the output in zip file ; README.md · Merge branch 'develop' ; environment.yml · Update environment and setup ; setup.py · Merge pull request #13 from UCA-<b>Datalab</b>/dependabot/pip/pip-21.1 ; update.sh · Update script zip field scores",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Releases · apache/incubator-<b>datalab</b>",
+          "link": "https://github.com/apache/incubator-datalab/releases",
+          "description": "Now <b>DataLab</b> user can: View the list of own and shared custom images; View additional info about custom image; View activities on sharing/stopping sharing custom images; Share custom images with selected users or user groups; Stop sharing custom images with selected users or user groups; Terminate custom images. <b>DataLab</b> administrators can grant permission to user for: Sharing own custom images; Terminating own custom images; Notebook creation based on own custom images; Notebook creation based on...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Actions · isnow890/naver-search-mcp · GitHub",
+          "link": "https://github.com/isnow890/naver-search-mcp/actions",
+          "description": "MCP server for Naver Search API <b>integration</b>. Provides comprehensive search capabilities across Naver services (web, news, blog, shopping, etc) and data trend analysis tools via <b>DataLab</b> API. - Actio...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - surajwate/<b>DataLab</b>: <b>DataLab</b> is a versatile toolkit designed to simplify data exploration, analysi....",
+          "link": "https://github.com/surajwate/DataLab",
+          "description": "Features ; Categorical Analysis: Effortlessly analyze and visualize categorical data in relation to target variables. ; Numerical Analysis: Detect, analyze, and visualize outliers in numerical data. ; Data Cleaning: Automatically handle rare categories in your datasets.",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - odashi/<b>DataLab</b>: The unified platform for data-related resources.",
+          "link": "https://github.com/odashi/DataLab",
+          "description": "text_classification import * res = dataset[&quot;<b>test</b>&quot;].apply(get_statistics) Acknowledgment <b>DataLab</b> originated from a fork of the awesome Huggingface Datasets and TensorFlow Datasets. We highly...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - fcomte/onyxia-ui: Web UI for the Onyxia <b>Datalab</b>",
+          "link": "https://github.com/fcomte/onyxia-ui",
+          "description": "Type ; docs · Fix docs (InseeFrLab#44) ; public · Initial commit ; scripts · Update deploy.sh ; src · Refactor nouveau-service component (InseeFrLab#73) ; dockerignore · Initial commit ; editorconfig · Initial commit ; env · Externalize homepage content ; eslintrc · Initial commit ; gitignore · Lazy Accueil page (InseeFrLab#29) ; prettierrc · Improve bundle report &amp; add prettier configuration (InseeFrLab#10) ; sonarcloud.properties · Init Travis pipeline (InseeFrLab#4) ; tr...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Microdata,TableBuilder: Preschool Education, Australia",
+          "link": "https://www.abs.gov.au/statistics/microdata-tablebuilder/available-microdata-tablebuilder/preschool-education-australia",
+          "description": "Accessing the data ; Microdata: Preschool Education, Australia is compiled with data from the National Early Childhood Education and Care Collection (NECECC). The collection is derived from administrative data provided by state and territory and Australian Government education departments and the Catholic Education Office of the Archdiocese of Canberra and Goulburn. The collection date is the first Friday in August each year and has been conducted annually since 2010 and contains statistics on c...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Turilli, Matteo, et al. “ExaWorks software development kit: a robust and scalable collection of interope....",
+          "link": "https://www.ie.edu/ieresearchdatalab/news-events/2024/10/turilli-matteo-et-al-exaworks-software-development-kit-a-robust-and-scalable-collection-of-interoperable-workflows-technologies-frontiers-in-high-performance-computing-2-2024-1394615/",
+          "description": "IE School of Science &amp; Technology ; IE Business School · IE School of Politics, Economics and Global Affairs · IE Lifelong learning · IE Foundation · IE EDU · IE Summer School ; IE University · IE Law School · IE School of Architecture and Design · IE School of Science &amp; Technology · IE School of Humanities",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - Ragatzino/onyxia-ui: Web UI for the Onyxia <b>Datalab</b>",
+          "link": "https://github.com/Ragatzino/onyxia-ui",
+          "description": "master ; This branch is 54 commits ahead of, 4023 commits behind · InseeFrLab/onyxia:main .",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "GitHub - gerard-bisama/DHIS2-fhir-lab-app: Lab <b>integration</b> app to exchange laboratory data in Fhir format",
+          "link": "https://github.com/gerard-bisama/DHIS2-fhir-lab-app",
+          "description": "FHIR Lab <b>Integration</b> Application ; In the manifest.webapp, configure the following values: ; The authentication requires an account that is also configured on DHIS2 with admin privileges. ; Install the application using docker:",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "naver-search-mcp/.gitignore at main · isnow890/naver-search-mcp · GitHub",
+          "link": "https://github.com/isnow890/naver-search-mcp/blob/main/.gitignore",
+          "description": "MCP server for Naver Search API <b>integration</b>. Provides comprehensive search capabilities across Naver services (web, news, blog, shopping, etc) and data trend analysis tools via <b>DataLab</b> API. - naver...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "PISA publications",
+          "link": "https://www.oecd.org/en/about/programmes/pisa/pisa-publications.html",
+          "description": "Agriculture and fisheries · Climate change · Development · Digital · Economy · Education and skills · Employment · Environment · Finance and investment · Governance · Health · Industry, business and entrepreneurship · Regional, rural and urban development · Science, technology and innovation · Society · Taxation · Trade · Energy · Nuclear energy · Transport",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Software and Systems Developer",
+          "link": "https://www.linkedin.com/jobs/view/software-and-systems-developer-at-ns2-mission-4091922458",
+          "description": "직급 : 신입, 고용형태 : 풀타임, 직종 : 공학 및 IT, 업계 : 국방 및 우주 제조",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Ramez Chreide - Undergraduate",
+          "link": "https://www.datacamp.com/portfolio/chreideramez",
+          "description": "project · Extracting TV Data Insights ; <b>DataLab</b> · Project: Examining the History of Lego Sets ; <b>DataLab</b> · Project: Data-Driven Product Management: Conducting a Market Analysis",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Arthur Lutz, Software engineer &amp; systems administrator at Logilab",
+          "link": "https://www.slideshare.net/arthurlutz",
+          "description": "Présentation éclair &quot;Retours d'experience data.bnf.fr&quot; - datapride Nantes · 12 years ago • 835 Views ; Présentation &quot;Outils agiles : revue de code &amp; publication continue&quot; · 12 years ago • 2144 Views ; Générer des stats sur son infra salt · 10 years ago • 903 Views",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Senior SQL Developer",
+          "link": "https://www.linkedin.com/jobs/view/senior-sql-developer-at-harmonia-holdings-group-llc-4233790450",
+          "description": "직급 : 과장·부장, 고용형태 : 풀타임, 직종 : IT, 업계 : 소프트웨어 개발 ; LinkedIn이 처음이세요? 회원 가입 가입이나 로그인을 하기 위해 계속 버튼을 클릭하면 LinkedIn 사용자약관, 개인정보 처리방침, 쿠키정책에 동의하게 됩니다.",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Microdata,TableBuilder: Permanent migrants in Australia",
+          "link": "https://www.abs.gov.au/statistics/microdata-tablebuilder/available-microdata-tablebuilder/permanent-migrants-australia",
+          "description": "Data items relating to a person’s visa characteristics include: ; the visa class of a person's entry into Australia ; their country of citizenship ; whether the visa was granted onshore or offshore (available in 2011 and 2016 only)",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Oracle APEX Developer",
+          "link": "https://www.linkedin.com/jobs/view/oracle-apex-developer-at-triaem-llc-4253524311",
+          "description": "직급 : 신입, 고용형태 : 풀타임, 직종 : IT, 업계 : 국방 및 우주 제조 ; ADP WFN <b>Test</b> Company 3 ; LightFeather ; <b>DataLab</b> USA ; Snowrelic Inc ; Halvik ; Interclypse",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "BigQuery backend by tsdlovell · Pull Request #1170 · ibis-project/ibis · GitHub",
+          "link": "https://github.com/ibis-project/ibis/pull/1170",
+          "description": "importorskip('google.<b>datalab</b>.bigquery') Author tsdlovell on Oct 16, 2017 addressed in TST... jreback reviewed on Oct 16, 2017 View changes appveyor.yml Outdated @@ -30,7 +30,7 @@ <b>test</b>...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "docext/README.md at main · <b>datalab</b>-to/docext · GitHub",
+          "link": "https://github.com/datalab-to/docext/blob/main/README.md",
+          "description": "docext ; We're excited to announce the release of Nanonets-OCR-s, a compact 3B parameter model specifically trained for efficient image to markdown conversion with semantic understanding for images, signatures, watermarks, etc.! · 📢 Read the full announcement | 🤗 Hugging Face model · docext is a comprehensive on-premises document intelligence toolkit powered by vision-language models (VLMs). It provides three core capabilities: 📄 PDF &amp; Image to Markdown Conversion: Transform documents ...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "65 business analyst Jobs in Germantown, MD, July 2025",
+          "link": "https://www.glassdoor.com/Job/germantown-md-business-analyst-jobs-SRCH_IL.0,13_IC1153854_KO14,30.htm",
+          "description": "relevant <b>Datalab</b> USA 3.7 Business Systems Analyst (BSA)... Work closely with IT teams to design, <b>test</b>, and implement... and <b>integration</b> of products for sample preparation, cell separation...",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Software Engineer Manager",
+          "link": "https://www.linkedin.com/jobs/view/software-engineer-manager-at-datalab-usa-4249433266",
+          "description": "<b>DataLab</b> USA에서 제공한 연봉 범위입니다. 실제 연봉은 회원의 보유기술과 경력에 따라 달라집니다. 자세한 내용은 리크루터와 논의하세요.",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Dist 29 gcp_serverless_web_app_development | PPT",
+          "link": "https://www.slideshare.net/shosuz/dist-29-gcpserverlesswebappdevelopment",
+          "description": "Tech summit 2018_ad15_ver_1106 ; Enterprise agile dev ops-and-xr-techonology-adoption-for-fintech-20180324Shotaro Suzuki ; 7.9 elasticstackandcloudtechnicalenablement excitingnewfeatures-jpn0827Shotaro Suzuki",
+          "source": "web",
+          "type": "web_search_data"
+        },
+        {
+          "title": "Cloud Data Engineer",
+          "link": "https://www.linkedin.com/jobs/view/cloud-data-engineer-at-datalab-usa-4264214016",
+          "description": "<b>DataLab</b> USA에서 제공한 연봉 범위입니다. 실제 연봉은 회원의 보유기술과 경력에 따라 달라집니다. 자세한 내용은 리크루터와 논의하세요.",
+          "source": "web",
+          "type": "web_search_data"
+        }
+      ],
+      "total": 74,
+      "source": "web",
+      "original_structure": "results_nested"
+    },
+    "datalab": {
+      "items": [],
+      "total": 0,
+      "source": "datalab",
+      "original_structure": "results"
+    }
+  },
+  "collection_metadata": {
+    "keyword": "test_datalab_integration",
+    "timestamp": "2025-08-03T18:19:56.134764",
+    "target_sources": [
+      "blog",
+      "shopping",
+      "news",
+      "trend",
+      "shopping_insight",
+      "category",
+      "web",
+      "datalab"
+    ],
+    "successful_sources": [
+      "blog",
+      "shopping",
+      "news",
+      "trend",
+      "shopping_insight",
+      "category",
+      "web",
+      "datalab"
+    ],
+    "failed_sources": []
+  },
+  "keyword": "test_datalab_integration",
+  "timestamp": "2025-08-03T18:19:56.143227",
+  "total_sources": 8,
+  "successful_sources": 8,
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-08-03T18:19:56.143236",
+    "query_type": "keyword",
+    "keyword": "test_datalab_integration",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\integrated\\2025-08-03\\20250803_181956_naver_integrated_test_datalab_integration.json",
+    "data_type": "integrated"
+  },
+  "api_module": "integrated",
+  "service_type": "integrated"
+}

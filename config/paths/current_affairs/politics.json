@@ -1,0 +1,40 @@
+{
+    "version": "1.0",
+    "last_updated": "2025-06-20",
+    "description": "정치 관련 시사 키워드 모음 - 정치동향을 정치로 단순화하여 개선",
+    
+    "정치핵심": [
+        {"keyword": "정치", "priority": 9.5, "search_volume": "매우높음", "note": "최고 우선순위"},
+        {"keyword": "대통령", "priority": 9.0, "search_volume": "매우높음", "note": "일반인 최다 관심"},
+        {"keyword": "국회", "priority": 8.5, "search_volume": "높음", "note": "국정 기관"},
+        {"keyword": "선거", "priority": 8.0, "search_volume": "높음", "note": "정치 참여"}
+    ],
+    
+    "정당정치": [
+        {"keyword": "정당", "priority": 7.5, "search_volume": "중간", "note": "정당 관련"},
+        {"keyword": "여당", "priority": 7.0, "search_volume": "중간", "note": "집권 정당"},
+        {"keyword": "야당", "priority": 7.0, "search_volume": "중간", "note": "재야 정당"},
+        {"keyword": "의원", "priority": 7.5, "search_volume": "중간", "note": "국회의원"}
+    ],
+    
+    "정치활동": [
+        {"keyword": "국정감사", "priority": 7.0, "search_volume": "중간", "note": "국정 감시"},
+        {"keyword": "정치일정", "priority": 6.5, "search_volume": "중간", "note": "정치 스케줄"},
+        {"keyword": "법안", "priority": 7.5, "search_volume": "중간", "note": "입법 활동"},
+        {"keyword": "개정", "priority": 7.0, "search_volume": "중간", "note": "법률 개정"}
+    ],
+    
+    "정치인사": [
+        {"keyword": "정치인", "priority": 8.0, "search_volume": "높음", "note": "정치인 관련"},
+        {"keyword": "장관", "priority": 7.5, "search_volume": "중간", "note": "정부 장관"},
+        {"keyword": "정치뉴스", "priority": 7.5, "search_volume": "중간", "note": "정치 소식"},
+        {"keyword": "정부", "priority": 8.0, "search_volume": "높음", "note": "정부 기관"}
+    ],
+    
+    "정치이슈": [
+        {"keyword": "정책", "priority": 8.0, "search_volume": "높음", "note": "정치 정책"},
+        {"keyword": "정치개혁", "priority": 6.5, "search_volume": "중간", "note": "개혁 관련"},
+        {"keyword": "정치갈등", "priority": 6.5, "search_volume": "중간", "note": "갈등 이슈"},
+        {"keyword": "국정원", "priority": 6.0, "search_volume": "중간", "note": "정보 기관"}
+    ]
+}

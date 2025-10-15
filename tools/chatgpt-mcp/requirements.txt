@@ -1,0 +1,9 @@
+# ChatGPT Automation Requirements
+pyautogui==0.9.54
+pyperclip==1.8.2
+psutil==5.9.8
+pywin32==306
+pillow>=10.0.0
+
+# Install command:
+# pip install -r requirements.txt

@@ -1,0 +1,103 @@
+{
+  "success": true,
+  "collected_data": {
+    "blog": {
+      "items": []
+    },
+    "shopping": {
+      "items": []
+    },
+    "news": {
+      "items": []
+    },
+    "trend": {
+      "items": []
+    },
+    "shopping_insight": {
+      "items": []
+    },
+    "category": {
+      "items": []
+    },
+    "web": {
+      "items": []
+    },
+    "datalab": {
+      "items": []
+    }
+  },
+  "collection_metadata": {
+    "keyword": "건강기능식품성분",
+    "timestamp": "2025-07-29T17:35:27.390550",
+    "target_sources": [
+      "blog",
+      "shopping",
+      "news",
+      "trend",
+      "shopping_insight",
+      "category",
+      "web",
+      "datalab"
+    ],
+    "successful_sources": [
+      "blog",
+      "shopping",
+      "news",
+      "trend",
+      "shopping_insight",
+      "category",
+      "web",
+      "datalab"
+    ],
+    "failed_sources": []
+  },
+  "keyword": "건강기능식품성분",
+  "timestamp": "2025-07-29T17:35:27.394901",
+  "total_sources": 8,
+  "successful_sources": 8,
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 1.0,
+  "metadata": {
+    "search_time": "2025-07-29T17:35:27.394912",
+    "query_type": "keyword",
+    "keyword": "건강기능식품성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-09-01",
+      "end": "2023-09-30"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\snapshot\\integrated\\2023\\20230901_20230930_naver_integrated_건강기능식품성분.json",
+    "api_module": "integrated",
+    "safe_keyword": "건강기능식품성분",
+    "collected_at": "2025-07-29T17:35:27.395188",
+    "data_characteristics": {
+      "data_type": "snapshot",
+      "time_series_capable": false,
+      "actual_data_period": "mixed_dates",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-09-01 ~ 2023-09-30 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "integrated",
+  "service_type": "integrated"
+}

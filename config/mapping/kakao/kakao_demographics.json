@@ -1,0 +1,250 @@
+"]
+      },
+      "advanced_metrics": {
+        "소득수준": "중상",
+        "교육수준": "대졸이상",
+        "관심사": ["계절준비", "이벤트", "선물", "파티", "기념일"],
+        "구매빈도": "계절별 2-3회",
+        "평균지출": 100000,
+        "이벤트관심도": "높음",
+        "계절민감도": "높음"
+      },
+      "subcategory_demographics": {
+        "여름용품": {"연령": "전연령", "지출": 80000},
+        "겨울용품": {"연령": "전연령", "지출": 120000},
+        "선물": {"연령": "20-50대", "지출": 150000}
+      }
+    }
+  },
+
+  "gender_codes": {
+    "m": "남성",
+    "f": "여성",
+    "a": "모든성별",
+    "공통": "성별무관"
+  },
+
+  "age_group_mapping": {
+    "15-19": "10대후반",
+    "20-24": "20대초반",
+    "25-29": "20대후반",
+    "30-34": "30대초반",
+    "35-39": "30대후반",
+    "40-44": "40대초반",
+    "45-49": "40대후반",
+    "50-54": "50대초반",
+    "55-59": "50대후반",
+    "60-65": "60대초반",
+    "65+": "65세이상"
+  },
+
+  "purchase_behavior_analysis": {
+    "high_frequency_categories": {
+      "daily": ["생활용품", "주방_식품"],
+      "weekly": ["뷰티_화장품", "건강_영양", "반려동물"],
+      "monthly": ["패션_의류", "육아_교육", "게임_엔터"],
+      "seasonal": ["농업_원예", "여행_캠핑", "계절_이벤트"],
+      "project_based": ["건축_자재", "공구_기계", "인테리어_가구"]
+    },
+
+    "spending_patterns": {
+      "high_value": ["전자_디지털", "자동차_교통", "건축_자재", "농업_원예"],
+      "medium_value": ["패션_의류", "인테리어_가구", "스포츠_레저", "여행_캠핑"],
+      "low_value": ["문구_사무", "생활용품", "취미_문화", "계절_이벤트"],
+      "health_premium": ["뷰티_화장품", "건강_영양", "의료_복지", "반려동물"]
+    },
+
+    "decision_factors": {
+      "quality_focused": ["의료_복지", "육아_교육", "건축_자재", "공구_기계"],
+      "brand_focused": ["뷰티_화장품", "패션_의류", "전자_디지털"],
+      "price_sensitive": ["생활용품", "문구_사무", "게임_엔터"],
+      "trend_sensitive": ["패션_의류", "뷰티_화장품", "게임_엔터"],
+      "function_focused": ["농업_원예", "공구_기계", "자동차_교통"]
+    }
+  },
+
+  "platform_preferences": {
+    "blog_dominant_categories": [
+      "뷰티_화장품", "건강_영양", "주방_식품", "패션_의류",
+      "전자_디지털", "반려동물", "육아_교육", "여행_캠핑"
+    ],
+    "cafe_dominant_categories": [
+      "농업_원예", "공구_기계", "자동차_교통", "건축_자재",
+      "의료_복지", "스포츠_레저", "취미_문화", "게임_엔터"
+    ],
+    "balanced_categories": [
+      "생활용품", "문구_사무", "인테리어_가구", "계절_이벤트"
+    ]
+  },
+
+  "seasonal_trends": {
+    "봄": {
+      "peak_categories": ["농업_원예", "여행_캠핑", "스포츠_레저"],
+      "moderate_categories": ["뷰티_화장품", "패션_의류", "반려동물"],
+      "demographic_shift": "야외활동_증가"
+    },
+    "여름": {
+      "peak_categories": ["여행_캠핑", "스포츠_레저", "계절_이벤트"],
+      "moderate_categories": ["뷰티_화장품", "생활용품", "주방_식품"],
+      "demographic_shift": "휴가_레저_중심"
+    },
+    "가을": {
+      "peak_categories": ["농업_원예", "건강_영양", "인테리어_가구"],
+      "moderate_categories": ["패션_의류", "취미_문화", "교육_용품"],
+      "demographic_shift": "건강_준비_중심"
+    },
+    "겨울": {
+      "peak_categories": ["계절_이벤트", "게임_엔터", "취미_문화"],
+      "moderate_categories": ["뷰티_화장품", "건강_영양", "의료_복지"],
+      "demographic_shift": "실내활동_증가"
+    }
+  },
+
+  "kakao_specific": {
+    "demographics_format": "range",
+    "age_separator": "-",
+    "device_types": ["PC", "Mobile", "Tablet"],
+    "user_segmentation": {
+      "by_region": true,
+      "by_city": true,
+      "by_interest": true,
+      "by_category": true,
+      "by_spending": true
+    },
+    "region_codes": {
+      "서울": "01",
+      "경기": "02", 
+      "인천": "03",
+      "강원": "04",
+      "충북": "05",
+      "충남": "06",
+      "대전": "07",
+      "세종": "08",
+      "경북": "09",
+      "경남": "10",
+      "대구": "11",
+      "부산": "12",
+      "울산": "13",
+      "전북": "14",
+      "전남": "15",
+      "광주": "16",
+      "제주": "17"
+    },
+    "platform_behavior": {
+      "blog": {
+        "preferred_content": ["후기", "리뷰", "사용법", "분석"],
+        "engagement_pattern": "깊이있는_읽기",
+        "sharing_behavior": "높음",
+        "trust_factor": "높음"
+      },
+      "cafe": {
+        "preferred_content": ["질문", "추천", "토론", "정보공유"],
+        "engagement_pattern": "상호작용_중심",
+        "community_building": "높음",
+        "expert_presence": "높음"
+      }
+    }
+  },
+
+  "demographic_optimization": {
+    "targeting_strategies": {
+      "precision_targeting": {
+        "categories": ["뷰티_화장품", "건강_영양", "육아_교육"],
+        "method": "상세_인구통계_활용",
+        "success_rate": "높음"
+      },
+      "broad_targeting": {
+        "categories": ["생활용품", "문구_사무", "계절_이벤트"],
+        "method": "포괄적_접근",
+        "success_rate": "중간"
+      },
+      "niche_targeting": {
+        "categories": ["농업_원예", "공구_기계", "건축_자재"],
+        "method": "전문가_집중",
+        "success_rate": "높음"
+      }
+    },
+
+    "content_adaptation": {
+      "age_based": {
+        "10-20대": "트렌드_중심_캐주얼_톤",
+        "30-40대": "실용성_중심_정보성_톤",
+        "50대이상": "신뢰성_중심_안정성_톤"
+      },
+      "gender_based": {
+        "여성": "감성_중심_디테일_중시",
+        "남성": "기능_중심_효율성_중시",
+        "공통": "균형잡힌_접근"
+      },
+      "income_based": {
+        "고소득": "프리미엄_품질_중심",
+        "중소득": "가성비_실용성_중심",
+        "저소득": "절약_효율성_중심"
+      }
+    }
+  },
+
+  "cross_category_analysis": {
+    "category_correlations": {
+      "high_correlation": [
+        ["뷰티_화장품", "패션_의류"],
+        ["건강_영양", "스포츠_레저"],
+        ["육아_교육", "반려동물"],
+        ["농업_원예", "공구_기계"],
+        ["인테리어_가구", "생활용품"]
+      ],
+      "negative_correlation": [
+        ["게임_엔터", "농업_원예"],
+        ["전자_디지털", "취미_문화"],
+        ["의료_복지", "스포츠_레저"]
+      ]
+    },
+
+    "lifecycle_categories": {
+      "청년기": ["게임_엔터", "패션_의류", "전자_디지털"],
+      "결혼_준비기": ["인테리어_가구", "주방_식품", "생활용품"],
+      "육아기": ["육아_교육", "건강_영양", "생활용품"],
+      "중년기": ["건강_영양", "자동차_교통", "인테리어_가구"],
+      "장년기": ["의료_복지", "취미_문화", "여행_캠핑"]
+    }
+  },
+
+  "performance_indicators": {
+    "engagement_metrics": {
+      "blog": {
+        "high_engagement": ["뷰티_화장품", "건강_영양", "육아_교육"],
+        "medium_engagement": ["패션_의류", "전자_디지털", "반려동물"],
+        "specialized_engagement": ["농업_원예", "공구_기계", "의료_복지"]
+      },
+      "cafe": {
+        "high_interaction": ["육아_교육", "반려동물", "스포츠_레저"],
+        "expert_communities": ["농업_원예", "공구_기계", "자동차_교통"],
+        "general_discussion": ["생활용품", "취미_문화", "게임_엔터"]
+      }
+    },
+
+    "conversion_patterns": {
+      "immediate_conversion": ["생활용품", "문구_사무", "계절_이벤트"],
+      "research_based": ["전자_디지털", "자동차_교통", "건축_자재"],
+      "trust_building": ["뷰티_화장품", "건강_영양", "의료_복지"],
+      "community_driven": ["농업_원예", "반려동물", "취미_문화"]
+    }
+  },
+
+  "metadata": {
+    "platform": "kakao",
+    "total_categories": 20,
+    "total_subcategories": 150,
+    "demographic_coverage": "전연령_전성별",
+    "regional_coverage": "전국",
+    "update_frequency": "월간",
+    "data_sources": [
+      "카카오_검색_API_데이터",
+      "인구통계_데이터",
+      "소비패턴_분석",
+      "플랫폼_행동_데이터"
+    ],
+    "creator": "구매대행분석 시스템 v3.0_MEGA",
+    "optimization_level": "maximum_demographic_coverage"
+  }
+}

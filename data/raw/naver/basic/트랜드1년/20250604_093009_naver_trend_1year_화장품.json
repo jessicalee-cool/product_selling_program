@@ -1,0 +1,150 @@
+{
+  "status": "success",
+  "data": {
+    "startDate": "2025-05-05",
+    "endDate": "2025-06-04",
+    "timeUnit": "week",
+    "results": [
+      {
+        "title": "Group_1",
+        "keywords": [
+          "화장품"
+        ],
+        "data": [
+          {
+            "period": "2025-05-05",
+            "ratio": 95.17819
+          },
+          {
+            "period": "2025-05-12",
+            "ratio": 99.79035
+          },
+          {
+            "period": "2025-05-19",
+            "ratio": 91.19496
+          },
+          {
+            "period": "2025-05-26",
+            "ratio": 100
+          },
+          {
+            "period": "2025-06-02",
+            "ratio": 18.44863
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "search_time": "2025-06-04T09:30:09.063016",
+      "query_type": "keyword",
+      "keyword": "화장품",
+      "collector_id": "naver_basic_collector",
+      "collector_version": "1.0.0",
+      "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\trend\\2025-06-04\\20250604_093009_naver_trend_화장품.json",
+      "data_type": "trend"
+    },
+    "trend_analysis": {
+      "data_points": 30,
+      "start_date": "2025-05-05",
+      "end_date": "2025-06-03",
+      "min_value": 65.42748,
+      "max_value": 100.0,
+      "avg_value": 83.472017,
+      "std_dev": 9.73602400301179,
+      "volatility": 0.11663817831323989,
+      "trend_direction": "하락",
+      "growth_rate": -18.44,
+      "trend_slope": -0.7814122469410505,
+      "trend_strength": "보통",
+      "recent_trend": {
+        "avg": 76.65013428571429,
+        "growth": 11.192160832256238,
+        "volatility": 0.09612224698696661
+      }
+    },
+    "pattern_analysis": {
+      "weekly_pattern": {
+        "월": {
+          "avg": 86.8,
+          "count": 5
+        },
+        "화": {
+          "avg": 87.57,
+          "count": 5
+        },
+        "수": {
+          "avg": 86.03,
+          "count": 4
+        },
+        "목": {
+          "avg": 83.23,
+          "count": 4
+        },
+        "금": {
+          "avg": 75.85,
+          "count": 4
+        },
+        "토": {
+          "avg": 76.3,
+          "count": 4
+        },
+        "일": {
+          "avg": 86.67,
+          "count": 4
+        }
+      },
+      "peak_days": [
+        "화"
+      ],
+      "low_days": [
+        "금"
+      ],
+      "cyclical_pattern": "주간"
+    },
+    "predictions": {
+      "next_day": 75.87,
+      "next_week": 71.18,
+      "confidence": "중간",
+      "method": "단순이동평균",
+      "next_day_range": {
+        "min": 66.13,
+        "max": 85.61
+      },
+      "next_week_range": {
+        "min": 56.58,
+        "max": 85.78
+      }
+    },
+    "composite_metrics": {
+      "trend_score": 20,
+      "stability_score": 70,
+      "momentum_score": 65,
+      "overall_score": 48,
+      "market_phase": "조정기"
+    },
+    "trend_summary": {
+      "main_trend": "하락 트렌드 (-18.4% 감소)",
+      "key_insights": [
+        "주요 검색일: 화"
+      ],
+      "recommendations": [],
+      "risk_level": "높음"
+    },
+    "success": true,
+    "collection_method": "enhanced",
+    "related_categories": [
+      {
+        "id": null,
+        "name": null
+      },
+      {
+        "id": null,
+        "name": null
+      }
+    ],
+    "mapping_confidence": 1.0,
+    "api_module": "trend",
+    "service_type": "trend"
+  },
+  "collection_time": 0.280214
+}

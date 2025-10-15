@@ -1,0 +1,40 @@
+{
+    "version": "1.0",
+    "last_updated": "2025-06-20",
+    "description": "창업 사업 관련 시사 키워드 모음 - 창업지원정보(0점) 실패 사례를 창업으로 대폭 개선",
+    
+    "창업핵심": [
+        {"keyword": "창업", "priority": 9.5, "search_volume": "매우높음", "note": "최고 우선순위"},
+        {"keyword": "사업", "priority": 9.0, "search_volume": "매우높음", "note": "일반적 표현"},
+        {"keyword": "자영업", "priority": 8.5, "search_volume": "높음", "note": "개인사업"},
+        {"keyword": "소상공인", "priority": 8.0, "search_volume": "높음", "note": "소규모 사업"}
+    ],
+    
+    "창업준비": [
+        {"keyword": "창업아이템", "priority": 8.0, "search_volume": "높음", "note": "아이템 관련"},
+        {"keyword": "사업아이템", "priority": 7.5, "search_volume": "높음", "note": "사업 아이템"},
+        {"keyword": "창업정보", "priority": 7.5, "search_volume": "중간", "note": "정보 검색"},
+        {"keyword": "창업방법", "priority": 8.0, "search_volume": "높음", "note": "방법론"}
+    ],
+    
+    "창업자금": [
+        {"keyword": "창업자금", "priority": 8.5, "search_volume": "높음", "note": "자금 관련"},
+        {"keyword": "사업자금", "priority": 8.0, "search_volume": "높음", "note": "사업 자금"},
+        {"keyword": "창업대출", "priority": 7.5, "search_volume": "중간", "note": "대출 관련"},
+        {"keyword": "투자유치", "priority": 7.0, "search_volume": "중간", "note": "투자 관련"}
+    ],
+    
+    "사업형태": [
+        {"keyword": "프랜차이즈", "priority": 8.0, "search_volume": "높음", "note": "프랜차이즈"},
+        {"keyword": "가맹점", "priority": 7.5, "search_volume": "중간", "note": "가맹 사업"},
+        {"keyword": "온라인사업", "priority": 7.5, "search_volume": "중간", "note": "온라인 창업"},
+        {"keyword": "스타트업", "priority": 7.0, "search_volume": "중간", "note": "신생기업"}
+    ],
+    
+    "창업지원": [
+        {"keyword": "창업지원", "priority": 7.5, "search_volume": "중간", "note": "지원 관련"},
+        {"keyword": "창업교육", "priority": 7.0, "search_volume": "중간", "note": "교육 프로그램"},
+        {"keyword": "인큐베이터", "priority": 6.5, "search_volume": "중간", "note": "전문 용어"},
+        {"keyword": "액셀러레이터", "priority": 6.0, "search_volume": "중간", "note": "전문 용어"}
+    ]
+}

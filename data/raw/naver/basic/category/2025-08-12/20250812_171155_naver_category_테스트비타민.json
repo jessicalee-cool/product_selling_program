@@ -1,0 +1,21 @@
+{
+  "error": true,
+  "error_message": "AttributeError: 'list' object has no attribute 'get'",
+  "keyword": "테스트비타민",
+  "collection_time": "2025-08-12T17:11:55.721889",
+  "method": "category_api_error",
+  "items": [],
+  "total_categories": 0,
+  "mapping_confidence": 0.8,
+  "metadata": {
+    "search_time": "2025-08-12T17:11:55.721900",
+    "query_type": "keyword",
+    "keyword": "테스트비타민",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\category\\2025-08-12\\20250812_171155_naver_category_테스트비타민.json",
+    "data_type": "category"
+  },
+  "api_module": "category",
+  "service_type": "category"
+}

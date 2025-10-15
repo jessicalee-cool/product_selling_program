@@ -1,0 +1,2245 @@
+{
+  "success": true,
+  "results": {
+    "건강식품성분_그룹1": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹1",
+      "group_ingredients": [
+        "홍삼",
+        "백삼",
+        "산삼",
+        "서양삼",
+        "시베리아인삼"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹2": {
+      "avg_score": 11.2,
+      "min_value": 4.33946,
+      "max_value": 14.32235,
+      "data_points": 5,
+      "values": [
+        14.32235,
+        12.52672,
+        11.24412,
+        13.61693,
+        4.33946
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 4.33946,
+        "max_value": 14.32235,
+        "avg_value": 11.2,
+        "std_dev": 4.01,
+        "volatility": 0.358,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -27.5,
+        "trend_strength": "강함",
+        "trend_slope": -1.888
+      },
+      "priority_score": 29,
+      "rank": 2,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹2",
+      "group_ingredients": [
+        "전칠삼",
+        "죽절삼",
+        "화기삼",
+        "황기",
+        "단삼"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹3": {
+      "avg_score": 15.5,
+      "min_value": 4.06091,
+      "max_value": 26.39593,
+      "data_points": 5,
+      "values": [
+        26.39593,
+        20.30456,
+        14.21319,
+        12.69035,
+        4.06091
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 4.06091,
+        "max_value": 26.39593,
+        "avg_value": 15.5,
+        "std_dev": 8.4,
+        "volatility": 0.541,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -55.8,
+        "trend_strength": "강함",
+        "trend_slope": -5.228
+      },
+      "priority_score": 22,
+      "rank": 4,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹3",
+      "group_ingredients": [
+        "현삼",
+        "태자삼",
+        "삼칠근",
+        "인삼베리",
+        "인삼잎"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹4": {
+      "avg_score": 44.3,
+      "min_value": 18.24672,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        21.65807,
+        18.24672,
+        59.81753,
+        100,
+        21.6184
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 18.24672,
+        "max_value": 100,
+        "avg_value": 44.3,
+        "std_dev": 35.53,
+        "volatility": 0.803,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 203.1,
+        "trend_strength": "강함",
+        "trend_slope": 8.167
+      },
+      "priority_score": 48,
+      "rank": 3,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹4",
+      "group_ingredients": [
+        "인삼꽃",
+        "산양삼",
+        "장뇌삼",
+        "천삼",
+        "흑삼"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹5": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹5",
+      "group_ingredients": [
+        "고려삼",
+        "수삼",
+        "참삼",
+        "세엽인삼",
+        "천년인삼"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹6": {
+      "avg_score": 68.1,
+      "min_value": 21.62383,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        100,
+        79.01858,
+        68.98578,
+        71.11809,
+        21.62383
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 21.62383,
+        "max_value": 100,
+        "avg_value": 68.1,
+        "std_dev": 28.75,
+        "volatility": 0.422,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -39.8,
+        "trend_strength": "강함",
+        "trend_slope": -16.465
+      },
+      "priority_score": 53,
+      "rank": 1,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹6",
+      "group_ingredients": [
+        "상황버섯",
+        "영지버섯",
+        "동충하초",
+        "차가버섯",
+        "표고버섯"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹7": {
+      "avg_score": 7.9,
+      "min_value": 2.75286,
+      "max_value": 10.01042,
+      "data_points": 5,
+      "values": [
+        8.92596,
+        10.01042,
+        7.98748,
+        9.80187,
+        2.75286
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 2.75286,
+        "max_value": 10.01042,
+        "avg_value": 7.9,
+        "std_dev": 2.98,
+        "volatility": 0.378,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -27.7,
+        "trend_strength": "강함",
+        "trend_slope": -1.255
+      },
+      "priority_score": 27,
+      "rank": 5,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹7",
+      "group_ingredients": [
+        "노루궁뎅이버섯",
+        "꽃송이버섯",
+        "목이버섯",
+        "운지버섯",
+        "잎새버섯"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹8": {
+      "avg_score": 64.3,
+      "min_value": 26.60425,
+      "max_value": 78.80884,
+      "data_points": 5,
+      "values": [
+        69.2986,
+        75.55284,
+        71.1708,
+        78.80884,
+        26.60425
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 26.60425,
+        "max_value": 78.80884,
+        "avg_value": 64.3,
+        "std_dev": 21.39,
+        "volatility": 0.333,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -18.7,
+        "trend_strength": "강함",
+        "trend_slope": -8.213
+      },
+      "priority_score": 58,
+      "rank": 2,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹8",
+      "group_ingredients": [
+        "노랑느타리",
+        "새송이버섯",
+        "팽이버섯",
+        "양송이버섯",
+        "송이버섯"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹9": {
+      "avg_score": 77.7,
+      "min_value": 28.79227,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        100,
+        85.70048,
+        79.22705,
+        94.7826,
+        28.79227
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 28.79227,
+        "max_value": 100,
+        "avg_value": 77.7,
+        "std_dev": 28.49,
+        "volatility": 0.367,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -27.2,
+        "trend_strength": "강함",
+        "trend_slope": -13.333
+      },
+      "priority_score": 62,
+      "rank": 1,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹9",
+      "group_ingredients": [
+        "복령",
+        "백복령",
+        "적복령",
+        "저령",
+        "말굽버섯"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹10": {
+      "avg_score": 1.0,
+      "min_value": 0.30826,
+      "max_value": 1.74167,
+      "data_points": 5,
+      "values": [
+        0.95561,
+        0.8323,
+        1.74167,
+        0.95561,
+        0.30826
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.30826,
+        "max_value": 1.74167,
+        "avg_value": 1.0,
+        "std_dev": 0.51,
+        "volatility": 0.535,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 12.1,
+        "trend_strength": "보통",
+        "trend_slope": -0.117
+      },
+      "priority_score": 27,
+      "rank": 2,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹10",
+      "group_ingredients": [
+        "느타리버섯",
+        "천마버섯",
+        "백년초버섯",
+        "목질진흙버섯",
+        "장수버섯"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹11": {
+      "avg_score": 6.5,
+      "min_value": 2.1845,
+      "max_value": 9.52029,
+      "data_points": 5,
+      "values": [
+        9.52029,
+        7.67527,
+        6.4797,
+        6.45018,
+        2.1845
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 2.1845,
+        "max_value": 9.52029,
+        "avg_value": 6.5,
+        "std_dev": 2.7,
+        "volatility": 0.418,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -41.4,
+        "trend_strength": "강함",
+        "trend_slope": -1.59
+      },
+      "priority_score": 22,
+      "rank": 5,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹11",
+      "group_ingredients": [
+        "당귀",
+        "천궁",
+        "감초",
+        "작약",
+        "백출"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹12": {
+      "avg_score": 22.4,
+      "min_value": 7.22295,
+      "max_value": 28.01231,
+      "data_points": 5,
+      "values": [
+        25.8795,
+        28.01231,
+        24.48328,
+        26.39621,
+        7.22295
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 7.22295,
+        "max_value": 28.01231,
+        "avg_value": 22.4,
+        "std_dev": 8.58,
+        "volatility": 0.383,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -28.1,
+        "trend_strength": "강함",
+        "trend_slope": -3.893
+      },
+      "priority_score": 34,
+      "rank": 4,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹12",
+      "group_ingredients": [
+        "산수유",
+        "구기자",
+        "오미자",
+        "백수오",
+        "하수오"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹13": {
+      "avg_score": 5.0,
+      "min_value": 1.62962,
+      "max_value": 6.37037,
+      "data_points": 5,
+      "values": [
+        6.11111,
+        5.33333,
+        6.37037,
+        5.51851,
+        1.62962
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 1.62962,
+        "max_value": 6.37037,
+        "avg_value": 5.0,
+        "std_dev": 1.93,
+        "volatility": 0.386,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -21.3,
+        "trend_strength": "강함",
+        "trend_slope": -0.878
+      },
+      "priority_score": 27,
+      "rank": 3,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹13",
+      "group_ingredients": [
+        "두충",
+        "우슬",
+        "육종용",
+        "쇄양",
+        "음양곽"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹14": {
+      "avg_score": 13.5,
+      "min_value": 4.89929,
+      "max_value": 16.92977,
+      "data_points": 5,
+      "values": [
+        16.43984,
+        16.92977,
+        15.02449,
+        14.31682,
+        4.89929
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 4.89929,
+        "max_value": 16.92977,
+        "avg_value": 13.5,
+        "std_dev": 4.93,
+        "volatility": 0.365,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -31.6,
+        "trend_strength": "강함",
+        "trend_slope": -2.569
+      },
+      "priority_score": 29,
+      "rank": 3,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹14",
+      "group_ingredients": [
+        "파극천",
+        "보골지",
+        "토사자",
+        "숙지황",
+        "생지황"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹15": {
+      "avg_score": 0.4,
+      "min_value": 0.28924,
+      "max_value": 0.57848,
+      "data_points": 5,
+      "values": [
+        0.30852,
+        0.28924,
+        0.57848,
+        0.4435,
+        0.28924
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.28924,
+        "max_value": 0.57848,
+        "avg_value": 0.4,
+        "std_dev": 0.13,
+        "volatility": 0.334,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 46.2,
+        "trend_strength": "강함",
+        "trend_slope": 0.012
+      },
+      "priority_score": 39,
+      "rank": 4,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹15",
+      "group_ingredients": [
+        "맥문동",
+        "천문동",
+        "황정",
+        "옥죽",
+        "지골피"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹16": {
+      "avg_score": 10.6,
+      "min_value": 3.54965,
+      "max_value": 13.03834,
+      "data_points": 5,
+      "values": [
+        13.03834,
+        11.80924,
+        12.20255,
+        12.58603,
+        3.54965
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 3.54965,
+        "max_value": 13.03834,
+        "avg_value": 10.6,
+        "std_dev": 3.99,
+        "volatility": 0.375,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -24.0,
+        "trend_strength": "강함",
+        "trend_slope": -1.82
+      },
+      "priority_score": 29,
+      "rank": 3,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹16",
+      "group_ingredients": [
+        "아사이베리",
+        "고지베리",
+        "마카",
+        "카무카무",
+        "바오밥"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹17": {
+      "avg_score": 85.4,
+      "min_value": 32.35271,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        97.88888,
+        98.79582,
+        98.18611,
+        100,
+        32.35271
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 32.35271,
+        "max_value": 100,
+        "avg_value": 85.4,
+        "std_dev": 29.69,
+        "volatility": 0.347,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -21.9,
+        "trend_strength": "강함",
+        "trend_slope": -12.987
+      },
+      "priority_score": 68,
+      "rank": 1,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹17",
+      "group_ingredients": [
+        "모링가",
+        "카카오닙스",
+        "비폴렌",
+        "로열젤리",
+        "프로폴리스"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹18": {
+      "avg_score": 82.3,
+      "min_value": 29.91279,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        100,
+        95.80695,
+        91.78114,
+        93.89559,
+        29.91279
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 29.91279,
+        "max_value": 100,
+        "avg_value": 82.3,
+        "std_dev": 29.43,
+        "volatility": 0.358,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -26.6,
+        "trend_strength": "강함",
+        "trend_slope": -14.209
+      },
+      "priority_score": 65,
+      "rank": 1,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹18",
+      "group_ingredients": [
+        "스피룰리나",
+        "클로렐라",
+        "밀싹",
+        "보리싹",
+        "케일"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹19": {
+      "avg_score": 38.2,
+      "min_value": 10.85691,
+      "max_value": 54.09503,
+      "data_points": 5,
+      "values": [
+        54.09503,
+        48.28076,
+        41.16014,
+        36.71991,
+        10.85691
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 10.85691,
+        "max_value": 54.09503,
+        "avg_value": 38.2,
+        "std_dev": 16.68,
+        "volatility": 0.436,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -42.2,
+        "trend_strength": "강함",
+        "trend_slope": -9.804
+      },
+      "priority_score": 38,
+      "rank": 2,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹19",
+      "group_ingredients": [
+        "브로콜리싹",
+        "비트",
+        "강황",
+        "생강",
+        "마늘"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹20": {
+      "avg_score": 21.1,
+      "min_value": 5.82747,
+      "max_value": 29.13068,
+      "data_points": 5,
+      "values": [
+        29.13068,
+        25.07494,
+        23.24057,
+        22.39944,
+        5.82747
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 5.82747,
+        "max_value": 29.13068,
+        "avg_value": 21.1,
+        "std_dev": 8.94,
+        "volatility": 0.423,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -36.7,
+        "trend_strength": "강함",
+        "trend_slope": -4.928
+      },
+      "priority_score": 31,
+      "rank": 2,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹20",
+      "group_ingredients": [
+        "양파",
+        "블루베리",
+        "크랜베리",
+        "석류",
+        "망고스틴"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹21": {
+      "avg_score": 20.1,
+      "min_value": 6.1501,
+      "max_value": 25.72245,
+      "data_points": 5,
+      "values": [
+        25.38371,
+        25.72245,
+        23.84884,
+        19.37122,
+        6.1501
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 6.1501,
+        "max_value": 25.72245,
+        "avg_value": 20.1,
+        "std_dev": 8.2,
+        "volatility": 0.408,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -35.6,
+        "trend_strength": "강함",
+        "trend_slope": -4.482
+      },
+      "priority_score": 31,
+      "rank": 4,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹21",
+      "group_ingredients": [
+        "현미",
+        "흑미",
+        "귀리",
+        "퀴노아",
+        "아마씨"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹22": {
+      "avg_score": 57.1,
+      "min_value": 20.12195,
+      "max_value": 72.13055,
+      "data_points": 5,
+      "values": [
+        64.97489,
+        72.13055,
+        59.0746,
+        68.9921,
+        20.12195
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 20.12195,
+        "max_value": 72.13055,
+        "avg_value": 57.1,
+        "std_dev": 21.22,
+        "volatility": 0.372,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -27.9,
+        "trend_strength": "강함",
+        "trend_slope": -9.284
+      },
+      "priority_score": 52,
+      "rank": 2,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹22",
+      "group_ingredients": [
+        "치아씨드",
+        "대마씨",
+        "해바라기씨",
+        "호박씨",
+        "참깨"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹23": {
+      "avg_score": 75.6,
+      "min_value": 26.96846,
+      "max_value": 97.1152,
+      "data_points": 5,
+      "values": [
+        93.66843,
+        97.1152,
+        81.46113,
+        78.59506,
+        26.96846
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 26.96846,
+        "max_value": 97.1152,
+        "avg_value": 75.6,
+        "std_dev": 28.27,
+        "volatility": 0.374,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -34.6,
+        "trend_strength": "강함",
+        "trend_slope": -15.192
+      },
+      "priority_score": 60,
+      "rank": 1,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹23",
+      "group_ingredients": [
+        "들깨",
+        "검은콩",
+        "서리태",
+        "렌틸콩",
+        "병아리콩"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹24": {
+      "avg_score": 69.8,
+      "min_value": 20.70522,
+      "max_value": 91.47125,
+      "data_points": 5,
+      "values": [
+        91.47125,
+        66.1803,
+        84.48844,
+        86.38179,
+        20.70522
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 20.70522,
+        "max_value": 91.47125,
+        "avg_value": 69.8,
+        "std_dev": 29.08,
+        "volatility": 0.416,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -19.0,
+        "trend_strength": "강함",
+        "trend_slope": -12.133
+      },
+      "priority_score": 59,
+      "rank": 1,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹24",
+      "group_ingredients": [
+        "완두콩",
+        "강낭콩",
+        "팥",
+        "녹두",
+        "메밀"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹25": {
+      "avg_score": 19.7,
+      "min_value": 7.47596,
+      "max_value": 24.92788,
+      "data_points": 5,
+      "values": [
+        24.92788,
+        21.79086,
+        23.83413,
+        20.37259,
+        7.47596
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 7.47596,
+        "max_value": 24.92788,
+        "avg_value": 19.7,
+        "std_dev": 7.05,
+        "volatility": 0.358,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -26.2,
+        "trend_strength": "강함",
+        "trend_slope": -3.632
+      },
+      "priority_score": 34,
+      "rank": 4,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹25",
+      "group_ingredients": [
+        "수수",
+        "기장",
+        "조곡물",
+        "율무",
+        "아마란스"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹26": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹26",
+      "group_ingredients": [
+        "미역",
+        "다시마",
+        "김해조",
+        "파래",
+        "톳해조"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹27": {
+      "avg_score": 71.9,
+      "min_value": 23.82097,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        100,
+        71.78365,
+        81.84998,
+        82.29462,
+        23.82097
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 23.82097,
+        "max_value": 100,
+        "avg_value": 71.9,
+        "std_dev": 28.76,
+        "volatility": 0.4,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -27.1,
+        "trend_strength": "강함",
+        "trend_slope": -14.185
+      },
+      "priority_score": 59,
+      "rank": 1,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹27",
+      "group_ingredients": [
+        "매생이",
+        "꼬시래기",
+        "모자반",
+        "청각",
+        "우뭇가사리"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹28": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹28",
+      "group_ingredients": [
+        "감태",
+        "곰피",
+        "불등가사리",
+        "갈래곰보",
+        "개서실"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹29": {
+      "avg_score": 4.7,
+      "min_value": 1.68918,
+      "max_value": 14.52702,
+      "data_points": 5,
+      "values": [
+        14.52702,
+        3.37837,
+        1.68918,
+        2.02702,
+        2.02702
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 1.68918,
+        "max_value": 14.52702,
+        "avg_value": 4.7,
+        "std_dev": 5.52,
+        "volatility": 1.166,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -78.6,
+        "trend_strength": "강함",
+        "trend_slope": -2.635
+      },
+      "priority_score": 2,
+      "rank": 2,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹29",
+      "group_ingredients": [
+        "진두발",
+        "서실",
+        "참도박",
+        "잎파래",
+        "가시파래"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹30": {
+      "avg_score": 77.9,
+      "min_value": 27.56079,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        97.71554,
+        100,
+        85.2616,
+        79.14026,
+        27.56079
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 27.56079,
+        "max_value": 100,
+        "avg_value": 77.9,
+        "std_dev": 29.46,
+        "volatility": 0.378,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -35.3,
+        "trend_strength": "강함",
+        "trend_slope": -16.117
+      },
+      "priority_score": 61,
+      "rank": 1,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹30",
+      "group_ingredients": [
+        "낫토",
+        "청국장",
+        "된장",
+        "고추장",
+        "김치"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹31": {
+      "avg_score": 3.5,
+      "min_value": 1.41719,
+      "max_value": 4.29984,
+      "data_points": 5,
+      "values": [
+        4.29984,
+        3.8596,
+        4.2335,
+        3.68471,
+        1.41719
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 1.41719,
+        "max_value": 4.29984,
+        "avg_value": 3.5,
+        "std_dev": 1.19,
+        "volatility": 0.341,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -23.7,
+        "trend_strength": "강함",
+        "trend_slope": -0.594
+      },
+      "priority_score": 27,
+      "rank": 4,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹31",
+      "group_ingredients": [
+        "콤부차",
+        "템페",
+        "케피어",
+        "미소",
+        "사우어크라우트"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹32": {
+      "avg_score": 47.6,
+      "min_value": 16.88221,
+      "max_value": 58.04228,
+      "data_points": 5,
+      "values": [
+        55.96685,
+        58.04228,
+        52.2032,
+        54.99883,
+        16.88221
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 16.88221,
+        "max_value": 58.04228,
+        "avg_value": 47.6,
+        "std_dev": 17.31,
+        "volatility": 0.364,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -27.4,
+        "trend_strength": "강함",
+        "trend_slope": -8.121
+      },
+      "priority_score": 47,
+      "rank": 2,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹32",
+      "group_ingredients": [
+        "피클",
+        "식초",
+        "막걸리",
+        "요구르트",
+        "치즈"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹33": {
+      "avg_score": 1.9,
+      "min_value": 0.57008,
+      "max_value": 2.41792,
+      "data_points": 4,
+      "values": [
+        2.35895,
+        2.39827,
+        2.41792,
+        0.57008
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 0.57008,
+        "max_value": 2.41792,
+        "avg_value": 1.9,
+        "std_dev": 0.91,
+        "volatility": 0.471,
+        "data_points": 4,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -37.2,
+        "trend_strength": "강함",
+        "trend_slope": -0.535
+      },
+      "priority_score": 19,
+      "rank": 5,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹33",
+      "group_ingredients": [
+        "버터밀크",
+        "크림치즈",
+        "코티지치즈",
+        "리코타치즈",
+        "발효두유"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹34": {
+      "avg_score": 82.4,
+      "min_value": 28.18209,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        100,
+        96.43605,
+        94.9985,
+        92.45283,
+        28.18209
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 28.18209,
+        "max_value": 100,
+        "avg_value": 82.4,
+        "std_dev": 30.44,
+        "volatility": 0.369,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -26.8,
+        "trend_strength": "강함",
+        "trend_slope": -14.762
+      },
+      "priority_score": 65,
+      "rank": 1,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹34",
+      "group_ingredients": [
+        "검은깨",
+        "측백나무잎",
+        "상백피",
+        "자소엽",
+        "어성초"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹35": {
+      "avg_score": 5.6,
+      "min_value": 1.98052,
+      "max_value": 7.08037,
+      "data_points": 5,
+      "values": [
+        6.30467,
+        5.77653,
+        6.71728,
+        7.08037,
+        1.98052
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 1.98052,
+        "max_value": 7.08037,
+        "avg_value": 5.6,
+        "std_dev": 2.07,
+        "volatility": 0.371,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -12.9,
+        "trend_strength": "보통",
+        "trend_slope": -0.734
+      },
+      "priority_score": 29,
+      "rank": 4,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹35",
+      "group_ingredients": [
+        "녹차잎",
+        "로즈마리",
+        "페퍼민트",
+        "계피",
+        "쐐기풀"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹36": {
+      "avg_score": 29.9,
+      "min_value": 9.52254,
+      "max_value": 37.42581,
+      "data_points": 5,
+      "values": [
+        35.39728,
+        37.42581,
+        34.85694,
+        32.48294,
+        9.52254
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 9.52254,
+        "max_value": 37.42581,
+        "avg_value": 29.9,
+        "std_dev": 11.55,
+        "volatility": 0.386,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -29.6,
+        "trend_strength": "강함",
+        "trend_slope": -5.669
+      },
+      "priority_score": 37,
+      "rank": 4,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹36",
+      "group_ingredients": [
+        "아몬드",
+        "호두",
+        "브라질너트",
+        "캐슈넛",
+        "피칸"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹37": {
+      "avg_score": 0.2,
+      "min_value": 0.03161,
+      "max_value": 0.41102,
+      "data_points": 5,
+      "values": [
+        0.14544,
+        0.41102,
+        0.12647,
+        0.26558,
+        0.03161
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.03161,
+        "max_value": 0.41102,
+        "avg_value": 0.2,
+        "std_dev": 0.15,
+        "volatility": 0.746,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -49.2,
+        "trend_strength": "강함",
+        "trend_slope": -0.037
+      },
+      "priority_score": 8,
+      "rank": 5,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹37",
+      "group_ingredients": [
+        "잣",
+        "마카다미아",
+        "헤이즐넛",
+        "피스타치오",
+        "해바라기씨오일"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹38": {
+      "avg_score": 63.2,
+      "min_value": 15.44709,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        100,
+        83.58561,
+        61.72192,
+        55.33485,
+        15.44709
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 15.44709,
+        "max_value": 100,
+        "avg_value": 63.2,
+        "std_dev": 32.07,
+        "volatility": 0.507,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -51.9,
+        "trend_strength": "강함",
+        "trend_slope": -19.736
+      },
+      "priority_score": 46,
+      "rank": 1,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹38",
+      "group_ingredients": [
+        "산조인",
+        "용안육",
+        "대추",
+        "연자육",
+        "백합"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹39": {
+      "avg_score": 21.3,
+      "min_value": 6.74163,
+      "max_value": 28.17058,
+      "data_points": 5,
+      "values": [
+        28.17058,
+        26.34063,
+        22.0071,
+        23.0149,
+        6.74163
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 6.74163,
+        "max_value": 28.17058,
+        "avg_value": 21.3,
+        "std_dev": 8.49,
+        "volatility": 0.399,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -36.7,
+        "trend_strength": "강함",
+        "trend_slope": -4.618
+      },
+      "priority_score": 31,
+      "rank": 4,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹39",
+      "group_ingredients": [
+        "바나나",
+        "체리",
+        "키위",
+        "카모마일",
+        "라벤더"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹40": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹40",
+      "group_ingredients": [
+        "패션플라워",
+        "발레리안",
+        "홉식물",
+        "레몬밤",
+        "목련껍질"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹41": {
+      "avg_score": 65.9,
+      "min_value": 12.85064,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        75.97021,
+        100,
+        75.67232,
+        65.16342,
+        12.85064
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 12.85064,
+        "max_value": 100,
+        "avg_value": 65.9,
+        "std_dev": 32.31,
+        "volatility": 0.49,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -41.8,
+        "trend_strength": "강함",
+        "trend_slope": -16.108
+      },
+      "priority_score": 50,
+      "rank": 1,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹41",
+      "group_ingredients": [
+        "감국",
+        "결명자",
+        "오가피열매",
+        "석창포",
+        "원지"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹42": {
+      "avg_score": 82.4,
+      "min_value": 31.62127,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        97.7006,
+        87.9437,
+        94.64448,
+        100,
+        31.62127
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 31.62127,
+        "max_value": 100,
+        "avg_value": 82.4,
+        "std_dev": 28.74,
+        "volatility": 0.349,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -18.7,
+        "trend_strength": "강함",
+        "trend_slope": -12.01
+      },
+      "priority_score": 67,
+      "rank": 1,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹42",
+      "group_ingredients": [
+        "인삼추출물",
+        "은행잎",
+        "다크초콜릿",
+        "연어",
+        "사과"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹43": {
+      "avg_score": 0.6,
+      "min_value": 0.24661,
+      "max_value": 0.86921,
+      "data_points": 5,
+      "values": [
+        0.58419,
+        0.67313,
+        0.86921,
+        0.84495,
+        0.24661
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.24661,
+        "max_value": 0.86921,
+        "avg_value": 0.6,
+        "std_dev": 0.25,
+        "volatility": 0.391,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 4.0,
+        "trend_strength": "약함",
+        "trend_slope": -0.05
+      },
+      "priority_score": 29,
+      "rank": 5,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹43",
+      "group_ingredients": [
+        "시금치",
+        "토마토",
+        "당근",
+        "셀러리",
+        "로디올라"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹44": {
+      "avg_score": 81.6,
+      "min_value": 26.16076,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        98.97675,
+        100,
+        93.51747,
+        89.41858,
+        26.16076
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 26.16076,
+        "max_value": 100,
+        "avg_value": 81.6,
+        "std_dev": 31.29,
+        "volatility": 0.383,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -29.9,
+        "trend_strength": "강함",
+        "trend_slope": -15.621
+      },
+      "priority_score": 63,
+      "rank": 1,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹44",
+      "group_ingredients": [
+        "바코파",
+        "고투콜라",
+        "라이온스메인버섯",
+        "브로콜리",
+        "아보카도"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹45": {
+      "avg_score": 1.2,
+      "min_value": 0.41103,
+      "max_value": 1.56294,
+      "data_points": 5,
+      "values": [
+        1.56294,
+        1.45807,
+        1.31768,
+        1.34474,
+        0.41103
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.41103,
+        "max_value": 1.56294,
+        "avg_value": 1.2,
+        "std_dev": 0.46,
+        "volatility": 0.379,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -32.2,
+        "trend_strength": "강함",
+        "trend_slope": -0.242
+      },
+      "priority_score": 23,
+      "rank": 4,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹45",
+      "group_ingredients": [
+        "견과류믹스",
+        "올리브오일",
+        "녹차",
+        "커피",
+        "코코아"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹46": {
+      "avg_score": 3.1,
+      "min_value": 0.7399,
+      "max_value": 5.17933,
+      "data_points": 5,
+      "values": [
+        5.17933,
+        4.20742,
+        2.79031,
+        2.40155,
+        0.7399
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.7399,
+        "max_value": 5.17933,
+        "avg_value": 3.1,
+        "std_dev": 1.71,
+        "volatility": 0.558,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -57.9,
+        "trend_strength": "강함",
+        "trend_slope": -1.068
+      },
+      "priority_score": 15,
+      "rank": 5,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹46",
+      "group_ingredients": [
+        "녹용",
+        "굴",
+        "전복",
+        "해삼",
+        "골담초"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹47": {
+      "avg_score": 0.2,
+      "min_value": 0.0409,
+      "max_value": 0.34255,
+      "data_points": 5,
+      "values": [
+        0.20962,
+        0.34255,
+        0.14826,
+        0.13293,
+        0.0409
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.0409,
+        "max_value": 0.34255,
+        "avg_value": 0.2,
+        "std_dev": 0.11,
+        "volatility": 0.638,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -61.1,
+        "trend_strength": "강함",
+        "trend_slope": -0.055
+      },
+      "priority_score": 11,
+      "rank": 5,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹47",
+      "group_ingredients": [
+        "접골목",
+        "속단",
+        "은행",
+        "밤",
+        "석류씨"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹48": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹48",
+      "group_ingredients": [
+        "산약",
+        "오미자열매",
+        "복분자",
+        "오디",
+        "구증구포황정"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹49": {
+      "avg_score": 2.1,
+      "min_value": 1.05442,
+      "max_value": 2.78911,
+      "data_points": 5,
+      "values": [
+        2.04081,
+        2.78911,
+        2.34693,
+        2.48299,
+        1.05442
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 1.05442,
+        "max_value": 2.78911,
+        "avg_value": 2.1,
+        "std_dev": 0.67,
+        "volatility": 0.31,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -18.8,
+        "trend_strength": "강함",
+        "trend_slope": -0.228
+      },
+      "priority_score": 28,
+      "rank": 4,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹49",
+      "group_ingredients": [
+        "백하수오뿌리",
+        "오가피",
+        "골쇄보",
+        "천마",
+        "영각"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    },
+    "건강식품성분_그룹50": {
+      "avg_score": 14.6,
+      "min_value": 3.35032,
+      "max_value": 24.90895,
+      "data_points": 5,
+      "values": [
+        24.90895,
+        16.97013,
+        13.61981,
+        14.34814,
+        3.35032
+      ],
+      "dates": [
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 3.35032,
+        "max_value": 24.90895,
+        "avg_value": 14.6,
+        "std_dev": 7.74,
+        "volatility": 0.529,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -50.1,
+        "trend_strength": "강함",
+        "trend_slope": -4.574
+      },
+      "priority_score": 21,
+      "rank": 4,
+      "expanded_from": "건강식품성분",
+      "expansion_type": "ingredient",
+      "group_name": "건강식품성분_그룹50",
+      "group_ingredients": [
+        "천년건강",
+        "고본",
+        "방풍",
+        "독활",
+        "강활"
+      ],
+      "expansion_method": "config.paths.ingredient_loader"
+    }
+  },
+  "total_groups": 50,
+  "successful_groups": 50,
+  "expansion_type": "ingredient",
+  "expansion_summary": {
+    "total_groups": 50,
+    "successful_groups": 50,
+    "expansion_type": "ingredient",
+    "group_distribution": "structured",
+    "has_data_field": true
+  },
+  "original_keyword": "건강식품성분",
+  "metadata": {
+    "api_module": "naver_datalab",
+    "service_type": "datalab",
+    "collection_method": "ingredient_expansion",
+    "timestamp": 1754463623.8220685,
+    "group_count": 50,
+    "search_time": "2025-08-06T16:00:23.822094",
+    "query_type": "keyword",
+    "keyword": "건강식품성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-06\\20250806_160023_naver_datalab_건강식품성분.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

@@ -1,0 +1,130 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "message": "확산 타입 미감지"
+  },
+  "success": true,
+  "results": {
+    "fashion": {
+      "avg_score": 93.3,
+      "min_value": 82.38213,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        82.38213,
+        90.91811,
+        96.17866,
+        100,
+        98.61042,
+        99.35483,
+        85.70719
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 82.38213,
+        "max_value": 100,
+        "avg_value": 93.3,
+        "std_dev": 7.08,
+        "volatility": 0.076,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 6.8,
+        "trend_strength": "보통",
+        "trend_slope": 1.046,
+        "recent_trend": {
+          "growth": -13.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 86,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "fashion": {
+      "avg_score": 93.3,
+      "min_value": 82.38213,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        82.38213,
+        90.91811,
+        96.17866,
+        100,
+        98.61042,
+        99.35483,
+        85.70719
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 82.38213,
+        "max_value": 100,
+        "avg_value": 93.3,
+        "std_dev": 7.08,
+        "volatility": 0.076,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 6.8,
+        "trend_strength": "보통",
+        "trend_slope": 1.046,
+        "recent_trend": {
+          "growth": -13.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 86,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "fashion",
+      "avg_score": 93.3,
+      "priority_score": 86,
+      "trend_direction": "상승",
+      "stability": "높음"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "fashion"
+    ],
+    "period": "2025-07-06 ~ 2025-08-17",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-17T18:12:24.859473",
+    "search_time": "2025-08-17T18:12:24.859663",
+    "query_type": "keyword",
+    "keyword": "fashion",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-17\\20250817_181224_naver_datalab_fashion.json",
+    "data_type": "datalab"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

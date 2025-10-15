@@ -1,0 +1,276 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "해외배송",
+      "keywords": [
+        "해외배송"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 18.87049
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 22.22338
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 22.19195
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 19.0067
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 20.8927
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 22.91492
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 23.65884
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 22.45389
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 22.70536
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 20.48407
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 20.987
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 21.30134
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 22.20243
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 21.25943
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 22.1186
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 22.90444
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 21.57376
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 21.38516
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 18.84953
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 23.19782
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 22.62154
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 21.94048
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 20.44216
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 20.85079
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 23.78457
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 23.17686
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 21.93
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 22.47485
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 20.87175
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 100
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 28.45766
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 22.45389
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 23.23973
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 22.29673
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 23.6274
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 23.21877
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 23.2502
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 23.05113
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 21.18608
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 16.7435
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 21.14417
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 24.81139
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 25.34576
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 23.47024
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 23.41785
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 24.88474
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 25.79631
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 25.30385
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 26.73931
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 25.33528
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 25.29337
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 23.49119
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 19.15339
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    },
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:13:31.972517",
+    "query_type": "keyword",
+    "keyword": "해외배송",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_해외배송.json",
+    "api_module": "trend",
+    "safe_keyword": "해외배송",
+    "collected_at": "2025-07-29T22:13:31.974042",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

@@ -1,0 +1,3937 @@
+{
+  "expansion_info": {
+    "detected_type": "ingredient",
+    "category": "구매대행",
+    "sub_category": "미국 건강기능식품 구매대행",
+    "total_groups": 40,
+    "agent_info": {
+      "region": "미국",
+      "product_type": "건강기능식품",
+      "direction": "구매대행",
+      "is_reverse": false
+    },
+    "market_analysis": {
+      "popular_brands": [
+        "GNC",
+        "Nature Made",
+        "NOW Foods",
+        "Solgar",
+        "Centrum"
+      ],
+      "market_characteristics": "프리미엄 브랜드, FDA 인증 제품",
+      "price_trend": "현지가 + 수수료 + 배송비"
+    }
+  },
+  "success": true,
+  "results": {
+    "미국건강기능식품구매대행_그룹1": {
+      "avg_score": 15.6,
+      "min_value": 13.2061,
+      "max_value": 21.01664,
+      "data_points": 7,
+      "values": [
+        14.91282,
+        14.47015,
+        13.2061,
+        14.057,
+        14.73329,
+        21.01664,
+        17.013
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 13.2061,
+        "max_value": 21.01664,
+        "avg_value": 15.6,
+        "std_dev": 2.64,
+        "volatility": 0.169,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 17.7,
+        "trend_strength": "강함",
+        "trend_slope": 0.747,
+        "recent_trend": {
+          "growth": -19.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 46,
+      "rank": 17
+    },
+    "미국건강기능식품구매대행_그룹2": {
+      "avg_score": 68.5,
+      "min_value": 58.6061,
+      "max_value": 75.47893,
+      "data_points": 7,
+      "values": [
+        75.47893,
+        71.61055,
+        68.39387,
+        64.95585,
+        69.05294,
+        71.61301,
+        58.6061
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 58.6061,
+        "max_value": 75.47893,
+        "avg_value": 68.5,
+        "std_dev": 5.46,
+        "volatility": 0.08,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -8.0,
+        "trend_strength": "보통",
+        "trend_slope": -1.784,
+        "recent_trend": {
+          "growth": -18.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 70,
+      "rank": 10
+    },
+    "미국건강기능식품구매대행_그룹3": {
+      "avg_score": 92.1,
+      "min_value": 84.13053,
+      "max_value": 98.5097,
+      "data_points": 7,
+      "values": [
+        98.5097,
+        96.17834,
+        93.14364,
+        90.97213,
+        87.74807,
+        94.1175,
+        84.13053
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 84.13053,
+        "max_value": 98.5097,
+        "avg_value": 92.1,
+        "std_dev": 4.94,
+        "volatility": 0.054,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -7.0,
+        "trend_strength": "보통",
+        "trend_slope": -1.881,
+        "recent_trend": {
+          "growth": -10.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 83,
+      "rank": 3
+    },
+    "미국건강기능식품구매대행_그룹4": {
+      "avg_score": 56.8,
+      "min_value": 49.95696,
+      "max_value": 64.34842,
+      "data_points": 7,
+      "values": [
+        51.85303,
+        62.55564,
+        56.21818,
+        55.53697,
+        56.89447,
+        64.34842,
+        49.95696
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 49.95696,
+        "max_value": 64.34842,
+        "avg_value": 56.8,
+        "std_dev": 5.22,
+        "volatility": 0.092,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -0.3,
+        "trend_strength": "약함",
+        "trend_slope": -0.051,
+        "recent_trend": {
+          "growth": -22.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 66,
+      "rank": 11
+    },
+    "미국건강기능식품구매대행_그룹5": {
+      "avg_score": 94.4,
+      "min_value": 84.42072,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        95.26104,
+        96.14637,
+        95.74551,
+        94.25521,
+        94.90445,
+        100,
+        84.42072
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 84.42072,
+        "max_value": 100,
+        "avg_value": 94.4,
+        "std_dev": 4.78,
+        "volatility": 0.051,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -2.4,
+        "trend_strength": "약함",
+        "trend_slope": -0.916,
+        "recent_trend": {
+          "growth": -15.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 85,
+      "rank": 1
+    },
+    "미국건강기능식품구매대행_그룹6": {
+      "avg_score": 94.1,
+      "min_value": 86.77206,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        95.1401,
+        95.88289,
+        96.31116,
+        93.29652,
+        91.17858,
+        100,
+        86.77206
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 86.77206,
+        "max_value": 100,
+        "avg_value": 94.1,
+        "std_dev": 4.22,
+        "volatility": 0.045,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -3.1,
+        "trend_strength": "약함",
+        "trend_slope": -0.786,
+        "recent_trend": {
+          "growth": -13.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 85,
+      "rank": 2
+    },
+    "미국건강기능식품구매대행_그룹7": {
+      "avg_score": 29.7,
+      "min_value": 20.6056,
+      "max_value": 34.50606,
+      "data_points": 7,
+      "values": [
+        29.50062,
+        31.8143,
+        34.50606,
+        33.43872,
+        31.88456,
+        26.19657,
+        20.6056
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 20.6056,
+        "max_value": 34.50606,
+        "avg_value": 29.7,
+        "std_dev": 4.85,
+        "volatility": 0.163,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -12.2,
+        "trend_strength": "보통",
+        "trend_slope": -1.448,
+        "recent_trend": {
+          "growth": -21.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 48,
+      "rank": 15
+    },
+    "미국건강기능식품구매대행_그룹8": {
+      "avg_score": 14.5,
+      "min_value": 12.29109,
+      "max_value": 18.27854,
+      "data_points": 7,
+      "values": [
+        14.60978,
+        13.83186,
+        18.27854,
+        15.37264,
+        13.20953,
+        13.99581,
+        12.29109
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 12.29109,
+        "max_value": 18.27854,
+        "avg_value": 14.5,
+        "std_dev": 1.93,
+        "volatility": 0.133,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -11.9,
+        "trend_strength": "보통",
+        "trend_slope": -0.418,
+        "recent_trend": {
+          "growth": -12.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 41,
+      "rank": 18
+    },
+    "미국건강기능식품구매대행_그룹9": {
+      "avg_score": 5.0,
+      "min_value": 4.04349,
+      "max_value": 5.66457,
+      "data_points": 7,
+      "values": [
+        5.04893,
+        5.66457,
+        5.61606,
+        4.72772,
+        4.73776,
+        5.20953,
+        4.04349
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 4.04349,
+        "max_value": 5.66457,
+        "avg_value": 5.0,
+        "std_dev": 0.57,
+        "volatility": 0.113,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -14.0,
+        "trend_strength": "보통",
+        "trend_slope": -0.172,
+        "recent_trend": {
+          "growth": -22.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 36,
+      "rank": 24
+    },
+    "미국건강기능식품구매대행_그룹10": {
+      "avg_score": 1.3,
+      "min_value": 0.89836,
+      "max_value": 2.12797,
+      "data_points": 7,
+      "values": [
+        1.32998,
+        1.0138,
+        2.12797,
+        1.36511,
+        0.89836,
+        1.4337,
+        1.08908
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.89836,
+        "max_value": 2.12797,
+        "avg_value": 1.3,
+        "std_dev": 0.41,
+        "volatility": 0.308,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -19.7,
+        "trend_strength": "강함",
+        "trend_slope": -0.04,
+        "recent_trend": {
+          "growth": -24.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 27,
+      "rank": 32
+    },
+    "미국건강기능식품구매대행_그룹11": {
+      "avg_score": 85.9,
+      "min_value": 72.12895,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        81.81209,
+        100,
+        77.28777,
+        97.43832,
+        72.12895,
+        86.14329,
+        86.52951
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 72.12895,
+        "max_value": 100,
+        "avg_value": 85.9,
+        "std_dev": 10.11,
+        "volatility": 0.118,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -0.9,
+        "trend_strength": "약함",
+        "trend_slope": -0.669,
+        "recent_trend": {
+          "growth": 0.4,
+          "direction": "보합"
+        }
+      },
+      "priority_score": 79,
+      "rank": 6
+    },
+    "미국건강기능식품구매대행_그룹12": {
+      "avg_score": 20.5,
+      "min_value": 16.24103,
+      "max_value": 22.19988,
+      "data_points": 7,
+      "values": [
+        22.19988,
+        20.79293,
+        20.92693,
+        21.3565,
+        22.19594,
+        20.10719,
+        16.24103
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 16.24103,
+        "max_value": 22.19988,
+        "avg_value": 20.5,
+        "std_dev": 2.04,
+        "volatility": 0.099,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -6.2,
+        "trend_strength": "보통",
+        "trend_slope": -0.642,
+        "recent_trend": {
+          "growth": -19.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 46,
+      "rank": 16
+    },
+    "미국건강기능식품구매대행_그룹13": {
+      "avg_score": 14.2,
+      "min_value": 10.38858,
+      "max_value": 15.92969,
+      "data_points": 7,
+      "values": [
+        15.44888,
+        15.80751,
+        15.20454,
+        12.8202,
+        13.98281,
+        15.92969,
+        10.38858
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 10.38858,
+        "max_value": 15.92969,
+        "avg_value": 14.2,
+        "std_dev": 2.03,
+        "volatility": 0.142,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -14.2,
+        "trend_strength": "보통",
+        "trend_slope": -0.577,
+        "recent_trend": {
+          "growth": -34.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 40,
+      "rank": 19
+    },
+    "미국건강기능식품구매대행_그룹14": {
+      "avg_score": 1.2,
+      "min_value": 0.93402,
+      "max_value": 1.41877,
+      "data_points": 7,
+      "values": [
+        1.3833,
+        1.41877,
+        1.27295,
+        1.17048,
+        1.11137,
+        0.99708,
+        0.93402
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.93402,
+        "max_value": 1.41877,
+        "avg_value": 1.2,
+        "std_dev": 0.19,
+        "volatility": 0.156,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -22.5,
+        "trend_strength": "강함",
+        "trend_slope": -0.084,
+        "recent_trend": {
+          "growth": -6.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 31,
+      "rank": 34
+    },
+    "미국건강기능식품구매대행_그룹15": {
+      "avg_score": 1.6,
+      "min_value": 0.94585,
+      "max_value": 2.34491,
+      "data_points": 7,
+      "values": [
+        1.09955,
+        1.09955,
+        0.94585,
+        1.61188,
+        2.25427,
+        2.34491,
+        1.54488
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.94585,
+        "max_value": 2.34491,
+        "avg_value": 1.6,
+        "std_dev": 0.56,
+        "volatility": 0.362,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 85.0,
+        "trend_strength": "강함",
+        "trend_slope": 0.183,
+        "recent_trend": {
+          "growth": -34.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 40,
+      "rank": 30
+    },
+    "미국건강기능식품구매대행_그룹16": {
+      "avg_score": 0.3,
+      "min_value": 0.12565,
+      "max_value": 0.47406,
+      "data_points": 7,
+      "values": [
+        0.16563,
+        0.23417,
+        0.15992,
+        0.12565,
+        0.47406,
+        0.46264,
+        0.42266
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.12565,
+        "max_value": 0.47406,
+        "avg_value": 0.3,
+        "std_dev": 0.15,
+        "volatility": 0.53,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 99.0,
+        "trend_strength": "강함",
+        "trend_slope": 0.055,
+        "recent_trend": {
+          "growth": -8.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 34,
+      "rank": 37
+    },
+    "미국건강기능식품구매대행_그룹17": {
+      "avg_score": 4.5,
+      "min_value": 4.02101,
+      "max_value": 5.84875,
+      "data_points": 7,
+      "values": [
+        5.84875,
+        4.02101,
+        4.44939,
+        4.4037,
+        4.03244,
+        4.33516,
+        4.41512
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 4.02101,
+        "max_value": 5.84875,
+        "avg_value": 4.5,
+        "std_dev": 0.62,
+        "volatility": 0.138,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -10.0,
+        "trend_strength": "보통",
+        "trend_slope": -0.146,
+        "recent_trend": {
+          "growth": 1.8,
+          "direction": "보합"
+        }
+      },
+      "priority_score": 36,
+      "rank": 26
+    },
+    "미국건강기능식품구매대행_그룹18": {
+      "avg_score": 8.2,
+      "min_value": 7.32236,
+      "max_value": 8.96732,
+      "data_points": 7,
+      "values": [
+        8.24765,
+        8.60749,
+        8.11628,
+        8.96732,
+        8.13913,
+        8.31619,
+        7.32236
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 7.32236,
+        "max_value": 8.96732,
+        "avg_value": 8.2,
+        "std_dev": 0.51,
+        "volatility": 0.061,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -1.7,
+        "trend_strength": "약함",
+        "trend_slope": -0.119,
+        "recent_trend": {
+          "growth": -12.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 42,
+      "rank": 22
+    },
+    "미국건강기능식품구매대행_그룹19": {
+      "avg_score": 73.5,
+      "min_value": 48.77198,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        48.77198,
+        52.19899,
+        100,
+        88.33104,
+        83.3219,
+        70.61343,
+        71.33881
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 48.77198,
+        "max_value": 100,
+        "avg_value": 73.5,
+        "std_dev": 18.69,
+        "volatility": 0.254,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 17.0,
+        "trend_strength": "강함",
+        "trend_slope": 3.138,
+        "recent_trend": {
+          "growth": 1.0,
+          "direction": "보합"
+        }
+      },
+      "priority_score": 73,
+      "rank": 9
+    },
+    "미국건강기능식품구매대행_그룹20": {
+      "avg_score": 12.6,
+      "min_value": 10.37811,
+      "max_value": 20.6477,
+      "data_points": 7,
+      "values": [
+        10.4238,
+        10.37811,
+        11.03495,
+        12.47429,
+        10.65798,
+        20.6477,
+        12.86269
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 10.37811,
+        "max_value": 20.6477,
+        "avg_value": 12.6,
+        "std_dev": 3.67,
+        "volatility": 0.29,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 33.4,
+        "trend_strength": "강함",
+        "trend_slope": 0.981,
+        "recent_trend": {
+          "growth": -37.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 44,
+      "rank": 20
+    },
+    "미국건강기능식품구매대행_그룹21": {
+      "avg_score": 91.7,
+      "min_value": 79.48276,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        88.62451,
+        85.73555,
+        98.28912,
+        96.43926,
+        93.47088,
+        100,
+        79.48276
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 79.48276,
+        "max_value": 100,
+        "avg_value": 91.7,
+        "std_dev": 7.44,
+        "volatility": 0.081,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 1.6,
+        "trend_strength": "약함",
+        "trend_slope": -0.133,
+        "recent_trend": {
+          "growth": -20.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 84,
+      "rank": 5
+    },
+    "미국건강기능식품구매대행_그룹22": {
+      "avg_score": 0.0,
+      "min_value": 0.00827,
+      "max_value": 0.05956,
+      "data_points": 7,
+      "values": [
+        0.02812,
+        0.05956,
+        0.00827,
+        0.0182,
+        0.00827,
+        0.01323,
+        0.04136
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.00827,
+        "max_value": 0.05956,
+        "avg_value": 0.0,
+        "std_dev": 0.02,
+        "volatility": 0.76,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -36.6,
+        "trend_strength": "강함",
+        "trend_slope": -0.002,
+        "recent_trend": {
+          "growth": 212.6,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 10,
+      "rank": 40
+    },
+    "미국건강기능식품구매대행_그룹23": {
+      "avg_score": 1.3,
+      "min_value": 1.09204,
+      "max_value": 1.59008,
+      "data_points": 7,
+      "values": [
+        1.59008,
+        1.24427,
+        1.33031,
+        1.20456,
+        1.31045,
+        1.31541,
+        1.09204
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 1.09204,
+        "max_value": 1.59008,
+        "avg_value": 1.3,
+        "std_dev": 0.15,
+        "volatility": 0.118,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -11.4,
+        "trend_strength": "보통",
+        "trend_slope": -0.049,
+        "recent_trend": {
+          "growth": -17.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 35,
+      "rank": 33
+    },
+    "미국건강기능식품구매대행_그룹24": {
+      "avg_score": 0.6,
+      "min_value": 0.28128,
+      "max_value": 1.24261,
+      "data_points": 7,
+      "values": [
+        1.24261,
+        0.81241,
+        0.37228,
+        0.45336,
+        0.45336,
+        0.36897,
+        0.28128
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.28128,
+        "max_value": 1.24261,
+        "avg_value": 0.6,
+        "std_dev": 0.34,
+        "volatility": 0.601,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -51.9,
+        "trend_strength": "강함",
+        "trend_slope": -0.132,
+        "recent_trend": {
+          "growth": -23.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 12,
+      "rank": 36
+    },
+    "미국건강기능식품구매대행_그룹25": {
+      "avg_score": 0.7,
+      "min_value": 0.31768,
+      "max_value": 1.33692,
+      "data_points": 7,
+      "values": [
+        0.31934,
+        0.31768,
+        0.80083,
+        1.33692,
+        0.71479,
+        0.60558,
+        0.54933
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.31768,
+        "max_value": 1.33692,
+        "avg_value": 0.7,
+        "std_dev": 0.35,
+        "volatility": 0.525,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 67.3,
+        "trend_strength": "강함",
+        "trend_slope": 0.042,
+        "recent_trend": {
+          "growth": -9.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 35,
+      "rank": 35
+    },
+    "미국건강기능식품구매대행_그룹26": {
+      "avg_score": 1.5,
+      "min_value": 1.31555,
+      "max_value": 1.74234,
+      "data_points": 7,
+      "values": [
+        1.37275,
+        1.46515,
+        1.61034,
+        1.59714,
+        1.65874,
+        1.74234,
+        1.31555
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 1.31555,
+        "max_value": 1.74234,
+        "avg_value": 1.5,
+        "std_dev": 0.16,
+        "volatility": 0.102,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 6.5,
+        "trend_strength": "보통",
+        "trend_slope": 0.015,
+        "recent_trend": {
+          "growth": -24.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 39,
+      "rank": 31
+    },
+    "미국건강기능식품구매대행_그룹27": {
+      "avg_score": 51.7,
+      "min_value": 49.10682,
+      "max_value": 56.37539,
+      "data_points": 7,
+      "values": [
+        51.23196,
+        51.18356,
+        51.85234,
+        50.14079,
+        51.71154,
+        56.37539,
+        49.10682
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 49.10682,
+        "max_value": 56.37539,
+        "avg_value": 51.7,
+        "std_dev": 2.29,
+        "volatility": 0.044,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 0.8,
+        "trend_strength": "약함",
+        "trend_slope": 0.138,
+        "recent_trend": {
+          "growth": -12.9,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 65,
+      "rank": 13
+    },
+    "미국건강기능식품구매대행_그룹28": {
+      "avg_score": 0.1,
+      "min_value": 0.04399,
+      "max_value": 0.10119,
+      "data_points": 5,
+      "values": [
+        0.04399,
+        0.07479,
+        0.09239,
+        0.06599,
+        0.10119
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.04399,
+        "max_value": 0.10119,
+        "avg_value": 0.1,
+        "std_dev": 0.02,
+        "volatility": 0.298,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 45.7,
+        "trend_strength": "강함",
+        "trend_slope": 0.011
+      },
+      "priority_score": 40,
+      "rank": 38
+    },
+    "미국건강기능식품구매대행_그룹29": {
+      "avg_score": 91.8,
+      "min_value": 83.27613,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        83.27613,
+        87.94438,
+        93.32101,
+        96.08412,
+        93.24181,
+        100,
+        88.98715
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 83.27613,
+        "max_value": 100,
+        "avg_value": 91.8,
+        "std_dev": 5.56,
+        "volatility": 0.061,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 7.3,
+        "trend_strength": "보통",
+        "trend_slope": 1.47,
+        "recent_trend": {
+          "growth": -11.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 86,
+      "rank": 4
+    },
+    "미국건강기능식품구매대행_그룹30": {
+      "avg_score": 8.5,
+      "min_value": 7.77895,
+      "max_value": 9.1121,
+      "data_points": 7,
+      "values": [
+        8.10894,
+        7.97694,
+        9.04171,
+        8.76011,
+        8.78211,
+        9.1121,
+        7.77895
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 7.77895,
+        "max_value": 9.1121,
+        "avg_value": 8.5,
+        "std_dev": 0.54,
+        "volatility": 0.064,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 2.8,
+        "trend_strength": "약함",
+        "trend_slope": 0.036,
+        "recent_trend": {
+          "growth": -14.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 43,
+      "rank": 21
+    },
+    "미국건강기능식품구매대행_그룹31": {
+      "avg_score": 83.6,
+      "min_value": 72.6899,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        85.5501,
+        100,
+        76.16291,
+        83.51998,
+        72.6899,
+        91.44331,
+        75.55471
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 72.6899,
+        "max_value": 100,
+        "avg_value": 83.6,
+        "std_dev": 9.78,
+        "volatility": 0.117,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -7.4,
+        "trend_strength": "보통",
+        "trend_slope": -1.806,
+        "recent_trend": {
+          "growth": -17.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 77,
+      "rank": 7
+    },
+    "미국건강기능식품구매대행_그룹32": {
+      "avg_score": 51.8,
+      "min_value": 41.68868,
+      "max_value": 68.09278,
+      "data_points": 7,
+      "values": [
+        58.58395,
+        45.17847,
+        44.61641,
+        46.94014,
+        68.09278,
+        57.36756,
+        41.68868
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 41.68868,
+        "max_value": 68.09278,
+        "avg_value": 51.8,
+        "std_dev": 9.69,
+        "volatility": 0.187,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 8.2,
+        "trend_strength": "보통",
+        "trend_slope": -0.101,
+        "recent_trend": {
+          "growth": -27.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 62,
+      "rank": 12
+    },
+    "미국건강기능식품구매대행_그룹33": {
+      "avg_score": 42.9,
+      "min_value": 38.48412,
+      "max_value": 52.62782,
+      "data_points": 7,
+      "values": [
+        38.48412,
+        45.92089,
+        40.51424,
+        39.02101,
+        39.77601,
+        43.95788,
+        52.62782
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 38.48412,
+        "max_value": 52.62782,
+        "avg_value": 42.9,
+        "std_dev": 5.08,
+        "volatility": 0.118,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 5.3,
+        "trend_strength": "보통",
+        "trend_slope": 1.349,
+        "recent_trend": {
+          "growth": 19.7,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 59,
+      "rank": 14
+    },
+    "미국건강기능식품구매대행_그룹34": {
+      "avg_score": 2.7,
+      "min_value": 2.06786,
+      "max_value": 3.09131,
+      "data_points": 7,
+      "values": [
+        3.09131,
+        2.82706,
+        2.98645,
+        2.82286,
+        2.67606,
+        2.73897,
+        2.06786
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 2.06786,
+        "max_value": 3.09131,
+        "avg_value": 2.7,
+        "std_dev": 0.33,
+        "volatility": 0.12,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -13.2,
+        "trend_strength": "보통",
+        "trend_slope": -0.127,
+        "recent_trend": {
+          "growth": -24.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 35,
+      "rank": 27
+    },
+    "미국건강기능식품구매대행_그룹35": {
+      "avg_score": 2.7,
+      "min_value": 2.18531,
+      "max_value": 3.11648,
+      "data_points": 7,
+      "values": [
+        2.58797,
+        2.30275,
+        2.55022,
+        3.11648,
+        2.85222,
+        2.98645,
+        2.18531
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 2.18531,
+        "max_value": 3.11648,
+        "avg_value": 2.7,
+        "std_dev": 0.35,
+        "volatility": 0.131,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 12.3,
+        "trend_strength": "보통",
+        "trend_slope": 0.016,
+        "recent_trend": {
+          "growth": -26.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 40,
+      "rank": 28
+    },
+    "미국건강기능식품구매대행_그룹36": {
+      "avg_score": 0.1,
+      "min_value": 0.05767,
+      "max_value": 0.11534,
+      "data_points": 3,
+      "values": [
+        0.07826,
+        0.11534,
+        0.05767
+      ],
+      "dates": [
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 0.05767,
+        "max_value": 0.11534,
+        "avg_value": 0.1,
+        "std_dev": 0.03,
+        "volatility": 0.349,
+        "data_points": 3,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -26.3,
+        "trend_strength": "강함",
+        "trend_slope": -0.01
+      },
+      "priority_score": 24,
+      "rank": 39
+    },
+    "미국건강기능식품구매대행_그룹37": {
+      "avg_score": 4.6,
+      "min_value": 3.94644,
+      "max_value": 5.30175,
+      "data_points": 7,
+      "values": [
+        3.94644,
+        5.30175,
+        5.23583,
+        4.33779,
+        4.26364,
+        4.84449,
+        4.31307
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 3.94644,
+        "max_value": 5.30175,
+        "avg_value": 4.6,
+        "std_dev": 0.52,
+        "volatility": 0.114,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -8.0,
+        "trend_strength": "보통",
+        "trend_slope": -0.028,
+        "recent_trend": {
+          "growth": -11.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 37,
+      "rank": 25
+    },
+    "미국건강기능식품구매대행_그룹38": {
+      "avg_score": 82.1,
+      "min_value": 69.71369,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        74.07209,
+        69.71369,
+        76.53964,
+        81.70957,
+        78.65293,
+        93.71369,
+        100
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 69.71369,
+        "max_value": 100,
+        "avg_value": 82.1,
+        "std_dev": 10.92,
+        "volatility": 0.133,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 20.5,
+        "trend_strength": "강함",
+        "trend_slope": 4.568,
+        "recent_trend": {
+          "growth": 6.7,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 81,
+      "rank": 8
+    },
+    "미국건강기능식품구매대행_그룹39": {
+      "avg_score": 7.0,
+      "min_value": 6.15447,
+      "max_value": 7.56333,
+      "data_points": 7,
+      "values": [
+        7.56333,
+        6.60762,
+        7.46035,
+        7.36148,
+        6.47167,
+        7.38208,
+        6.15447
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 6.15447,
+        "max_value": 7.56333,
+        "avg_value": 7.0,
+        "std_dev": 0.57,
+        "volatility": 0.082,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -5.1,
+        "trend_strength": "보통",
+        "trend_slope": -0.131,
+        "recent_trend": {
+          "growth": -16.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 40,
+      "rank": 23
+    },
+    "미국건강기능식품구매대행_그룹40": {
+      "avg_score": 2.1,
+      "min_value": 1.9485,
+      "max_value": 2.30278,
+      "data_points": 7,
+      "values": [
+        2.17095,
+        1.9485,
+        2.2657,
+        2.04325,
+        2.07621,
+        2.30278,
+        2.08444
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 1.9485,
+        "max_value": 2.30278,
+        "avg_value": 2.1,
+        "std_dev": 0.13,
+        "volatility": 0.059,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -0.1,
+        "trend_strength": "약함",
+        "trend_slope": 0.009,
+        "recent_trend": {
+          "growth": -9.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 39,
+      "rank": 29
+    }
+  },
+  "search_volume_comparison": {
+    "미국건강기능식품구매대행_그룹1": {
+      "avg_score": 15.6,
+      "min_value": 13.2061,
+      "max_value": 21.01664,
+      "data_points": 7,
+      "values": [
+        14.91282,
+        14.47015,
+        13.2061,
+        14.057,
+        14.73329,
+        21.01664,
+        17.013
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 13.2061,
+        "max_value": 21.01664,
+        "avg_value": 15.6,
+        "std_dev": 2.64,
+        "volatility": 0.169,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 17.7,
+        "trend_strength": "강함",
+        "trend_slope": 0.747,
+        "recent_trend": {
+          "growth": -19.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 46,
+      "rank": 17
+    },
+    "미국건강기능식품구매대행_그룹2": {
+      "avg_score": 68.5,
+      "min_value": 58.6061,
+      "max_value": 75.47893,
+      "data_points": 7,
+      "values": [
+        75.47893,
+        71.61055,
+        68.39387,
+        64.95585,
+        69.05294,
+        71.61301,
+        58.6061
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 58.6061,
+        "max_value": 75.47893,
+        "avg_value": 68.5,
+        "std_dev": 5.46,
+        "volatility": 0.08,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -8.0,
+        "trend_strength": "보통",
+        "trend_slope": -1.784,
+        "recent_trend": {
+          "growth": -18.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 70,
+      "rank": 10
+    },
+    "미국건강기능식품구매대행_그룹3": {
+      "avg_score": 92.1,
+      "min_value": 84.13053,
+      "max_value": 98.5097,
+      "data_points": 7,
+      "values": [
+        98.5097,
+        96.17834,
+        93.14364,
+        90.97213,
+        87.74807,
+        94.1175,
+        84.13053
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 84.13053,
+        "max_value": 98.5097,
+        "avg_value": 92.1,
+        "std_dev": 4.94,
+        "volatility": 0.054,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -7.0,
+        "trend_strength": "보통",
+        "trend_slope": -1.881,
+        "recent_trend": {
+          "growth": -10.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 83,
+      "rank": 3
+    },
+    "미국건강기능식품구매대행_그룹4": {
+      "avg_score": 56.8,
+      "min_value": 49.95696,
+      "max_value": 64.34842,
+      "data_points": 7,
+      "values": [
+        51.85303,
+        62.55564,
+        56.21818,
+        55.53697,
+        56.89447,
+        64.34842,
+        49.95696
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 49.95696,
+        "max_value": 64.34842,
+        "avg_value": 56.8,
+        "std_dev": 5.22,
+        "volatility": 0.092,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -0.3,
+        "trend_strength": "약함",
+        "trend_slope": -0.051,
+        "recent_trend": {
+          "growth": -22.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 66,
+      "rank": 11
+    },
+    "미국건강기능식품구매대행_그룹5": {
+      "avg_score": 94.4,
+      "min_value": 84.42072,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        95.26104,
+        96.14637,
+        95.74551,
+        94.25521,
+        94.90445,
+        100,
+        84.42072
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 84.42072,
+        "max_value": 100,
+        "avg_value": 94.4,
+        "std_dev": 4.78,
+        "volatility": 0.051,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -2.4,
+        "trend_strength": "약함",
+        "trend_slope": -0.916,
+        "recent_trend": {
+          "growth": -15.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 85,
+      "rank": 1
+    },
+    "미국건강기능식품구매대행_그룹6": {
+      "avg_score": 94.1,
+      "min_value": 86.77206,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        95.1401,
+        95.88289,
+        96.31116,
+        93.29652,
+        91.17858,
+        100,
+        86.77206
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 86.77206,
+        "max_value": 100,
+        "avg_value": 94.1,
+        "std_dev": 4.22,
+        "volatility": 0.045,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -3.1,
+        "trend_strength": "약함",
+        "trend_slope": -0.786,
+        "recent_trend": {
+          "growth": -13.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 85,
+      "rank": 2
+    },
+    "미국건강기능식품구매대행_그룹7": {
+      "avg_score": 29.7,
+      "min_value": 20.6056,
+      "max_value": 34.50606,
+      "data_points": 7,
+      "values": [
+        29.50062,
+        31.8143,
+        34.50606,
+        33.43872,
+        31.88456,
+        26.19657,
+        20.6056
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 20.6056,
+        "max_value": 34.50606,
+        "avg_value": 29.7,
+        "std_dev": 4.85,
+        "volatility": 0.163,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -12.2,
+        "trend_strength": "보통",
+        "trend_slope": -1.448,
+        "recent_trend": {
+          "growth": -21.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 48,
+      "rank": 15
+    },
+    "미국건강기능식품구매대행_그룹8": {
+      "avg_score": 14.5,
+      "min_value": 12.29109,
+      "max_value": 18.27854,
+      "data_points": 7,
+      "values": [
+        14.60978,
+        13.83186,
+        18.27854,
+        15.37264,
+        13.20953,
+        13.99581,
+        12.29109
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 12.29109,
+        "max_value": 18.27854,
+        "avg_value": 14.5,
+        "std_dev": 1.93,
+        "volatility": 0.133,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -11.9,
+        "trend_strength": "보통",
+        "trend_slope": -0.418,
+        "recent_trend": {
+          "growth": -12.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 41,
+      "rank": 18
+    },
+    "미국건강기능식품구매대행_그룹9": {
+      "avg_score": 5.0,
+      "min_value": 4.04349,
+      "max_value": 5.66457,
+      "data_points": 7,
+      "values": [
+        5.04893,
+        5.66457,
+        5.61606,
+        4.72772,
+        4.73776,
+        5.20953,
+        4.04349
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 4.04349,
+        "max_value": 5.66457,
+        "avg_value": 5.0,
+        "std_dev": 0.57,
+        "volatility": 0.113,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -14.0,
+        "trend_strength": "보통",
+        "trend_slope": -0.172,
+        "recent_trend": {
+          "growth": -22.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 36,
+      "rank": 24
+    },
+    "미국건강기능식품구매대행_그룹10": {
+      "avg_score": 1.3,
+      "min_value": 0.89836,
+      "max_value": 2.12797,
+      "data_points": 7,
+      "values": [
+        1.32998,
+        1.0138,
+        2.12797,
+        1.36511,
+        0.89836,
+        1.4337,
+        1.08908
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.89836,
+        "max_value": 2.12797,
+        "avg_value": 1.3,
+        "std_dev": 0.41,
+        "volatility": 0.308,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -19.7,
+        "trend_strength": "강함",
+        "trend_slope": -0.04,
+        "recent_trend": {
+          "growth": -24.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 27,
+      "rank": 32
+    },
+    "미국건강기능식품구매대행_그룹11": {
+      "avg_score": 85.9,
+      "min_value": 72.12895,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        81.81209,
+        100,
+        77.28777,
+        97.43832,
+        72.12895,
+        86.14329,
+        86.52951
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 72.12895,
+        "max_value": 100,
+        "avg_value": 85.9,
+        "std_dev": 10.11,
+        "volatility": 0.118,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -0.9,
+        "trend_strength": "약함",
+        "trend_slope": -0.669,
+        "recent_trend": {
+          "growth": 0.4,
+          "direction": "보합"
+        }
+      },
+      "priority_score": 79,
+      "rank": 6
+    },
+    "미국건강기능식품구매대행_그룹12": {
+      "avg_score": 20.5,
+      "min_value": 16.24103,
+      "max_value": 22.19988,
+      "data_points": 7,
+      "values": [
+        22.19988,
+        20.79293,
+        20.92693,
+        21.3565,
+        22.19594,
+        20.10719,
+        16.24103
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 16.24103,
+        "max_value": 22.19988,
+        "avg_value": 20.5,
+        "std_dev": 2.04,
+        "volatility": 0.099,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -6.2,
+        "trend_strength": "보통",
+        "trend_slope": -0.642,
+        "recent_trend": {
+          "growth": -19.2,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 46,
+      "rank": 16
+    },
+    "미국건강기능식품구매대행_그룹13": {
+      "avg_score": 14.2,
+      "min_value": 10.38858,
+      "max_value": 15.92969,
+      "data_points": 7,
+      "values": [
+        15.44888,
+        15.80751,
+        15.20454,
+        12.8202,
+        13.98281,
+        15.92969,
+        10.38858
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 10.38858,
+        "max_value": 15.92969,
+        "avg_value": 14.2,
+        "std_dev": 2.03,
+        "volatility": 0.142,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -14.2,
+        "trend_strength": "보통",
+        "trend_slope": -0.577,
+        "recent_trend": {
+          "growth": -34.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 40,
+      "rank": 19
+    },
+    "미국건강기능식품구매대행_그룹14": {
+      "avg_score": 1.2,
+      "min_value": 0.93402,
+      "max_value": 1.41877,
+      "data_points": 7,
+      "values": [
+        1.3833,
+        1.41877,
+        1.27295,
+        1.17048,
+        1.11137,
+        0.99708,
+        0.93402
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.93402,
+        "max_value": 1.41877,
+        "avg_value": 1.2,
+        "std_dev": 0.19,
+        "volatility": 0.156,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -22.5,
+        "trend_strength": "강함",
+        "trend_slope": -0.084,
+        "recent_trend": {
+          "growth": -6.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 31,
+      "rank": 34
+    },
+    "미국건강기능식품구매대행_그룹15": {
+      "avg_score": 1.6,
+      "min_value": 0.94585,
+      "max_value": 2.34491,
+      "data_points": 7,
+      "values": [
+        1.09955,
+        1.09955,
+        0.94585,
+        1.61188,
+        2.25427,
+        2.34491,
+        1.54488
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.94585,
+        "max_value": 2.34491,
+        "avg_value": 1.6,
+        "std_dev": 0.56,
+        "volatility": 0.362,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 85.0,
+        "trend_strength": "강함",
+        "trend_slope": 0.183,
+        "recent_trend": {
+          "growth": -34.1,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 40,
+      "rank": 30
+    },
+    "미국건강기능식품구매대행_그룹16": {
+      "avg_score": 0.3,
+      "min_value": 0.12565,
+      "max_value": 0.47406,
+      "data_points": 7,
+      "values": [
+        0.16563,
+        0.23417,
+        0.15992,
+        0.12565,
+        0.47406,
+        0.46264,
+        0.42266
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.12565,
+        "max_value": 0.47406,
+        "avg_value": 0.3,
+        "std_dev": 0.15,
+        "volatility": 0.53,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 99.0,
+        "trend_strength": "강함",
+        "trend_slope": 0.055,
+        "recent_trend": {
+          "growth": -8.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 34,
+      "rank": 37
+    },
+    "미국건강기능식품구매대행_그룹17": {
+      "avg_score": 4.5,
+      "min_value": 4.02101,
+      "max_value": 5.84875,
+      "data_points": 7,
+      "values": [
+        5.84875,
+        4.02101,
+        4.44939,
+        4.4037,
+        4.03244,
+        4.33516,
+        4.41512
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 4.02101,
+        "max_value": 5.84875,
+        "avg_value": 4.5,
+        "std_dev": 0.62,
+        "volatility": 0.138,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -10.0,
+        "trend_strength": "보통",
+        "trend_slope": -0.146,
+        "recent_trend": {
+          "growth": 1.8,
+          "direction": "보합"
+        }
+      },
+      "priority_score": 36,
+      "rank": 26
+    },
+    "미국건강기능식품구매대행_그룹18": {
+      "avg_score": 8.2,
+      "min_value": 7.32236,
+      "max_value": 8.96732,
+      "data_points": 7,
+      "values": [
+        8.24765,
+        8.60749,
+        8.11628,
+        8.96732,
+        8.13913,
+        8.31619,
+        7.32236
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 7.32236,
+        "max_value": 8.96732,
+        "avg_value": 8.2,
+        "std_dev": 0.51,
+        "volatility": 0.061,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -1.7,
+        "trend_strength": "약함",
+        "trend_slope": -0.119,
+        "recent_trend": {
+          "growth": -12.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 42,
+      "rank": 22
+    },
+    "미국건강기능식품구매대행_그룹19": {
+      "avg_score": 73.5,
+      "min_value": 48.77198,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        48.77198,
+        52.19899,
+        100,
+        88.33104,
+        83.3219,
+        70.61343,
+        71.33881
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 48.77198,
+        "max_value": 100,
+        "avg_value": 73.5,
+        "std_dev": 18.69,
+        "volatility": 0.254,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 17.0,
+        "trend_strength": "강함",
+        "trend_slope": 3.138,
+        "recent_trend": {
+          "growth": 1.0,
+          "direction": "보합"
+        }
+      },
+      "priority_score": 73,
+      "rank": 9
+    },
+    "미국건강기능식품구매대행_그룹20": {
+      "avg_score": 12.6,
+      "min_value": 10.37811,
+      "max_value": 20.6477,
+      "data_points": 7,
+      "values": [
+        10.4238,
+        10.37811,
+        11.03495,
+        12.47429,
+        10.65798,
+        20.6477,
+        12.86269
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 10.37811,
+        "max_value": 20.6477,
+        "avg_value": 12.6,
+        "std_dev": 3.67,
+        "volatility": 0.29,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 33.4,
+        "trend_strength": "강함",
+        "trend_slope": 0.981,
+        "recent_trend": {
+          "growth": -37.7,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 44,
+      "rank": 20
+    },
+    "미국건강기능식품구매대행_그룹21": {
+      "avg_score": 91.7,
+      "min_value": 79.48276,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        88.62451,
+        85.73555,
+        98.28912,
+        96.43926,
+        93.47088,
+        100,
+        79.48276
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 79.48276,
+        "max_value": 100,
+        "avg_value": 91.7,
+        "std_dev": 7.44,
+        "volatility": 0.081,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 1.6,
+        "trend_strength": "약함",
+        "trend_slope": -0.133,
+        "recent_trend": {
+          "growth": -20.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 84,
+      "rank": 5
+    },
+    "미국건강기능식품구매대행_그룹22": {
+      "avg_score": 0.0,
+      "min_value": 0.00827,
+      "max_value": 0.05956,
+      "data_points": 7,
+      "values": [
+        0.02812,
+        0.05956,
+        0.00827,
+        0.0182,
+        0.00827,
+        0.01323,
+        0.04136
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.00827,
+        "max_value": 0.05956,
+        "avg_value": 0.0,
+        "std_dev": 0.02,
+        "volatility": 0.76,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -36.6,
+        "trend_strength": "강함",
+        "trend_slope": -0.002,
+        "recent_trend": {
+          "growth": 212.6,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 10,
+      "rank": 40
+    },
+    "미국건강기능식품구매대행_그룹23": {
+      "avg_score": 1.3,
+      "min_value": 1.09204,
+      "max_value": 1.59008,
+      "data_points": 7,
+      "values": [
+        1.59008,
+        1.24427,
+        1.33031,
+        1.20456,
+        1.31045,
+        1.31541,
+        1.09204
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 1.09204,
+        "max_value": 1.59008,
+        "avg_value": 1.3,
+        "std_dev": 0.15,
+        "volatility": 0.118,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -11.4,
+        "trend_strength": "보통",
+        "trend_slope": -0.049,
+        "recent_trend": {
+          "growth": -17.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 35,
+      "rank": 33
+    },
+    "미국건강기능식품구매대행_그룹24": {
+      "avg_score": 0.6,
+      "min_value": 0.28128,
+      "max_value": 1.24261,
+      "data_points": 7,
+      "values": [
+        1.24261,
+        0.81241,
+        0.37228,
+        0.45336,
+        0.45336,
+        0.36897,
+        0.28128
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.28128,
+        "max_value": 1.24261,
+        "avg_value": 0.6,
+        "std_dev": 0.34,
+        "volatility": 0.601,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -51.9,
+        "trend_strength": "강함",
+        "trend_slope": -0.132,
+        "recent_trend": {
+          "growth": -23.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 12,
+      "rank": 36
+    },
+    "미국건강기능식품구매대행_그룹25": {
+      "avg_score": 0.7,
+      "min_value": 0.31768,
+      "max_value": 1.33692,
+      "data_points": 7,
+      "values": [
+        0.31934,
+        0.31768,
+        0.80083,
+        1.33692,
+        0.71479,
+        0.60558,
+        0.54933
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.31768,
+        "max_value": 1.33692,
+        "avg_value": 0.7,
+        "std_dev": 0.35,
+        "volatility": 0.525,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 67.3,
+        "trend_strength": "강함",
+        "trend_slope": 0.042,
+        "recent_trend": {
+          "growth": -9.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 35,
+      "rank": 35
+    },
+    "미국건강기능식품구매대행_그룹26": {
+      "avg_score": 1.5,
+      "min_value": 1.31555,
+      "max_value": 1.74234,
+      "data_points": 7,
+      "values": [
+        1.37275,
+        1.46515,
+        1.61034,
+        1.59714,
+        1.65874,
+        1.74234,
+        1.31555
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 1.31555,
+        "max_value": 1.74234,
+        "avg_value": 1.5,
+        "std_dev": 0.16,
+        "volatility": 0.102,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 6.5,
+        "trend_strength": "보통",
+        "trend_slope": 0.015,
+        "recent_trend": {
+          "growth": -24.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 39,
+      "rank": 31
+    },
+    "미국건강기능식품구매대행_그룹27": {
+      "avg_score": 51.7,
+      "min_value": 49.10682,
+      "max_value": 56.37539,
+      "data_points": 7,
+      "values": [
+        51.23196,
+        51.18356,
+        51.85234,
+        50.14079,
+        51.71154,
+        56.37539,
+        49.10682
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 49.10682,
+        "max_value": 56.37539,
+        "avg_value": 51.7,
+        "std_dev": 2.29,
+        "volatility": 0.044,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 0.8,
+        "trend_strength": "약함",
+        "trend_slope": 0.138,
+        "recent_trend": {
+          "growth": -12.9,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 65,
+      "rank": 13
+    },
+    "미국건강기능식품구매대행_그룹28": {
+      "avg_score": 0.1,
+      "min_value": 0.04399,
+      "max_value": 0.10119,
+      "data_points": 5,
+      "values": [
+        0.04399,
+        0.07479,
+        0.09239,
+        0.06599,
+        0.10119
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.04399,
+        "max_value": 0.10119,
+        "avg_value": 0.1,
+        "std_dev": 0.02,
+        "volatility": 0.298,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 45.7,
+        "trend_strength": "강함",
+        "trend_slope": 0.011
+      },
+      "priority_score": 40,
+      "rank": 38
+    },
+    "미국건강기능식품구매대행_그룹29": {
+      "avg_score": 91.8,
+      "min_value": 83.27613,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        83.27613,
+        87.94438,
+        93.32101,
+        96.08412,
+        93.24181,
+        100,
+        88.98715
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 83.27613,
+        "max_value": 100,
+        "avg_value": 91.8,
+        "std_dev": 5.56,
+        "volatility": 0.061,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 7.3,
+        "trend_strength": "보통",
+        "trend_slope": 1.47,
+        "recent_trend": {
+          "growth": -11.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 86,
+      "rank": 4
+    },
+    "미국건강기능식품구매대행_그룹30": {
+      "avg_score": 8.5,
+      "min_value": 7.77895,
+      "max_value": 9.1121,
+      "data_points": 7,
+      "values": [
+        8.10894,
+        7.97694,
+        9.04171,
+        8.76011,
+        8.78211,
+        9.1121,
+        7.77895
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 7.77895,
+        "max_value": 9.1121,
+        "avg_value": 8.5,
+        "std_dev": 0.54,
+        "volatility": 0.064,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 2.8,
+        "trend_strength": "약함",
+        "trend_slope": 0.036,
+        "recent_trend": {
+          "growth": -14.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 43,
+      "rank": 21
+    },
+    "미국건강기능식품구매대행_그룹31": {
+      "avg_score": 83.6,
+      "min_value": 72.6899,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        85.5501,
+        100,
+        76.16291,
+        83.51998,
+        72.6899,
+        91.44331,
+        75.55471
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 72.6899,
+        "max_value": 100,
+        "avg_value": 83.6,
+        "std_dev": 9.78,
+        "volatility": 0.117,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -7.4,
+        "trend_strength": "보통",
+        "trend_slope": -1.806,
+        "recent_trend": {
+          "growth": -17.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 77,
+      "rank": 7
+    },
+    "미국건강기능식품구매대행_그룹32": {
+      "avg_score": 51.8,
+      "min_value": 41.68868,
+      "max_value": 68.09278,
+      "data_points": 7,
+      "values": [
+        58.58395,
+        45.17847,
+        44.61641,
+        46.94014,
+        68.09278,
+        57.36756,
+        41.68868
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 41.68868,
+        "max_value": 68.09278,
+        "avg_value": 51.8,
+        "std_dev": 9.69,
+        "volatility": 0.187,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 8.2,
+        "trend_strength": "보통",
+        "trend_slope": -0.101,
+        "recent_trend": {
+          "growth": -27.3,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 62,
+      "rank": 12
+    },
+    "미국건강기능식품구매대행_그룹33": {
+      "avg_score": 42.9,
+      "min_value": 38.48412,
+      "max_value": 52.62782,
+      "data_points": 7,
+      "values": [
+        38.48412,
+        45.92089,
+        40.51424,
+        39.02101,
+        39.77601,
+        43.95788,
+        52.62782
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 38.48412,
+        "max_value": 52.62782,
+        "avg_value": 42.9,
+        "std_dev": 5.08,
+        "volatility": 0.118,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 5.3,
+        "trend_strength": "보통",
+        "trend_slope": 1.349,
+        "recent_trend": {
+          "growth": 19.7,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 59,
+      "rank": 14
+    },
+    "미국건강기능식품구매대행_그룹34": {
+      "avg_score": 2.7,
+      "min_value": 2.06786,
+      "max_value": 3.09131,
+      "data_points": 7,
+      "values": [
+        3.09131,
+        2.82706,
+        2.98645,
+        2.82286,
+        2.67606,
+        2.73897,
+        2.06786
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 2.06786,
+        "max_value": 3.09131,
+        "avg_value": 2.7,
+        "std_dev": 0.33,
+        "volatility": 0.12,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -13.2,
+        "trend_strength": "보통",
+        "trend_slope": -0.127,
+        "recent_trend": {
+          "growth": -24.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 35,
+      "rank": 27
+    },
+    "미국건강기능식품구매대행_그룹35": {
+      "avg_score": 2.7,
+      "min_value": 2.18531,
+      "max_value": 3.11648,
+      "data_points": 7,
+      "values": [
+        2.58797,
+        2.30275,
+        2.55022,
+        3.11648,
+        2.85222,
+        2.98645,
+        2.18531
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 2.18531,
+        "max_value": 3.11648,
+        "avg_value": 2.7,
+        "std_dev": 0.35,
+        "volatility": 0.131,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 12.3,
+        "trend_strength": "보통",
+        "trend_slope": 0.016,
+        "recent_trend": {
+          "growth": -26.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 40,
+      "rank": 28
+    },
+    "미국건강기능식품구매대행_그룹36": {
+      "avg_score": 0.1,
+      "min_value": 0.05767,
+      "max_value": 0.11534,
+      "data_points": 3,
+      "values": [
+        0.07826,
+        0.11534,
+        0.05767
+      ],
+      "dates": [
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 0.05767,
+        "max_value": 0.11534,
+        "avg_value": 0.1,
+        "std_dev": 0.03,
+        "volatility": 0.349,
+        "data_points": 3,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -26.3,
+        "trend_strength": "강함",
+        "trend_slope": -0.01
+      },
+      "priority_score": 24,
+      "rank": 39
+    },
+    "미국건강기능식품구매대행_그룹37": {
+      "avg_score": 4.6,
+      "min_value": 3.94644,
+      "max_value": 5.30175,
+      "data_points": 7,
+      "values": [
+        3.94644,
+        5.30175,
+        5.23583,
+        4.33779,
+        4.26364,
+        4.84449,
+        4.31307
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 3.94644,
+        "max_value": 5.30175,
+        "avg_value": 4.6,
+        "std_dev": 0.52,
+        "volatility": 0.114,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -8.0,
+        "trend_strength": "보통",
+        "trend_slope": -0.028,
+        "recent_trend": {
+          "growth": -11.0,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 37,
+      "rank": 25
+    },
+    "미국건강기능식품구매대행_그룹38": {
+      "avg_score": 82.1,
+      "min_value": 69.71369,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        74.07209,
+        69.71369,
+        76.53964,
+        81.70957,
+        78.65293,
+        93.71369,
+        100
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 69.71369,
+        "max_value": 100,
+        "avg_value": 82.1,
+        "std_dev": 10.92,
+        "volatility": 0.133,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 20.5,
+        "trend_strength": "강함",
+        "trend_slope": 4.568,
+        "recent_trend": {
+          "growth": 6.7,
+          "direction": "상승"
+        }
+      },
+      "priority_score": 81,
+      "rank": 8
+    },
+    "미국건강기능식품구매대행_그룹39": {
+      "avg_score": 7.0,
+      "min_value": 6.15447,
+      "max_value": 7.56333,
+      "data_points": 7,
+      "values": [
+        7.56333,
+        6.60762,
+        7.46035,
+        7.36148,
+        6.47167,
+        7.38208,
+        6.15447
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 6.15447,
+        "max_value": 7.56333,
+        "avg_value": 7.0,
+        "std_dev": 0.57,
+        "volatility": 0.082,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -5.1,
+        "trend_strength": "보통",
+        "trend_slope": -0.131,
+        "recent_trend": {
+          "growth": -16.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 40,
+      "rank": 23
+    },
+    "미국건강기능식품구매대행_그룹40": {
+      "avg_score": 2.1,
+      "min_value": 1.9485,
+      "max_value": 2.30278,
+      "data_points": 7,
+      "values": [
+        2.17095,
+        1.9485,
+        2.2657,
+        2.04325,
+        2.07621,
+        2.30278,
+        2.08444
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 1.9485,
+        "max_value": 2.30278,
+        "avg_value": 2.1,
+        "std_dev": 0.13,
+        "volatility": 0.059,
+        "data_points": 7,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -0.1,
+        "trend_strength": "약함",
+        "trend_slope": 0.009,
+        "recent_trend": {
+          "growth": -9.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 39,
+      "rank": 29
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "미국건강기능식품구매대행_그룹5",
+      "avg_score": 94.4,
+      "priority_score": 85,
+      "trend_direction": "보합",
+      "stability": "높음"
+    },
+    {
+      "rank": 2,
+      "keyword": "미국건강기능식품구매대행_그룹6",
+      "avg_score": 94.1,
+      "priority_score": 85,
+      "trend_direction": "보합",
+      "stability": "높음"
+    },
+    {
+      "rank": 3,
+      "keyword": "미국건강기능식품구매대행_그룹3",
+      "avg_score": 92.1,
+      "priority_score": 83,
+      "trend_direction": "하락",
+      "stability": "높음"
+    },
+    {
+      "rank": 4,
+      "keyword": "미국건강기능식품구매대행_그룹29",
+      "avg_score": 91.8,
+      "priority_score": 86,
+      "trend_direction": "상승",
+      "stability": "높음"
+    },
+    {
+      "rank": 5,
+      "keyword": "미국건강기능식품구매대행_그룹21",
+      "avg_score": 91.7,
+      "priority_score": 84,
+      "trend_direction": "보합",
+      "stability": "높음"
+    },
+    {
+      "rank": 6,
+      "keyword": "미국건강기능식품구매대행_그룹11",
+      "avg_score": 85.9,
+      "priority_score": 79,
+      "trend_direction": "보합",
+      "stability": "보통"
+    },
+    {
+      "rank": 7,
+      "keyword": "미국건강기능식품구매대행_그룹31",
+      "avg_score": 83.6,
+      "priority_score": 77,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 8,
+      "keyword": "미국건강기능식품구매대행_그룹38",
+      "avg_score": 82.1,
+      "priority_score": 81,
+      "trend_direction": "상승",
+      "stability": "보통"
+    },
+    {
+      "rank": 9,
+      "keyword": "미국건강기능식품구매대행_그룹19",
+      "avg_score": 73.5,
+      "priority_score": 73,
+      "trend_direction": "상승",
+      "stability": "낮음"
+    },
+    {
+      "rank": 10,
+      "keyword": "미국건강기능식품구매대행_그룹2",
+      "avg_score": 68.5,
+      "priority_score": 70,
+      "trend_direction": "하락",
+      "stability": "높음"
+    },
+    {
+      "rank": 11,
+      "keyword": "미국건강기능식품구매대행_그룹4",
+      "avg_score": 56.8,
+      "priority_score": 66,
+      "trend_direction": "보합",
+      "stability": "높음"
+    },
+    {
+      "rank": 12,
+      "keyword": "미국건강기능식품구매대행_그룹32",
+      "avg_score": 51.8,
+      "priority_score": 62,
+      "trend_direction": "상승",
+      "stability": "보통"
+    },
+    {
+      "rank": 13,
+      "keyword": "미국건강기능식품구매대행_그룹27",
+      "avg_score": 51.7,
+      "priority_score": 65,
+      "trend_direction": "보합",
+      "stability": "높음"
+    },
+    {
+      "rank": 14,
+      "keyword": "미국건강기능식품구매대행_그룹33",
+      "avg_score": 42.9,
+      "priority_score": 59,
+      "trend_direction": "상승",
+      "stability": "보통"
+    },
+    {
+      "rank": 15,
+      "keyword": "미국건강기능식품구매대행_그룹7",
+      "avg_score": 29.7,
+      "priority_score": 48,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 16,
+      "keyword": "미국건강기능식품구매대행_그룹12",
+      "avg_score": 20.5,
+      "priority_score": 46,
+      "trend_direction": "하락",
+      "stability": "높음"
+    },
+    {
+      "rank": 17,
+      "keyword": "미국건강기능식품구매대행_그룹1",
+      "avg_score": 15.6,
+      "priority_score": 46,
+      "trend_direction": "상승",
+      "stability": "보통"
+    },
+    {
+      "rank": 18,
+      "keyword": "미국건강기능식품구매대행_그룹8",
+      "avg_score": 14.5,
+      "priority_score": 41,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 19,
+      "keyword": "미국건강기능식품구매대행_그룹13",
+      "avg_score": 14.2,
+      "priority_score": 40,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 20,
+      "keyword": "미국건강기능식품구매대행_그룹20",
+      "avg_score": 12.6,
+      "priority_score": 44,
+      "trend_direction": "상승",
+      "stability": "낮음"
+    },
+    {
+      "rank": 21,
+      "keyword": "미국건강기능식품구매대행_그룹30",
+      "avg_score": 8.5,
+      "priority_score": 43,
+      "trend_direction": "보합",
+      "stability": "높음"
+    },
+    {
+      "rank": 22,
+      "keyword": "미국건강기능식품구매대행_그룹18",
+      "avg_score": 8.2,
+      "priority_score": 42,
+      "trend_direction": "보합",
+      "stability": "높음"
+    },
+    {
+      "rank": 23,
+      "keyword": "미국건강기능식품구매대행_그룹39",
+      "avg_score": 7.0,
+      "priority_score": 40,
+      "trend_direction": "하락",
+      "stability": "높음"
+    },
+    {
+      "rank": 24,
+      "keyword": "미국건강기능식품구매대행_그룹9",
+      "avg_score": 5.0,
+      "priority_score": 36,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 25,
+      "keyword": "미국건강기능식품구매대행_그룹37",
+      "avg_score": 4.6,
+      "priority_score": 37,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 26,
+      "keyword": "미국건강기능식품구매대행_그룹17",
+      "avg_score": 4.5,
+      "priority_score": 36,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 27,
+      "keyword": "미국건강기능식품구매대행_그룹34",
+      "avg_score": 2.7,
+      "priority_score": 35,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 28,
+      "keyword": "미국건강기능식품구매대행_그룹35",
+      "avg_score": 2.7,
+      "priority_score": 40,
+      "trend_direction": "상승",
+      "stability": "보통"
+    },
+    {
+      "rank": 29,
+      "keyword": "미국건강기능식품구매대행_그룹40",
+      "avg_score": 2.1,
+      "priority_score": 39,
+      "trend_direction": "보합",
+      "stability": "높음"
+    },
+    {
+      "rank": 30,
+      "keyword": "미국건강기능식품구매대행_그룹15",
+      "avg_score": 1.6,
+      "priority_score": 40,
+      "trend_direction": "상승",
+      "stability": "낮음"
+    },
+    {
+      "rank": 31,
+      "keyword": "미국건강기능식품구매대행_그룹26",
+      "avg_score": 1.5,
+      "priority_score": 39,
+      "trend_direction": "상승",
+      "stability": "보통"
+    },
+    {
+      "rank": 32,
+      "keyword": "미국건강기능식품구매대행_그룹10",
+      "avg_score": 1.3,
+      "priority_score": 27,
+      "trend_direction": "하락",
+      "stability": "낮음"
+    },
+    {
+      "rank": 33,
+      "keyword": "미국건강기능식품구매대행_그룹23",
+      "avg_score": 1.3,
+      "priority_score": 35,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 34,
+      "keyword": "미국건강기능식품구매대행_그룹14",
+      "avg_score": 1.2,
+      "priority_score": 31,
+      "trend_direction": "하락",
+      "stability": "보통"
+    },
+    {
+      "rank": 35,
+      "keyword": "미국건강기능식품구매대행_그룹25",
+      "avg_score": 0.7,
+      "priority_score": 35,
+      "trend_direction": "상승",
+      "stability": "낮음"
+    },
+    {
+      "rank": 36,
+      "keyword": "미국건강기능식품구매대행_그룹24",
+      "avg_score": 0.6,
+      "priority_score": 12,
+      "trend_direction": "하락",
+      "stability": "낮음"
+    },
+    {
+      "rank": 37,
+      "keyword": "미국건강기능식품구매대행_그룹16",
+      "avg_score": 0.3,
+      "priority_score": 34,
+      "trend_direction": "상승",
+      "stability": "낮음"
+    },
+    {
+      "rank": 38,
+      "keyword": "미국건강기능식품구매대행_그룹28",
+      "avg_score": 0.1,
+      "priority_score": 40,
+      "trend_direction": "상승",
+      "stability": "낮음"
+    },
+    {
+      "rank": 39,
+      "keyword": "미국건강기능식품구매대행_그룹36",
+      "avg_score": 0.1,
+      "priority_score": 24,
+      "trend_direction": "하락",
+      "stability": "낮음"
+    },
+    {
+      "rank": 40,
+      "keyword": "미국건강기능식품구매대행_그룹22",
+      "avg_score": 0.0,
+      "priority_score": 10,
+      "trend_direction": "하락",
+      "stability": "낮음"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "미국건강기능식품구매대행"
+    ],
+    "period": "2025-07-06 ~ 2025-08-17",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-17T18:30:34.864592",
+    "search_time": "2025-08-17T18:30:34.865742",
+    "query_type": "keyword",
+    "keyword": "미국건강기능식품구매대행",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-17\\20250817_183034_naver_datalab_미국건강기능식품구매대행.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.8,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

@@ -1,0 +1,237 @@
+{
+  "success": true,
+  "data": [
+    {
+      "title": "생활용품",
+      "category": [
+        "50000000"
+      ],
+      "data": [
+        {
+          "period": "2025-05-05",
+          "ratio": 89.58233
+        },
+        {
+          "period": "2025-05-06",
+          "ratio": 98.98011
+        },
+        {
+          "period": "2025-05-07",
+          "ratio": 82.59668
+        },
+        {
+          "period": "2025-05-08",
+          "ratio": 81.31613
+        },
+        {
+          "period": "2025-05-09",
+          "ratio": 79.99647
+        },
+        {
+          "period": "2025-05-10",
+          "ratio": 90.44509
+        },
+        {
+          "period": "2025-05-11",
+          "ratio": 100
+        },
+        {
+          "period": "2025-05-12",
+          "ratio": 88.93937
+        },
+        {
+          "period": "2025-05-13",
+          "ratio": 91.1595
+        },
+        {
+          "period": "2025-05-14",
+          "ratio": 90.99536
+        },
+        {
+          "period": "2025-05-15",
+          "ratio": 81.9942
+        },
+        {
+          "period": "2025-05-16",
+          "ratio": 78.07709
+        },
+        {
+          "period": "2025-05-17",
+          "ratio": 85.16987
+        },
+        {
+          "period": "2025-05-18",
+          "ratio": 96.40727
+        },
+        {
+          "period": "2025-05-19",
+          "ratio": 84.20727
+        },
+        {
+          "period": "2025-05-20",
+          "ratio": 88.47857
+        },
+        {
+          "period": "2025-05-21",
+          "ratio": 94.55887
+        },
+        {
+          "period": "2025-05-22",
+          "ratio": 87.65625
+        },
+        {
+          "period": "2025-05-23",
+          "ratio": 78.27621
+        },
+        {
+          "period": "2025-05-24",
+          "ratio": 84.8658
+        },
+        {
+          "period": "2025-05-25",
+          "ratio": 95.17489
+        },
+        {
+          "period": "2025-05-26",
+          "ratio": 85.18882
+        },
+        {
+          "period": "2025-05-27",
+          "ratio": 85.70181
+        },
+        {
+          "period": "2025-05-28",
+          "ratio": 83.30263
+        },
+        {
+          "period": "2025-05-29",
+          "ratio": 79.0547
+        },
+        {
+          "period": "2025-05-30",
+          "ratio": 73.23155
+        },
+        {
+          "period": "2025-05-31",
+          "ratio": 82.41827
+        },
+        {
+          "period": "2025-06-01",
+          "ratio": 98.5174
+        },
+        {
+          "period": "2025-06-02",
+          "ratio": 79.01488
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "search_time": "2025-06-04T06:00:44.254024",
+    "query_type": "keyword",
+    "keyword": "생활용품",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-06-04\\20250604_060044_naver_shopping_insight_생활용품.json",
+    "data_type": "shopping_insight"
+  },
+  "trend_analysis": {
+    "data_points": 29,
+    "start_date": "2025-05-05",
+    "end_date": "2025-06-02",
+    "min_value": 73.23155,
+    "max_value": 100.0,
+    "avg_value": 86.73473758620689,
+    "std_dev": 6.98746965203052,
+    "volatility": 0.08056137421394254,
+    "trend_direction": "하락",
+    "growth_rate": -6.69,
+    "trend_slope": -0.2173451625615755,
+    "trend_strength": "약함",
+    "recent_trend": {
+      "avg": 83.03446285714286,
+      "growth": -7.802553995067303,
+      "volatility": 0.0952580663670152
+    }
+  },
+  "pattern_analysis": {
+    "weekly_pattern": {
+      "월": {
+        "avg": 85.39,
+        "count": 5
+      },
+      "화": {
+        "avg": 91.08,
+        "count": 4
+      },
+      "수": {
+        "avg": 87.86,
+        "count": 4
+      },
+      "목": {
+        "avg": 82.51,
+        "count": 4
+      },
+      "금": {
+        "avg": 77.4,
+        "count": 4
+      },
+      "토": {
+        "avg": 85.72,
+        "count": 4
+      },
+      "일": {
+        "avg": 97.52,
+        "count": 4
+      }
+    },
+    "peak_days": [
+      "일"
+    ],
+    "low_days": [
+      "금"
+    ],
+    "cyclical_pattern": "안정적"
+  },
+  "predictions": {
+    "next_day": 82.82,
+    "next_week": 81.51,
+    "confidence": "높음",
+    "method": "단순이동평균",
+    "next_day_range": {
+      "min": 75.83,
+      "max": 89.81
+    },
+    "next_week_range": {
+      "min": 71.03,
+      "max": 91.99
+    }
+  },
+  "composite_metrics": {
+    "trend_score": 40,
+    "stability_score": 90,
+    "momentum_score": 30,
+    "overall_score": 52,
+    "market_phase": "조정기"
+  },
+  "trend_summary": {
+    "main_trend": "하락 트렌드 (-6.7% 감소)",
+    "key_insights": [
+      "매우 안정적인 검색량",
+      "주요 검색일: 일"
+    ],
+    "recommendations": [
+      "단기적으로 주의 필요"
+    ],
+    "risk_level": "높음"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.7,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

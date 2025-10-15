@@ -1,0 +1,29 @@
+{
+  "lastBuildDate": "Wed, 04 Jun 2025 06:01:18 +0900",
+  "total": 0,
+  "start": 1,
+  "display": 0,
+  "items": [],
+  "metadata": {
+    "search_time": "2025-06-04T06:01:18.073765",
+    "query_type": "keyword",
+    "keyword": "매일경제톱10",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping\\2025-06-04\\20250604_060118_naver_shopping_매일경제톱10.json",
+    "data_type": "shopping"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    },
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "shopping",
+  "service_type": "shop"
+}

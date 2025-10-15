@@ -1,0 +1,272 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "관세",
+      "keywords": [
+        "관세"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 52.77066
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 55.20844
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 60.17617
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 60.95462
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 62.61395
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 66.0043
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 66.29109
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 63.19778
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 58.32223
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 56.77558
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 56.34538
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 56.49902
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 63.01341
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 58.03543
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 59.68452
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 58.8651
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 61.95841
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 53.48765
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 46.71719
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 56.30441
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 58.67049
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 58.83437
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 56.76533
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 60.93413
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 73.51224
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 65.80968
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 62.27593
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 58.38369
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 64.6625
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 58.52709
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 52.19707
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 54.6246
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 56.14053
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 56.0381
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 65.18488
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 64.99026
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 66.89542
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 74.4136
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 71.00276
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 59.46942
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 69.8146
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 73.77855
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 76.63627
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 73.95267
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 71.16664
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 89.80846
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 87.53456
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 100
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 83.67305
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 76.62603
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 68.85178
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 60.71904
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 55.68984
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:14:46.320833",
+    "query_type": "keyword",
+    "keyword": "관세",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_관세.json",
+    "api_module": "trend",
+    "safe_keyword": "관세",
+    "collected_at": "2025-07-29T22:14:46.321191",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

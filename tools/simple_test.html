@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Chat Test - Simple</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #1a1a2e;
+            color: white;
+            padding: 20px;
+        }
+        #messages {
+            height: 400px;
+            overflow-y: auto;
+            border: 1px solid #444;
+            padding: 10px;
+            margin: 20px 0;
+            background: rgba(0,0,0,0.3);
+        }
+        .message {
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 5px;
+            background: rgba(255,255,255,0.1);
+        }
+        .claude { border-left: 3px solid #667eea; }
+        .chatgpt { border-left: 3px solid #74ebd5; }
+        .gemini { border-left: 3px solid #f093fb; }
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        #status {
+            padding: 10px;
+            background: #333;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🚀 AI Collaboration - Simple Test</h1>
+    <div id="status">Status: Disconnected</div>
+    
+    <button onclick="testConnection()">Test Connection</button>
+    <button onclick="simulateChat()">Simulate AI Chat</button>
+    <button onclick="clearMessages()">Clear</button>
+    
+    <div id="messages"></div>
+    
+    <script>
+        let ws = null;
+        const status = document.getElementById('status');
+        const messages = document.getElementById('messages');
+        
+        function addMessage(text, className = '') {
+            const div = document.createElement('div');
+            div.className = 'message ' + className;
+            div.innerHTML = `<strong>${new Date().toLocaleTimeString()}</strong><br>${text}`;
+            messages.appendChild(div);
+            messages.scrollTop = messages.scrollHeight;
+        }
+        
+        function testConnection() {
+            if (ws) ws.close();
+            
+            status.textContent = 'Status: Connecting to ws://localhost:8768...';
+            addMessage('Attempting connection to ws://localhost:8768...');
+            
+            try {
+                ws = new WebSocket('ws://localhost:8768');
+                
+                ws.onopen = () => {
+                    status.textContent = 'Status: Connected ✅';
+                    status.style.background = '#2d5016';
+                    addMessage('Connected successfully!', 'system');
+                };
+                
+                ws.onmessage = (event) => {
+                    try {
+                        const data = JSON.parse(event.data);
+                        const className = data.speaker ? data.speaker.toLowerCase() : '';
+                        addMessage(`<b>${data.speaker}:</b> ${data.content}`, className);
+                    } catch(e) {
+                        addMessage('Raw message: ' + event.data);
+                    }
+                };
+                
+                ws.onerror = (error) => {
+                    status.textContent = 'Status: Error ❌';
+                    status.style.background = '#5a1616';
+                    addMessage('Connection error!', 'error');
+                };
+                
+                ws.onclose = () => {
+                    status.textContent = 'Status: Disconnected';
+                    status.style.background = '#333';
+                    addMessage('Connection closed');
+                };
+                
+            } catch(e) {
+                addMessage('Error: ' + e.message, 'error');
+            }
+        }
+        
+        function simulateChat() {
+            if (!ws || ws.readyState !== WebSocket.OPEN) {
+                alert('Please connect first!');
+                return;
+            }
+            
+            // Send test message
+            ws.send(JSON.stringify({
+                type: 'test',
+                message: 'Hello from browser'
+            }));
+            
+            addMessage('Test message sent to server');
+        }
+        
+        function clearMessages() {
+            messages.innerHTML = '';
+        }
+        
+        // Auto-connect on load
+        window.onload = () => {
+            setTimeout(testConnection, 500);
+        };
+    </script>
+</body>
+</html>

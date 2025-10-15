@@ -1,0 +1,106 @@
+{
+  "lastBuildDate": "Tue, 03 Jun 2025 15:03:54 +0900",
+  "total": 21257,
+  "start": 1,
+  "display": 5,
+  "items": [
+    {
+      "title": "자체제작 <b>탈모</b>샴푸 기능성샴푸 맘샴푸 MOM샴푸 98%자연유래 유수분밸런스 비듬<b>관리</b>",
+      "link": "https://smartstore.naver.com/main/products/5355765951",
+      "image": "https://shopping-phinf.pstatic.net/main_8290025/82900258920.5.jpg",
+      "lprice": "35000",
+      "hprice": "",
+      "mallName": "별이맘뷰티몰",
+      "productId": "82900258920",
+      "productType": "2",
+      "brand": "",
+      "maker": "메디치코리아코스메틱",
+      "category1": "화장품/미용",
+      "category2": "헤어케어",
+      "category3": "탈모케어",
+      "category4": ""
+    },
+    {
+      "title": "닥터그루트 탈모샴푸 비오틴 맥주 효모 바이오틴 700ml 150ml 코스트코 <b>탈모 관리</b>",
+      "link": "https://smartstore.naver.com/main/products/10333309030",
+      "image": "https://shopping-phinf.pstatic.net/main_8787781/87877813241.jpg",
+      "lprice": "29900",
+      "hprice": "",
+      "mallName": "블루스타2018",
+      "productId": "87877813241",
+      "productType": "2",
+      "brand": "닥터그루트",
+      "maker": "",
+      "category1": "화장품/미용",
+      "category2": "헤어케어",
+      "category3": "탈모케어",
+      "category4": ""
+    },
+    {
+      "title": "에코스킨 한련초 천연샴푸 500ml 머리숱 두피샴푸 <b>탈모 관리</b> 예방 정수리 원형",
+      "link": "https://smartstore.naver.com/main/products/443588343",
+      "image": "https://shopping-phinf.pstatic.net/main_1006363/10063637567.3.jpg",
+      "lprice": "20000",
+      "hprice": "",
+      "mallName": "에코스킨 주식회사",
+      "productId": "10063637567",
+      "productType": "2",
+      "brand": "에코스킨",
+      "maker": "",
+      "category1": "화장품/미용",
+      "category2": "헤어케어",
+      "category3": "탈모케어",
+      "category4": ""
+    },
+    {
+      "title": "모톡스 3종 토닉 여성 남성 <b>탈모</b>샴푸 원형 M자 <b>탈모</b> 완화방지 예방<b>관리</b> 앰플 맥주효모 영양제 약 모근강화",
+      "link": "https://smartstore.naver.com/main/products/3080805034",
+      "image": "https://shopping-phinf.pstatic.net/main_8057854/80578549282.75.jpg",
+      "lprice": "89000",
+      "hprice": "",
+      "mallName": "에보니샵",
+      "productId": "80578549282",
+      "productType": "2",
+      "brand": "모톡스",
+      "maker": "케이앤제이",
+      "category1": "화장품/미용",
+      "category2": "헤어케어",
+      "category3": "탈모케어",
+      "category4": ""
+    },
+    {
+      "title": "[두피세럼에센스 2+1] 마스카컴퍼니 <b>탈모관리</b> 두피세럼 헤어토닉 135ml",
+      "link": "https://smartstore.naver.com/main/products/4603088321",
+      "image": "https://shopping-phinf.pstatic.net/main_8214760/82147608616.5.jpg",
+      "lprice": "95800",
+      "hprice": "",
+      "mallName": "주식회사 마스카컴퍼니",
+      "productId": "82147608616",
+      "productType": "2",
+      "brand": "마스카컴퍼니",
+      "maker": "한국콜마",
+      "category1": "화장품/미용",
+      "category2": "헤어케어",
+      "category3": "탈모케어",
+      "category4": ""
+    }
+  ],
+  "metadata": {
+    "search_time": "2025-06-03T15:03:52.989955",
+    "query_type": "keyword",
+    "keyword": "탈모관리",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping\\2025-06-03\\20250603_150352_naver_shopping_탈모관리.json",
+    "data_type": "shopping"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "shopping",
+  "service_type": "shop"
+}

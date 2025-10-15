@@ -1,0 +1,623 @@
+{
+  "success": true,
+  "data": [
+    {
+      "title": "미국화장품 인기 성분",
+      "category": [
+        "50000002"
+      ],
+      "data": [
+        {
+          "period": "2025-05-06",
+          "ratio": 98.79129
+        },
+        {
+          "period": "2025-05-07",
+          "ratio": 97.16442
+        },
+        {
+          "period": "2025-05-08",
+          "ratio": 95.53286
+        },
+        {
+          "period": "2025-05-09",
+          "ratio": 90.50271
+        },
+        {
+          "period": "2025-05-10",
+          "ratio": 89.84091
+        },
+        {
+          "period": "2025-05-11",
+          "ratio": 99.51346
+        },
+        {
+          "period": "2025-05-12",
+          "ratio": 100
+        },
+        {
+          "period": "2025-05-13",
+          "ratio": 96.20095
+        },
+        {
+          "period": "2025-05-14",
+          "ratio": 91.93746
+        },
+        {
+          "period": "2025-05-15",
+          "ratio": 86.18673
+        },
+        {
+          "period": "2025-05-16",
+          "ratio": 75.76321
+        },
+        {
+          "period": "2025-05-17",
+          "ratio": 72.45508
+        },
+        {
+          "period": "2025-05-18",
+          "ratio": 83.65603
+        },
+        {
+          "period": "2025-05-19",
+          "ratio": 85.94523
+        },
+        {
+          "period": "2025-05-20",
+          "ratio": 83.01077
+        },
+        {
+          "period": "2025-05-21",
+          "ratio": 80.62429
+        },
+        {
+          "period": "2025-05-22",
+          "ratio": 79.60396
+        },
+        {
+          "period": "2025-05-23",
+          "ratio": 71.68917
+        },
+        {
+          "period": "2025-05-24",
+          "ratio": 68.8952
+        },
+        {
+          "period": "2025-05-25",
+          "ratio": 76.96413
+        },
+        {
+          "period": "2025-05-26",
+          "ratio": 79.65004
+        },
+        {
+          "period": "2025-05-27",
+          "ratio": 77.12766
+        },
+        {
+          "period": "2025-05-28",
+          "ratio": 74.39055
+        },
+        {
+          "period": "2025-05-29",
+          "ratio": 71.59146
+        },
+        {
+          "period": "2025-05-30",
+          "ratio": 65.42748
+        },
+        {
+          "period": "2025-05-31",
+          "ratio": 74.00375
+        },
+        {
+          "period": "2025-06-01",
+          "ratio": 86.54899
+        },
+        {
+          "period": "2025-06-02",
+          "ratio": 81.87225
+        },
+        {
+          "period": "2025-06-03",
+          "ratio": 82.71646
+        },
+        {
+          "period": "2025-06-04",
+          "ratio": 77.85293
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source": "naver",
+    "type": "shopping_insight",
+    "category_id": "50000002",
+    "keyword": "미국화장품 인기 성분",
+    "start_date": "2025-05-06",
+    "end_date": "2025-06-05",
+    "gender": "",
+    "ages": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60"
+    ],
+    "device": "",
+    "collected_at": "2025-06-05T10:42:39.969733",
+    "data_points": 30,
+    "category_info": {
+      "id": "50000002",
+      "name": "뷰티",
+      "type": "main",
+      "data": {
+        "id": "beauty",
+        "naver_id": "50000002",
+        "description": "화장품 및 미용 제품",
+        "enabled": true,
+        "priority": 3,
+        "keywords": [
+          "화장품",
+          "뷰티",
+          "미용",
+          "코스메틱"
+        ],
+        "subcategories": {
+          "스킨케어": {
+            "id": "skincare",
+            "naver_id": "50000002_skincare",
+            "keywords": [
+              "스킨",
+              "스킨케어",
+              "로션",
+              "에센스",
+              "세럼",
+              "크림",
+              "마스크팩",
+              "화장품"
+            ],
+            "enabled": true
+          },
+          "메이크업": {
+            "id": "makeup",
+            "naver_id": "50000002_makeup",
+            "keywords": [
+              "메이크업",
+              "파운데이션",
+              "립스틱",
+              "아이섀도우",
+              "블러셔",
+              "마스카라",
+              "화장품"
+            ],
+            "enabled": true
+          },
+          "향수": {
+            "id": "perfume",
+            "naver_id": "50000002_perfume",
+            "keywords": [
+              "향수",
+              "오드퍼퓸",
+              "바디미스트"
+            ],
+            "enabled": true
+          },
+          "헤어케어": {
+            "id": "haircare",
+            "naver_id": "50000002_haircare",
+            "keywords": [
+              "샴푸",
+              "컨디셔너",
+              "트리트먼트",
+              "염색약"
+            ],
+            "enabled": true
+          },
+          "바디케어": {
+            "id": "bodycare",
+            "naver_id": "50000002_bodycare",
+            "keywords": [
+              "바디워시",
+              "바디로션",
+              "바디스크럽"
+            ],
+            "enabled": true
+          },
+          "네일": {
+            "id": "nails",
+            "naver_id": "50000002_nails",
+            "keywords": [
+              "네일칼라",
+              "매니큐어",
+              "페디큐어"
+            ],
+            "enabled": true
+          },
+          "미용기기": {
+            "id": "beauty_devices",
+            "naver_id": "50000002_beauty_devices",
+            "keywords": [
+              "마사지기",
+              "피부관리기",
+              "고데기"
+            ],
+            "enabled": true
+          }
+        }
+      },
+      "platform_mappings": {
+        "kakao": null
+      },
+      "search_config": {
+        "sort": "date",
+        "filter": "medium",
+        "item_count": 50,
+        "demographics": {
+          "gender": "f",
+          "age": [
+            "20",
+            "30",
+            "40",
+            "50"
+          ]
+        },
+        "api_parameters": {
+          "pageable": true,
+          "display": 50,
+          "start": 1,
+          "sort": "date",
+          "filter": ""
+        },
+        "advanced_options": {
+          "exclude_keywords": [
+            "가품",
+            "모조품",
+            "샘플"
+          ],
+          "minimum_price": 5000,
+          "maximum_price": 500000,
+          "include_shipping": true,
+          "include_reviews": true,
+          "popularity_threshold": 70
+        },
+        "category_id": "50000002",
+        "search_type": "화장품(여성용)"
+      },
+      "demographics": {
+        "주요연령대": [
+          "20대",
+          "30대",
+          "40대"
+        ],
+        "주요성별": "공통",
+        "보조연령대": [],
+        "보조성별": "",
+        "age_codes": {
+          "20대": [
+            "3",
+            "4"
+          ],
+          "30대": [
+            "5",
+            "6"
+          ],
+          "40대": [
+            "7",
+            "8"
+          ]
+        },
+        "advanced_metrics": {
+          "소득수준": "중",
+          "교육수준": "대졸이상",
+          "관심사": [
+            "일반"
+          ],
+          "구매빈도": "분기당 1회",
+          "평균지출": 100000
+        },
+        "category_id": "50000002"
+      },
+      "price_ranges": {
+        "price_category": "중가",
+        "price_category_info": {
+          "range": "₩50,001~₩200,000",
+          "min": 50001,
+          "max": 200000,
+          "display_name": "5만원~20만원",
+          "api_parameter": "50001:200000"
+        },
+        "typical_range": {
+          "min": 50001,
+          "max": 200000,
+          "median": 100000
+        },
+        "sub_ranges": {
+          "보급형": {
+            "range": "₩50,001~₩80,000",
+            "min": 50001,
+            "max": 80000
+          },
+          "중급형": {
+            "range": "₩80,001~₩150,000",
+            "min": 80001,
+            "max": 150000
+          },
+          "프리미엄": {
+            "range": "₩150,001~₩200,000",
+            "min": 150001,
+            "max": 200000
+          }
+        },
+        "trending": "안정",
+        "category_id": "50000002",
+        "api_parameter": "50001:200000"
+      },
+      "hierarchy": {
+        "parent_id": null,
+        "children": [
+          "50000002_skincare",
+          "50000002_makeup"
+        ],
+        "siblings": [],
+        "level": 0,
+        "path": [
+          "50000002"
+        ],
+        "is_root": true,
+        "is_leaf": false
+      },
+      "enhanced": {
+        "search_settings": {},
+        "attributes": {},
+        "collection_interval": {},
+        "keywords": []
+      }
+    },
+    "search_time": "2025-06-05T10:42:39.970692",
+    "query_type": "keyword",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-06-05\\20250605_104239_naver_shopping_insight_미국화장품_인기_성분.json",
+    "data_type": "shopping_insight"
+  },
+  "expansion_type": "none",
+  "expansion_info": {
+    "type": "none",
+    "original_keyword": "미국화장품 인기 성분",
+    "expanded_count": 0,
+    "group_count": 1,
+    "group_size": 0,
+    "expansion_method": "category_based"
+  },
+  "group_results": {
+    "미국화장품 인기 성분_원본": {
+      "keywords": [
+        "미국화장품 인기 성분"
+      ],
+      "data": [
+        {
+          "title": "미국화장품 인기 성분",
+          "category": [
+            "50000002"
+          ],
+          "data": [
+            {
+              "period": "2025-05-06",
+              "ratio": 98.79129
+            },
+            {
+              "period": "2025-05-07",
+              "ratio": 97.16442
+            },
+            {
+              "period": "2025-05-08",
+              "ratio": 95.53286
+            },
+            {
+              "period": "2025-05-09",
+              "ratio": 90.50271
+            },
+            {
+              "period": "2025-05-10",
+              "ratio": 89.84091
+            },
+            {
+              "period": "2025-05-11",
+              "ratio": 99.51346
+            },
+            {
+              "period": "2025-05-12",
+              "ratio": 100
+            },
+            {
+              "period": "2025-05-13",
+              "ratio": 96.20095
+            },
+            {
+              "period": "2025-05-14",
+              "ratio": 91.93746
+            },
+            {
+              "period": "2025-05-15",
+              "ratio": 86.18673
+            },
+            {
+              "period": "2025-05-16",
+              "ratio": 75.76321
+            },
+            {
+              "period": "2025-05-17",
+              "ratio": 72.45508
+            },
+            {
+              "period": "2025-05-18",
+              "ratio": 83.65603
+            },
+            {
+              "period": "2025-05-19",
+              "ratio": 85.94523
+            },
+            {
+              "period": "2025-05-20",
+              "ratio": 83.01077
+            },
+            {
+              "period": "2025-05-21",
+              "ratio": 80.62429
+            },
+            {
+              "period": "2025-05-22",
+              "ratio": 79.60396
+            },
+            {
+              "period": "2025-05-23",
+              "ratio": 71.68917
+            },
+            {
+              "period": "2025-05-24",
+              "ratio": 68.8952
+            },
+            {
+              "period": "2025-05-25",
+              "ratio": 76.96413
+            },
+            {
+              "period": "2025-05-26",
+              "ratio": 79.65004
+            },
+            {
+              "period": "2025-05-27",
+              "ratio": 77.12766
+            },
+            {
+              "period": "2025-05-28",
+              "ratio": 74.39055
+            },
+            {
+              "period": "2025-05-29",
+              "ratio": 71.59146
+            },
+            {
+              "period": "2025-05-30",
+              "ratio": 65.42748
+            },
+            {
+              "period": "2025-05-31",
+              "ratio": 74.00375
+            },
+            {
+              "period": "2025-06-01",
+              "ratio": 86.54899
+            },
+            {
+              "period": "2025-06-02",
+              "ratio": 81.87225
+            },
+            {
+              "period": "2025-06-03",
+              "ratio": 82.71646
+            },
+            {
+              "period": "2025-06-04",
+              "ratio": 77.85293
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "group_count": 1,
+  "trend_analysis": {
+    "data_points": 30,
+    "start_date": "2025-05-06",
+    "end_date": "2025-06-04",
+    "min_value": 65.42748,
+    "max_value": 100.0,
+    "avg_value": 83.181981,
+    "std_dev": 9.770586700437239,
+    "volatility": 0.1174603752276258,
+    "trend_direction": "하락",
+    "growth_rate": -19.56,
+    "trend_slope": -0.7964092969966615,
+    "trend_strength": "보통",
+    "recent_trend": {
+      "avg": 77.14476,
+      "growth": 8.74611301403827,
+      "volatility": 0.09471512022660189
+    }
+  },
+  "pattern_analysis": {
+    "weekly_pattern": {
+      "월": {
+        "avg": 86.87,
+        "count": 4
+      },
+      "화": {
+        "avg": 87.57,
+        "count": 5
+      },
+      "수": {
+        "avg": 84.39,
+        "count": 5
+      },
+      "목": {
+        "avg": 83.23,
+        "count": 4
+      },
+      "금": {
+        "avg": 75.85,
+        "count": 4
+      },
+      "토": {
+        "avg": 76.3,
+        "count": 4
+      },
+      "일": {
+        "avg": 86.67,
+        "count": 4
+      }
+    },
+    "peak_days": [
+      "화"
+    ],
+    "low_days": [
+      "금"
+    ],
+    "cyclical_pattern": "주간"
+  },
+  "predictions": {
+    "next_day": 76.35,
+    "next_week": 71.57,
+    "confidence": "중간",
+    "method": "단순이동평균",
+    "next_day_range": {
+      "min": 66.58,
+      "max": 86.12
+    },
+    "next_week_range": {
+      "min": 56.91,
+      "max": 86.23
+    }
+  },
+  "composite_metrics": {
+    "trend_score": 20,
+    "stability_score": 70,
+    "momentum_score": 65,
+    "overall_score": 48,
+    "market_phase": "조정기"
+  },
+  "trend_summary": {
+    "main_trend": "하락 트렌드 (-19.6% 감소)",
+    "key_insights": [
+      "주요 검색일: 화"
+    ],
+    "recommendations": [],
+    "risk_level": "높음"
+  },
+  "mapping_confidence": 0.8,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

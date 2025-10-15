@@ -1,0 +1,34 @@
+{
+  "items": [],
+  "total": 0,
+  "error": {
+    "type": "ingredient_expansion_failed",
+    "message": "object of type 'int' has no len()",
+    "keyword": "건강식품성분"
+  },
+  "metadata": {
+    "source": "naver",
+    "type": "blog_search",
+    "collection_time": 1754129034.1704667,
+    "data_transparency": "no_transparent_data",
+    "error_transparency": "operation_failed_without_transparent",
+    "original_keyword": "건강식품성분",
+    "api_module": "NaverBlogAPI",
+    "search_time": "2025-08-02T19:03:54.179779",
+    "query_type": "keyword",
+    "keyword": "건강식품성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\blog\\2025-08-02\\20250802_190354_naver_blog_건강식품성분.json",
+    "data_type": "blog"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "blog",
+  "service_type": "blog"
+}

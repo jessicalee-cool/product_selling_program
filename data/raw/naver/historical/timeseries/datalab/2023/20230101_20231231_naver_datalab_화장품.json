@@ -1,0 +1,199 @@
+{
+  "success": true,
+  "results": {
+    "화장품": {
+      "avg_score": 87.7,
+      "min_value": 81.95624,
+      "max_value": 100,
+      "data_points": 13,
+      "values": [
+        82.58687,
+        81.95624,
+        83.59073,
+        100,
+        94.47876,
+        89.31788,
+        88.59716,
+        87.31016,
+        91.55727,
+        87.37451,
+        84.71042,
+        86.47361,
+        82.63835
+      ],
+      "dates": [
+        "2023-10-02",
+        "2023-10-09",
+        "2023-10-16",
+        "2023-10-23",
+        "2023-10-30",
+        "2023-11-06",
+        "2023-11-13",
+        "2023-11-20",
+        "2023-11-27",
+        "2023-12-04",
+        "2023-12-11",
+        "2023-12-18",
+        "2023-12-25"
+      ],
+      "basic_stats": {
+        "min_value": 81.95624,
+        "max_value": 100,
+        "avg_value": 87.7,
+        "std_dev": 5.23,
+        "volatility": 0.06,
+        "data_points": 13,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -1.9,
+        "trend_strength": "약함",
+        "trend_slope": -0.101,
+        "recent_trend": {
+          "growth": -5.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 82,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "화장품": {
+      "avg_score": 87.7,
+      "min_value": 81.95624,
+      "max_value": 100,
+      "data_points": 13,
+      "values": [
+        82.58687,
+        81.95624,
+        83.59073,
+        100,
+        94.47876,
+        89.31788,
+        88.59716,
+        87.31016,
+        91.55727,
+        87.37451,
+        84.71042,
+        86.47361,
+        82.63835
+      ],
+      "dates": [
+        "2023-10-02",
+        "2023-10-09",
+        "2023-10-16",
+        "2023-10-23",
+        "2023-10-30",
+        "2023-11-06",
+        "2023-11-13",
+        "2023-11-20",
+        "2023-11-27",
+        "2023-12-04",
+        "2023-12-11",
+        "2023-12-18",
+        "2023-12-25"
+      ],
+      "basic_stats": {
+        "min_value": 81.95624,
+        "max_value": 100,
+        "avg_value": 87.7,
+        "std_dev": 5.23,
+        "volatility": 0.06,
+        "data_points": 13,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -1.9,
+        "trend_strength": "약함",
+        "trend_slope": -0.101,
+        "recent_trend": {
+          "growth": -5.4,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 82,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "화장품",
+      "avg_score": 87.7,
+      "priority_score": 82,
+      "trend_direction": "보합",
+      "stability": "높음"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "화장품"
+    ],
+    "period": "2023-10-02 ~ 2023-12-31",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-07-29T22:11:42.741587",
+    "search_time": "2025-07-29T22:11:42.741625",
+    "query_type": "keyword",
+    "keyword": "화장품",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\datalab\\2023\\20230101_20231231_naver_datalab_화장품.json",
+    "api_module": "datalab",
+    "safe_keyword": "화장품",
+    "collected_at": "2025-07-29T22:11:42.742229",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    },
+    {
+      "id": null,
+      "name": null
+    },
+    {
+      "id": null,
+      "name": null
+    },
+    {
+      "id": null,
+      "name": null
+    },
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 1.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

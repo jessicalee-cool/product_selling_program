@@ -1,0 +1,145 @@
+{
+  "success": true,
+  "data": [
+    {
+      "title": "미국 아마존 판매 방법",
+      "category": [
+        "50000000"
+      ],
+      "data": [
+        {
+          "period": "2025-04-30",
+          "ratio": 79.10746
+        },
+        {
+          "period": "2025-05-01",
+          "ratio": 91.66566
+        },
+        {
+          "period": "2025-05-02",
+          "ratio": 73.96932
+        },
+        {
+          "period": "2025-05-03",
+          "ratio": 83.38394
+        },
+        {
+          "period": "2025-05-04",
+          "ratio": 83.45176
+        },
+        {
+          "period": "2025-05-05",
+          "ratio": 89.58233
+        },
+        {
+          "period": "2025-05-06",
+          "ratio": 98.98011
+        },
+        {
+          "period": "2025-05-07",
+          "ratio": 82.59668
+        },
+        {
+          "period": "2025-05-08",
+          "ratio": 81.31613
+        },
+        {
+          "period": "2025-05-09",
+          "ratio": 79.99647
+        },
+        {
+          "period": "2025-05-10",
+          "ratio": 90.44509
+        },
+        {
+          "period": "2025-05-11",
+          "ratio": 100
+        },
+        {
+          "period": "2025-05-12",
+          "ratio": 88.93937
+        },
+        {
+          "period": "2025-05-13",
+          "ratio": 91.1595
+        },
+        {
+          "period": "2025-05-14",
+          "ratio": 90.99536
+        },
+        {
+          "period": "2025-05-15",
+          "ratio": 81.9942
+        },
+        {
+          "period": "2025-05-16",
+          "ratio": 78.07709
+        },
+        {
+          "period": "2025-05-17",
+          "ratio": 85.16987
+        },
+        {
+          "period": "2025-05-18",
+          "ratio": 96.40727
+        },
+        {
+          "period": "2025-05-19",
+          "ratio": 84.20727
+        },
+        {
+          "period": "2025-05-20",
+          "ratio": 88.47857
+        },
+        {
+          "period": "2025-05-21",
+          "ratio": 94.55887
+        },
+        {
+          "period": "2025-05-22",
+          "ratio": 87.65625
+        },
+        {
+          "period": "2025-05-23",
+          "ratio": 78.27621
+        },
+        {
+          "period": "2025-05-24",
+          "ratio": 84.8658
+        },
+        {
+          "period": "2025-05-25",
+          "ratio": 95.17489
+        },
+        {
+          "period": "2025-05-26",
+          "ratio": 85.18882
+        },
+        {
+          "period": "2025-05-27",
+          "ratio": 85.70181
+        },
+        {
+          "period": "2025-05-28",
+          "ratio": 83.30263
+        },
+        {
+          "period": "2025-05-29",
+          "ratio": 79.0547
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "search_time": "2025-05-30T19:27:38.491128",
+    "query_type": "keyword",
+    "keyword": "미국 아마존 판매 방법",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-05-30\\20250530_192738_naver_shopping_insight_미국_아마존_판매_방법.json",
+    "data_type": "shopping_insight"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

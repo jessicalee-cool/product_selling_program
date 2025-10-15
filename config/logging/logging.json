@@ -1,0 +1,453 @@
+{
+  "global": {
+    "version": 1,
+    "disable_existing_loggers": false,
+    "log_directory": "D:\\구매대행분석\\logs",
+    "log_format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "date_format": "%Y-%m-%d %H:%M:%S"
+  },
+  "paths": {
+    "base_path": "D:\\구매대행분석\\logs",
+    "subdirectories": {
+      "system": "system",
+      "api": "api_usage",
+      "error": "errors",
+      "stats": "stats",
+      "report": "reports",
+      "collector": "collectors",
+      "adapter": "adapters"
+    },
+    "naming_patterns": {
+      "error_log": "{source}_{type}_error_{date}.log",
+      "api_log": "{source}_{endpoint}_{date}.log",
+      "stats_log": "{source}_{metric}_{date}.log",
+      "system_log": "system_{component}_{date}.log",
+      "collector_log": "{source}_{collector_type}_{date}.log"
+    }
+  },
+  "overflow_prevention": {
+    "enabled": true,
+    "message_max_length": 1000,
+    "duplicate_interval_seconds": 60,
+    "rate_limit": {
+      "enabled": true,
+      "max_per_second": 10,
+      "burst_size": 20
+    },
+    "data_summarization": {
+      "enabled": true,
+      "max_items_to_show": 3,
+      "truncate_strings": true,
+      "max_string_length": 500
+    },
+    "stacktrace_limit": {
+      "enabled": true,
+      "max_frames": 10,
+      "show_first": 3,
+      "show_last": 3
+    },
+    "duplicate_prevention": {
+      "enabled": true,
+      "memory_window_minutes": 10,
+      "max_duplicate_count": 3,
+      "summary_message": "이전 메시지가 {count}회 더 반복됨 (지난 {duration}분간)"
+    },
+    "periodic_cleanup": {
+      "enabled": true,
+      "cleanup_interval_hours": 1,
+      "max_log_files": 50
+    },
+    "emergency_response": {
+      "enabled": true,
+      "cpu_threshold_percent": 80,
+      "memory_threshold_mb": 1000,
+      "disk_space_threshold_mb": 500,
+      "log_volume_threshold_per_minute": 1000,
+      "auto_escalation": {
+        "level_1": {
+          "trigger": "high_volume",
+          "action": "reduce_debug_to_info",
+          "threshold": 500
+        },
+        "level_2": {
+          "trigger": "critical_volume", 
+          "action": "reduce_info_to_warning",
+          "threshold": 1000
+        },
+        "level_3": {
+          "trigger": "emergency",
+          "action": "error_only_mode",
+          "threshold": 2000
+        }
+      },
+      "recovery": {
+        "auto_recovery": true,
+        "recovery_delay_minutes": 5,
+        "gradual_restoration": true
+      }
+    }
+  },
+  "loggers": {
+    "root": {
+      "level": "ERROR",
+      "handlers": ["console", "file_error"]
+    },
+    "collectors": {
+      "level": "ERROR",
+      "propagate": false,
+      "handlers": ["console", "file_collector"]
+    },
+    "api": {
+      "level": "ERROR",
+      "propagate": false, 
+      "handlers": ["console", "file_api"]
+    },
+    "processors": {
+      "level": "ERROR",
+      "propagate": false,
+      "handlers": ["console", "file_processor"]
+    },
+    "naver": {
+      "level": "ERROR",
+      "propagate": false,
+      "handlers": ["console", "file_naver"]
+    },
+    "kakao": {
+      "level": "ERROR",
+      "propagate": false,
+      "handlers": ["console", "file_kakao"]
+    },
+    "mapping": {
+      "level": "ERROR",
+      "propagate": false,
+      "handlers": ["console", "file_mapping"]
+    },
+    "database": {
+      "level": "ERROR",
+      "propagate": false,
+      "handlers": ["console", "file_database"]
+    },
+    "cache": {
+      "level": "ERROR",
+      "propagate": false,
+      "handlers": ["console", "file_cache"]
+    },
+    "extractors": {
+      "level": "ERROR",
+      "propagate": false,
+      "handlers": ["console", "file_extractor"]
+    },
+    "analyzers": {
+      "level": "ERROR",
+      "propagate": false,
+      "handlers": ["console", "file_analyzer"]
+    }
+  },
+  "handlers": {
+    "console": {
+      "class": "logging.StreamHandler",
+      "level": "CRITICAL",
+      "formatter": "standard",
+      "stream": "ext://sys.stdout"
+    },
+    "file_info": {
+      "class": "logging.handlers.TimedRotatingFileHandler",
+      "level": "ERROR",
+      "formatter": "detailed",
+      "filename": "D:\\구매대행분석\\logs\\info.log",
+      "when": "midnight",
+      "interval": 1,
+      "backupCount": 30,
+      "encoding": "utf-8"
+    },
+    "file_error": {
+      "class": "logging.handlers.TimedRotatingFileHandler",
+      "level": "ERROR",
+      "formatter": "detailed",
+      "filename": "D:\\구매대행분석\\logs\\errors\\error.log",
+      "when": "midnight",
+      "interval": 1, 
+      "backupCount": 90,
+      "encoding": "utf-8"
+    },
+    "file_collector": {
+      "class": "logging.handlers.TimedRotatingFileHandler",
+      "level": "ERROR",
+      "formatter": "detailed",
+      "filename": "D:\\구매대행분석\\logs\\collectors\\collectors.log",
+      "when": "midnight",
+      "interval": 1,
+      "backupCount": 30,
+      "encoding": "utf-8"
+    },
+    "file_api": {
+      "class": "logging.handlers.TimedRotatingFileHandler",
+      "level": "ERROR",
+      "formatter": "detailed",
+      "filename": "D:\\구매대행분석\\logs\\api_usage\\api.log",
+      "when": "midnight",
+      "interval": 1,
+      "backupCount": 30,
+      "encoding": "utf-8"
+    },
+    "file_processor": {
+      "class": "logging.handlers.TimedRotatingFileHandler",
+      "level": "ERROR",
+      "formatter": "detailed",
+      "filename": "D:\\구매대행분석\\logs\\processors.log",
+      "when": "midnight", 
+      "interval": 1,
+      "backupCount": 30,
+      "encoding": "utf-8"
+    },
+    "file_naver": {
+      "class": "logging.handlers.TimedRotatingFileHandler",
+      "level": "ERROR",
+      "formatter": "detailed",
+      "filename": "D:\\구매대행분석\\logs\\naver.log",
+      "when": "midnight",
+      "interval": 1,
+      "backupCount": 30,
+      "encoding": "utf-8"
+    },
+    "file_kakao": {
+      "class": "logging.handlers.TimedRotatingFileHandler",
+      "level": "ERROR",
+      "formatter": "detailed",
+      "filename": "D:\\구매대행분석\\logs\\kakao.log",
+      "when": "midnight",
+      "interval": 1,
+      "backupCount": 30,
+      "encoding": "utf-8"
+    },
+    "file_mapping": {
+      "class": "logging.handlers.TimedRotatingFileHandler",
+      "level": "ERROR",
+      "formatter": "detailed",
+      "filename": "D:\\구매대행분석\\logs\\mapping.log",
+      "when": "midnight",
+      "interval": 1,
+      "backupCount": 30,
+      "encoding": "utf-8"
+    },
+    "file_database": {
+      "class": "logging.handlers.TimedRotatingFileHandler",
+      "level": "ERROR",
+      "formatter": "detailed",
+      "filename": "D:\\구매대행분석\\logs\\database.log",
+      "when": "midnight",
+      "interval": 1,
+      "backupCount": 30,
+      "encoding": "utf-8"
+    },
+    "file_cache": {
+      "class": "logging.handlers.TimedRotatingFileHandler",
+      "level": "ERROR",
+      "formatter": "detailed",
+      "filename": "D:\\구매대행분석\\logs\\cache.log",
+      "when": "midnight",
+      "interval": 1,
+      "backupCount": 30,
+      "encoding": "utf-8"
+    },
+    "file_extractor": {
+      "class": "logging.handlers.TimedRotatingFileHandler",
+      "level": "ERROR",
+      "formatter": "detailed",
+      "filename": "D:\\구매대행분석\\logs\\extractors.log",
+      "when": "midnight",
+      "interval": 1,
+      "backupCount": 30,
+      "encoding": "utf-8"
+    },
+    "file_analyzer": {
+      "class": "logging.handlers.TimedRotatingFileHandler",
+      "level": "ERROR",
+      "formatter": "detailed",
+      "filename": "D:\\구매대행분석\\logs\\analyzers.log",
+      "when": "midnight",
+      "interval": 1,
+      "backupCount": 30,
+      "encoding": "utf-8"
+    }
+  },
+  "formatters": {
+    "standard": {
+      "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+    },
+    "detailed": {
+      "format": "%(asctime)s - %(name)s - %(levelname)s - [%(filename)s:%(lineno)d] - %(message)s"
+    },
+    "brief": {
+      "format": "%(levelname)s - %(message)s"
+    }
+  },
+  "storage": {
+    "rotation": {
+      "max_size_mb": 5,
+      "backup_count": 10
+    },
+    "cleanup": {
+      "enabled": true,
+      "older_than_days": 30
+    },
+    "compression": {
+      "enabled": true,
+      "older_than_days": 3
+    }
+  },
+  "environments": {
+    "development": {
+      "root_level": "ERROR",
+      "console_level": "CRITICAL",
+      "logger_levels": {
+        "collectors": "ERROR",
+        "api": "ERROR",
+        "naver": "ERROR",
+        "kakao": "ERROR",
+        "mapping": "ERROR",
+        "cache": "ERROR",
+        "processors": "ERROR",
+        "database": "ERROR",
+        "extractors": "ERROR",
+        "analyzers": "ERROR"
+      },
+      "handler_levels": {
+        "console": "CRITICAL",
+        "file_info": "ERROR",
+        "file_collector": "ERROR",
+        "file_api": "ERROR",
+        "file_naver": "ERROR",
+        "file_mapping": "ERROR",
+        "file_cache": "ERROR"
+      }
+    },
+    "testing": {
+      "root_level": "ERROR",
+      "console_level": "CRITICAL",
+      "logger_levels": {
+        "collectors": "ERROR",
+        "api": "ERROR",
+        "naver": "ERROR",
+        "mapping": "ERROR",
+        "cache": "ERROR",
+        "processors": "ERROR",
+        "database": "ERROR",
+        "extractors": "ERROR",
+        "analyzers": "ERROR"
+      },
+      "handler_levels": {
+        "console": "CRITICAL",
+        "file_info": "ERROR",
+        "file_collector": "ERROR",
+        "file_api": "ERROR",
+        "file_naver": "ERROR",
+        "file_mapping": "ERROR",
+        "file_cache": "ERROR"
+      }
+    },
+    "production": {
+      "root_level": "ERROR",
+      "console_level": "CRITICAL",
+      "logger_levels": {
+        "collectors": "ERROR",
+        "api": "ERROR",
+        "naver": "ERROR",
+        "kakao": "ERROR",
+        "mapping": "ERROR",
+        "cache": "ERROR",
+        "processors": "ERROR",
+        "database": "ERROR",
+        "extractors": "ERROR",
+        "analyzers": "ERROR"
+      },
+      "handler_levels": {
+        "console": "CRITICAL",
+        "file_info": "ERROR",
+        "file_collector": "ERROR",
+        "file_api": "ERROR",
+        "file_naver": "ERROR",
+        "file_mapping": "ERROR",
+        "file_cache": "ERROR"
+      }
+    }
+  },
+  "auto_management": {
+    "enabled": true,
+    "deployment_detection": {
+      "enabled": true,
+      "production_indicators": [
+        "prod.flag",
+        "production.marker", 
+        "/var/www",
+        "C:\\inetpub",
+        "systemd"
+      ],
+      "development_indicators": [
+        "dev.flag",
+        "development.marker",
+        "D:\\구매대행분석",
+        "localhost",
+        "127.0.0.1"
+      ]
+    },
+    "adaptive_logging": {
+      "enabled": true,
+      "workload_based": true,
+      "time_based": {
+        "business_hours": {
+          "start": "09:00",
+          "end": "18:00",
+          "level": "INFO"
+        },
+        "off_hours": {
+          "level": "WARNING"
+        },
+        "maintenance_window": {
+          "start": "02:00", 
+          "end": "04:00",
+          "level": "DEBUG"
+        }
+      },
+      "load_based": {
+        "low_load": {
+          "cpu_threshold": 30,
+          "level": "DEBUG"
+        },
+        "medium_load": {
+          "cpu_threshold": 60,
+          "level": "INFO"
+        },
+        "high_load": {
+          "cpu_threshold": 80,
+          "level": "WARNING"
+        }
+      }
+    },
+    "monitoring": {
+      "health_check_interval_minutes": 5,
+      "alert_thresholds": {
+        "error_rate_per_hour": 100,
+        "disk_usage_percent": 85,
+        "memory_usage_mb": 2000
+      },
+      "notifications": {
+        "enabled": false,
+        "email": "",
+        "webhook": ""
+      }
+    }
+  },
+  "environment_detection": {
+    "enabled": true,
+    "auto_detect": true,
+    "detection_methods": ["env_var", "file_marker", "default"],
+    "env_var_name": "LOGGING_ENVIRONMENT",
+    "file_markers": {
+      "development": [".dev", "dev.flag", "development.marker"],
+      "testing": [".test", "test.flag", "testing.marker"],
+      "production": [".prod", "prod.flag", "production.marker"]
+    },
+    "default_environment": "development"
+  }
+}

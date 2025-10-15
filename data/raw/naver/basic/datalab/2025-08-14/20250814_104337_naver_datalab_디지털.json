@@ -1,0 +1,136 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "message": "확산 타입 미감지"
+  },
+  "success": true,
+  "results": {
+    "디지털": {
+      "avg_score": 87.0,
+      "min_value": 45.52696,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        97.54901,
+        98.71323,
+        100,
+        90.1348,
+        91.78921,
+        85.23284,
+        45.52696
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 45.52696,
+        "max_value": 100,
+        "avg_value": 87.0,
+        "std_dev": 19.03,
+        "volatility": 0.219,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -20.8,
+        "trend_strength": "강함",
+        "trend_slope": -6.83,
+        "recent_trend": {
+          "growth": -46.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 73,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "디지털": {
+      "avg_score": 87.0,
+      "min_value": 45.52696,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        97.54901,
+        98.71323,
+        100,
+        90.1348,
+        91.78921,
+        85.23284,
+        45.52696
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 45.52696,
+        "max_value": 100,
+        "avg_value": 87.0,
+        "std_dev": 19.03,
+        "volatility": 0.219,
+        "data_points": 7,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -20.8,
+        "trend_strength": "강함",
+        "trend_slope": -6.83,
+        "recent_trend": {
+          "growth": -46.6,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 73,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "디지털",
+      "avg_score": 87.0,
+      "priority_score": 73,
+      "trend_direction": "하락",
+      "stability": "낮음"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "디지털"
+    ],
+    "period": "2025-07-03 ~ 2025-08-14",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-14T10:43:37.204138",
+    "search_time": "2025-08-14T10:43:37.204308",
+    "query_type": "keyword",
+    "keyword": "디지털",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-14\\20250814_104337_naver_datalab_디지털.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.7,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

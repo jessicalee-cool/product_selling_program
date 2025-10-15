@@ -1,0 +1,201 @@
+{
+  "keyword": "건강기능식품 위탁판매",
+  "sources": [
+    "blog",
+    "shopping"
+  ],
+  "results": {
+    "blog": {
+      "error": "NaverBlogAPI.search_blog() missing 1 required positional argument: 'keyword'"
+    },
+    "shopping": {
+      "lastBuildDate": "Thu, 29 May 2025 10:42:00 +0900",
+      "total": 4004,
+      "start": 1,
+      "display": 5,
+      "items": [
+        {
+          "title": "[컨설팅] PREMIUM <b>건강기능식품 위탁</b>판매쇼핑몰제작+제품공급+마케팅 교육",
+          "link": "https://smartstore.naver.com/main/products/10955676557",
+          "image": "https://shopping-phinf.pstatic.net/main_8850018/88500182592.jpg",
+          "lprice": "5500000",
+          "hprice": "",
+          "mallName": "인셉션 창업센터",
+          "productId": "88500182592",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "여가/생활편의",
+          "category2": "생활편의",
+          "category3": "온라인 콘텐츠",
+          "category4": "기타 콘텐츠"
+        },
+        {
+          "title": "[컨설팅] STANDARD/DELUXE <b>건강기능식품 위탁</b>판매쇼핑몰제작+제품공급+마케팅 교육",
+          "link": "https://smartstore.naver.com/main/products/10955504228",
+          "image": "https://shopping-phinf.pstatic.net/main_8850001/88500010263.1.jpg",
+          "lprice": "1650000",
+          "hprice": "",
+          "mallName": "인셉션 창업센터",
+          "productId": "88500010263",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "여가/생활편의",
+          "category2": "생활편의",
+          "category3": "온라인 콘텐츠",
+          "category4": "기타 콘텐츠"
+        },
+        {
+          "title": "5년근 황풍정 홍삼농축액 240g X 1병/경북 풍기/황풍정 <b>위탁</b>판매몰/쇼핑백/무료배송",
+          "link": "https://smartstore.naver.com/main/products/100277908",
+          "image": "https://shopping-phinf.pstatic.net/main_6230752/6230752113.4.jpg",
+          "lprice": "115830",
+          "hprice": "",
+          "mallName": "금산인삼",
+          "productId": "6230752113",
+          "productType": "3",
+          "brand": "황풍정",
+          "maker": "풍기인삼농협",
+          "category1": "식품",
+          "category2": "건강식품",
+          "category3": "홍삼",
+          "category4": "홍삼액"
+        },
+        {
+          "title": "황풍정 5년근 홍삼농축액 240g병 경북풍기 황풍정<b>위탁</b>몰  1개",
+          "link": "https://link.coupang.com/re/PCSNAVERPCSDP?pageKey=8203537434&ctag=8203537434&lptag=P8203537434&itemId=118853032&vendorItemId=71215161193&spec=10305199",
+          "image": "https://shopping-phinf.pstatic.net/main_4888990/48889904649.jpg",
+          "lprice": "99000",
+          "hprice": "",
+          "mallName": "쿠팡",
+          "productId": "48889904649",
+          "productType": "3",
+          "brand": "황풍정",
+          "maker": "풍기인삼농협",
+          "category1": "식품",
+          "category2": "건강식품",
+          "category3": "홍삼",
+          "category4": "홍삼액"
+        },
+        {
+          "title": "내몸에 홍국메가 영양제 콜레스테롤 중성지방 HDL 개선 LDL 낮추는 홍국 음식 좋은방법",
+          "link": "https://smartstore.naver.com/main/products/8905298408",
+          "image": "https://shopping-phinf.pstatic.net/main_8644979/86449798731.2.jpg",
+          "lprice": "39000",
+          "hprice": "",
+          "mallName": "내몸프로젝트",
+          "productId": "86449798731",
+          "productType": "2",
+          "brand": "내몸프로젝트",
+          "maker": "콜마비앤에이치",
+          "category1": "식품",
+          "category2": "건강식품",
+          "category3": "영양제",
+          "category4": "기타건강보조식품"
+        }
+      ]
+    }
+  },
+  "category_info": null,
+  "mapping_info": {
+    "category_id": "50000009_middle_age",
+    "confidence": 1.0,
+    "demographics": {
+      "주요연령대": [
+        "20대",
+        "30대",
+        "40대"
+      ],
+      "주요성별": "공통",
+      "보조연령대": [],
+      "보조성별": "",
+      "age_codes": {
+        "20대": [
+          "3",
+          "4"
+        ],
+        "30대": [
+          "5",
+          "6"
+        ],
+        "40대": [
+          "7",
+          "8"
+        ]
+      },
+      "advanced_metrics": {
+        "소득수준": "중",
+        "교육수준": "대졸이상",
+        "관심사": [
+          "일반"
+        ],
+        "구매빈도": "분기당 1회",
+        "평균지출": 100000
+      },
+      "category_id": "50000009_middle_age"
+    },
+    "price_range": {
+      "price_category": "중가",
+      "price_category_info": {
+        "range": "₩50,001~₩200,000",
+        "min": 50001,
+        "max": 200000,
+        "display_name": "5만원~20만원",
+        "api_parameter": "50001:200000"
+      },
+      "typical_range": {
+        "min": 50001,
+        "max": 200000,
+        "median": 100000
+      },
+      "sub_ranges": {
+        "보급형": {
+          "range": "₩50,001~₩80,000",
+          "min": 50001,
+          "max": 80000
+        },
+        "중급형": {
+          "range": "₩80,001~₩150,000",
+          "min": 80001,
+          "max": 150000
+        },
+        "프리미엄": {
+          "range": "₩150,001~₩200,000",
+          "min": 150001,
+          "max": 200000
+        }
+      },
+      "trending": "안정",
+      "category_id": "50000009_middle_age",
+      "api_parameter": "50001:200000"
+    },
+    "search_config": {
+      "default_sort": "sim",
+      "default_filter": "",
+      "default_item_count": 30,
+      "max_item_count": 100,
+      "request_delay_ms": 500,
+      "retry_count": 3,
+      "retry_delay_ms": 1000,
+      "normalize_keywords": true,
+      "cache_results": true,
+      "cache_ttl_seconds": 3600,
+      "category_id": "50000009_middle_age",
+      "search_type": null
+    }
+  },
+  "timestamp": "2025-05-29T10:41:59.320286",
+  "mapping_confidence": 1.0,
+  "metadata": {
+    "search_time": "2025-05-29T10:41:59.320300",
+    "query_type": "keyword",
+    "keyword": "건강기능식품 위탁판매",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-05-29\\20250529_104159_naver_web_건강기능식품_위탁판매.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

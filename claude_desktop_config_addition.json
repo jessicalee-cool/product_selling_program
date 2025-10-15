@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "agenthub": {
+      "command": "node",
+      "args": ["D:\\ZenMCPServer\\mcp-server.js"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}

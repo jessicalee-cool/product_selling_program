@@ -1,0 +1,39 @@
+{
+  "api_version": "v1",
+  "base_url": "https://dapi.kakao.com",
+  "endpoints": {
+    "search": {
+      "web": "/v2/search/web",
+      "blog": "/v2/search/blog",
+      "cafe": "/v2/search/cafe"
+    },
+    "_unused_search": {
+      "_comment": "프로젝트 성격상 미사용 - 이미지/동영상/문서 검색",
+      "image": "/v2/search/image",
+      "vclip": "/v2/search/vclip",
+      "doc": "/v3/search/document"
+    },
+    "_unused_local": {
+      "_comment": "프로젝트 성격상 미사용 - 로컬 장소 검색",
+      "address": "/v2/local/search/address",
+      "keyword": "/v2/local/search/keyword",
+      "category": "/v2/local/search/category"
+    }
+  },
+  "request_timeout": 30,
+  "default_headers": {
+    "User-Agent": "구매대행분석/1.0",
+    "Accept": "application/json"
+  },
+  "request_delay_ms": 100,
+  "retry": {
+    "max_retries": 3,
+    "backoff_factor": 1.5,
+    "status_forcelist": [429, 500, 502, 503, 504]
+  },
+  "auth": {
+    "header_key": "Authorization",
+    "header_value_prefix": "KakaoAK ",
+    "token_refresh_endpoint": "/v1/user/access_token/refresh"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "success": true,
+  "results": {
+    "취미생활": {
+      "avg_score": 90.4,
+      "min_value": 76.20286,
+      "max_value": 100,
+      "data_points": 6,
+      "values": [
+        92.58777,
+        100,
+        98.04941,
+        96.48894,
+        78.93368,
+        76.20286
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 76.20286,
+        "max_value": 100,
+        "avg_value": 90.4,
+        "std_dev": 10.25,
+        "volatility": 0.113,
+        "data_points": 6,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -13.4,
+        "trend_strength": "보통",
+        "trend_slope": -4.191,
+        "recent_trend": {
+          "growth": -3.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 79,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "취미생활": {
+      "avg_score": 90.4,
+      "min_value": 76.20286,
+      "max_value": 100,
+      "data_points": 6,
+      "values": [
+        92.58777,
+        100,
+        98.04941,
+        96.48894,
+        78.93368,
+        76.20286
+      ],
+      "dates": [
+        "2025-06-23",
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28"
+      ],
+      "basic_stats": {
+        "min_value": 76.20286,
+        "max_value": 100,
+        "avg_value": 90.4,
+        "std_dev": 10.25,
+        "volatility": 0.113,
+        "data_points": 6,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -13.4,
+        "trend_strength": "보통",
+        "trend_slope": -4.191,
+        "recent_trend": {
+          "growth": -3.5,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 79,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "취미생활",
+      "avg_score": 90.4,
+      "priority_score": 79,
+      "trend_direction": "하락",
+      "stability": "보통"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "취미생활"
+    ],
+    "period": "2025-06-23 ~ 2025-08-04",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-04T13:33:29.924353",
+    "search_time": "2025-08-04T13:33:29.924383",
+    "query_type": "keyword",
+    "keyword": "취미생활",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-04\\20250804_133329_naver_datalab_취미생활.json",
+    "data_type": "datalab"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

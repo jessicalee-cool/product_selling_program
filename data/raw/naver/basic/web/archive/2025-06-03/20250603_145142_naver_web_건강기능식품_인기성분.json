@@ -1,0 +1,54 @@
+{
+  "keyword": "건강기능식품 인기성분",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "lastBuildDate": "Tue, 03 Jun 2025 14:51:43 +0900",
+      "total": 3663810,
+      "start": 1,
+      "display": 5,
+      "items": [
+        {
+          "title": "<b>성분</b>별 <b>건강기능식품</b> - 에누리 <b>건강</b> Plus",
+          "link": "https://www.enuri.com/healthy/ingredient.jsp",
+          "description": "대한민국 <b>건강기능식품</b> 비교 끝판왕! 비타민, 루테인, 오메가3, 밀크씨슬 등 식약처 인증 <b>인기</b> <b>건강기능식품</b>을 주요 <b>성분</b>별로 간편하게 찾아보세요. 함량 대비 최저가 비교, 하루 충족 영양소수 비교, AI 요약 리뷰 제공"
+        },
+        {
+          "title": "<b>인기</b> <b>건강기능식품</b> TOP 6 (꼭 먹어야 할까? 추천 영양제)",
+          "link": "https://storytale.tistory.com/entry/%EC%9D%B8%EA%B8%B0-%EA%B1%B4%EA%B0%95%EA%B8%B0%EB%8A%A5%EC%8B%9D%ED%92%88-%EC%B6%94%EC%B2%9C-%EC%98%81%EC%96%91%EC%A0%9C",
+          "description": "대한민국에서 가장 많이 팔리는 <b>인기</b> <b>건강기능식품</b> 종류를 알아보고 <b>건강기능식품</b> 필요성, <b>건강기능식품</b> 부작용, <b>건강기능식품</b> 효능, 올바른 선택법에 대해 살펴봅니다. <b>건강기능식품</b>, 꼭 먹어야 할까요?<b>건강기능식품</b>을 챙겨 먹어야 한다는 생각에 매일 여러 알을 복용하다 보면 어느새 한 움큼이 됩니다. 하지만 복용하는 동안 과연 효과가 있는지 의심스러울 때도 있습..."
+        },
+        {
+          "title": "치매 무서운데, 요즘 <b>인기</b>인 ‘뇌 영양제’ 먹어볼까 [이게뭐약]",
+          "link": "https://health.chosun.com/site/data/html_dir/2023/06/16/2023061602339.html",
+          "description": "최근 홈쇼핑과 온라인에서 가장 뜨거운 <b>건강기능식품</b> 제품은 뇌... 그는 &quot;이론적으로는 인지 <b>기능</b>과 뇌 <b>기능</b> 개선에 효과가 좋은 <b>성분</b>은... <b>성분</b> 보충이 필요한 사람이 많다&quot;며, &quot;우리나라는 이미 <b>식품</b>으로..."
+        },
+        {
+          "title": "[홍삼스틱 <b>성분</b>비교분석] 진세노사이드 최대 5.3배 차이...가장 좋은 제품은?",
+          "link": "https://www.esocialtimes.com/news/articleView.html?idxno=25976",
+          "description": "우리나라 <b>건강</b><b>식품</b> 중 가장 <b>인기</b> 있는 제품이 홍삼이다. 대한민국을 대표하는 <b>건강기능식품</b>으로 꼽힌다. 2020년 국내 <b>건강기능식품</b> 시장에서 홍삼이 차지한 비중은 약 30%로 나타났다. <b>식품</b>의약품안전처는 홍삼을 면역력 증진에 도움이 되는 <b>기능</b>성으로 인정했다.홍삼 제품은 진세노사이드의 함량에 따라 면역력 증진과 피로회복, 항산화 작..."
+        },
+        {
+          "title": "<b>건강기능식품</b> &gt; <b>건강기능식품</b>이란? &gt; <b>건강기능식품</b>의 개념 및 종류 &gt; <b>건강기능식품</b> (본문)",
+          "link": "http://easylaw.go.kr/CSP/CnpClsMain.laf?csmSeq=1006&ccfNo=1&cciNo=1&cnpClsNo=1",
+          "description": "<b>건강기능식품</b>, <b>건강기능식품</b>업, <b>건강기능식품</b>제조업, <b>건강기능식품</b>판매업"
+        }
+      ]
+    }
+  },
+  "timestamp": "2025-06-03T14:51:42.655807",
+  "mapping_confidence": 1.0,
+  "metadata": {
+    "search_time": "2025-06-03T14:51:42.655821",
+    "query_type": "keyword",
+    "keyword": "건강기능식품 인기성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-06-03\\20250603_145142_naver_web_건강기능식품_인기성분.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

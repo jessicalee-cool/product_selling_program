@@ -1,0 +1,40 @@
+{
+    "version": "1.0",
+    "last_updated": "2025-06-20",
+    "description": "AI 기술 관련 시사 키워드 모음 - AI기술동향(0점) 실패 사례를 AI로 대폭 개선",
+    
+    "AI핵심": [
+        {"keyword": "AI", "priority": 9.5, "search_volume": "매우높음", "note": "최고 우선순위"},
+        {"keyword": "인공지능", "priority": 9.0, "search_volume": "매우높음", "note": "일반적 표현"},
+        {"keyword": "ChatGPT", "priority": 9.0, "search_volume": "매우높음", "note": "대중적 AI"},
+        {"keyword": "챗봇", "priority": 8.0, "search_volume": "높음", "note": "실용적 AI"}
+    ],
+    
+    "AI서비스": [
+        {"keyword": "AI검색", "priority": 8.0, "search_volume": "높음", "note": "검색 관련"},
+        {"keyword": "AI번역", "priority": 7.5, "search_volume": "높음", "note": "번역 서비스"},
+        {"keyword": "AI음성", "priority": 7.0, "search_volume": "중간", "note": "음성 인식"},
+        {"keyword": "생성AI", "priority": 8.5, "search_volume": "높음", "note": "생성형 AI"}
+    ],
+    
+    "AI기술": [
+        {"keyword": "머신러닝", "priority": 6.5, "search_volume": "중간", "note": "전문 용어"},
+        {"keyword": "딥러닝", "priority": 6.0, "search_volume": "중간", "note": "전문 용어"},
+        {"keyword": "자동화", "priority": 7.5, "search_volume": "높음", "note": "일반적 관심"},
+        {"keyword": "로봇", "priority": 8.0, "search_volume": "높음", "note": "대중적 용어"}
+    ],
+    
+    "AI활용": [
+        {"keyword": "AI활용", "priority": 7.5, "search_volume": "중간", "note": "활용 방법"},
+        {"keyword": "AI교육", "priority": 7.0, "search_volume": "중간", "note": "교육 분야"},
+        {"keyword": "AI의료", "priority": 6.5, "search_volume": "중간", "note": "의료 응용"},
+        {"keyword": "AI금융", "priority": 6.5, "search_volume": "중간", "note": "금융 응용"}
+    ],
+    
+    "AI이슈": [
+        {"keyword": "AI규제", "priority": 7.0, "search_volume": "중간", "note": "규제 관련"},
+        {"keyword": "AI일자리", "priority": 7.5, "search_volume": "중간", "note": "일자리 영향"},
+        {"keyword": "AI뉴스", "priority": 7.0, "search_volume": "중간", "note": "뉴스 관련"},
+        {"keyword": "AI개발", "priority": 6.5, "search_volume": "중간", "note": "개발 관련"}
+    ]
+}

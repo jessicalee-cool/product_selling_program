@@ -1,0 +1,46 @@
+{
+  "lastBuildDate": "Sat, 02 Aug 2025 22:25:15 +0900",
+  "total": 0,
+  "start": 1,
+  "display": 0,
+  "items": [],
+  "metadata": {
+    "source": "naver",
+    "type": "news",
+    "timestamp": "2025-08-02T22:25:15.662227",
+    "request_params": {
+      "keyword": "testdigital",
+      "display": 100,
+      "start": 1,
+      "sort": "sim"
+    },
+    "search_time": "2025-08-02T22:25:15.662403",
+    "query_type": "keyword",
+    "keyword": "testdigital",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\news\\2025-08-02\\20250802_222515_naver_news_testdigital.json",
+    "data_type": "news"
+  },
+  "expansion_type": "none",
+  "expansion_info": {
+    "type": "none",
+    "original_keyword": "testdigital",
+    "expanded_count": 0,
+    "group_count": 1,
+    "group_size": 0,
+    "expansion_method": "no_expansion"
+  },
+  "group_results": {
+    "testdigital_원본": {
+      "keywords": [
+        "testdigital"
+      ],
+      "data": []
+    }
+  },
+  "group_count": 1,
+  "mapping_confidence": 0.0,
+  "api_module": "news",
+  "service_type": "news"
+}

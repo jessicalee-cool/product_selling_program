@@ -1,0 +1,705 @@
+{
+  "sources": [
+    "blog",
+    "shopping",
+    "trend",
+    "shopping_insight",
+    "category",
+    "web"
+  ],
+  "by_source": {
+    "blog": {
+      "items": []
+    },
+    "shopping": {
+      "items": [
+        {
+          "title": "피디알엔 재생 크림 (피부과 레이저 EGF 시카 미백 탄력 영양 보습 수분 크림)",
+          "link": "https://smartstore.naver.com/main/products/3238401934",
+          "image": "https://shopping-phinf.pstatic.net/main_8073614/80736146383.34.jpg",
+          "lprice": "16000",
+          "hprice": "",
+          "mallName": "스킨프리",
+          "productId": "80736146383",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "군대 PX 달팽이 닥터지 블랙 스네일 크림 50ml 고보습 크림 탄력 영양 수분",
+          "link": "https://smartstore.naver.com/main/products/8241387491",
+          "image": "https://shopping-phinf.pstatic.net/main_8578588/85785887814.4.jpg",
+          "lprice": "11500",
+          "hprice": "",
+          "mallName": "레드밤",
+          "productId": "85785887814",
+          "productType": "2",
+          "brand": "닥터지",
+          "maker": "한국콜마",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "라로슈포제 시카플라스트 밤 B5+ 100ml, 1개",
+          "link": "https://search.shopping.naver.com/catalog/51929231339",
+          "image": "https://shopping-phinf.pstatic.net/main_5192923/51929231339.20241213210100.jpg",
+          "lprice": "16860",
+          "hprice": "",
+          "mallName": "네이버",
+          "productId": "51929231339",
+          "productType": "1",
+          "brand": "라로슈포제",
+          "maker": "라로슈포제",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "1+1 시즌7 동국제약 마데카 크림 타임 리버스 50ml",
+          "link": "https://smartstore.naver.com/main/products/9739516678",
+          "image": "https://shopping-phinf.pstatic.net/main_8728401/87284018951.1.jpg",
+          "lprice": "17800",
+          "hprice": "",
+          "mallName": "일상생활스토어",
+          "productId": "87284018951",
+          "productType": "2",
+          "brand": "센텔리안24",
+          "maker": "한국콜마",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "센텔리안24 더 마데카 크림 50ml, 1개",
+          "link": "https://search.shopping.naver.com/catalog/51929227944",
+          "image": "https://shopping-phinf.pstatic.net/main_5192922/51929227944.20241213205338.jpg",
+          "lprice": "5810",
+          "hprice": "",
+          "mallName": "네이버",
+          "productId": "51929227944",
+          "productType": "1",
+          "brand": "센텔리안24",
+          "maker": "한국콜마",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "설화수 탄력 크림 75ml, 1개",
+          "link": "https://search.shopping.naver.com/catalog/51929276873",
+          "image": "https://shopping-phinf.pstatic.net/main_5192927/51929276873.20250307174412.jpg",
+          "lprice": "40990",
+          "hprice": "",
+          "mallName": "네이버",
+          "productId": "51929276873",
+          "productType": "1",
+          "brand": "설화수",
+          "maker": "아모레퍼시픽",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "대용량 히알루론산 수분 크림 병풀 시카 영양 보습 달팽이 크림 주름개선 px <b>화장품</b>",
+          "link": "https://smartstore.naver.com/main/products/4215558437",
+          "image": "https://shopping-phinf.pstatic.net/main_8176007/81760079907.15.jpg",
+          "lprice": "19800",
+          "hprice": "",
+          "mallName": "애플타이거",
+          "productId": "81760079907",
+          "productType": "2",
+          "brand": "",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "도미나스 트라넥삼산 기미크림 5.0 시즌5 5세대 도미나 최신상 크림 50g",
+          "link": "https://smartstore.naver.com/main/products/10249817842",
+          "image": "https://shopping-phinf.pstatic.net/main_8779432/87794321486.16.jpg",
+          "lprice": "25850",
+          "hprice": "",
+          "mallName": "콩심샵",
+          "productId": "87794321486",
+          "productType": "2",
+          "brand": "태극제약",
+          "maker": "",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "닥터지 레드 블레미쉬 클리어 크림 70ml, 1개",
+          "link": "https://search.shopping.naver.com/catalog/51929494197",
+          "image": "https://shopping-phinf.pstatic.net/main_5192949/51929494197.20241213220338.jpg",
+          "lprice": "8490",
+          "hprice": "",
+          "mallName": "네이버",
+          "productId": "51929494197",
+          "productType": "1",
+          "brand": "닥터지",
+          "maker": "코스맥스",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        },
+        {
+          "title": "브이큐엠 비반콴트망카 파이토신 크림 30ml, 1개",
+          "link": "https://search.shopping.naver.com/catalog/51929295958",
+          "image": "https://shopping-phinf.pstatic.net/main_5192929/51929295958.20241213211210.jpg",
+          "lprice": "83000",
+          "hprice": "",
+          "mallName": "네이버",
+          "productId": "51929295958",
+          "productType": "1",
+          "brand": "브이큐엠",
+          "maker": "이엔비에스",
+          "category1": "화장품/미용",
+          "category2": "스킨케어",
+          "category3": "크림",
+          "category4": ""
+        }
+      ],
+      "total": 24936463,
+      "source": "shopping",
+      "collection_success": true
+    },
+    "trend": {
+      "items": [
+        {
+          "title": "트렌드: Group_1",
+          "period": "2025-04-28",
+          "ratio": 76.24521,
+          "keyword": "Group_1",
+          "source_type": "trend"
+        },
+        {
+          "title": "트렌드: Group_1",
+          "period": "2025-05-05",
+          "ratio": 77.39463,
+          "keyword": "Group_1",
+          "source_type": "trend"
+        },
+        {
+          "title": "트렌드: Group_1",
+          "period": "2025-05-12",
+          "ratio": 100,
+          "keyword": "Group_1",
+          "source_type": "trend"
+        },
+        {
+          "title": "트렌드: Group_1",
+          "period": "2025-05-19",
+          "ratio": 77.77777,
+          "keyword": "Group_1",
+          "source_type": "trend"
+        },
+        {
+          "title": "트렌드: Group_1",
+          "period": "2025-05-26",
+          "ratio": 38.31417,
+          "keyword": "Group_1",
+          "source_type": "trend"
+        }
+      ],
+      "total": 5,
+      "source": "trend",
+      "collection_success": true
+    },
+    "shopping_insight": {
+      "items": []
+    },
+    "category": {
+      "items": [
+        {
+          "id": "50000002",
+          "name": "화장품/미용",
+          "confidence": 0.5
+        }
+      ],
+      "total": 1
+    },
+    "web": {
+      "items": [],
+      "total": 0,
+      "source": "web"
+    }
+  },
+  "unified_items": [
+    {
+      "title": "피디알엔 재생 크림 (피부과 레이저 EGF 시카 미백 탄력 영양 보습 수분 크림)",
+      "link": "https://smartstore.naver.com/main/products/3238401934",
+      "description": "가격: 16000원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "피디알엔 재생 크림 (피부과 레이저 EGF 시카 미백 탄력 영양 보습 수분 크림)",
+        "link": "https://smartstore.naver.com/main/products/3238401934",
+        "image": "https://shopping-phinf.pstatic.net/main_8073614/80736146383.34.jpg",
+        "lprice": "16000",
+        "hprice": "",
+        "mallName": "스킨프리",
+        "productId": "80736146383",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "16000",
+      "_source": "shopping"
+    },
+    {
+      "title": "군대 PX 달팽이 닥터지 블랙 스네일 크림 50ml 고보습 크림 탄력 영양 수분",
+      "link": "https://smartstore.naver.com/main/products/8241387491",
+      "description": "가격: 11500원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "군대 PX 달팽이 닥터지 블랙 스네일 크림 50ml 고보습 크림 탄력 영양 수분",
+        "link": "https://smartstore.naver.com/main/products/8241387491",
+        "image": "https://shopping-phinf.pstatic.net/main_8578588/85785887814.4.jpg",
+        "lprice": "11500",
+        "hprice": "",
+        "mallName": "레드밤",
+        "productId": "85785887814",
+        "productType": "2",
+        "brand": "닥터지",
+        "maker": "한국콜마",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "11500",
+      "_source": "shopping"
+    },
+    {
+      "title": "라로슈포제 시카플라스트 밤 B5+ 100ml, 1개",
+      "link": "https://search.shopping.naver.com/catalog/51929231339",
+      "description": "가격: 16860원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "라로슈포제 시카플라스트 밤 B5+ 100ml, 1개",
+        "link": "https://search.shopping.naver.com/catalog/51929231339",
+        "image": "https://shopping-phinf.pstatic.net/main_5192923/51929231339.20241213210100.jpg",
+        "lprice": "16860",
+        "hprice": "",
+        "mallName": "네이버",
+        "productId": "51929231339",
+        "productType": "1",
+        "brand": "라로슈포제",
+        "maker": "라로슈포제",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "16860",
+      "_source": "shopping"
+    },
+    {
+      "title": "1+1 시즌7 동국제약 마데카 크림 타임 리버스 50ml",
+      "link": "https://smartstore.naver.com/main/products/9739516678",
+      "description": "가격: 17800원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "1+1 시즌7 동국제약 마데카 크림 타임 리버스 50ml",
+        "link": "https://smartstore.naver.com/main/products/9739516678",
+        "image": "https://shopping-phinf.pstatic.net/main_8728401/87284018951.1.jpg",
+        "lprice": "17800",
+        "hprice": "",
+        "mallName": "일상생활스토어",
+        "productId": "87284018951",
+        "productType": "2",
+        "brand": "센텔리안24",
+        "maker": "한국콜마",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "17800",
+      "_source": "shopping"
+    },
+    {
+      "title": "센텔리안24 더 마데카 크림 50ml, 1개",
+      "link": "https://search.shopping.naver.com/catalog/51929227944",
+      "description": "가격: 5810원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "센텔리안24 더 마데카 크림 50ml, 1개",
+        "link": "https://search.shopping.naver.com/catalog/51929227944",
+        "image": "https://shopping-phinf.pstatic.net/main_5192922/51929227944.20241213205338.jpg",
+        "lprice": "5810",
+        "hprice": "",
+        "mallName": "네이버",
+        "productId": "51929227944",
+        "productType": "1",
+        "brand": "센텔리안24",
+        "maker": "한국콜마",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "5810",
+      "_source": "shopping"
+    },
+    {
+      "title": "설화수 탄력 크림 75ml, 1개",
+      "link": "https://search.shopping.naver.com/catalog/51929276873",
+      "description": "가격: 40990원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "설화수 탄력 크림 75ml, 1개",
+        "link": "https://search.shopping.naver.com/catalog/51929276873",
+        "image": "https://shopping-phinf.pstatic.net/main_5192927/51929276873.20250307174412.jpg",
+        "lprice": "40990",
+        "hprice": "",
+        "mallName": "네이버",
+        "productId": "51929276873",
+        "productType": "1",
+        "brand": "설화수",
+        "maker": "아모레퍼시픽",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "40990",
+      "_source": "shopping"
+    },
+    {
+      "title": "대용량 히알루론산 수분 크림 병풀 시카 영양 보습 달팽이 크림 주름개선 px <b>화장품</b>",
+      "link": "https://smartstore.naver.com/main/products/4215558437",
+      "description": "가격: 19800원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "대용량 히알루론산 수분 크림 병풀 시카 영양 보습 달팽이 크림 주름개선 px <b>화장품</b>",
+        "link": "https://smartstore.naver.com/main/products/4215558437",
+        "image": "https://shopping-phinf.pstatic.net/main_8176007/81760079907.15.jpg",
+        "lprice": "19800",
+        "hprice": "",
+        "mallName": "애플타이거",
+        "productId": "81760079907",
+        "productType": "2",
+        "brand": "",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "19800",
+      "_source": "shopping"
+    },
+    {
+      "title": "도미나스 트라넥삼산 기미크림 5.0 시즌5 5세대 도미나 최신상 크림 50g",
+      "link": "https://smartstore.naver.com/main/products/10249817842",
+      "description": "가격: 25850원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "도미나스 트라넥삼산 기미크림 5.0 시즌5 5세대 도미나 최신상 크림 50g",
+        "link": "https://smartstore.naver.com/main/products/10249817842",
+        "image": "https://shopping-phinf.pstatic.net/main_8779432/87794321486.16.jpg",
+        "lprice": "25850",
+        "hprice": "",
+        "mallName": "콩심샵",
+        "productId": "87794321486",
+        "productType": "2",
+        "brand": "태극제약",
+        "maker": "",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "25850",
+      "_source": "shopping"
+    },
+    {
+      "title": "닥터지 레드 블레미쉬 클리어 크림 70ml, 1개",
+      "link": "https://search.shopping.naver.com/catalog/51929494197",
+      "description": "가격: 8490원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "닥터지 레드 블레미쉬 클리어 크림 70ml, 1개",
+        "link": "https://search.shopping.naver.com/catalog/51929494197",
+        "image": "https://shopping-phinf.pstatic.net/main_5192949/51929494197.20241213220338.jpg",
+        "lprice": "8490",
+        "hprice": "",
+        "mallName": "네이버",
+        "productId": "51929494197",
+        "productType": "1",
+        "brand": "닥터지",
+        "maker": "코스맥스",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "8490",
+      "_source": "shopping"
+    },
+    {
+      "title": "브이큐엠 비반콴트망카 파이토신 크림 30ml, 1개",
+      "link": "https://search.shopping.naver.com/catalog/51929295958",
+      "description": "가격: 83000원",
+      "published_date": "",
+      "source_type": "shopping",
+      "original_data": {
+        "title": "브이큐엠 비반콴트망카 파이토신 크림 30ml, 1개",
+        "link": "https://search.shopping.naver.com/catalog/51929295958",
+        "image": "https://shopping-phinf.pstatic.net/main_5192929/51929295958.20241213211210.jpg",
+        "lprice": "83000",
+        "hprice": "",
+        "mallName": "네이버",
+        "productId": "51929295958",
+        "productType": "1",
+        "brand": "브이큐엠",
+        "maker": "이엔비에스",
+        "category1": "화장품/미용",
+        "category2": "스킨케어",
+        "category3": "크림",
+        "category4": ""
+      },
+      "price": "83000",
+      "_source": "shopping"
+    },
+    {
+      "title": "트렌드: Group_1",
+      "link": "",
+      "description": "검색량: 76.24521",
+      "published_date": "",
+      "source_type": "trend",
+      "original_data": {
+        "title": "트렌드: Group_1",
+        "period": "2025-04-28",
+        "ratio": 76.24521,
+        "keyword": "Group_1",
+        "source_type": "trend"
+      },
+      "_source": "trend"
+    },
+    {
+      "title": "트렌드: Group_1",
+      "link": "",
+      "description": "검색량: 77.39463",
+      "published_date": "",
+      "source_type": "trend",
+      "original_data": {
+        "title": "트렌드: Group_1",
+        "period": "2025-05-05",
+        "ratio": 77.39463,
+        "keyword": "Group_1",
+        "source_type": "trend"
+      },
+      "_source": "trend"
+    },
+    {
+      "title": "트렌드: Group_1",
+      "link": "",
+      "description": "검색량: 100",
+      "published_date": "",
+      "source_type": "trend",
+      "original_data": {
+        "title": "트렌드: Group_1",
+        "period": "2025-05-12",
+        "ratio": 100,
+        "keyword": "Group_1",
+        "source_type": "trend"
+      },
+      "_source": "trend"
+    },
+    {
+      "title": "트렌드: Group_1",
+      "link": "",
+      "description": "검색량: 77.77777",
+      "published_date": "",
+      "source_type": "trend",
+      "original_data": {
+        "title": "트렌드: Group_1",
+        "period": "2025-05-19",
+        "ratio": 77.77777,
+        "keyword": "Group_1",
+        "source_type": "trend"
+      },
+      "_source": "trend"
+    },
+    {
+      "title": "트렌드: Group_1",
+      "link": "",
+      "description": "검색량: 38.31417",
+      "published_date": "",
+      "source_type": "trend",
+      "original_data": {
+        "title": "트렌드: Group_1",
+        "period": "2025-05-26",
+        "ratio": 38.31417,
+        "keyword": "Group_1",
+        "source_type": "trend"
+      },
+      "_source": "trend"
+    },
+    {
+      "title": "",
+      "link": "",
+      "description": "",
+      "published_date": "",
+      "source_type": "category",
+      "original_data": {
+        "id": "50000002",
+        "name": "화장품/미용",
+        "confidence": 0.5
+      },
+      "_source": "category"
+    }
+  ],
+  "statistics": {
+    "total_sources": 6,
+    "total_items": 16,
+    "items_by_source": {
+      "blog": 0,
+      "shopping": 10,
+      "trend": 5,
+      "shopping_insight": 0,
+      "category": 1,
+      "web": 0
+    },
+    "source_contribution": {
+      "blog": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "shopping": {
+        "count": 10,
+        "percentage": 62.5
+      },
+      "trend": {
+        "count": 5,
+        "percentage": 31.25
+      },
+      "shopping_insight": {
+        "count": 0,
+        "percentage": 0.0
+      },
+      "category": {
+        "count": 1,
+        "percentage": 6.25
+      },
+      "web": {
+        "count": 0,
+        "percentage": 0.0
+      }
+    }
+  },
+  "insights": {
+    "dominant_sources": [
+      [
+        "shopping",
+        10
+      ],
+      [
+        "trend",
+        5
+      ],
+      [
+        "category",
+        1
+      ]
+    ],
+    "content_diversity": "medium",
+    "key_findings": []
+  },
+  "collection_metadata": {
+    "keyword": "화장품",
+    "timestamp": "2025-05-29T06:16:44.998778",
+    "target_sources": [
+      "blog",
+      "shopping",
+      "trend",
+      "shopping_insight",
+      "category",
+      "web"
+    ],
+    "successful_sources": [
+      "blog",
+      "shopping",
+      "trend",
+      "shopping_insight",
+      "category",
+      "web"
+    ],
+    "failed_sources": [],
+    "collection_stats": {
+      "blog": {
+        "items_count": 0,
+        "total_available": 0
+      },
+      "shopping": {
+        "items_count": 10,
+        "total_available": 24936463
+      },
+      "trend": {
+        "items_count": 5,
+        "total_available": 5
+      },
+      "shopping_insight": {
+        "items_count": 0,
+        "total_available": 0
+      },
+      "category": {
+        "items_count": 1,
+        "total_available": 1
+      },
+      "web": {
+        "items_count": 0,
+        "total_available": 0
+      }
+    }
+  },
+  "integration_metadata": {
+    "deduplication_enabled": true,
+    "normalization_enabled": true,
+    "integration_timestamp": "2025-05-29T06:16:45.285448",
+    "total_sources": 6,
+    "successful_sources": 6,
+    "total_items": 16
+  },
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-05-29T06:16:45.285533",
+    "query_type": "keyword",
+    "keyword": "화장품",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\integrated\\2025-05-29\\20250529_061645_naver_integrated_화장품.json",
+    "data_type": "integrated"
+  },
+  "api_module": "integrated",
+  "service_type": "integrated"
+}

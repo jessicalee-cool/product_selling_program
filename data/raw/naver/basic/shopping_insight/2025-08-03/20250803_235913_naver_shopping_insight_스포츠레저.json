@@ -1,0 +1,561 @@
+{
+  "success": true,
+  "data": [
+    {
+      "title": "스포츠레저",
+      "category": [
+        "50000005"
+      ],
+      "data": [
+        {
+          "period": "2025-07-04",
+          "ratio": 80.28247
+        },
+        {
+          "period": "2025-07-05",
+          "ratio": 81.71003
+        },
+        {
+          "period": "2025-07-06",
+          "ratio": 96.58643
+        },
+        {
+          "period": "2025-07-07",
+          "ratio": 100
+        },
+        {
+          "period": "2025-07-08",
+          "ratio": 95.84238
+        },
+        {
+          "period": "2025-07-09",
+          "ratio": 92.53949
+        },
+        {
+          "period": "2025-07-10",
+          "ratio": 85.95134
+        },
+        {
+          "period": "2025-07-11",
+          "ratio": 79.12692
+        },
+        {
+          "period": "2025-07-12",
+          "ratio": 79.23186
+        },
+        {
+          "period": "2025-07-13",
+          "ratio": 91.32291
+        },
+        {
+          "period": "2025-07-14",
+          "ratio": 94.31833
+        },
+        {
+          "period": "2025-07-15",
+          "ratio": 86.36365
+        },
+        {
+          "period": "2025-07-16",
+          "ratio": 84.10633
+        },
+        {
+          "period": "2025-07-17",
+          "ratio": 78.6701
+        },
+        {
+          "period": "2025-07-18",
+          "ratio": 72.08497
+        },
+        {
+          "period": "2025-07-19",
+          "ratio": 72.83838
+        },
+        {
+          "period": "2025-07-20",
+          "ratio": 84.20069
+        },
+        {
+          "period": "2025-07-21",
+          "ratio": 85.50187
+        },
+        {
+          "period": "2025-07-22",
+          "ratio": 82.52317
+        },
+        {
+          "period": "2025-07-23",
+          "ratio": 78.70424
+        },
+        {
+          "period": "2025-07-24",
+          "ratio": 73.58192
+        },
+        {
+          "period": "2025-07-25",
+          "ratio": 66.85086
+        },
+        {
+          "period": "2025-07-26",
+          "ratio": 68.15264
+        },
+        {
+          "period": "2025-07-27",
+          "ratio": 78.38972
+        },
+        {
+          "period": "2025-07-28",
+          "ratio": 77.15985
+        },
+        {
+          "period": "2025-07-29",
+          "ratio": 74.2461
+        },
+        {
+          "period": "2025-07-30",
+          "ratio": 69.87216
+        },
+        {
+          "period": "2025-07-31",
+          "ratio": 67.61082
+        },
+        {
+          "period": "2025-08-01",
+          "ratio": 65.48976
+        },
+        {
+          "period": "2025-08-02",
+          "ratio": 67.58333
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source": "naver",
+    "type": "shopping_insight",
+    "category_id": "50000005",
+    "keyword": "스포츠레저",
+    "start_date": "2025-07-04",
+    "end_date": "2025-08-03",
+    "gender": "",
+    "ages": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60"
+    ],
+    "device": "",
+    "collected_at": "2025-08-03T23:59:13.004036",
+    "data_points": 30,
+    "data_availability": "available",
+    "category_info": {
+      "id": "50000005",
+      "name": "공구",
+      "type": "main",
+      "data": {
+        "id": "tools",
+        "naver_id": "50000005",
+        "description": "각종 공구 및 DIY 도구",
+        "enabled": true,
+        "priority": 6,
+        "subcategories": {
+          "전동공구": {
+            "id": "power_tools",
+            "naver_id": "50000005_power_tools",
+            "keywords": [
+              "전동드릴",
+              "임팩트드라이버",
+              "그라인더",
+              "전기톱"
+            ],
+            "enabled": true
+          },
+          "수공구": {
+            "id": "hand_tools",
+            "naver_id": "50000005_hand_tools",
+            "keywords": [
+              "망치",
+              "드라이버",
+              "렌치",
+              "펜치"
+            ],
+            "enabled": true
+          },
+          "측정공구": {
+            "id": "measuring_tools",
+            "naver_id": "50000005_measuring_tools",
+            "keywords": [
+              "줄자",
+              "수평계",
+              "각도기",
+              "디지털계측기"
+            ],
+            "enabled": true
+          },
+          "정원공구": {
+            "id": "garden_tools",
+            "naver_id": "50000005_garden_tools",
+            "keywords": [
+              "원예가위",
+              "잔디깎이",
+              "분무기",
+              "삽"
+            ],
+            "enabled": true
+          }
+        }
+      },
+      "platform_mappings": {
+        "kakao": null
+      },
+      "search_config": {
+        "category_id": "50000005",
+        "search_type": "공구"
+      },
+      "demographics": {
+        "주요연령대": [
+          "30대",
+          "40대",
+          "50대",
+          "60대이상"
+        ],
+        "주요성별": "m",
+        "보조연령대": [],
+        "보조성별": "",
+        "age_codes": {
+          "30대": [
+            "5",
+            "6"
+          ],
+          "40대": [
+            "7",
+            "8"
+          ],
+          "50대": [
+            "9",
+            "10"
+          ],
+          "60대이상": [
+            "11"
+          ]
+        },
+        "advanced_metrics": {
+          "소득수준": "중",
+          "교육수준": "고졸이상",
+          "관심사": [
+            "DIY",
+            "목공",
+            "차량정비"
+          ],
+          "구매빈도": "연 2회",
+          "평균지출": 150000
+        },
+        "category_id": "50000005"
+      },
+      "price_ranges": {
+        "price_category": "중가",
+        "price_category_info": {
+          "range": "₩50,001~₩200,000",
+          "min": 50001,
+          "max": 200000,
+          "display_name": "5만원~20만원",
+          "api_parameter": "50001:200000"
+        },
+        "typical_range": {
+          "min": 50001,
+          "max": 200000,
+          "median": 100000
+        },
+        "sub_ranges": {
+          "보급형": {
+            "range": "₩50,001~₩80,000",
+            "min": 50001,
+            "max": 80000
+          },
+          "중급형": {
+            "range": "₩80,001~₩150,000",
+            "min": 80001,
+            "max": 150000
+          },
+          "프리미엄": {
+            "range": "₩150,001~₩200,000",
+            "min": 150001,
+            "max": 200000
+          }
+        },
+        "trending": "안정",
+        "category_id": "50000005",
+        "api_parameter": "50001:200000"
+      },
+      "hierarchy": {
+        "parent_id": null,
+        "children": [
+          "50000005_power_tools",
+          "50000005_hand_tools"
+        ],
+        "siblings": [],
+        "level": 0,
+        "path": [
+          "50000005"
+        ],
+        "is_root": true,
+        "is_leaf": false
+      },
+      "enhanced": {
+        "search_settings": {},
+        "attributes": {},
+        "collection_interval": {},
+        "keywords": []
+      }
+    },
+    "search_time": "2025-08-03T23:59:13.013693",
+    "query_type": "keyword",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping_insight\\2025-08-03\\20250803_235913_naver_shopping_insight_스포츠레저.json",
+    "data_type": "shopping_insight"
+  },
+  "expansion_type": "none",
+  "expansion_info": {
+    "type": "official_category_only",
+    "original_keyword": "스포츠레저",
+    "expanded_count": 0,
+    "group_count": 1,
+    "expansion_method": "shopping_insight_category_only",
+    "fallback_used": false
+  },
+  "group_results": {
+    "스포츠레저_카테고리데이터": {
+      "keywords": [
+        "스포츠레저"
+      ],
+      "data": [
+        {
+          "title": "스포츠레저",
+          "category": [
+            "50000005"
+          ],
+          "data": [
+            {
+              "period": "2025-07-04",
+              "ratio": 80.28247
+            },
+            {
+              "period": "2025-07-05",
+              "ratio": 81.71003
+            },
+            {
+              "period": "2025-07-06",
+              "ratio": 96.58643
+            },
+            {
+              "period": "2025-07-07",
+              "ratio": 100
+            },
+            {
+              "period": "2025-07-08",
+              "ratio": 95.84238
+            },
+            {
+              "period": "2025-07-09",
+              "ratio": 92.53949
+            },
+            {
+              "period": "2025-07-10",
+              "ratio": 85.95134
+            },
+            {
+              "period": "2025-07-11",
+              "ratio": 79.12692
+            },
+            {
+              "period": "2025-07-12",
+              "ratio": 79.23186
+            },
+            {
+              "period": "2025-07-13",
+              "ratio": 91.32291
+            },
+            {
+              "period": "2025-07-14",
+              "ratio": 94.31833
+            },
+            {
+              "period": "2025-07-15",
+              "ratio": 86.36365
+            },
+            {
+              "period": "2025-07-16",
+              "ratio": 84.10633
+            },
+            {
+              "period": "2025-07-17",
+              "ratio": 78.6701
+            },
+            {
+              "period": "2025-07-18",
+              "ratio": 72.08497
+            },
+            {
+              "period": "2025-07-19",
+              "ratio": 72.83838
+            },
+            {
+              "period": "2025-07-20",
+              "ratio": 84.20069
+            },
+            {
+              "period": "2025-07-21",
+              "ratio": 85.50187
+            },
+            {
+              "period": "2025-07-22",
+              "ratio": 82.52317
+            },
+            {
+              "period": "2025-07-23",
+              "ratio": 78.70424
+            },
+            {
+              "period": "2025-07-24",
+              "ratio": 73.58192
+            },
+            {
+              "period": "2025-07-25",
+              "ratio": 66.85086
+            },
+            {
+              "period": "2025-07-26",
+              "ratio": 68.15264
+            },
+            {
+              "period": "2025-07-27",
+              "ratio": 78.38972
+            },
+            {
+              "period": "2025-07-28",
+              "ratio": 77.15985
+            },
+            {
+              "period": "2025-07-29",
+              "ratio": 74.2461
+            },
+            {
+              "period": "2025-07-30",
+              "ratio": 69.87216
+            },
+            {
+              "period": "2025-07-31",
+              "ratio": 67.61082
+            },
+            {
+              "period": "2025-08-01",
+              "ratio": 65.48976
+            },
+            {
+              "period": "2025-08-02",
+              "ratio": 67.58333
+            }
+          ]
+        }
+      ],
+      "data_source": "naver_shopping_insight_api"
+    }
+  },
+  "group_count": 1,
+  "trend_analysis": {
+    "data_points": 30,
+    "start_date": "2025-07-04",
+    "end_date": "2025-08-02",
+    "min_value": 65.48976,
+    "max_value": 100.0,
+    "avg_value": 80.361424,
+    "std_dev": 9.649794020052378,
+    "volatility": 0.12007992815125298,
+    "trend_direction": "하락",
+    "growth_rate": -20.94,
+    "trend_slope": -0.8368500289210237,
+    "trend_strength": "보통",
+    "recent_trend": {
+      "avg": 71.47882,
+      "growth": -13.785468298649356,
+      "volatility": 0.07139983877822355
+    }
+  },
+  "pattern_analysis": {
+    "weekly_pattern": {
+      "월": {
+        "avg": 89.25,
+        "count": 4
+      },
+      "화": {
+        "avg": 84.74,
+        "count": 4
+      },
+      "수": {
+        "avg": 81.31,
+        "count": 4
+      },
+      "목": {
+        "avg": 76.45,
+        "count": 4
+      },
+      "금": {
+        "avg": 72.77,
+        "count": 5
+      },
+      "토": {
+        "avg": 73.9,
+        "count": 5
+      },
+      "일": {
+        "avg": 87.62,
+        "count": 4
+      }
+    },
+    "peak_days": [
+      "월"
+    ],
+    "low_days": [
+      "금"
+    ],
+    "cyclical_pattern": null
+  },
+  "predictions": {
+    "next_day": 70.64,
+    "next_week": 65.62,
+    "confidence": "중간",
+    "method": "단순이동평균"
+  },
+  "composite_metrics": {
+    "trend_score": 20,
+    "stability_score": 70,
+    "momentum_score": 30,
+    "overall_score": 38,
+    "market_phase": "침체기"
+  },
+  "trend_summary": {
+    "main_trend": "하락 트렌드 (-20.9% 감소)",
+    "key_insights": [],
+    "recommendations": [],
+    "risk_level": "높음"
+  },
+  "enhancement_info": {
+    "phase": "2",
+    "fallback_used": false,
+    "data_source": "naver_shopping_insight_api_only",
+    "trend_analysis_applied": true,
+    "enhancement_timestamp": "2025-08-03T23:59:13.013673"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "shopping_insight",
+  "service_type": "shopping_insight"
+}

@@ -1,0 +1,46 @@
+{
+  "lastBuildDate": "Sun, 03 Aug 2025 18:19:56 +0900",
+  "total": 0,
+  "start": 1,
+  "display": 0,
+  "items": [],
+  "metadata": {
+    "source": "naver",
+    "type": "news",
+    "timestamp": "2025-08-03T18:19:54.905805",
+    "request_params": {
+      "keyword": "test_datalab_integration",
+      "display": 100,
+      "start": 1,
+      "sort": "sim"
+    },
+    "search_time": "2025-08-03T18:19:54.906009",
+    "query_type": "keyword",
+    "keyword": "test_datalab_integration",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\news\\2025-08-03\\20250803_181954_naver_news_test_datalab_integration.json",
+    "data_type": "news"
+  },
+  "expansion_type": "none",
+  "expansion_info": {
+    "type": "none",
+    "original_keyword": "test_datalab_integration",
+    "expanded_count": 0,
+    "group_count": 1,
+    "group_size": 0,
+    "expansion_method": "no_expansion"
+  },
+  "group_results": {
+    "test_datalab_integration_원본": {
+      "keywords": [
+        "test_datalab_integration"
+      ],
+      "data": []
+    }
+  },
+  "group_count": 1,
+  "mapping_confidence": 0.0,
+  "api_module": "news",
+  "service_type": "news"
+}

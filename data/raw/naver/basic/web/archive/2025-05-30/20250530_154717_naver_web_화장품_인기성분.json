@@ -1,0 +1,54 @@
+{
+  "keyword": "화장품 인기성분",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "lastBuildDate": "Fri, 30 May 2025 15:47:17 +0900",
+      "total": 3517453,
+      "start": 1,
+      "display": 5,
+      "items": [
+        {
+          "title": "뷰티누리 - <b>화장품</b>신문 (Beautynury.com) :: 日서 가장 <b>인기</b> 있는 <b>화장품</b> <b>성분</b>은 '비타민C'",
+          "link": "https://www.beautynury.com/news/view/105209/cat/10",
+          "description": "<b>화장품</b>을 구매할 때 '<b>성분</b>'을 눈여겨보는 일본 소비자들에게 가장 <b>인기</b>가 높은 <b>성분</b>은 '비타민C'라는 조사 결과가 나왔다.나리스 <b>화장품</b>(ナリス化粧品)이 '<b>화장품</b> 구입 시 표시내용에 대한 소비자 의식조사'를 실시한 결과, 절반에 가까운 응답자가 <b>화장품</b> <b>성분</b>에 주목하고 있으며 비타민C, 히알루론산, 콜라겐 등이 함유된 제품을..."
+        },
+        {
+          "title": "'클린뷰티' <b>인기</b>… 피해야 할 12가지 <b>화장품</b> <b>성분</b>, 사실일까?",
+          "link": "https://health.chosun.com/site/data/html_dir/2023/04/12/2023041202829.html",
+          "description": "폴리에틸렌글리콜 (PEG) <b>성분</b>은 <b>화장품</b> <b>성분</b>을 세세히 따지는 분들이 PEG free제품을 선호하는데 PEG는 세포융합에 널리 쓰이는 시약 중 한가지로 <b>화장품</b>뿐 아니라 의약품, 식품에도 사용되는 <b>성분</b>이다. 주위로부터..."
+        },
+        {
+          "title": "식물 <b>성분</b>으로 고보습 기능 갖춘 <b>화장품 인기</b>",
+          "link": "http://www.bosa.co.kr/news/articleView.html?idxno=2161319",
+          "description": "때 이른 기습 한파에 피부가 급격히 건조해지며 보습 케어를 고민하는 이들이 늘어나고 있다. 급격한 온도 변화와 찬 바람으로 민감해진 피부는 더욱 세심한 보습 케어가 필요한데, 최근에는 바디 버든을 줄이기 위해 화학 <b>성분</b>은 최소화하고 식물 <b>성분</b>으로 가득 채운 제품들이 큰 <b>인기</b>를 끌고 있다. 식물이 가진 강력한 힘으로 피부..."
+        },
+        {
+          "title": "<b>성분</b>부터 남다른 제약사 <b>화장품 인기</b>",
+          "link": "http://www.bosa.co.kr/news/articleView.html?idxno=2144052",
+          "description": "제약사의 전문성을 강조한 <b>화장품</b>들이 큰 <b>인기</b>를 얻고 있다. 제약회사의 노하우로 최적의 <b>성분</b>을 배합하고 불필요한 <b>성분</b>을 배제해 건강한 보습을 선사하는 것이 특징. 자체 개발 기술을 포함하거나 특허<b>성분</b>이 함유되었다는 것만으로도 소비자들에게 좋은 반응을 얻고 있다. 기능성과 안정성을 바탕으로 한 제약회사 출신 <b>화장품</b> 브랜드들..."
+        },
+        {
+          "title": "뷰티누리 - <b>화장품</b>신문 (Beautynury.com) :: 티트리 <b>성분</b> 함유 <b>화장품</b>, 여름철 특히 <b>인기</b>",
+          "link": "https://beautynury.com/news/view/101875/cat/10",
+          "description": "여름철 피지 과다 분비와 열로 인해 자극받은 피부를 진정시키기 위해 티트리 <b>성분</b>이 함유된 <b>화장품</b>이 <b>인기</b>를 끌고 있다. 진정케어 용도로 출시되는 <b>화장품</b>들의 <b>성분</b>을 살펴보면 티트리 추출물이 약방의 감초격이다. 흔하지만 효과가 입증됐고, 안전성과 <b>성분</b> 인지도가 뛰어나 티트리 <b>성분</b>은 최근 비건 <b>화장품</b>과 식물성 <b>성분</b>에..."
+        }
+      ]
+    }
+  },
+  "timestamp": "2025-05-30T15:47:17.769546",
+  "mapping_confidence": 1.0,
+  "metadata": {
+    "search_time": "2025-05-30T15:47:17.769561",
+    "query_type": "keyword",
+    "keyword": "화장품 인기성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-05-30\\20250530_154717_naver_web_화장품_인기성분.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

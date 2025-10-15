@@ -1,0 +1,28 @@
+{
+  "keyword": "창업",
+  "collection_time": "2025-08-03T11:04:44.740224",
+  "method": "category_api",
+  "success": false,
+  "error": true,
+  "error_message": "카테고리 데이터 수집 실패",
+  "items": [],
+  "total_categories": 0,
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-08-03T11:04:44.740235",
+    "query_type": "keyword",
+    "keyword": "창업",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\category\\2025-08-03\\20250803_110444_naver_category_창업.json",
+    "data_type": "category"
+  },
+  "api_module": "category",
+  "service_type": "category"
+}

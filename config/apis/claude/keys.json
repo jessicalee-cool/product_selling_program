@@ -1,0 +1,23 @@
+{
+  "rotation_settings": {
+    "daily_limit_per_key": 500,
+    "max_retries": 2,
+    "retry_delay": 1.0,
+    "exponential_backoff": true,
+    "error_threshold": 3,
+    "reset_time": "00:00:00"
+  },
+  "keys": [
+    {
+      "id": "claude-key-1",
+      "api_key": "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",
+      "model": "claude-3-haiku-20240307",
+      "daily_usage": 0,
+      "last_used": null,
+      "is_active": true,
+      "error_count": 0,
+      "last_error": null,
+      "priority": 1
+    }
+  ]
+}

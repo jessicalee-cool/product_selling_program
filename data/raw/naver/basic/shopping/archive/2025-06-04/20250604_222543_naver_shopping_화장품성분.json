@@ -1,0 +1,25 @@
+{
+  "total": 0,
+  "items": [],
+  "group_results": {},
+  "expansion_type": "ingredient_based",
+  "group_count": 5,
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.8,
+  "metadata": {
+    "search_time": "2025-06-04T22:25:43.656879",
+    "query_type": "keyword",
+    "keyword": "화장품성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping\\2025-06-04\\20250604_222543_naver_shopping_화장품성분.json",
+    "data_type": "shopping"
+  },
+  "api_module": "shopping",
+  "service_type": "shop"
+}

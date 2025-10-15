@@ -1,0 +1,37 @@
+{
+  "lastBuildDate": "Sun, 03 Aug 2025 18:19:56 +0900",
+  "total": 2,
+  "start": 1,
+  "display": 2,
+  "items": [
+    {
+      "title": "AI로 패션 데이터 분석하고 트렌드 예측하여 돈벌기",
+      "link": "https://blog.naver.com/alotta/223843106275",
+      "description": "패션 트렌드 예측과 데이터 분석으로 수익을 창출하는 인공지능(AI) 활용 전략: 2025년 패션 산업에서 인공지능(AI)의 도입은 필수가 되며, 데이터 분석과 트렌드 예측을 통해 실질적인 수익 창출이... ",
+      "bloggername": "알았다 - 애인사이",
+      "bloggerlink": "blog.naver.com/alotta",
+      "postdate": "20250422"
+    },
+    {
+      "title": "AI 맞춤형 여행 계획 서비스 제공하여 돈벌기",
+      "link": "https://blog.naver.com/alotta/223812293431",
+      "description": "네이버 데이터랩 (Naver <b>DataLab</b>) – 여행 및 관광 관련 검색 트렌드 분석 한국관광공사 (KTO) – 관광 산업 관련 통계와 최신 보고서 서울관광재단 (STO) – 서울 관광 동향 및 방문객 데이터 중소기업벤처부... ",
+      "bloggername": "알았다 - 애인사이",
+      "bloggerlink": "blog.naver.com/alotta",
+      "postdate": "20250327"
+    }
+  ],
+  "metadata": {
+    "mapping_confidence": 0.0,
+    "search_time": "2025-08-03T18:19:54.818156",
+    "query_type": "keyword",
+    "keyword": "test_datalab_integration",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\blog\\2025-08-03\\20250803_181954_naver_blog_test_datalab_integration.json",
+    "data_type": "blog"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "blog",
+  "service_type": "blog"
+}

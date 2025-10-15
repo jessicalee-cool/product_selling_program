@@ -1,0 +1,1625 @@
+{
+  "expansion_info": {
+    "type": "ingredient",
+    "original_keyword": "화장품성분",
+    "group_count": 40,
+    "expanded_count": 200,
+    "group_size": 5,
+    "expansion_method": "multi_call_ingredient",
+    "source": "recovery_from_save",
+    "data_type": "datalab"
+  },
+  "success": true,
+  "results": {
+    "화장품성분_그룹1": {
+      "avg_score": 5.7,
+      "min_value": 1.84789,
+      "max_value": 7.14086,
+      "data_points": 5,
+      "values": [
+        7.14086,
+        6.53728,
+        6.46299,
+        6.46299,
+        1.84789
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 1.84789,
+        "max_value": 7.14086,
+        "avg_value": 5.7,
+        "std_dev": 2.17,
+        "volatility": 0.381,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -28.0,
+        "trend_strength": "강함",
+        "trend_slope": -1.066
+      },
+      "priority_score": 26,
+      "rank": 4,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹1",
+      "group_ingredients": [
+        "히알루론산",
+        "세라마이드",
+        "글리세린",
+        "스쿠알란",
+        "우레아"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "히알루론산"
+    },
+    "화장품성분_그룹2": {
+      "avg_score": 6.2,
+      "min_value": 2.15811,
+      "max_value": 7.88417,
+      "data_points": 5,
+      "values": [
+        6.97321,
+        7.10877,
+        7.88417,
+        6.77258,
+        2.15811
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 2.15811,
+        "max_value": 7.88417,
+        "avg_value": 6.2,
+        "std_dev": 2.29,
+        "volatility": 0.37,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -20.4,
+        "trend_strength": "강함",
+        "trend_slope": -0.997
+      },
+      "priority_score": 28,
+      "rank": 3,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹2",
+      "group_ingredients": [
+        "알란토인",
+        "베타인",
+        "판테놀",
+        "콜라겐",
+        "엘라스틴"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "알란토인"
+    },
+    "화장품성분_그룹3": {
+      "avg_score": 4.1,
+      "min_value": 1.37925,
+      "max_value": 9.86584,
+      "data_points": 5,
+      "values": [
+        3.07506,
+        3.15797,
+        3.24841,
+        9.86584,
+        1.37925
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 1.37925,
+        "max_value": 9.86584,
+        "avg_value": 4.1,
+        "std_dev": 3.29,
+        "volatility": 0.794,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 55.0,
+        "trend_strength": "강함",
+        "trend_slope": 0.332
+      },
+      "priority_score": 28,
+      "rank": 3,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹3",
+      "group_ingredients": [
+        "프로폴리스",
+        "꿀추출물",
+        "달팽이점액",
+        "마누카꿀",
+        "시어버터"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "프로폴리스"
+    },
+    "화장품성분_그룹4": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹4",
+      "group_ingredients": [
+        "아르기닌",
+        "트레할로스",
+        "소르비톨",
+        "자일리톨",
+        "프룩토스"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "아르기닌"
+    },
+    "화장품성분_그룹5": {
+      "avg_score": 3.7,
+      "min_value": 1.5166,
+      "max_value": 5.04895,
+      "data_points": 5,
+      "values": [
+        3.8395,
+        4.47302,
+        3.70512,
+        5.04895,
+        1.5166
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 1.5166,
+        "max_value": 5.04895,
+        "avg_value": 3.7,
+        "std_dev": 1.34,
+        "volatility": 0.361,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -17.6,
+        "trend_strength": "강함",
+        "trend_slope": -0.407
+      },
+      "priority_score": 28,
+      "rank": 3,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹5",
+      "group_ingredients": [
+        "포도당",
+        "자작나무수액",
+        "대나무수",
+        "코코넛워터",
+        "센텔라아시아티카"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "포도당"
+    },
+    "화장품성분_그룹6": {
+      "avg_score": 4.2,
+      "min_value": 1.65339,
+      "max_value": 5.78689,
+      "data_points": 5,
+      "values": [
+        5.78689,
+        4.50091,
+        4.34782,
+        4.56215,
+        1.65339
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 1.65339,
+        "max_value": 5.78689,
+        "avg_value": 4.2,
+        "std_dev": 1.52,
+        "volatility": 0.365,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -31.5,
+        "trend_strength": "강함",
+        "trend_slope": -0.821
+      },
+      "priority_score": 25,
+      "rank": 5,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹6",
+      "group_ingredients": [
+        "어성초",
+        "티트리",
+        "카모마일",
+        "알로에베라",
+        "감초추출물"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "어성초"
+    },
+    "화장품성분_그룹7": {
+      "avg_score": 74.6,
+      "min_value": 28.5636,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        75.72549,
+        79.19328,
+        89.48713,
+        100,
+        28.5636
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 28.5636,
+        "max_value": 100,
+        "avg_value": 74.6,
+        "std_dev": 27.42,
+        "volatility": 0.368,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -6.2,
+        "trend_strength": "보통",
+        "trend_slope": -7.352
+      },
+      "priority_score": 65,
+      "rank": 1,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹7",
+      "group_ingredients": [
+        "녹차추출물",
+        "마데카소사이드",
+        "아줄렌",
+        "칼렌듈라",
+        "라벤더"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "녹차추출물"
+    },
+    "화장품성분_그룹8": {
+      "avg_score": 0.1,
+      "min_value": 0.07965,
+      "max_value": 0.09558,
+      "data_points": 3,
+      "values": [
+        0.07965,
+        0.09558,
+        0.07965
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 0.07965,
+        "max_value": 0.09558,
+        "avg_value": 0.1,
+        "std_dev": 0.01,
+        "volatility": 0.108,
+        "data_points": 3,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 0.0,
+        "trend_strength": "약함",
+        "trend_slope": 0.0
+      },
+      "priority_score": 37,
+      "rank": 5,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹8",
+      "group_ingredients": [
+        "로즈마리",
+        "위치하젤",
+        "머그워트",
+        "병풀추출물",
+        "비사보롤"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "로즈마리"
+    },
+    "화장품성분_그룹9": {
+      "avg_score": 1.7,
+      "min_value": 0.67102,
+      "max_value": 2.48984,
+      "data_points": 5,
+      "values": [
+        1.9954,
+        1.85414,
+        2.48984,
+        1.60692,
+        0.67102
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 0.67102,
+        "max_value": 2.48984,
+        "avg_value": 1.7,
+        "std_dev": 0.67,
+        "volatility": 0.389,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -17.4,
+        "trend_strength": "강함",
+        "trend_slope": -0.29
+      },
+      "priority_score": 26,
+      "rank": 3,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹9",
+      "group_ingredients": [
+        "판토텐산",
+        "베타글루칸",
+        "오트밀추출물",
+        "캐모마일아줄렌",
+        "구아이아줄렌"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "판토텐산"
+    },
+    "화장품성분_그룹10": {
+      "avg_score": 71.5,
+      "min_value": 25.98794,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        78.31271,
+        70.66286,
+        82.75293,
+        100,
+        25.98794
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 25.98794,
+        "max_value": 100,
+        "avg_value": 71.5,
+        "std_dev": 27.65,
+        "volatility": 0.386,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -6.6,
+        "trend_strength": "보통",
+        "trend_slope": -7.531
+      },
+      "priority_score": 63,
+      "rank": 1,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹10",
+      "group_ingredients": [
+        "디포타슘글리시리제이트",
+        "포르투라카추출물",
+        "금잔화추출물",
+        "자초추출물",
+        "나이아신아마이드"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "디포타슘글리시리제이트"
+    },
+    "화장품성분_그룹11": {
+      "avg_score": 0.5,
+      "min_value": 0.25183,
+      "max_value": 0.78908,
+      "data_points": 5,
+      "values": [
+        0.3064,
+        0.58342,
+        0.78908,
+        0.68415,
+        0.25183
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 0.25183,
+        "max_value": 0.78908,
+        "avg_value": 0.5,
+        "std_dev": 0.23,
+        "volatility": 0.449,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 29.2,
+        "trend_strength": "강함",
+        "trend_slope": -0.001
+      },
+      "priority_score": 33,
+      "rank": 4,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹11",
+      "group_ingredients": [
+        "비타민C",
+        "알부틴",
+        "트라넥삼산",
+        "코직산",
+        "비타민C유도체"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "비타민C"
+    },
+    "화장품성분_그룹12": {
+      "avg_score": 63.4,
+      "min_value": 25,
+      "max_value": 100,
+      "data_points": 4,
+      "values": [
+        39.28571,
+        89.28571,
+        100,
+        25
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 25,
+        "max_value": 100,
+        "avg_value": 63.4,
+        "std_dev": 36.81,
+        "volatility": 0.581,
+        "data_points": 4,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -2.8,
+        "trend_strength": "약함",
+        "trend_slope": -3.214
+      },
+      "priority_score": 54,
+      "rank": 1,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹12",
+      "group_ingredients": [
+        "아스코르빅산",
+        "에틸아스코르빌에테르",
+        "마그네슘아스코르빌포스페이트",
+        "아스코르빌글루코사이드",
+        "페룰산"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "아스코르빅산"
+    },
+    "화장품성분_그룹13": {
+      "avg_score": 19.5,
+      "min_value": 11.68384,
+      "max_value": 32.64604,
+      "data_points": 5,
+      "values": [
+        14.43298,
+        14.43298,
+        24.05498,
+        32.64604,
+        11.68384
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 11.68384,
+        "max_value": 32.64604,
+        "avg_value": 19.5,
+        "std_dev": 8.75,
+        "volatility": 0.45,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 57.9,
+        "trend_strength": "강함",
+        "trend_slope": 1.271
+      },
+      "priority_score": 46,
+      "rank": 2,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹13",
+      "group_ingredients": [
+        "엘라그산",
+        "아젤라산",
+        "디옥시알부틴",
+        "4-부틸레조시놀",
+        "시스테아민"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "엘라그산"
+    },
+    "화장품성분_그룹14": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹14",
+      "group_ingredients": [
+        "글라브리딘",
+        "멀베리추출물",
+        "유자추출물",
+        "백련초추출물",
+        "백목련추출물"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "글라브리딘"
+    },
+    "화장품성분_그룹15": {
+      "avg_score": 80.0,
+      "min_value": 28.57317,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        88.10163,
+        100,
+        86.2448,
+        97.2514,
+        28.57317
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 28.57317,
+        "max_value": 100,
+        "avg_value": 80.0,
+        "std_dev": 29.36,
+        "volatility": 0.367,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -24.8,
+        "trend_strength": "강함",
+        "trend_slope": -12.181
+      },
+      "priority_score": 64,
+      "rank": 1,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹15",
+      "group_ingredients": [
+        "진주가루",
+        "설화수추출물",
+        "백강잠추출물",
+        "백차추출물",
+        "레티놀"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "진주가루"
+    },
+    "화장품성분_그룹16": {
+      "avg_score": 0.0,
+      "min_value": 0.04061,
+      "max_value": 0.04061,
+      "data_points": 1,
+      "values": [
+        0.04061
+      ],
+      "dates": [
+        "2025-07-21"
+      ],
+      "basic_stats": {
+        "min_value": 0.04061,
+        "max_value": 0.04061,
+        "avg_value": 0.0,
+        "std_dev": 0,
+        "volatility": 0.0,
+        "data_points": 1,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "error": "트렌드 분석을 위한 데이터 부족"
+      },
+      "priority_score": 40,
+      "rank": 5,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹16",
+      "group_ingredients": [
+        "바쿠치올",
+        "코엔자임Q10",
+        "상피세포성장인자",
+        "섬유아세포성장인자",
+        "인슐린유사성장인자"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "바쿠치올"
+    },
+    "화장품성분_그룹17": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹17",
+      "group_ingredients": [
+        "구리펩타이드",
+        "아르지렐린",
+        "마트릭실",
+        "신에이크",
+        "디메틸아미노에탄올"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "구리펩타이드"
+    },
+    "화장품성분_그룹18": {
+      "avg_score": 71.5,
+      "min_value": 26.37403,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        73.2571,
+        70.12172,
+        100,
+        87.79048,
+        26.37403
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 26.37403,
+        "max_value": 100,
+        "avg_value": 71.5,
+        "std_dev": 27.92,
+        "volatility": 0.39,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": -0.4,
+        "trend_strength": "약함",
+        "trend_slope": -7.61
+      },
+      "priority_score": 64,
+      "rank": 1,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹18",
+      "group_ingredients": [
+        "알파리포산",
+        "풀러렌",
+        "이데베논",
+        "플라보노이드",
+        "폴리페놀"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "알파리포산"
+    },
+    "화장품성분_그룹19": {
+      "avg_score": 0.1,
+      "min_value": 0.11374,
+      "max_value": 0.11374,
+      "data_points": 1,
+      "values": [
+        0.11374
+      ],
+      "dates": [
+        "2025-08-04"
+      ],
+      "basic_stats": {
+        "min_value": 0.11374,
+        "max_value": 0.11374,
+        "avg_value": 0.1,
+        "std_dev": 0,
+        "volatility": 0.0,
+        "data_points": 1,
+        "stability": "높음"
+      },
+      "trend_analysis": {
+        "error": "트렌드 분석을 위한 데이터 부족"
+      },
+      "priority_score": 40,
+      "rank": 5,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹19",
+      "group_ingredients": [
+        "안토시아닌",
+        "카테킨",
+        "프로안토시아니딘",
+        "피크노제놀",
+        "제니스테인"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "안토시아닌"
+    },
+    "화장품성분_그룹20": {
+      "avg_score": 70.9,
+      "min_value": 27.61107,
+      "max_value": 84.44727,
+      "data_points": 5,
+      "values": [
+        82.14543,
+        81.34117,
+        84.44727,
+        78.86183,
+        27.61107
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 27.61107,
+        "max_value": 84.44727,
+        "avg_value": 70.9,
+        "std_dev": 24.27,
+        "volatility": 0.342,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -22.1,
+        "trend_strength": "강함",
+        "trend_slope": -11.155
+      },
+      "priority_score": 61,
+      "rank": 2,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹20",
+      "group_ingredients": [
+        "실리마린",
+        "커큐민",
+        "리코펜",
+        "루테인",
+        "비오틴"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "실리마린"
+    },
+    "화장품성분_그룹21": {
+      "avg_score": 64.9,
+      "min_value": 23.82234,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        62.45884,
+        67.00784,
+        71.32938,
+        100,
+        23.82234
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 23.82234,
+        "max_value": 100,
+        "avg_value": 64.9,
+        "std_dev": 27.25,
+        "volatility": 0.42,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "보합",
+        "growth_rate": 0.5,
+        "trend_strength": "약함",
+        "trend_slope": -4.428
+      },
+      "priority_score": 60,
+      "rank": 1,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹21",
+      "group_ingredients": [
+        "판토텐산칼슘",
+        "나이아신",
+        "아연피리치온",
+        "케토코나졸",
+        "미녹시딜"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "판토텐산칼슘"
+    },
+    "화장품성분_그룹22": {
+      "avg_score": 54.4,
+      "min_value": 22.42069,
+      "max_value": 67.53926,
+      "data_points": 5,
+      "values": [
+        59.1931,
+        60.17862,
+        67.53926,
+        62.88882,
+        22.42069
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 22.42069,
+        "max_value": 67.53926,
+        "avg_value": 54.4,
+        "std_dev": 18.19,
+        "volatility": 0.334,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -14.6,
+        "trend_strength": "보통",
+        "trend_slope": -7.083
+      },
+      "priority_score": 54,
+      "rank": 2,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹22",
+      "group_ingredients": [
+        "카페인",
+        "로즈마리오일",
+        "페퍼민트오일",
+        "라벤더오일",
+        "아르간오일"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "카페인"
+    },
+    "화장품성분_그룹23": {
+      "avg_score": 0.2,
+      "min_value": 0.07115,
+      "max_value": 0.22639,
+      "data_points": 5,
+      "values": [
+        0.22639,
+        0.07115,
+        0.18111,
+        0.18758,
+        0.11642
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 0.07115,
+        "max_value": 0.22639,
+        "avg_value": 0.2,
+        "std_dev": 0.06,
+        "volatility": 0.396,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 8.7,
+        "trend_strength": "보통",
+        "trend_slope": -0.01
+      },
+      "priority_score": 30,
+      "rank": 4,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹23",
+      "group_ingredients": [
+        "피마자오일",
+        "검은콩추출물",
+        "맥주효모",
+        "케라틴",
+        "실크단백질"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "피마자오일"
+    },
+    "화장품성분_그룹24": {
+      "avg_score": 58.9,
+      "min_value": 20.80816,
+      "max_value": 70.7075,
+      "data_points": 5,
+      "values": [
+        70.7075,
+        69.3989,
+        69.26948,
+        64.48087,
+        20.80816
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 20.80816,
+        "max_value": 70.7075,
+        "avg_value": 58.9,
+        "std_dev": 21.44,
+        "volatility": 0.364,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -26.5,
+        "trend_strength": "강함",
+        "trend_slope": -10.472
+      },
+      "priority_score": 53,
+      "rank": 2,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹24",
+      "group_ingredients": [
+        "시스테인",
+        "메티오닌",
+        "황화합물",
+        "쏘팔메토",
+        "호호바오일"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "시스테인"
+    },
+    "화장품성분_그룹25": {
+      "avg_score": 10.4,
+      "min_value": 4.02134,
+      "max_value": 13.01696,
+      "data_points": 5,
+      "values": [
+        11.11111,
+        12.34991,
+        13.01696,
+        11.51133,
+        4.02134
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 4.02134,
+        "max_value": 13.01696,
+        "avg_value": 10.4,
+        "std_dev": 3.64,
+        "volatility": 0.35,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -18.9,
+        "trend_strength": "강함",
+        "trend_slope": -1.502
+      },
+      "priority_score": 31,
+      "rank": 2,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹25",
+      "group_ingredients": [
+        "티트리오일",
+        "생강추출물",
+        "고추추출물",
+        "어성초추출물",
+        "하이드로퀴논"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "티트리오일"
+    },
+    "화장품성분_그룹26": {
+      "avg_score": 81.8,
+      "min_value": 35.98513,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        89.29368,
+        88.9591,
+        94.90706,
+        100,
+        35.98513
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 35.98513,
+        "max_value": 100,
+        "avg_value": 81.8,
+        "std_dev": 26.03,
+        "volatility": 0.318,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -13.6,
+        "trend_strength": "보통",
+        "trend_slope": -9.558
+      },
+      "priority_score": 69,
+      "rank": 1,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹26",
+      "group_ingredients": [
+        "레티노이드",
+        "아데노신",
+        "펩타이드",
+        "레스베라트롤",
+        "비타민E"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "레티노이드"
+    },
+    "화장품성분_그룹27": {
+      "avg_score": 9.2,
+      "min_value": 3.90731,
+      "max_value": 11.2676,
+      "data_points": 5,
+      "values": [
+        10.44979,
+        9.67741,
+        11.2676,
+        10.54066,
+        3.90731
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 3.90731,
+        "max_value": 11.2676,
+        "avg_value": 9.2,
+        "std_dev": 2.99,
+        "volatility": 0.327,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -14.8,
+        "trend_strength": "보통",
+        "trend_slope": -1.222
+      },
+      "priority_score": 32,
+      "rank": 3,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹27",
+      "group_ingredients": [
+        "글루타티온",
+        "비타민A",
+        "글리콜산",
+        "락틱산",
+        "시트르산"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "글루타티온"
+    },
+    "화장품성분_그룹28": {
+      "avg_score": 84.1,
+      "min_value": 33.00492,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        97.37274,
+        91.2972,
+        100,
+        98.85057,
+        33.00492
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 33.00492,
+        "max_value": 100,
+        "avg_value": 84.1,
+        "std_dev": 28.76,
+        "volatility": 0.342,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -18.1,
+        "trend_strength": "강함",
+        "trend_slope": -12.118
+      },
+      "priority_score": 68,
+      "rank": 1,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹28",
+      "group_ingredients": [
+        "피틴산",
+        "리놀레산",
+        "선인장추출물",
+        "알로에폴리사카라이드",
+        "키토산"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "피틴산"
+    },
+    "화장품성분_그룹29": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹29",
+      "group_ingredients": [
+        "콘드로이틴설페이트",
+        "황금추출물",
+        "황련추출물",
+        "백작약추출물",
+        "시호추출물"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "콘드로이틴설페이트"
+    },
+    "화장품성분_그룹30": {
+      "avg_score": 78.8,
+      "min_value": 32.40997,
+      "max_value": 100,
+      "data_points": 5,
+      "values": [
+        95.01385,
+        100,
+        86.7036,
+        80.0554,
+        32.40997
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 32.40997,
+        "max_value": 100,
+        "avg_value": 78.8,
+        "std_dev": 27.06,
+        "volatility": 0.343,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -31.9,
+        "trend_strength": "강함",
+        "trend_slope": -14.515
+      },
+      "priority_score": 63,
+      "rank": 1,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹30",
+      "group_ingredients": [
+        "매실추출물",
+        "산수유추출물",
+        "구기자추출물",
+        "루신",
+        "CBD오일"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "매실추출물"
+    },
+    "화장품성분_그룹31": {
+      "avg_score": 0.7,
+      "min_value": 0.26659,
+      "max_value": 0.94258,
+      "data_points": 5,
+      "values": [
+        0.94258,
+        0.64743,
+        0.81881,
+        0.61887,
+        0.26659
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 0.26659,
+        "max_value": 0.94258,
+        "avg_value": 0.7,
+        "std_dev": 0.26,
+        "volatility": 0.388,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -28.5,
+        "trend_strength": "강함",
+        "trend_slope": -0.138
+      },
+      "priority_score": 23,
+      "rank": 5,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹31",
+      "group_ingredients": [
+        "프로바이오틱스",
+        "프리바이오틱스",
+        "포스트바이오틱스",
+        "엑소좀",
+        "줄기세포배양액"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "프로바이오틱스"
+    },
+    "화장품성분_그룹32": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹32",
+      "group_ingredients": [
+        "히알루로니다제",
+        "콜라게나제",
+        "효소",
+        "미세조류",
+        "파이토스핑고신"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "히알루로니다제"
+    },
+    "화장품성분_그룹33": {
+      "avg_score": 2.0,
+      "min_value": 1.06157,
+      "max_value": 2.92993,
+      "data_points": 5,
+      "values": [
+        2.03821,
+        2.92993,
+        1.74097,
+        1.99575,
+        1.06157
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 1.06157,
+        "max_value": 2.92993,
+        "avg_value": 2.0,
+        "std_dev": 0.67,
+        "volatility": 0.344,
+        "data_points": 5,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -35.6,
+        "trend_strength": "강함",
+        "trend_slope": -0.289
+      },
+      "priority_score": 24,
+      "rank": 4,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹33",
+      "group_ingredients": [
+        "스핑고지질",
+        "인지질",
+        "레시틴",
+        "토코페롤",
+        "토코트리에놀"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "스핑고지질"
+    },
+    "화장품성분_그룹34": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹34",
+      "group_ingredients": [
+        "아스타잔틴",
+        "옥시벤존프리",
+        "징크옥사이드",
+        "티타늄디옥사이드",
+        "블루라이트차단성분"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "아스타잔틴"
+    },
+    "화장품성분_그룹35": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹35",
+      "group_ingredients": [
+        "IR차단성분",
+        "안티폴루션성분",
+        "마이크로바이옴",
+        "에피제네틱성분",
+        "나노에멀젼"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "IR차단성분"
+    },
+    "화장품성분_그룹36": {
+      "avg_score": 1.2,
+      "min_value": 0.29069,
+      "max_value": 2.61627,
+      "data_points": 3,
+      "values": [
+        2.61627,
+        0.29069,
+        0.69767
+      ],
+      "dates": [
+        "2025-07-21",
+        "2025-08-11",
+        "2025-08-18"
+      ],
+      "basic_stats": {
+        "min_value": 0.29069,
+        "max_value": 2.61627,
+        "avg_value": 1.2,
+        "std_dev": 1.24,
+        "volatility": 1.034,
+        "data_points": 3,
+        "stability": "낮음"
+      },
+      "trend_analysis": {
+        "direction": "하락",
+        "growth_rate": -73.3,
+        "trend_strength": "강함",
+        "trend_slope": -0.959
+      },
+      "priority_score": 1,
+      "rank": 4,
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹36",
+      "group_ingredients": [
+        "리포좀",
+        "마이크로스피어",
+        "사이클로덱스트린",
+        "하이드로젤",
+        "바이오폴리머"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "리포좀"
+    },
+    "화장품성분_그룹37": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹37",
+      "group_ingredients": [
+        "스마트폴리머",
+        "펩톤",
+        "효모추출물",
+        "미생물발효물",
+        "식물줄기세포"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "스마트폴리머"
+    },
+    "화장품성분_그룹38": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹38",
+      "group_ingredients": [
+        "해양콜라겐",
+        "식물성콜라겐",
+        "펜타펩타이드",
+        "헥사펩타이드",
+        "옥타펩타이드"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "해양콜라겐"
+    },
+    "화장품성분_그룹39": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹39",
+      "group_ingredients": [
+        "트리펩타이드",
+        "디펩타이드",
+        "아미노산복합체",
+        "미네랄복합체",
+        "식물복합추출물"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "트리펩타이드"
+    },
+    "화장품성분_그룹40": {
+      "avg_score": 0,
+      "rank": 5,
+      "error": "데이터 없음",
+      "expanded_from": "화장품성분",
+      "expansion_type": "ingredient",
+      "group_name": "화장품성분_그룹40",
+      "group_ingredients": [
+        "과일산복합체",
+        "비타민복합체",
+        "항산화복합체",
+        "보습복합체",
+        "진정복합체"
+      ],
+      "expansion_method": "config.paths.ingredient_loader",
+      "source_keyword": "과일산복합체"
+    }
+  },
+  "total_groups": 40,
+  "successful_groups": 40,
+  "expansion_type": "ingredient",
+  "expansion_summary": {
+    "total_groups": 40,
+    "successful_groups": 40,
+    "expansion_type": "ingredient",
+    "group_distribution": "structured",
+    "has_data_field": true
+  },
+  "original_keyword": "화장품성분",
+  "metadata": {
+    "api_module": "naver_datalab",
+    "service_type": "datalab",
+    "collection_method": "ingredient_expansion",
+    "timestamp": 1755682433.9434474,
+    "group_count": 40,
+    "search_time": "2025-08-20T18:33:53.943462",
+    "query_type": "keyword",
+    "keyword": "화장품성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-20\\20250820_183353_naver_datalab_화장품성분.json",
+    "data_type": "datalab"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.8,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

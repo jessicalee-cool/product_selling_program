@@ -1,0 +1,41 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "message": "확산 타입 미감지"
+  },
+  "success": true,
+  "results": {
+    "health_supplement": {
+      "avg_score": 0,
+      "rank": 1,
+      "error": "데이터 없음"
+    }
+  },
+  "search_volume_comparison": {
+    "health_supplement": {
+      "avg_score": 0,
+      "rank": 1,
+      "error": "데이터 없음"
+    }
+  },
+  "ranking_summary": [],
+  "metadata": {
+    "keywords": [
+      "health_supplement"
+    ],
+    "period": "2025-07-06 ~ 2025-08-17",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-17T18:12:26.513622",
+    "search_time": "2025-08-17T18:12:26.513889",
+    "query_type": "keyword",
+    "keyword": "health_supplement",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-17\\20250817_181226_naver_datalab_health_supplement.json",
+    "data_type": "datalab"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

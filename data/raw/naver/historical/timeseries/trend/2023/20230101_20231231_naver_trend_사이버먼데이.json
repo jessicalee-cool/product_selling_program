@@ -1,0 +1,256 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "사이버먼데이",
+      "keywords": [
+        "사이버먼데이"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 0.82973
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 0.19014
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 0.44943
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 0.10371
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 0.27657
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 0.27657
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 0.25929
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 0.13828
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 0.08643
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 0.08643
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 0.25929
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 0.20743
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 0.363
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 0.08643
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 0.20743
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 0.22471
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 0.20743
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 0.19014
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 0.08643
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 0.08643
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 0.121
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 0.08643
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 0.20743
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 0.15557
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 0.19014
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 0.31114
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 0.38029
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 0.27657
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 0.62229
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 0.44943
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 1.81503
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 1.00259
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 0.53586
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 0.91616
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 1.1063
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 0.65687
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 1.71132
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 2.36819
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 2.80034
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 4.13137
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 5.63526
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 6.93171
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 11.08038
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 38.35782
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 100
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 6.48228
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 2.33362
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 1.12359
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 0.79515
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:14:27.896962",
+    "query_type": "keyword",
+    "keyword": "사이버먼데이",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_사이버먼데이.json",
+    "api_module": "trend",
+    "safe_keyword": "사이버먼데이",
+    "collected_at": "2025-07-29T22:14:27.897383",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

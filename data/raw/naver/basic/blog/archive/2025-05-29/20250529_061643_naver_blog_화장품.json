@@ -1,0 +1,44 @@
+{
+  "lastBuildDate": "Thu, 29 May 2025 06:16:43 +0900",
+  "total": 9613924,
+  "start": 1,
+  "display": 3,
+  "items": [
+    {
+      "title": "다이소 <b>화장품</b> 추천 마스크 팩 꿀 템",
+      "link": "https://blog.naver.com/niceolive/223880661780",
+      "description": "솔직히 처음엔 다이소에서 <b>화장품</b>을 사는 게 조금 망설여지더라고요. 워낙 다양한 재품들이 저렴하게... 근데 어느 날 친구가 다이소 <b>화장품</b> 추천으로 괜찮은 마스크 팩이 있다고 알려주면서요. 썼을 때 생각보다... ",
+      "bloggername": "3시간 전",
+      "bloggerlink": "blog.naver.com/niceolive",
+      "postdate": "20250528"
+    },
+    {
+      "title": "기미 <b>화장품</b> 앰플로 잡티 OUT",
+      "link": "https://blog.naver.com/godkimchi00/223879216603",
+      "description": "그래서 기미 <b>화장품</b>을 본격적으로 알아보게 되었는데요. 거울을 볼 때마다 눈가 아래나 광대 부근에... 이 기미 <b>화장품</b>인 파워풀 리포밍 앰플에는 알부틴 외에도 아데노신 성분이 함께 들어 있는데요... ",
+      "bloggername": "프프밍",
+      "bloggerlink": "blog.naver.com/godkimchi00",
+      "postdate": "20250527"
+    },
+    {
+      "title": "<b>화장품</b>제조관리사 자격증 학점은행제로 취득하는 꿀팁!",
+      "link": "https://blog.naver.com/facing1568/223867373696",
+      "description": "안녕하세요 <b>화장품</b>제조관리사 자격증 취득을 위해 학점은행제를 진행한 30대 직장인 송0린입니다 <b>화장품</b> 분야에 꾸준히 관심을 가져왔었고 언젠가 나만의 <b>화장품</b>을 제조하고 브랜드를 런칭하고 싶은 목표도... ",
+      "bloggername": "게으름뱅이의 소심한 블로그",
+      "bloggerlink": "blog.naver.com/facing1568",
+      "postdate": "20250518"
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "metadata": {
+    "search_time": "2025-05-29T06:16:43.872086",
+    "query_type": "keyword",
+    "keyword": "화장품",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\blog\\2025-05-29\\20250529_061643_naver_blog_화장품.json",
+    "data_type": "blog"
+  },
+  "api_module": "blog",
+  "service_type": "blog"
+}

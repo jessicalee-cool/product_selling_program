@@ -1,0 +1,43 @@
+"""
+통합 API 모듈 v3.0 - 최종 확정안
+- 구버전 필수 구조 완벽 유지 (items_index, summary, sources_information, _VERIFICATION_GUIDE)
+- StandardMetadata 추가 적용
+- BaseNaverAPI 상속
+- V-Series 100% 호환
+- 중복 제거 및 데이터 품질 검증
+
+작성일: 2025-08-26
+버전: 3.0
+"""
+
+from typing import Dict, Any, List, Optional, Set, Tuple
+from datetime import datetime
+import hashlib
+import json
+import logging
+from pathlib import Path
+import traceback
+
+from ....base.base_api import BaseNaverAPI
+from ....base.standard_metadata import StandardMetadata
+from ..managers.api_orchestrator import APIOrchestrator
+from ..managers.expansion_manager import ExpansionManager
+
+# 각 API 모듈 임포트
+from .trend_api import TrendAPI
+from .datalab_api import DataLabAPI
+from .shopping_insight_api import ShoppingInsightAPI
+from .blog_api import BlogAPI
+from .shopping_api import ShoppingAPI
+from .news_api import NewsAPI
+from .category_api import CategoryAPI
+from .web_api import WebAPI
+
+
+class IntegratedAPIModule(BaseNaverAPI):
+    """
+    통합 API 모듈 v3.0 - 최종 확정안
+    
+    특징:
+    - 구버전 필수 구조 완벽 유지
+    - StandardMetadata 추가 

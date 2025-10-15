@@ -1,0 +1,106 @@
+{
+  "lastBuildDate": "Tue, 03 Jun 2025 15:43:41 +0900",
+  "total": 140,
+  "start": 1,
+  "display": 5,
+  "items": [
+    {
+      "title": "여름 나시 바캉스 비치 허니문 원피스 유럽역 오리엔탈 페가수스 스커트 오프숄더 레이스 조",
+      "link": "https://smartstore.naver.com/main/products/5630380524",
+      "image": "https://shopping-phinf.pstatic.net/main_8317487/83174877326.jpg",
+      "lprice": "39800",
+      "hprice": "",
+      "mallName": "해외구매대행 수수마켓",
+      "productId": "83174877326",
+      "productType": "2",
+      "brand": "",
+      "maker": "",
+      "category1": "패션의류",
+      "category2": "여성의류",
+      "category3": "원피스",
+      "category4": ""
+    },
+    {
+      "title": "여름 나시 바캉스 비치 허니문 원피스 유럽역 2021 여성복 신상 발리삼아 해변 스커트",
+      "link": "https://smartstore.naver.com/main/products/5630380418",
+      "image": "https://shopping-phinf.pstatic.net/main_8317487/83174877219.jpg",
+      "lprice": "149600",
+      "hprice": "",
+      "mallName": "해외구매대행 수수마켓",
+      "productId": "83174877219",
+      "productType": "2",
+      "brand": "",
+      "maker": "",
+      "category1": "패션의류",
+      "category2": "여성의류",
+      "category3": "원피스",
+      "category4": ""
+    },
+    {
+      "title": "여자 실내 냉방 얇은 셔츠 남방 유럽 <b>역</b> 선 스크린 화려한 낙서 긴팔 여성용 새로운 여름 캐주얼 <b>해외</b> 느슨한 트렌드",
+      "link": "https://smartstore.naver.com/main/products/8760184123",
+      "image": "https://shopping-phinf.pstatic.net/main_8630468/86304684519.jpg",
+      "lprice": "26000",
+      "hprice": "",
+      "mallName": "구매대행이영",
+      "productId": "86304684519",
+      "productType": "2",
+      "brand": "",
+      "maker": "",
+      "category1": "패션의류",
+      "category2": "여성의류",
+      "category3": "블라우스/셔츠",
+      "category4": ""
+    },
+    {
+      "title": "<b>역</b> 하프 터틀넥 밑단 셔츠 남성용 프린트 패셔너블 이너웨어 슬림 피트 겨울 블랙 커피 옵션 M 권장 50-60kg",
+      "link": "https://smartstore.naver.com/main/products/11211095059",
+      "image": "https://shopping-phinf.pstatic.net/main_8875560/88755605390.jpg",
+      "lprice": "59300",
+      "hprice": "",
+      "mallName": "SM해외구매대행",
+      "productId": "88755605390",
+      "productType": "2",
+      "brand": "",
+      "maker": "",
+      "category1": "패션의류",
+      "category2": "남성의류",
+      "category3": "티셔츠",
+      "category4": ""
+    },
+    {
+      "title": "오토트레이서 불돼지 클램프 오토 섬광 스핏파이어 역나사",
+      "link": "https://smartstore.naver.com/main/products/10940447818",
+      "image": "https://shopping-phinf.pstatic.net/main_8848495/88484953853.jpg",
+      "lprice": "19090",
+      "hprice": "",
+      "mallName": "해외구매대행 전문몰 오거리",
+      "productId": "88484953853",
+      "productType": "2",
+      "brand": "",
+      "maker": "",
+      "category1": "생활/건강",
+      "category2": "수집품",
+      "category3": "서바이벌",
+      "category4": "서바이벌용품"
+    }
+  ],
+  "metadata": {
+    "search_time": "2025-06-03T15:43:39.922434",
+    "query_type": "keyword",
+    "keyword": "해외역구매대행",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\shopping\\2025-06-03\\20250603_154339_naver_shopping_해외역구매대행.json",
+    "data_type": "shopping"
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "shopping",
+  "service_type": "shop"
+}

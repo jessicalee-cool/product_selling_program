@@ -1,0 +1,35 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "original_keyword": "미국건강기능식품구매대행",
+    "group_count": 1,
+    "expanded_count": 1,
+    "group_size": 1,
+    "expansion_method": "no_expansion",
+    "source": "recovery_from_save",
+    "data_type": "datalab"
+  },
+  "success": false,
+  "error": "API 요청 실패",
+  "error_detail": "모든 다중 호출 실패",
+  "timestamp": "2025-08-18T23:41:36.453862",
+  "api_source": "naver_datalab",
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.8,
+  "metadata": {
+    "search_time": "2025-08-18T23:41:36.453887",
+    "query_type": "keyword",
+    "keyword": "미국건강기능식품구매대행",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-18\\20250818_234136_naver_datalab_미국건강기능식품구매대행.json",
+    "data_type": "datalab"
+  },
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

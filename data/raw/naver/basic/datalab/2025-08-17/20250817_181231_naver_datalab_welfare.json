@@ -1,0 +1,130 @@
+{
+  "expansion_info": {
+    "type": "none",
+    "message": "확산 타입 미감지"
+  },
+  "success": true,
+  "results": {
+    "welfare": {
+      "avg_score": 85.0,
+      "min_value": 73.48659,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        73.48659,
+        79.61685,
+        88.42911,
+        93.33333,
+        82.29885,
+        100,
+        78.16091
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 73.48659,
+        "max_value": 100,
+        "avg_value": 85.0,
+        "std_dev": 9.33,
+        "volatility": 0.11,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 9.9,
+        "trend_strength": "보통",
+        "trend_slope": 1.738,
+        "recent_trend": {
+          "growth": -21.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 81,
+      "rank": 1
+    }
+  },
+  "search_volume_comparison": {
+    "welfare": {
+      "avg_score": 85.0,
+      "min_value": 73.48659,
+      "max_value": 100,
+      "data_points": 7,
+      "values": [
+        73.48659,
+        79.61685,
+        88.42911,
+        93.33333,
+        82.29885,
+        100,
+        78.16091
+      ],
+      "dates": [
+        "2025-06-30",
+        "2025-07-07",
+        "2025-07-14",
+        "2025-07-21",
+        "2025-07-28",
+        "2025-08-04",
+        "2025-08-11"
+      ],
+      "basic_stats": {
+        "min_value": 73.48659,
+        "max_value": 100,
+        "avg_value": 85.0,
+        "std_dev": 9.33,
+        "volatility": 0.11,
+        "data_points": 7,
+        "stability": "보통"
+      },
+      "trend_analysis": {
+        "direction": "상승",
+        "growth_rate": 9.9,
+        "trend_strength": "보통",
+        "trend_slope": 1.738,
+        "recent_trend": {
+          "growth": -21.8,
+          "direction": "하락"
+        }
+      },
+      "priority_score": 81,
+      "rank": 1
+    }
+  },
+  "ranking_summary": [
+    {
+      "rank": 1,
+      "keyword": "welfare",
+      "avg_score": 85.0,
+      "priority_score": 81,
+      "trend_direction": "상승",
+      "stability": "보통"
+    }
+  ],
+  "metadata": {
+    "keywords": [
+      "welfare"
+    ],
+    "period": "2025-07-06 ~ 2025-08-17",
+    "total_keywords": 1,
+    "api_source": "naver_datalab",
+    "collection_time": "2025-08-17T18:12:31.311898",
+    "search_time": "2025-08-17T18:12:31.312173",
+    "query_type": "keyword",
+    "keyword": "welfare",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\datalab\\2025-08-17\\20250817_181231_naver_datalab_welfare.json",
+    "data_type": "datalab"
+  },
+  "mapping_confidence": 0.0,
+  "api_module": "datalab",
+  "service_type": "datalab"
+}

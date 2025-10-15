@@ -1,0 +1,114 @@
+{
+  "version": "3.0",
+  "description": "Main pipeline configuration for Level 0-4 processing",
+  "created_date": "2025-08-15",
+  
+  "pipeline": {
+    "auto_processing": true,
+    "historical_enabled": true,
+    "batch_size": 100,
+    
+    "data_sources": {
+      "realtime": {
+        "path": "data/raw/naver/basic/integrated",
+        "enabled": true,
+        "format": "json"
+      },
+      "historical": {
+        "path": "data/raw/naver/historical",
+        "enabled": true,
+        "range": {
+          "start": "2023-01-01",
+          "end": "2025-07-31"
+        },
+        "format": "json"
+      }
+    },
+    
+    "processing_levels": {
+      "level0": {
+        "name": "raw_integrated",
+        "processor": "Level0RawProcessor",
+        "enabled": true,
+        "description": "RAW data integration and standardization",
+        "output_path": "data/processed/naver/level0_raw_integrated"
+      },
+      "level1": {
+        "name": "quality_enhanced",
+        "processor": "Level1QualityProcessor",
+        "enabled": true,
+        "min_quality": null,
+        "description": "Quality assessment and scoring",
+        "output_path": "data/processed/naver/level1_quality_enhanced",
+        "quality_thresholds": {
+          "A": 90,
+          "B": 80,
+          "C": 70,
+          "D": 60,
+          "E": 50,
+          "F": 0
+        }
+      },
+      "level2": {
+        "name": "emotion_analyzed",
+        "processor": "Level2EmotionProcessor",
+        "enabled": true,
+        "min_quality": null,
+        "description": "Sentiment and emotion analysis",
+        "output_path": "data/processed/naver/level2_emotion_analyzed"
+      },
+      "level3": {
+        "name": "pattern_extracted",
+        "processor": "Level3PatternProcessor",
+        "enabled": true,
+        "min_quality": null,
+        "description": "Pattern extraction and trend analysis",
+        "output_path": "data/processed/naver/level3_pattern_extracted"
+      },
+      "level4": {
+        "name": "external_enriched",
+        "processor": "Level4ExternalProcessor",
+        "enabled": true,
+        "min_quality": null,
+        "description": "External data enrichment",
+        "output_path": "data/processed/naver/level4_external_enriched"
+      }
+    },
+    
+    "analysis_modules": {
+      "timeline": {
+        "enabled": true,
+        "processor": "TimelineAnalyzer",
+        "min_data_points": 6,
+        "description": "Time series analysis module"
+      },
+      "prediction": {
+        "enabled": true,
+        "processor": "PredictionEngine",
+        "horizon_months": 5,
+        "confidence_threshold": 0.65,
+        "description": "Future trend prediction module"
+      },
+      "dashboard": {
+        "enabled": true,
+        "processor": "DashboardGenerator",
+        "update_interval": "daily",
+        "description": "Dashboard data generation module"
+      }
+    },
+    
+    "performance": {
+      "parallel_processing": false,
+      "max_workers": 1,
+      "memory_limit_mb": 2048,
+      "timeout_seconds": 300
+    },
+    
+    "logging": {
+      "level": "INFO",
+      "file_path": "logs/pipeline/pipeline.log",
+      "max_size_mb": 100,
+      "backup_count": 5
+    }
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "startDate": "2022-12-26",
+  "endDate": "2023-12-31",
+  "timeUnit": "week",
+  "results": [
+    {
+      "title": "화장품",
+      "keywords": [
+        "화장품"
+      ],
+      "data": [
+        {
+          "period": "2022-12-26",
+          "ratio": 74.08175
+        },
+        {
+          "period": "2023-01-02",
+          "ratio": 69.63961
+        },
+        {
+          "period": "2023-01-09",
+          "ratio": 80.56347
+        },
+        {
+          "period": "2023-01-16",
+          "ratio": 73.86569
+        },
+        {
+          "period": "2023-01-23",
+          "ratio": 76.19047
+        },
+        {
+          "period": "2023-01-30",
+          "ratio": 78.45475
+        },
+        {
+          "period": "2023-02-06",
+          "ratio": 71.14337
+        },
+        {
+          "period": "2023-02-13",
+          "ratio": 68.73217
+        },
+        {
+          "period": "2023-02-20",
+          "ratio": 68.50747
+        },
+        {
+          "period": "2023-02-27",
+          "ratio": 67.93708
+        },
+        {
+          "period": "2023-03-06",
+          "ratio": 67.37533
+        },
+        {
+          "period": "2023-03-13",
+          "ratio": 68.85316
+        },
+        {
+          "period": "2023-03-20",
+          "ratio": 70.95324
+        },
+        {
+          "period": "2023-03-27",
+          "ratio": 69.03465
+        },
+        {
+          "period": "2023-04-03",
+          "ratio": 69.22478
+        },
+        {
+          "period": "2023-04-10",
+          "ratio": 72.53478
+        },
+        {
+          "period": "2023-04-17",
+          "ratio": 70.4347
+        },
+        {
+          "period": "2023-04-24",
+          "ratio": 67.30619
+        },
+        {
+          "period": "2023-05-01",
+          "ratio": 74.06447
+        },
+        {
+          "period": "2023-05-08",
+          "ratio": 89.23169
+        },
+        {
+          "period": "2023-05-15",
+          "ratio": 72.42243
+        },
+        {
+          "period": "2023-05-22",
+          "ratio": 65.62094
+        },
+        {
+          "period": "2023-05-29",
+          "ratio": 60.96275
+        },
+        {
+          "period": "2023-06-05",
+          "ratio": 60.49606
+        },
+        {
+          "period": "2023-06-12",
+          "ratio": 61.24794
+        },
+        {
+          "period": "2023-06-19",
+          "ratio": 58.28364
+        },
+        {
+          "period": "2023-06-26",
+          "ratio": 56.18356
+        },
+        {
+          "period": "2023-07-03",
+          "ratio": 58.61204
+        },
+        {
+          "period": "2023-07-10",
+          "ratio": 58.23178
+        },
+        {
+          "period": "2023-07-17",
+          "ratio": 53.52173
+        },
+        {
+          "period": "2023-07-24",
+          "ratio": 54.02298
+        },
+        {
+          "period": "2023-07-31",
+          "ratio": 58.57747
+        },
+        {
+          "period": "2023-08-07",
+          "ratio": 100
+        },
+        {
+          "period": "2023-08-14",
+          "ratio": 68.50747
+        },
+        {
+          "period": "2023-08-21",
+          "ratio": 64.13447
+        },
+        {
+          "period": "2023-08-28",
+          "ratio": 63.4258
+        },
+        {
+          "period": "2023-09-04",
+          "ratio": 64.51473
+        },
+        {
+          "period": "2023-09-11",
+          "ratio": 64.774
+        },
+        {
+          "period": "2023-09-18",
+          "ratio": 60.5652
+        },
+        {
+          "period": "2023-09-25",
+          "ratio": 50.54014
+        },
+        {
+          "period": "2023-10-02",
+          "ratio": 55.4576
+        },
+        {
+          "period": "2023-10-09",
+          "ratio": 55.03413
+        },
+        {
+          "period": "2023-10-16",
+          "ratio": 56.1317
+        },
+        {
+          "period": "2023-10-23",
+          "ratio": 67.15063
+        },
+        {
+          "period": "2023-10-30",
+          "ratio": 63.44309
+        },
+        {
+          "period": "2023-11-06",
+          "ratio": 59.97753
+        },
+        {
+          "period": "2023-11-13",
+          "ratio": 59.49356
+        },
+        {
+          "period": "2023-11-20",
+          "ratio": 58.62933
+        },
+        {
+          "period": "2023-11-27",
+          "ratio": 61.48128
+        },
+        {
+          "period": "2023-12-04",
+          "ratio": 58.67254
+        },
+        {
+          "period": "2023-12-11",
+          "ratio": 56.88358
+        },
+        {
+          "period": "2023-12-18",
+          "ratio": 58.06758
+        },
+        {
+          "period": "2023-12-25",
+          "ratio": 55.49217
+        }
+      ]
+    }
+  ],
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    },
+    {
+      "id": null,
+      "name": null
+    },
+    {
+      "id": null,
+      "name": null
+    },
+    {
+      "id": null,
+      "name": null
+    },
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 1.0,
+  "metadata": {
+    "search_time": "2025-07-29T22:11:42.518675",
+    "query_type": "keyword",
+    "keyword": "화장품",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\timeseries\\trend\\2023\\20230101_20231231_naver_trend_화장품.json",
+    "api_module": "trend",
+    "safe_keyword": "화장품",
+    "collected_at": "2025-07-29T22:11:42.520271",
+    "data_characteristics": {
+      "data_type": "timeseries",
+      "time_series_capable": true,
+      "actual_data_period": "2023-01-01",
+      "snapshot_date": null
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis",
+        "growth_rate_calculation"
+      ],
+      "not_suitable_for": [],
+      "notes": [
+        "실제 2023-01-01 ~ 2023-12-31 기간의 데이터입니다",
+        "시계열 분석에 적합합니다"
+      ]
+    }
+  },
+  "api_module": "trend",
+  "service_type": "trend"
+}

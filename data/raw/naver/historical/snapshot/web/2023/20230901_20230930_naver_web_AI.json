@@ -1,0 +1,975 @@
+{
+  "items": [
+    {
+      "title": "A.I. - 나무위키",
+      "link": "https://namu.wiki/w/A.I.",
+      "description": "스티븐 스필버그 감독의 2001년작 SF 영화. 원작은 1969년에 영국의 SF 작가인 브라이언 W. 올디스가 발표한 슈퍼토이의 길고 길었던 마지막 여름.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "인공지능(<b>AI</b>)이란 무엇인가요?",
+      "link": "https://cloud.google.com/learn/what-is-artificial-intelligence?hl=ko",
+      "description": "<b>AI</b> 작동 방식 <b>AI</b> 기술마다 구체적인 내용이 다르지만 핵심 원칙은 데이터를 중심으로 합니다. <b>AI</b> 시스템은 방대한 양의 데이터를 학습하고 개선되어 인간이 놓칠 수 있는 패턴과 관계를 식별합니다.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "OpenAI",
+      "link": "https://openai.com/ko-KR/",
+      "description": "우리는 우리의 리서치가 궁극적으로 인간 수준의 문제를 해결할 수 있는 시스템인 범용 인공지능으로 이어질 것으로 믿습니다. 우리의 사명은 안전하고 이로운 AGI를 구축하는 것입니다.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "인공지능 - 위키백과 한국어",
+      "link": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+      "description": "인공지능 (人工智能, 영어: artificial intelligence, <b>AI</b> )은 인간의 학습능력, 추론능력, 지각능력을 인공적으로 구현하려는 컴퓨터 과학의 세부분야 중 하나이다. 정보공학 분야에 있어 하나의 인프라 기술이기도 하다. 인간을 포함한 동물이 갖고 있는 지능 즉, 자연 지능(natural intelligence)과는 다른 개념...",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "Perplexity",
+      "link": "https://www.perplexity.ai/",
+      "description": "Perplexity is a free <b>AI</b>-powered answer engine that provides accurate, trusted, and real-time answers to any question.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "인공지능 - 나무위키",
+      "link": "https://namu.wiki/w/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+      "description": "인공지능(人工智能, artificial intelligence/<b>AI</b>)은 인간의 학습능력, 추론능력, 지각능력을 인공적으로 구현시키는 컴퓨터과학 의 분야로, 인간의 지능을 기계 등에 인공적으로 구현한 것이다. 일반적으로 범용 컴퓨터에 적용한다고 가정한다. 혹은 이와 같은 지능을 만들 수 있는 방법론이나 실현 가능성 등을 ...",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "<b>AI</b>-Hub",
+      "link": "https://www.aihub.or.kr/",
+      "description": "<b>AI</b> 허브는 <b>AI</b> 기술 및 제품·서비스 개발에 필요한 <b>AI</b> 인프라를 지원함으로써 누구나 활용하고 참여하는 <b>AI</b> 통합 플랫폼입니다.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "인공 지능(<b>AI</b>)이란? | 용어 해설 | HPE 대한민국",
+      "link": "https://www.hpe.com/kr/ko/what-is/artificial-intelligence.html",
+      "description": "광의의 <b>AI</b>(인공 지능)란 기계 또는 시스템에서 표시하는 인간과 같은 모든 행동을 의미합니다. <b>AI</b>의 기본 형식에서 컴퓨터는 과거의 유사한 행동 사례를 통해 얻은 광범위한 데이터를 사용하여 인간의 행동을 ‘모방’하도록 프로그래밍됩니다.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "A.I. - 위키백과 한국어",
+      "link": "https://ko.wikipedia.org/wiki/A.I.",
+      "description": "《 에이 아이 》( 영어: A.I.: Artificial Intelligence )는 2001년에 개봉된 스티븐 스필버그가 감독한 미국의 공상 과학 영화이다. 각본은 스필버그가 1969년 발표 된 브라이언 올디스의 단편 소설 《Super Toys Last All Summer Long》을 원작으로 이안 왓슨가 함께 썼다. 이 영화는 1983년 스탠리 큐브릭이 구...",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "뤼튼",
+      "link": "https://wrtn.ai/",
+      "description": "<b>AI</b> 글쓰기, <b>AI</b> 이미지 생성 등 전세계 최신 <b>AI</b>를 무료로",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "Google <b>AI</b> - How we're making <b>AI</b> helpful for everyone",
+      "link": "https://ai.google/",
+      "description": "Discover how Google <b>AI</b> is committed to enriching knowledge, solving complex challenges and helping people grow by building useful <b>AI</b> tools and technologies.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "갤럭시 <b>AI</b> | 갤럭시 <b>AI</b> 기능의 모든 것 | Samsung 대한민국",
+      "link": "https://www.samsung.com/sec/galaxy-ai/",
+      "description": "Galaxy <b>AI</b>는 Now Brief, 서클 투 서치, 글쓰기 어시스트, 생성형 편집과 같은 다양한 <b>AI</b> 기능으로 일상을 더욱 편리하게 만듭니다.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "<b>AI</b> Chat",
+      "link": "https://deepai.org/chat",
+      "description": "<b>AI</b> Chat is an <b>AI</b> chatbot that writes text. You can use it to write stories, messages, or programming code.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "<b>AI</b>란 무엇인가요? - 인공 지능 설명 - AWS",
+      "link": "https://aws.amazon.com/ko/what-is/artificial-intelligence/",
+      "description": "인공 지능(<b>AI</b>), <b>AI</b>의 역사, <b>AI</b>의 사용 사례 및 실제 응용 분야에 대해 자세히 알아보세요.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "What is artificial intelligence (<b>AI</b>)?",
+      "link": "https://www.ibm.com/think/topics/artificial-intelligence",
+      "description": "Artificial intelligence (<b>AI</b>) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision-making, creativity and autonomy.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "<b>AI</b> 디지털교과서",
+      "link": "https://www.keris.or.kr/main/aidtMain.do",
+      "description": "학생 개인의 능력과 수준에 맞는 맞춤 학습 기회를 지원할 수 있도록 인공지능을 포함한 지능정보화기술을 활용하여 다양한 학습자료 및 학습지원 기능 등을 탑재한 교과서입니다.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "Meta <b>AI</b>",
+      "link": "https://www.meta.ai/",
+      "description": "Use Meta <b>AI</b> assistant to get things done, create <b>AI</b>-generated images for free, and get answers to any of your questions. Meta <b>AI</b> is built on Meta's...",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "서울대학교<b>AI</b>연구원(AIIS)",
+      "link": "https://aiis.snu.ac.kr/",
+      "description": "서울대학교 <b>AI</b> 연구원(AIIS)은 ‘모두를 위한 <b>AI</b>’를 목표로 서울대학교의 인공지능 관련 연구자원을 총괄하는 본부주관 연구소입니다.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "[All Around <b>AI</b> 1편] <b>AI</b>의 시작과 발전 과정, 미래 전망",
+      "link": "https://news.skhynix.co.kr/all-around-ai-1/",
+      "description": "인공지능을 탑재해 사람처럼 걷고 말하며 생각하는 로봇은 과거 공상과학 만화와 영화의 단골 소재였다. 인간의 상상 속에서만 존재하던 <b>AI</b>와 로봇은 더 이상 꿈이 아니다. 이제 현실로 구현되며 사람들의 일상을 바꾸고 있는 <b>AI</b>는 언제부터 시작되어 어떻게 발전해 왔으며, 앞으로 어떤 미래를 만들어 나갈까?",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "@officialai - Instagram",
+      "link": "https://www.instagram.com/officialai/",
+      "description": "",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "ChatGPT를 넘어, 생성형 <b>AI</b>(Generative <b>AI</b>)의 미래 – 1편",
+      "link": "https://www.samsungsds.com/kr/insights/future_of_generative_ai_1.html",
+      "description": "생성형 <b>AI</b>는 기계가 콘텐츠, 예술, 음악 등을 만들고 생성할 수 있도록 하는 인공지능의 하위집합으로 여러 산업을 변화시킬 수 있는 잠재력을 지닌 빠르게 진화하는 기술입니다. 생성형 <b>AI</b>는 독특하고 독창적인 결과를 생성하기 위해 인간의 행동, 사고 과정 및 창의성을 시뮬레이션할 수 있는 알고리즘을 사용하며, 기계가 입력 매개변수와 이전에 학습한 패턴을...",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "인공 지능 도구 및 솔루션 | Microsoft <b>AI</b>",
+      "link": "https://www.microsoft.com/ko-kr/ai",
+      "description": "Microsoft <b>AI</b> 도구 및 솔루션, 책임 있는 <b>AI</b>와 비즈니스를 위한 생성형 <b>AI</b>를 탐색하세요. <b>AI</b> 뉴스와 Microsoft의 OpenAI 파트너십에 대한 최신 정보를 받아보세요.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "Artificial intelligence",
+      "link": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+      "description": "Artificial intelligence ( <b>AI</b> ) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is a field of research in computer science that develops and studies me...",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "KAIST <b>AI</b>",
+      "link": "https://gsai.kaist.ac.kr/",
+      "description": "The mission of Graduate School of <b>AI</b> at KAIST is to ensure that artificial intelligence automates everything in the earth. - 카이스트 <b>AI</b>대학원, 카이스트 인공지능대학원, KAIST <b>AI</b>대학원, 카이스트 <b>AI</b> 인공지능대학원, KAIST GSAI",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "AWS의 인공 지능(<b>AI</b>) - <b>AI</b> 기술 - AWS",
+      "link": "https://aws.amazon.com/ko/ai/",
+      "description": "AWS에서 <b>AI</b> 혁신 실현 - 인공 지능 도구, 솔루션 및 인프라 분야의 입증된 리더를 통해 운영을 혁신하세요.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "A.I. Artificial Intelligence",
+      "link": "https://en.wikipedia.org/wiki/A.I._Artificial_Intelligence",
+      "description": "A.I. Artificial Intelligence (or simply A.I. ) is a 2001 American science fiction drama film directed by Steven Spielberg. The screenplay by Spielberg and screen story by Ian Watson are loosely based on the 1969 short story &quot;Supertoys Last All Summer Long&quot; by Brian Aldiss. Set in a futuris...",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "[All Around <b>AI</b> 2편] <b>AI</b> 알고리즘의 기본 개념과 작동 원리",
+      "link": "https://news.skhynix.co.kr/all-around-ai-2/",
+      "description": "우리 삶을 혁신적으로 바꾸고 있는 인공지능(Artificial Intelligence, <b>AI</b>). <b>AI</b>를 알고, 이해하고 또 활용하고 싶은 이들을 위해 &lt;AAA – All Around <b>AI</b>&gt;에서 <b>AI</b> 기술에 대한 모든 것을 알려드립니다. 2화부터는 한국인공지능학회와 함께 더욱 깊이 있고 기술적인 인사이트를 제공하고자 합니다. 이번 회차에서는 <b>AI</b> 알고리즘이란 무엇인지, <b>AI</b> 알고리즘은 어떤 과정을 거쳐 작동하는지 기본 개념을...",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "<b>AI</b>",
+      "link": "https://www.forbes.com/ai/",
+      "description": "of <b>AI</b> and Big Data. Forbes understands these quickly evolving technologies are no novelty, but... As <b>AI</b> spending heads towards $57.6 billion by 2021, Forbes contributors provide insider insight...",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "THE <b>AI</b>",
+      "link": "https://www.newstheai.com/",
+      "description": "더에이아이(THE <b>AI</b>)는 조선미디어그룹이 설립한 인공지능 전문 미디어입니다. <b>AI</b> 시대 핵심 기술과 산업 동향을 정확하고 상세하게 보도합니다.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "<b>AI</b> - Artificial Intelligence",
+      "link": "https://www.cnbc.com/ai-artificial-intelligence/",
+      "description": "Chipotle's <b>AI</b> hiring tool is helping it find new workers 75% faster · Ian Thomas · 21 min ago · Alibaba to launch <b>AI</b>-powered glasses creating a Chinese rival to Meta · Arjun Kharpal · Mon, Jul 28th 2025 ; China's <b>AI</b> action plan highlights a new technological label for old geopolitics · Mon, Jul 28th 2025 · <b>AI</b>-powered language learning models need continuous fine-tuning, says Speak CEO · Sun, Jul 27th 2025 · ‘Market is pricing in perfection,’ warns Verdence CIO as tariff dea...",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "ChatGPT",
+      "link": "https://openai.com/index/chatgpt/",
+      "description": "우리는 대화 방식으로 상호 작용하는 ChatGPT라는 모델을 훈련시켰습니다. 대화 형식을 통해 ChatGPT는 후속 질문에 답변하고, 실수를 인정하고, 잘못된 전제에 이의를 제기하고, 부적절한 요청을 거부할 수 있습니다.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "대화형 <b>AI</b>란? 작동 방식",
+      "link": "https://www.zendesk.kr/blog/customers-really-feel-conversational-ai/",
+      "description": "대화형 인공 지능(<b>AI</b>)은 일련의 기술을 모은 것으로서, 음성 및 텍스트 입력을 인식하여 지능적으로 응답할 수 있습니다.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "생성형 <b>AI</b>(Generative <b>AI</b>)의 소개",
+      "link": "https://www.dgmunit1.com/blog/genAi/01_Introduction-to-generative-ai",
+      "description": "구글 클라우드 Generative <b>AI</b> learning path - Introduction to Generative <b>AI</b>",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "서울 <b>AI</b> 허브",
+      "link": "https://www.seoulaihub.kr/",
+      "description": "서울시 도심형 R&amp;D 캠퍼스의 핵심 거점 서울 <b>AI</b> 허브입니다. 인공지능에 특화된 인재양성과 기업육성을 지원합니다.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "Generative artificial intelligence",
+      "link": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence",
+      "description": "Generative artificial intelligence ( Generative <b>AI</b> , GenAI , or GAI ) is a subfield of artificial intelligence that uses generative models to produce text, images, videos, or other forms of data. These models learn the underlying patterns and structures of their training data and use them ...",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "인공지능(<b>AI</b>)과 <b>AI</b> 보안이란? | Cloudflare",
+      "link": "https://www.cloudflare.com/ko-kr/learning/ai/what-is-artificial-intelligence/",
+      "description": "인공지능(<b>AI</b>)의 딥러닝, 머신러닝 및 <b>AI</b> 보안과 딥페이크에 대해 알아보세요.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "<b>Ai</b> - 위키피디아 영어",
+      "link": "https://en.wikipedia.org/wiki/Ai",
+      "description": "<b>AI</b> most frequently refers to artificial intelligence, which is intelligence demonstrated by machines. <b>Ai</b> , <b>AI</b> or A.I. may also refer to: Animals <b>Ai</b> (chimpanzee), an individual experimental subject in Japan <b>Ai</b> (sloth) or the pale-throated sloth, a northern Amazonian mammal species Arts, ent...",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "브이캣(VCAT.<b>AI</b>) | 마케팅 영상 자동제작 툴",
+      "link": "https://vcat.ai/",
+      "description": "상품 URL로 마케팅 영상과 배너 이미지를 1분만에 자동 제작할 수 있습니다. 이제 빠르고, 쉽게 브이캣으로 해결해 보세요.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "인텔® Artificial Intelligence 솔루션 탐색",
+      "link": "https://www.intel.co.kr/content/www/kr/ko/artificial-intelligence/overview.html",
+      "description": "Intel® Artificial Intelligence 솔루션이 <b>AI</b>의 잠재력을 최대한 활용하는 데 어떻게 도움이 될 수 있는지 알아보십시오.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "oo.<b>ai</b> | 가장 빠른 <b>AI</b> 검색",
+      "link": "https://oo.ai/?gad_source=1",
+      "description": "oo.<b>ai</b>는 수 백개의 웹문서를 바탕으로 자세하고 정확한 <b>AI</b> 답변을 만들어요. 가장 빠르고 똑똑한 <b>AI</b> 검색을 지금 무료로 사용해보세요.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "<b>AI</b>가 창조할 수 있는 비밀: 생성형 <b>AI</b> 이해하기",
+      "link": "https://blog-ko.superb-ai.com/secrets-ai-can-generate-understanding-generative-ai/",
+      "description": "생성형 <b>AI</b>가 주목을 받으면서 '생성형 <b>AI</b>가 거품이다 아니다' 논쟁도 있지만 개인적으로는 OpenAI의 성공과 ChatGPT를 사용하는 개인과 기업들, 그리고 의료 국방 제조 등 여러 분야에서 <b>AI</b>를 이용한 시도, 혁신이 이뤄지고 있는 모습들을 보면 단순히 거품에 거치지 않을 것이라는 생각이다. 가트너의 2023년 Hype Cycle에 따르면 현재...",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "<b>AI</b>타임스",
+      "link": "https://www.aitimes.com/",
+      "description": "<b>AI</b>타임스(aitimes.com)는 인공지능 중심의 전문 미디어입니다.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "다글로 - 대한민국 1등 <b>AI</b> 플랫폼",
+      "link": "https://daglo.ai/",
+      "description": "세상 모든 <b>AI</b>가 다 모인 대한민국 1등 <b>AI</b> 플랫폼입니다. 국내 최초 음성 인식 서비스의 1등 비결을 직접 경험해 보세요.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "DeepAI",
+      "link": "https://deepai.org/",
+      "description": "Artificially intelligent tools for naturally creative humans.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "Claude",
+      "link": "https://claude.ai/",
+      "description": "Talk with Claude, an <b>AI</b> assistant from Anthropic",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "소버린 <b>AI</b>(Sovereign <b>AI</b>)란?",
+      "link": "https://blogs.nvidia.co.kr/blog/what-is-sovereign-ai/",
+      "description": "소버린 <b>AI</b>는 자체 인프라, 데이터, 인력 및 비즈니스 네트워크를 사용하여 <b>AI</b>를 구축하는 국가의 역량을 의미합니다.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "<b>AI</b> Image Generator",
+      "link": "https://deepai.org/machine-learning-model/text2img",
+      "description": "This is an <b>AI</b> Image Generator. It creates an image from scratch from a text description.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "character.<b>ai</b> | <b>AI</b> Chat, Reimagined–Your Words. Your World.",
+      "link": "https://character.ai/",
+      "description": "Chat with millions of <b>AI</b> Characters on the #1 <b>AI</b> chat app. Where will your next adventure take you?",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "비즈니스를 위한 <b>AI</b> 도구",
+      "link": "https://workspace.google.com/intl/ko/solutions/ai/",
+      "description": "Google Workspace를 통해 Gmail, Docs, Sheets 등 여러 제품에서 강력한 생성형 <b>AI</b> 기능을 활용하는 방법을 알아보세요.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    },
+    {
+      "title": "SELVAS <b>AI</b>",
+      "link": "https://www.selvasai.com/",
+      "description": "셀바스 <b>AI</b> 공식사이트, 인공지능 기반 기술과 도메인별 특화 데이터 접목을 통한 제품화로 인공지능 시장을 선도해 나갑니다.",
+      "expanded_from": "AI",
+      "expansion_type": "keyword_expansion",
+      "group_name": "AI_그룹1",
+      "source_keyword": "AI",
+      "group_keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "expansion_method": "current_affairs_ingredient_style"
+    }
+  ],
+  "total": 1647,
+  "expansion_type": "keyword_expansion",
+  "expansion_info": {
+    "type": "keyword_expansion",
+    "original_keyword": "AI",
+    "expanded_count": 20,
+    "group_count": 4,
+    "group_size": 5,
+    "expansion_method": "config.paths.current_affairs_loader",
+    "structure_unified": "ingredient_compatible"
+  },
+  "group_results": {
+    "AI_그룹1": {
+      "keywords": [
+        "AI",
+        "AI개발",
+        "AI검색",
+        "AI교육",
+        "AI규제"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 422,
+      "failed_keywords": []
+    },
+    "AI_그룹2": {
+      "keywords": [
+        "AI금융",
+        "AI뉴스",
+        "AI번역",
+        "AI음성",
+        "AI의료"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 400,
+      "failed_keywords": []
+    },
+    "AI_그룹3": {
+      "keywords": [
+        "AI일자리",
+        "AI활용",
+        "ChatGPT",
+        "딥러닝",
+        "로봇"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 450,
+      "failed_keywords": []
+    },
+    "AI_그룹4": {
+      "keywords": [
+        "머신러닝",
+        "생성AI",
+        "인공지능",
+        "자동화",
+        "챗봇"
+      ],
+      "attempted": 5,
+      "successful": 5,
+      "collected_count": 375,
+      "failed_keywords": []
+    }
+  },
+  "metadata": {
+    "source": "naver",
+    "type": "web_search",
+    "timestamp": 1753778155.0201268,
+    "successful_groups": 4,
+    "structure": "ingredient_unified",
+    "compatibility": "100%",
+    "search_time": "2025-07-29T17:35:55.021413",
+    "query_type": "keyword",
+    "keyword": "AI",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "collection_type": "historical",
+    "date_range": {
+      "start": "2023-09-01",
+      "end": "2023-09-30"
+    },
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\historical\\snapshot\\web\\2023\\20230901_20230930_naver_web_AI.json",
+    "api_module": "web",
+    "safe_keyword": "AI",
+    "collected_at": "2025-07-29T17:35:55.023119",
+    "data_characteristics": {
+      "data_type": "snapshot",
+      "time_series_capable": false,
+      "actual_data_period": "mixed_dates",
+      "snapshot_date": "2025-07-29"
+    },
+    "usage_guide": {
+      "suitable_for": [
+        "content_longevity_analysis",
+        "seo_ranking_tracking",
+        "competitor_monitoring",
+        "content_lifespan_tracking"
+      ],
+      "not_suitable_for": [
+        "trend_analysis",
+        "seasonal_pattern_detection",
+        "historical_comparison",
+        "time_series_analysis"
+      ],
+      "warnings": [
+        "이 데이터는 2025-07-29에 수집된 현재 검색 결과입니다",
+        "요청한 과거 날짜의 데이터가 아닙니다",
+        "시계열 분석에 사용하지 마세요"
+      ]
+    }
+  },
+  "related_categories": [
+    {
+      "id": null,
+      "name": null
+    }
+  ],
+  "mapping_confidence": 0.0,
+  "api_module": "web",
+  "service_type": "web"
+}

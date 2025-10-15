@@ -1,0 +1,44 @@
+{
+  "keyword": "미국화장품 인기 성분",
+  "sources": [
+    "web"
+  ],
+  "results": {
+    "web": {
+      "lastBuildDate": "Sun, 01 Jun 2025 20:47:31 +0900",
+      "total": 2146283,
+      "start": 1,
+      "display": 3,
+      "items": [
+        {
+          "title": "<b>미국</b> 천연 <b>성분</b> 유기농 <b>화장품</b> 브랜드 <b>인기</b> - <b>화장품</b> 뷰티 전문 미디어 코스인코리아닷컴",
+          "link": "https://www.cosinkorea.com/news/article.html?no=11737",
+          "description": "[코스인코리아닷컴 <b>미국</b> 주재기자 류아연] <b>미국</b> FDA가 천연, 유기농 뷰티 제품 경계의 모호함을 지적함에 따라 높은 비율의 천연 <b>성분</b>을 포함한 천연, 유기농 브랜드가 주목받고 있다. <b>미국</b>의 야후뷰티(YAHOO beauty)는 최근 ‘천연’에 대한 모호한 경계 속에서, 믿을 만한 천연<b>화장품</b> 브랜드에 대해 보도했다."
+        },
+        {
+          "title": "<b>미국 화장품</b> 트렌드 ‘지속가능성’... 생분해, 플라스틱 프리 제품 성장률 상승",
+          "link": "http://www.cncnews.co.kr/news/article.html?no=9272",
+          "description": "대한<b>화장품</b>산업연구원이 발행하는 ‘글로벌 코스메틱 포커스 2호’(<b>미국</b>, 영국 편)이 나왔다. 이번 호에는 <b>미국</b>에선 ‘지속가능성’ 영국은 ‘세포라 키즈’를 탄생시킨 안티에이징이 주목을 받았다. 먼저 <b>미국</b> 소비자들은 지구환경, 천연자원 보존 환경오염 줄이기 등 지속가능성에 대한 관심이 높다. 유해<b>성분</b> 함유 여부만 고려하던 이전과 달리 패키지나 제형이 환경에 미치"
+        },
+        {
+          "title": "팬데믹 이후 <b>화장품</b> 강국 소비자의 변화...가성비(<b>미국</b>) vs 뷰티 루틴(프랑스)",
+          "link": "http://www.cncnews.co.kr/news/article.html?no=7353",
+          "description": "연구원 ‘글로벌 코스메틱 포커스 8호’ 발간...물가 상승 영향 따른 신중한 소비 태도로 스키니멀리즘(skinimalism)+하이브리드 선호"
+        }
+      ]
+    }
+  },
+  "timestamp": "2025-06-01T20:47:30.316295",
+  "mapping_confidence": 0.8,
+  "metadata": {
+    "search_time": "2025-06-01T20:47:30.316306",
+    "query_type": "keyword",
+    "keyword": "미국화장품 인기 성분",
+    "collector_id": "naver_basic_collector",
+    "collector_version": "1.0.0",
+    "file_path": "D:\\구매대행분석\\data\\raw\\naver\\basic\\web\\2025-06-01\\20250601_204730_naver_web_미국화장품_인기_성분.json",
+    "data_type": "web"
+  },
+  "api_module": "web",
+  "service_type": "web"
+}

@@ -1,0 +1,43 @@
+{
+  "daily_limits": {
+    "messages": {
+      "total": 500
+    },
+    "completions": {
+      "total": 500
+    }
+  },
+  "per_minute_limits": {
+    "messages": {
+      "total": 5
+    },
+    "completions": {
+      "total": 5
+    }
+  },
+  "token_limits": {
+    "total_per_day": 5000000,
+    "haiku": {
+      "input": 2000000,
+      "output": 600000
+    },
+    "sonnet": {
+      "input": 500000,
+      "output": 150000
+    },
+    "opus": {
+      "input": 100000,
+      "output": 30000
+    }
+  },
+  "warning_thresholds": {
+    "daily": 0.8,
+    "per_minute": 0.9,
+    "tokens": 0.8
+  },
+  "usage_tracking": {
+    "enabled": true,
+    "reset_time": "00:00:00",
+    "track_tokens": true
+  }
+}

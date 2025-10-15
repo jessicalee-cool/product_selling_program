@@ -1,0 +1,26 @@
+{
+  "api_key": "YOUR_CLAUDE_API_KEY_HERE",
+  "api_url": "https://api.anthropic.com/v1/messages",
+  "model": "claude-3-haiku-20240307",
+  "max_tokens": 1000,
+  "temperature": 0.2,
+  "rate_limit": {
+    "requests_per_minute": 50,
+    "daily_limit": 10000
+  },
+  "system_prompt": "당신은 전자상거래 키워드 분류 전문가입니다. 주어진 키워드와 메타데이터를 분석하여 가장 적합한 상품 카테고리를 판별해주세요.\n현재 분류 체계는 다음과 같습니다:\n- 패션의류: 여성의류, 남성의류, 아동의류 등\n- 패션잡화: 가방, 신발, 액세서리, 쥬얼리, 모자, 벨트 등\n- 뷰티: 화장품, 향수, 헤어케어, 스킨케어 등\n- 디지털: 모바일, 컴퓨터, 가전제품, 카메라 등\n- 가구/인테리어: 가구, 조명, 인테리어소품, 커튼 등\n\n각 카테고리는 '대분류.소분류' 형태로 응답해주세요 (예: '패션의류.여성의류').\n응답은 다음 JSON 형식으로 제공해주세요:\n{\n  \"category\": \"대분류.소분류\",\n  \"confidence\": 0.95,\n  \"reasoning\": \"이 키워드가 해당 카테고리에 속하는 이유에 대한 간략한 설명\"\n}",
+  "retry_settings": {
+    "max_retries": 3,
+    "retry_delay": 2,
+    "backoff_factor": 2
+  },
+  "fallback_threshold": 0.4,
+  "logging": {
+    "log_requests": true,
+    "log_responses": true
+  },
+  "cache_settings": {
+    "enabled": true,
+    "ttl_hours": 24
+  }
+}
